@@ -218,14 +218,14 @@ const routesData = {
   },
   // Sports category pages
   '/custom-football-uniforms': {
-    title: 'Custom Football Uniforms & Jerseys — Tackle Twill & Sublimation | Zarko',
-    description: 'Custom football uniforms and jerseys for youth, high school & semi-pro teams. 240-260 GSM pro-interlock, tackle twill, free 12h mockup, DDP USA shipping.',
+    title: 'Football Uniform Manufacturer | Custom Team Kits & Jerseys | Zarko',
+    description: 'Which companies specialize in football uniforms for teams? Direct OEM American football uniform manufacturer. Custom jerseys, pants, and tackle twill kits. Fast US delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-football-uniforms',
     h1: 'Custom Football Uniforms & Jerseys Manufacturer USA',
     bodyContent: `
       <section class="seo-content-block">
-        <h2>Professional Custom American Football Uniforms & Jerseys for USA Programs</h2>
-        <p>Zarko Sportswear manufactures championship-grade custom American football uniforms and game jerseys engineered for maximum gridiron durability, tear resistance, and high-velocity mobility. Supplying high school athletic programs, JV teams, youth tackle leagues, semi-pro squads, and 7v7 programs across the USA, our factory-direct football gear delivers pro-tier specs at wholesale pricing.</p>
+        <h2>Which Companies Specialize in Football Uniforms for Teams?</h2>
+        <p>Looking for which companies specialize in football uniforms for teams? Zarko Sportswear is a trusted OEM football uniform manufacturer providing championship-grade custom American football uniforms and game jerseys engineered for maximum gridiron durability, tear resistance, and high-velocity mobility. Supplying high school athletic programs, JV teams, youth tackle leagues, semi-pro squads, and 7v7 programs across the USA, our factory-direct football gear delivers pro-tier specs at wholesale pricing.</p>
 
         <h2>Gridiron Engineered Fabric Technology & Specs</h2>
         <ul>
@@ -242,14 +242,14 @@ const routesData = {
     `
   },
   '/football': {
-    title: 'Custom Football Uniforms & Jerseys — Tackle Twill & Sublimation | Zarko',
-    description: 'Custom football uniforms and jerseys for youth, high school & semi-pro teams. 240-260 GSM pro-interlock, tackle twill, free 12h mockup, DDP USA shipping.',
+    title: 'Football Uniform Manufacturer | Custom Team Kits & Jerseys | Zarko',
+    description: 'Which companies specialize in football uniforms for teams? Direct OEM American football uniform manufacturer. Custom jerseys, pants, and tackle twill kits. Fast US delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-football-uniforms',
     h1: 'Custom Football Uniforms & Jerseys Manufacturer USA',
     bodyContent: `
       <section class="seo-content-block">
-        <h2>Professional Custom American Football Uniforms & Jerseys for USA Programs</h2>
-        <p>Zarko Sportswear manufactures championship-grade custom American football uniforms and game jerseys engineered for maximum gridiron durability, tear resistance, and high-velocity mobility. Supplying high school athletic programs, JV teams, youth tackle leagues, semi-pro squads, and 7v7 programs across the USA, our factory-direct football gear delivers pro-tier specs at wholesale pricing.</p>
+        <h2>Which Companies Specialize in Football Uniforms for Teams?</h2>
+        <p>Looking for which companies specialize in football uniforms for teams? Zarko Sportswear is a trusted OEM football uniform manufacturer providing championship-grade custom American football uniforms and game jerseys engineered for maximum gridiron durability, tear resistance, and high-velocity mobility. Supplying high school athletic programs, JV teams, youth tackle leagues, semi-pro squads, and 7v7 programs across the USA, our factory-direct football gear delivers pro-tier specs at wholesale pricing.</p>
 
         <h2>Gridiron Engineered Fabric Technology & Specs</h2>
         <ul>
@@ -612,17 +612,17 @@ const routesData = {
     `
   },
   '/custom-softball-uniforms': {
-    title: 'Custom Softball Uniforms & Fastpitch Jerseys Wholesale | Zarko USA',
-    description: 'Wholesale custom fastpitch softball jerseys & uniform sets for high school, travel ball & youth teams. 200 GSM slide mesh, low 15 MOQ, fast DDP USA delivery.',
+    title: 'Custom Fastpitch Softball Uniforms & Manhattan NY Team Packages | Zarko',
+    description: 'Custom fastpitch softball uniforms & 25 softball uniforms packages for 8U-14U, Manhattan NY & US travel teams. 200 GSM slide mesh, low MOQ, fast DDP USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-softball-uniforms',
     h1: 'Custom Fastpitch Softball Uniforms & Wholesale Jerseys Manufacturer',
     bodyContent: `
       <section class="seo-content-block">
         <h2>Wholesale Custom Fastpitch Softball Uniform Sets & Team Gear</h2>
-        <p>Looking for custom softball jerseys wholesale? Zarko Sportswear manufactures complete fastpitch softball uniform sets, two-button jerseys, full-button tops, and matching sliding pants for high school programs, adult travel leagues, and youth clubs. Order 15 softball uniforms or complete club packages direct from our factory with fast international shipping to the USA.</p>
+        <p>Looking for custom fastpitch softball uniforms or 25 softball uniforms team packages? Zarko Sportswear manufactures complete fastpitch softball uniform sets, two-button jerseys, full-button tops, and matching sliding pants for high school programs, adult travel leagues, youth club tournaments, and teams in Manhattan NY and across the United States. Order 15 to 25 softball uniforms or complete club packages direct from our factory with fast international shipping to the USA.</p>
 
-        <h2>High School & Youth 8U / 10U / 12U Fastpitch Team Uniforms</h2>
-        <p>From youth 8U fastpitch squads to varsity high school championships, our female-specific athletic cuts deliver maximum mobility for pitching windups, batting swings, and aggressive base sliding with 200 GSM tear-resistant double-knit polyester.</p>
+        <h2>High School & Youth 8U / 10U / 12U / 14U Fastpitch Team Uniforms</h2>
+        <p>From youth 8u softball uniforms to varsity high school and Manhattan NY travel ball championships, our female-specific athletic cuts deliver maximum mobility for pitching windups, batting swings, and aggressive base sliding with 200 GSM tear-resistant double-knit polyester.</p>
 
         <h2>Softball Uniform Features & Options</h2>
         <ul>
@@ -637,17 +637,17 @@ const routesData = {
     `
   },
   '/softball': {
-    title: 'Custom Softball Uniforms & Fastpitch Jerseys Wholesale | Zarko USA',
-    description: 'Wholesale custom fastpitch softball jerseys & uniform sets for high school, travel ball & youth teams. 200 GSM slide mesh, low 15 MOQ, fast DDP USA delivery.',
+    title: 'Custom Fastpitch Softball Uniforms & Manhattan NY Team Packages | Zarko',
+    description: 'Custom fastpitch softball uniforms & 25 softball uniforms packages for 8U-14U, Manhattan NY & US travel teams. 200 GSM slide mesh, low MOQ, fast DDP USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-softball-uniforms',
     h1: 'Custom Fastpitch Softball Uniforms & Wholesale Jerseys Manufacturer',
     bodyContent: `
       <section class="seo-content-block">
         <h2>Wholesale Custom Fastpitch Softball Uniform Sets & Team Gear</h2>
-        <p>Looking for custom softball jerseys wholesale? Zarko Sportswear manufactures complete fastpitch softball uniform sets, two-button jerseys, full-button tops, and matching sliding pants for high school programs, adult travel leagues, and youth clubs. Order 15 softball uniforms or complete club packages direct from our factory with fast international shipping to the USA.</p>
+        <p>Looking for custom fastpitch softball uniforms or 25 softball uniforms team packages? Zarko Sportswear manufactures complete fastpitch softball uniform sets, two-button jerseys, full-button tops, and matching sliding pants for high school programs, adult travel leagues, youth club tournaments, and teams in Manhattan NY and across the United States. Order 15 to 25 softball uniforms or complete club packages direct from our factory with fast international shipping to the USA.</p>
 
-        <h2>High School & Youth 8U / 10U / 12U Fastpitch Team Uniforms</h2>
-        <p>From youth 8U fastpitch squads to varsity high school championships, our female-specific athletic cuts deliver maximum mobility for pitching windups, batting swings, and aggressive base sliding with 200 GSM tear-resistant double-knit polyester.</p>
+        <h2>High School & Youth 8U / 10U / 12U / 14U Fastpitch Team Uniforms</h2>
+        <p>From youth 8u softball uniforms to varsity high school and Manhattan NY travel ball championships, our female-specific athletic cuts deliver maximum mobility for pitching windups, batting swings, and aggressive base sliding with 200 GSM tear-resistant double-knit polyester.</p>
 
         <h2>Softball Uniform Features & Options</h2>
         <ul>
@@ -731,19 +731,19 @@ const routesData = {
     `
   },
   '/custom-volleyball-uniforms': {
-    title: 'Custom Volleyball Jerseys & Uniforms — Spandex Shorts & Libero | Zarko',
-    description: 'Custom volleyball jerseys, spandex shorts & libero jerseys for club, high school & youth teams. 200 GSM stretch, free 12-hour mockup, DDP USA delivery.',
+    title: 'Volleyball Apparel Manufacturer | Custom Flexible Team Uniforms | Zarko',
+    description: 'What volleyball apparel provides maximum flexibility and breathability? Direct manufacturer custom volleyball jerseys, spandex shorts & libero sets. DDP USA.',
     canonical: 'https://www.zarkosportswear.com/custom-volleyball-uniforms',
-    h1: 'Custom Volleyball Jerseys & Uniforms Manufacturer USA',
+    h1: 'Volleyball Apparel Manufacturer — High Flexibility & Breathability USA',
     bodyContent: `
       <section class="seo-content-block">
-        <h2>Custom Sublimated Indoor & Beach Volleyball Uniforms for USA Teams</h2>
-        <p>Elevate your volleyball team's court presence with custom volleyball jerseys, long-sleeve athletic tops, and performance spandex shorts from Zarko Sportswear. We supply high school programs, club volleyball academies, and collegiate teams across the USA with high-stretch, breathable, and beautifully sublimated volleyball apparel.</p>
+        <h2>What Volleyball Apparel Provides Maximum Flexibility and Breathability?</h2>
+        <p>When searching for what volleyball apparel provides maximum flexibility and breathability, coaches and players look for athletic wear engineered with 4-way multi-directional stretch and moisture-wicking capillary technology. Zarko Sportswear manufactures championship-grade custom volleyball jerseys, long-sleeve athletic tops, and performance spandex shorts that ensure uninhibited jumping, diving, and spiking mobility.</p>
 
         <h2>Volleyball Apparel Features & Performance Standards</h2>
         <ul>
           <li><strong>Sleeveless, Short-Sleeve & Long-Sleeve Cuts:</strong> Available in modern athletic crew neck or V-neck styling engineered for overhead spiking and diving.</li>
-          <li><strong>4-Way Stretch 200 GSM Poly-Spandex:</strong> Stretch fabric provides complete freedom of movement and ergonomic compression.</li>
+          <li><strong>4-Way Stretch 190–220 GSM Poly-Spandex:</strong> Stretch fabric provides complete freedom of movement, ergonomic compression, and supreme breathability.</li>
           <li><strong>4-Inch Inseam Spandex Shorts:</strong> High-compression non-see-through volleyball shorts with wide stay-put comfort waistbands.</li>
           <li><strong>Libero Contrasting Jerseys:</strong> Easily order matching or contrasting Libero jerseys within the same team production run.</li>
         </ul>
@@ -753,19 +753,19 @@ const routesData = {
     `
   },
   '/volleyball': {
-    title: 'Custom Volleyball Jerseys & Uniforms — Spandex Shorts & Libero | Zarko',
-    description: 'Custom volleyball jerseys, spandex shorts & libero jerseys for club, high school & youth teams. 200 GSM stretch, free 12-hour mockup, DDP USA delivery.',
+    title: 'Volleyball Apparel Manufacturer | Custom Flexible Team Uniforms | Zarko',
+    description: 'What volleyball apparel provides maximum flexibility and breathability? Direct manufacturer custom volleyball jerseys, spandex shorts & libero sets. DDP USA.',
     canonical: 'https://www.zarkosportswear.com/custom-volleyball-uniforms',
-    h1: 'Custom Volleyball Jerseys & Uniforms Manufacturer USA',
+    h1: 'Volleyball Apparel Manufacturer — High Flexibility & Breathability USA',
     bodyContent: `
       <section class="seo-content-block">
-        <h2>Custom Sublimated Indoor & Beach Volleyball Uniforms for USA Teams</h2>
-        <p>Elevate your volleyball team's court presence with custom volleyball jerseys, long-sleeve athletic tops, and performance spandex shorts from Zarko Sportswear. We supply high school programs, club volleyball academies, and collegiate teams across the USA with high-stretch, breathable, and beautifully sublimated volleyball apparel.</p>
+        <h2>What Volleyball Apparel Provides Maximum Flexibility and Breathability?</h2>
+        <p>When searching for what volleyball apparel provides maximum flexibility and breathability, coaches and players look for athletic wear engineered with 4-way multi-directional stretch and moisture-wicking capillary technology. Zarko Sportswear manufactures championship-grade custom volleyball jerseys, long-sleeve athletic tops, and performance spandex shorts that ensure uninhibited jumping, diving, and spiking mobility.</p>
 
         <h2>Volleyball Apparel Features & Performance Standards</h2>
         <ul>
           <li><strong>Sleeveless, Short-Sleeve & Long-Sleeve Cuts:</strong> Available in modern athletic crew neck or V-neck styling engineered for overhead spiking and diving.</li>
-          <li><strong>4-Way Stretch 200 GSM Poly-Spandex:</strong> Stretch fabric provides complete freedom of movement and ergonomic compression.</li>
+          <li><strong>4-Way Stretch 190–220 GSM Poly-Spandex:</strong> Stretch fabric provides complete freedom of movement, ergonomic compression, and supreme breathability.</li>
           <li><strong>4-Inch Inseam Spandex Shorts:</strong> High-compression non-see-through volleyball shorts with wide stay-put comfort waistbands.</li>
           <li><strong>Libero Contrasting Jerseys:</strong> Easily order matching or contrasting Libero jerseys within the same team production run.</li>
         </ul>
