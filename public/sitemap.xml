@@ -194,8 +194,29 @@
   <!-- Content & Legal -->
   <url>
     <loc>https://www.zarkosportswear.com/blogs</loc>
-    <lastmod>2026-11-17T00:00:00+05:00</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-27T00:00:00+05:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zarkosportswear.com/blogs/why-custom-sportswear-is-essential-for-modern-teams-1</loc>
+    <lastmod>2026-11-27T00:00:00+05:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zarkosportswear.com/blogs/how-to-choose-the-best-custom-wrestling-gear-for-your-team</loc>
+    <lastmod>2026-11-27T00:00:00+05:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zarkosportswear.com/blogs/how-zarko-sportswear-delivers-factory</loc>
+    <lastmod>2026-11-27T00:00:00+05:00</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
 

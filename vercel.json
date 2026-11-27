@@ -4,6 +4,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/blog",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug*",
+      "destination": "/blogs/:slug*",
+      "permanent": true
+    },
+    {
       "source": "/custom-wrestling-gear",
       "destination": "/custom-wrestling-singlets",
       "permanent": true
