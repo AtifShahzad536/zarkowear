@@ -113,6 +113,14 @@ const LocalLandingPage = () => {
 
       {/* Local Advantages */}
       <section className="py-20 max-w-[94%] mx-auto px-4">
+        <div className="text-center mb-12 space-y-2">
+          <span className="text-[10px] uppercase tracking-[0.25em] font-extrabold text-indigo-400 block">
+            Why Teams Choose Us
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-white">
+            Manufacturing Advantages for {stateData.name} Teams
+          </h2>
+        </div>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           <div className="bg-white/5 border border-white/10 p-8 space-y-4 hover:border-indigo-500/50 transition">
             <div className="inline-flex p-3 bg-indigo-600/10 text-indigo-400 text-lg mb-2">
@@ -160,14 +168,14 @@ const LocalLandingPage = () => {
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { name: 'Football Kits', to: '/football', desc: 'Breathable, double-stitch jerseys.' },
-              { name: 'Soccer Jerseys', to: '/soccer', desc: 'Moisture-wicking aerated interlock.' },
-              { name: 'Wrestling Singlets', to: '/wrestling', desc: '4-way high compression lycra.' },
-              { name: 'Basketball Sets', to: '/basketball', desc: 'Oversized, lightweight pro mesh.' },
+              { name: 'Football Kits', to: '/custom-football-uniforms', desc: 'Breathable, double-stitch jerseys.' },
+              { name: 'Soccer Jerseys', to: '/custom-soccer-uniforms', desc: 'Moisture-wicking aerated interlock.' },
+              { name: 'Wrestling Singlets', to: '/custom-wrestling-singlets', desc: '4-way high compression lycra.' },
+              { name: 'Basketball Sets', to: '/custom-basketball-uniforms', desc: 'Oversized, lightweight pro mesh.' },
             ].map((sport) => (
               <div key={sport.name} className="border border-white/5 bg-white/[0.02] p-6 flex flex-col justify-between h-48 hover:border-indigo-500 transition">
                 <div className="space-y-2 text-left">
-                  <h4 className="font-extrabold text-white text-sm uppercase tracking-wider">{sport.name}</h4>
+                  <h3 className="font-extrabold text-white text-sm uppercase tracking-wider">{sport.name}</h3>
                   <p className="text-xs text-slate-400 font-semibold">{sport.desc}</p>
                 </div>
                 <Link to={sport.to} className="text-xs text-indigo-400 font-bold hover:text-indigo-300 text-left">

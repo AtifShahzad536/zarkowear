@@ -199,8 +199,8 @@ export default function DetailPricingCalculator({ productName = 'Custom Team Uni
               <span className="font-semibold text-emerald-400">{arrivalDate}</span>
             </div>
             <div className="flex items-center justify-between">
-              <span className="text-slate-400">US Import Duties:</span>
-              <span className="font-semibold text-emerald-400">100% Pre-Paid (DDP)</span>
+              <span className="text-slate-400">Shipping &amp; Duties:</span>
+              <span className="font-semibold text-emerald-400">Included in Price (Door-to-Door DDP)</span>
             </div>
             <div className="flex items-center justify-between">
               <span className="text-slate-400">Digital 3D Mockup:</span>

@@ -37,7 +37,7 @@ const TopBar = () => {
         <div className="animate-marquee-l2r flex items-center gap-10 font-medium uppercase tracking-wider text-[11px]">
           <span className="flex items-center gap-2 text-indigo-300">
             <FaShieldAlt className="text-xs text-indigo-400" />
-            <span>Sialkot Factory Direct | Door-to-Door DDP Air Express to USA (All Duties Paid)</span>
+            <span>Sialkot Factory Direct | All-Inclusive Landed Pricing: US Air Express Delivery &amp; Import Duties Included</span>
           </span>
           <span className="flex items-center gap-2 text-emerald-300">
             <FaBolt className="text-xs text-emerald-400" />
@@ -380,45 +380,45 @@ const megaCategories = {
     id: 'headwear',
     label: 'HEADWEAR',
     tagline: 'Custom Embroidered Caps, Mesh Truckers, Beanies & Athletic Visors',
-    viewAllTo: '/caps',
+    viewAllTo: '/custom-sports-caps-headwear',
     viewAllLabel: 'View All Headwear',
     parents: [
       {
         name: 'Baseball & Snapback Caps',
-        to: '/caps?sub=Snapback Caps',
+        to: '/custom-sports-caps-headwear?sub=Snapback Caps',
         subs: [
-          { label: 'Classic 6-Panel Structured Snapbacks', to: '/caps?sub=Snapback Caps' },
-          { label: 'Flat Brim Pro Fit Team Caps', to: '/caps?sub=Snapback Caps' },
-          { label: 'Curved Visor Low-Profile Dad Hats', to: '/caps?sub=Baseball Caps' },
-          { label: '3D High-Density Puff Embroidery', to: '/caps?sub=Snapback Caps' }
+          { label: 'Classic 6-Panel Structured Snapbacks', to: '/custom-sports-caps-headwear?sub=Snapback Caps' },
+          { label: 'Flat Brim Pro Fit Team Caps', to: '/custom-sports-caps-headwear?sub=Snapback Caps' },
+          { label: 'Curved Visor Low-Profile Dad Hats', to: '/custom-sports-caps-headwear?sub=Baseball Caps' },
+          { label: '3D High-Density Puff Embroidery', to: '/custom-sports-caps-headwear?sub=Snapback Caps' }
         ]
       },
       {
         name: 'Trucker Mesh Caps',
-        to: '/caps?sub=Baseball Caps',
+        to: '/custom-sports-caps-headwear?sub=Baseball Caps',
         subs: [
-          { label: 'High-Crown Foam Front Trucker Caps', to: '/caps?sub=Baseball Caps' },
-          { label: 'Breathable Polyester Mesh Back Caps', to: '/caps?sub=Baseball Caps' },
-          { label: 'Vintage Washed Cotton Trucker Caps', to: '/caps?sub=Baseball Caps' }
+          { label: 'High-Crown Foam Front Trucker Caps', to: '/custom-sports-caps-headwear?sub=Baseball Caps' },
+          { label: 'Breathable Polyester Mesh Back Caps', to: '/custom-sports-caps-headwear?sub=Baseball Caps' },
+          { label: 'Vintage Washed Cotton Trucker Caps', to: '/custom-sports-caps-headwear?sub=Baseball Caps' }
         ]
       },
       {
         name: 'Visors & Bucket Hats',
-        to: '/caps?sub=Visors',
+        to: '/custom-sports-caps-headwear?sub=Visors',
         subs: [
-          { label: 'Performance Running & Tennis Visors', to: '/caps?sub=Visors' },
-          { label: 'Laser-Perforated Quick-Dry Caps', to: '/caps?sub=Visors' },
-          { label: '360° Custom Sublimated Bucket Hats', to: '/caps?sub=Baseball Caps' },
-          { label: 'Wide-Brim Sun Protection Boonie Hats', to: '/caps?sub=Visors' }
+          { label: 'Performance Running & Tennis Visors', to: '/custom-sports-caps-headwear?sub=Visors' },
+          { label: 'Laser-Perforated Quick-Dry Caps', to: '/custom-sports-caps-headwear?sub=Visors' },
+          { label: '360° Custom Sublimated Bucket Hats', to: '/custom-sports-caps-headwear?sub=Baseball Caps' },
+          { label: 'Wide-Brim Sun Protection Boonie Hats', to: '/custom-sports-caps-headwear?sub=Visors' }
         ]
       },
       {
         name: 'Knit Beanies & Cold Gear',
-        to: '/caps?sub=Beanies',
+        to: '/custom-sports-caps-headwear?sub=Beanies',
         subs: [
-          { label: 'Fold-Over Cuff Winter Knit Beanies', to: '/caps?sub=Beanies' },
-          { label: 'Fleece-Lined Thermal Team Beanies', to: '/caps?sub=Beanies' },
-          { label: 'Pom-Pom Jacquard Striped Ski Hats', to: '/caps?sub=Beanies' }
+          { label: 'Fold-Over Cuff Winter Knit Beanies', to: '/custom-sports-caps-headwear?sub=Beanies' },
+          { label: 'Fleece-Lined Thermal Team Beanies', to: '/custom-sports-caps-headwear?sub=Beanies' },
+          { label: 'Pom-Pom Jacquard Striped Ski Hats', to: '/custom-sports-caps-headwear?sub=Beanies' }
         ]
       }
     ]
@@ -480,23 +480,23 @@ const megaCategories = {
       },
       {
         name: 'Grip & Protective Gloves',
-        to: '/gloves',
+        to: '/custom-sports-gloves',
         subs: [
-          { label: 'Silicone Grip Football Receiver Gloves', to: '/gloves?sub=Training Gloves' },
-          { label: 'Latex Palm Soccer Goalkeeper Gloves', to: '/gloves?sub=Goalkeeper Gloves' },
-          { label: 'Padded Baseball Batting Gloves', to: '/gloves?sub=Batting Gloves' },
-          { label: 'Rugby & Field Impact Mitts', to: '/gloves?sub=Training Gloves' }
+          { label: 'Silicone Grip Football Receiver Gloves', to: '/custom-sports-gloves?sub=Training Gloves' },
+          { label: 'Latex Palm Soccer Goalkeeper Gloves', to: '/custom-sports-gloves?sub=Goalkeeper Gloves' },
+          { label: 'Padded Baseball Batting Gloves', to: '/custom-sports-gloves?sub=Batting Gloves' },
+          { label: 'Rugby & Field Impact Mitts', to: '/custom-sports-gloves?sub=Training Gloves' }
         ]
       },
       {
         name: 'Team Bags & Sideline Gear',
-        to: '/bags',
+        to: '/custom-sports-gear-bags',
         subs: [
-          { label: 'Heavy-Duty Team Equipment Duffles', to: '/bags?sub=Duffel Bags' },
-          { label: 'Player Backpacks with Cleat Compartments', to: '/bags?sub=Backpacks' },
+          { label: 'Heavy-Duty Team Equipment Duffles', to: '/custom-sports-gear-bags?sub=Duffel Bags' },
+          { label: 'Player Backpacks with Cleat Compartments', to: '/custom-sports-gear-bags?sub=Backpacks' },
           { label: 'Compression Arm & Calf Sleeves', to: '/shoes?sub=Pro Socks' },
           { label: 'Elite Cushioned Team Match Socks', to: '/shoes?sub=Pro Socks' },
-          { label: 'Custom Sublimated Sideline Towels', to: '/bags?sub=Team Gear Bags' }
+          { label: 'Custom Sublimated Sideline Towels', to: '/custom-sports-gear-bags?sub=Team Gear Bags' }
         ]
       }
     ]

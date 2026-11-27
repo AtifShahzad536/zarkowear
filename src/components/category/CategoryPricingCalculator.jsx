@@ -320,7 +320,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
                   <span className="text-2xl sm:text-3xl font-black text-indigo-600 leading-none">
                     ${totalEstimatedCost}
                   </span>
-                  <span className="block text-[10px] text-slate-400 font-medium">USD (Exclusive of local sales tax)</span>
+                  <span className="block text-[10px] text-emerald-600 font-bold">Includes Express Air Delivery &amp; Import Duties (No Hidden Fees)</span>
                 </div>
               </div>
             </div>
