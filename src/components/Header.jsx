@@ -85,93 +85,91 @@ const megaCategories = {
   sportsWear: {
     id: 'sportsWear',
     label: 'SPORTS WEAR',
-    tagline: 'Professional Teamwear, Match Uniforms & Athletic Gear',
-    viewAllTo: '/custom-football-uniforms',
+    tagline: 'Professional Teamwear, Match Uniforms & Athletic Gear — Factory Direct',
+    viewAllTo: '/custom-soccer-uniforms',
     viewAllLabel: 'View All Sports Wear',
     parents: [
       {
         name: 'Baseball',
         to: '/custom-baseball-uniforms',
         subs: [
-          { label: 'Full Button Jerseys', to: '/custom-baseball-uniforms?sub=Full Button Jerseys' },
-          { label: 'Crew Neck Jerseys', to: '/custom-baseball-uniforms?sub=Crew Neck Jerseys' },
-          { label: 'Piped Game Pants', to: '/custom-baseball-uniforms?sub=Piped Game Pants' },
-          { label: 'Cage Batting Jackets', to: '/custom-baseball-uniforms?sub=Cage Batting Jackets' },
-          { label: 'Pro Team Socks', to: '/custom-baseball-uniforms?sub=Pro Team Socks' }
-        ]
-      },
-      {
-        name: 'Softball',
-        to: '/custom-softball-uniforms',
-        subs: [
-          { label: 'Two Button Jerseys', to: '/custom-softball-uniforms?sub=Two Button Jerseys' },
-          { label: 'Crew Neck Jerseys', to: '/custom-softball-uniforms?sub=Crew Neck Jerseys' },
-          { label: 'Knickers Pants', to: '/custom-softball-uniforms?sub=Knickers Pants' },
-          { label: 'Fastpitch Caps & Visors', to: '/custom-softball-uniforms?sub=Fastpitch Caps & Visors' },
-          { label: 'Padded Sliding Shorts', to: '/custom-softball-uniforms?sub=Padded Sliding Shorts' }
-        ]
-      },
-      {
-        name: 'American Football',
-        to: '/custom-football-uniforms',
-        subs: [
-          { label: 'Elite Game Jerseys (Tackle Twill)', to: '/custom-football-uniforms?sub=Elite Game Jerseys' },
-          { label: 'Porthole Mesh Practice Jerseys', to: '/custom-football-uniforms?sub=Porthole Mesh Practice Jerseys' },
-          { label: 'Integrated 7-Pad Pants', to: '/custom-football-uniforms?sub=Integrated 7-Pad Pants' },
-          { label: 'Slotted Game Pants', to: '/custom-football-uniforms?sub=Slotted Game Pants' },
-          { label: 'Compression Padded Girdles', to: '/custom-football-uniforms?sub=Compression Padded Girdles' },
-          { label: 'Youth Tackle Football Kits', to: '/custom-football-uniforms?sub=Youth Tackle Football Kits' }
+          { label: 'Full Button Baseball Jerseys', to: '/custom-baseball-uniforms?sub=Full Button Jerseys' },
+          { label: '2-Button Baseball Jerseys', to: '/custom-baseball-uniforms?sub=Crew Neck Jerseys' },
+          { label: 'Piped & Knicker Game Pants', to: '/custom-baseball-uniforms?sub=Piped Game Pants' },
+          { label: 'Baseball Cage Jackets & Pullovers', to: '/custom-baseball-uniforms?sub=Cage Batting Jackets' },
+          { label: 'Custom Baseball Uniform Sets', to: '/custom-baseball-uniforms' }
         ]
       },
       {
         name: 'Basketball',
         to: '/custom-basketball-uniforms',
         subs: [
-          { label: 'Pro Wide-Armhole Tops', to: '/custom-basketball-uniforms?sub=Pro Wide-Armhole Tops' },
-          { label: 'Team Game Shorts', to: '/custom-basketball-uniforms?sub=Team Game Shorts' },
-          { label: 'Shooting Warm-up Shirts', to: '/custom-basketball-uniforms?sub=Shooting Warm-up Shirts' },
-          { label: 'Snap-Down Warm-Up Suits', to: '/custom-basketball-uniforms?sub=Snap-Down Warm-Up Suits' },
-          { label: 'Youth Basketball Kits', to: '/custom-basketball-uniforms?sub=Youth Basketball Kits' }
+          { label: 'Custom Basketball Uniform Sets', to: '/custom-basketball-uniforms' },
+          { label: 'Reversible Basketball Uniforms', to: '/custom-basketball-uniforms' },
+          { label: 'Pro Game Tops & Wide-Armhole Jerseys', to: '/custom-basketball-uniforms?sub=Pro Wide-Armhole Tops' },
+          { label: 'Performance Court Shorts', to: '/custom-basketball-uniforms?sub=Team Game Shorts' },
+          { label: 'Shooting Shirts & Warm-ups', to: '/custom-basketball-uniforms?sub=Shooting Warm-up Shirts' }
+        ]
+      },
+      {
+        name: 'American Football',
+        to: '/custom-football-uniforms',
+        subs: [
+          { label: 'Custom Football Uniform Sets', to: '/custom-football-uniforms' },
+          { label: 'Heavy Dazzle Pro Game Jerseys', to: '/custom-football-uniforms?sub=Elite Game Jerseys' },
+          { label: '7-Pad Slotted & Integrated Pants', to: '/custom-football-uniforms?sub=Integrated 7-Pad Pants' },
+          { label: 'Porthole Mesh Practice Jerseys', to: '/custom-football-uniforms?sub=Porthole Mesh Practice Jerseys' },
+          { label: 'Compression Padded Girdles', to: '/custom-football-uniforms?sub=Compression Padded Girdles' }
         ]
       },
       {
         name: 'Soccer',
         to: '/custom-soccer-uniforms',
         subs: [
-          { label: 'Matchday Striker Jerseys', to: '/custom-soccer-uniforms?sub=Matchday Striker Jerseys' },
+          { label: 'Complete Matchday Kit Sets', to: '/custom-soccer-uniforms' },
+          { label: 'V-Neck & Collared Pro Jerseys', to: '/custom-soccer-uniforms?sub=Matchday Striker Jerseys' },
           { label: 'Performance Match Shorts', to: '/custom-soccer-uniforms?sub=Performance Match Shorts' },
-          { label: 'Padded Goalkeeper Kits', to: '/custom-goalkeeper-uniforms' },
-          { label: 'Club Training Tops & Bibs', to: '/custom-soccer-uniforms?sub=Club Training Tops & Bibs' },
-          { label: 'Soccer Travel Tracksuits', to: '/custom-soccer-uniforms?sub=Soccer Travel Tracksuits' }
+          { label: 'Padded Goalkeeper Kits & Gloves', to: '/custom-goalkeeper-uniforms' },
+          { label: 'Soccer Reversible Uniform Sets', to: '/custom-soccer-uniforms' }
         ]
       },
       {
-        name: 'Goalkeeper Gear',
-        to: '/custom-goalkeeper-uniforms',
+        name: 'Flag Football',
+        to: '/custom-flag-football-uniforms',
         subs: [
-          { label: 'Padded Goalkeeper Kits', to: '/custom-goalkeeper-uniforms' },
-          { label: 'German Latex Goalie Gloves', to: '/custom-goalkeeper-uniforms?sub=Goalkeeper Gloves' },
-          { label: 'Padded Goalie Pants', to: '/custom-goalkeeper-uniforms?sub=Padded Pants' },
-          { label: 'Padded Goalie Shorts', to: '/custom-goalkeeper-uniforms?sub=Padded Shorts' }
+          { label: 'Custom Flag Football Uniform Sets', to: '/custom-flag-football-uniforms' },
+          { label: '7v7 Sublimated Tournament Jerseys', to: '/custom-flag-football-uniforms' },
+          { label: 'Sleeveless & Compression Jerseys', to: '/custom-flag-football-uniforms' },
+          { label: 'Fitted 7v7 Tournament Shorts', to: '/custom-flag-football-uniforms' }
+        ]
+      },
+      {
+        name: 'Wrestling',
+        to: '/custom-wrestling-singlets',
+        subs: [
+          { label: 'Elite 280 GSM Team Singlets', to: '/custom-wrestling-singlets?sub=Singlets' },
+          { label: 'Wrestling Fight & Board Shorts', to: '/custom-wrestling-singlets?sub=2-Piece Sets' },
+          { label: '2-Piece Compression Sets', to: '/custom-wrestling-singlets?sub=2-Piece Sets' },
+          { label: 'Tear-Away Warmup Pants', to: '/custom-wrestling-singlets' }
         ]
       },
       {
         name: 'Volleyball',
         to: '/custom-volleyball-uniforms',
         subs: [
-          { label: 'Elite Sleeveless Jerseys', to: '/custom-volleyball-uniforms?sub=Elite Sleeveless Jerseys' },
-          { label: 'Active Long Sleeve Jerseys', to: '/custom-volleyball-uniforms?sub=Active Long Sleeve Jerseys' },
-          { label: 'Lateral Agility Shorts', to: '/custom-volleyball-uniforms?sub=Lateral Agility Shorts' },
-          { label: 'Training Compression Tops', to: '/custom-volleyball-uniforms?sub=Training Compression Tops' },
-          { label: 'Libero Contrast Uniforms', to: '/custom-volleyball-uniforms?sub=Libero Contrast Uniforms' }
+          { label: 'Volleyball Match Uniform Sets', to: '/custom-volleyball-uniforms' },
+          { label: 'Short Sleeve & Cap Sleeve Jerseys', to: '/custom-volleyball-uniforms?sub=Elite Sleeveless Jerseys' },
+          { label: 'Racerback & Sleeveless Jerseys', to: '/custom-volleyball-uniforms?sub=Elite Sleeveless Jerseys' },
+          { label: 'High-Stretch Poly-Spandex Shorts', to: '/custom-volleyball-uniforms?sub=Lateral Agility Shorts' }
         ]
       },
       {
         name: 'Ice Hockey',
         to: '/custom-ice-hockey-uniforms',
         subs: [
-          { label: 'Heavy Pro-Knit Sweaters', to: '/custom-ice-hockey-uniforms?sub=Heavy Pro-Knit Sweaters' },
-          { label: 'Practice Mesh Jerseys', to: '/custom-ice-hockey-uniforms?sub=Practice Mesh Jerseys' },
+          { label: 'Custom Ice Hockey Home/Away Sets', to: '/custom-ice-hockey-uniforms' },
+          { label: '260 GSM Pro-Knit Game Sweaters', to: '/custom-ice-hockey-uniforms?sub=Heavy Pro-Knit Sweaters' },
+          { label: 'Reversible & Practice Mesh Jerseys', to: '/custom-ice-hockey-uniforms?sub=Practice Mesh Jerseys' },
           { label: 'Pro Team Player Socks', to: '/custom-ice-hockey-uniforms?sub=Pro Team Player Socks' }
         ]
       },
@@ -179,43 +177,40 @@ const megaCategories = {
         name: 'Lacrosse',
         to: '/custom-lacrosse-uniforms',
         subs: [
-          { label: 'Lacrosse Game Jerseys', to: '/custom-lacrosse-uniforms?sub=Lacrosse Game Jerseys' },
-          { label: 'Lacrosse Team Shorts', to: '/custom-lacrosse-uniforms?sub=Lacrosse Team Shorts' },
-          { label: 'Athletic Tank Tops', to: '/custom-lacrosse-uniforms?sub=Athletic Tank Tops' },
-          { label: 'Game Skorts', to: '/custom-lacrosse-uniforms?sub=Game Skorts' }
+          { label: 'Lacrosse Standard Uniform Sets', to: '/custom-lacrosse-uniforms' },
+          { label: 'Reversible Practice Pinnies', to: '/custom-lacrosse-uniforms' },
+          { label: 'Men Game Jerseys & Shorts', to: '/custom-lacrosse-uniforms?sub=Lacrosse Game Jerseys' },
+          { label: 'Women Lacrosse Uniforms & Skorts', to: '/custom-lacrosse-uniforms?sub=Game Skorts' }
         ]
       },
       {
-        name: 'Cricket & Rugby',
-        to: '/custom-cricket-uniforms',
+        name: 'Rugby',
+        to: '/custom-rugby-uniforms',
         subs: [
-          { label: 'T20 Sublimated Color Jerseys', to: '/custom-cricket-uniforms?sub=T20 Jerseys' },
-          { label: 'Test Match Dry-Fit Shirts', to: '/custom-cricket-uniforms?sub=Test Shirts' },
-          { label: 'Cricket Match White Pants', to: '/custom-cricket-uniforms?sub=Match Pants' },
-          { label: 'Rugby Sublimated Heavy Shirts', to: '/custom-rugby-uniforms?sub=Heavy Jerseys' },
-          { label: 'Rugby Heavy-Duty Shorts', to: '/custom-rugby-uniforms?sub=Rugby Shorts' }
+          { label: 'Rugby Standard Uniform Sets', to: '/custom-rugby-uniforms' },
+          { label: '320 GSM Reinforced Tackle Jerseys', to: '/custom-rugby-uniforms?sub=Heavy Jerseys' },
+          { label: 'Heavy Drill Twill Rugby Shorts', to: '/custom-rugby-uniforms?sub=Rugby Shorts' },
+          { label: 'Traditional Collar & Button Jerseys', to: '/custom-rugby-uniforms' }
         ]
       },
       {
-        name: 'Esports & Flag Football',
+        name: 'Softball',
+        to: '/custom-softball-uniforms',
+        subs: [
+          { label: 'Fastpitch Sublimated Uniform Sets', to: '/custom-softball-uniforms' },
+          { label: 'Full Button & 2-Button Jerseys', to: '/custom-softball-uniforms?sub=Two Button Jerseys' },
+          { label: 'Racerback & Sleeveless Jerseys', to: '/custom-softball-uniforms?sub=Crew Neck Jerseys' },
+          { label: 'Knickers Pants & Sliding Shorts', to: '/custom-softball-uniforms?sub=Knickers Pants' }
+        ]
+      },
+      {
+        name: 'Esports & Cricket',
         to: '/custom-esports-uniforms',
         subs: [
-          { label: 'Custom Esports Jerseys', to: '/custom-esports-uniforms' },
-          { label: 'Pro Gaming Hoodies', to: '/custom-esports-uniforms' },
-          { label: 'Flag Football Uniform Sets', to: '/custom-flag-football-uniforms' },
-          { label: '7v7 Compression Tops', to: '/custom-flag-football-uniforms' },
-          { label: 'Field Hockey Uniforms & Skorts', to: '/custom-field-hockey-uniforms' }
-        ]
-      },
-      {
-        name: 'Wrestling & Others',
-        to: '/custom-wrestling-singlets',
-        subs: [
-          { label: 'NFHS Certified Singlets', to: '/custom-wrestling-singlets?sub=Singlets' },
-          { label: '2-Piece Compression Sets', to: '/custom-wrestling-singlets?sub=2-Piece Sets' },
-          { label: 'Cheerleaders Uniform Sets', to: '/custom-wrestling-singlets?sub=Cheerleaders Uniforms' },
-          { label: 'Swimming & Water Polo Suits', to: '/custom-wrestling-singlets?sub=Swimming & Water Polo' },
-          { label: 'Netball Match Uniforms', to: '/custom-wrestling-singlets?sub=Netball Uniforms' }
+          { label: 'Custom Esports Pro Jerseys', to: '/custom-esports-uniforms' },
+          { label: 'Gaming Hoodies & Uniform Sets', to: '/custom-esports-uniforms' },
+          { label: 'Cricket T20 Sublimated Kits', to: '/custom-cricket-uniforms' },
+          { label: 'Cricket Match White Shirts & Pants', to: '/custom-cricket-uniforms' }
         ]
       }
     ]
@@ -224,60 +219,60 @@ const megaCategories = {
     id: 'streetwear',
     label: 'STREETWEAR',
     tagline: 'Urban Athletic Fashion, Cut & Sew Fleece and Lifestyle Streetwear',
-    viewAllTo: '/streetwear',
+    viewAllTo: '/custom-streetwear-apparel',
     viewAllLabel: 'View All StreetWear',
     parents: [
       {
         name: 'Hoodies & Pullovers',
-        to: '/streetwear?sub=Hoodies',
+        to: '/custom-streetwear-apparel?sub=Hoodies',
         subs: [
-          { label: 'Custom Athletic Hoodies', to: '/streetwear?sub=Hoodies' },
-          { label: 'Sleeveless Gym Hoodies', to: '/streetwear?sub=Sleeveless Hoodies' },
-          { label: 'Hoodie Shirts (Shooting Shirts)', to: '/streetwear?sub=Hoodie Shirts' },
-          { label: 'Half-Zip Pullovers', to: '/streetwear?sub=Pullovers' },
-          { label: 'Heavyweight French Terry Hoodies', to: '/streetwear?sub=Hoodies' }
+          { label: 'Custom Athletic Hoodies', to: '/custom-streetwear-apparel?sub=Hoodies' },
+          { label: 'Sleeveless Gym Hoodies', to: '/custom-streetwear-apparel?sub=Sleeveless Hoodies' },
+          { label: 'Hoodie Shirts (Shooting Shirts)', to: '/custom-streetwear-apparel?sub=Hoodie Shirts' },
+          { label: 'Half-Zip Pullovers', to: '/custom-streetwear-apparel?sub=Pullovers' },
+          { label: 'Heavyweight French Terry Hoodies', to: '/custom-streetwear-apparel?sub=Hoodies' }
         ]
       },
       {
         name: 'Shirts & Casual Tops',
-        to: '/streetwear?sub=Polo Shirts',
+        to: '/custom-streetwear-apparel?sub=Polo Shirts',
         subs: [
-          { label: 'Performance Polo Shirts', to: '/streetwear?sub=Polo Shirts' },
-          { label: 'Sublimated V-Neck Shirts', to: '/streetwear?sub=V Necks' },
-          { label: 'Crew Neck Heavyweight Tees', to: '/streetwear?sub=Polo Shirts' },
-          { label: 'Oversized Drop-Shoulder Tees', to: '/streetwear?sub=Polo Shirts' },
-          { label: 'Streetwear Tank Tops', to: '/streetwear?sub=Polo Shirts' }
+          { label: 'Performance Polo Shirts', to: '/custom-streetwear-apparel?sub=Polo Shirts' },
+          { label: 'Sublimated V-Neck Shirts', to: '/custom-streetwear-apparel?sub=V Necks' },
+          { label: 'Crew Neck Heavyweight Tees', to: '/custom-streetwear-apparel?sub=Polo Shirts' },
+          { label: 'Oversized Drop-Shoulder Tees', to: '/custom-streetwear-apparel?sub=Polo Shirts' },
+          { label: 'Streetwear Tank Tops', to: '/custom-streetwear-apparel?sub=Polo Shirts' }
         ]
       },
       {
         name: 'Sweatshirts & Fleece',
-        to: '/streetwear?sub=Sweatshirts',
+        to: '/custom-streetwear-apparel?sub=Sweatshirts',
         subs: [
-          { label: 'Crewneck Sweatshirts', to: '/streetwear?sub=Sweatshirts' },
-          { label: 'Custom Sweatsuits Combo', to: '/streetwear?sub=Tracksuits' },
-          { label: 'Brushed Fleece Sweaters', to: '/streetwear?sub=Sweatshirts' },
-          { label: 'Raglan Sleeve Sweatshirts', to: '/streetwear?sub=Sweatshirts' }
+          { label: 'Crewneck Sweatshirts', to: '/custom-streetwear-apparel?sub=Sweatshirts' },
+          { label: 'Custom Sweatsuits Combo', to: '/custom-streetwear-apparel?sub=Tracksuits' },
+          { label: 'Brushed Fleece Sweaters', to: '/custom-streetwear-apparel?sub=Sweatshirts' },
+          { label: 'Raglan Sleeve Sweatshirts', to: '/custom-streetwear-apparel?sub=Sweatshirts' }
         ]
       },
       {
         name: 'Pants & Trousers',
-        to: '/streetwear?sub=Tracksuits',
+        to: '/custom-streetwear-apparel?sub=Tracksuits',
         subs: [
-          { label: 'Athletic Joggers & Pants', to: '/streetwear?sub=Tracksuits' },
-          { label: 'Heavy Fleece Sweatpants', to: '/streetwear?sub=Tracksuits' },
-          { label: 'Cargo Streetwear Trousers', to: '/streetwear?sub=Tracksuits' },
-          { label: 'Denim Jeans Pants', to: '/streetwear?sub=Tracksuits' }
+          { label: 'Athletic Joggers & Pants', to: '/custom-streetwear-apparel?sub=Tracksuits' },
+          { label: 'Heavy Fleece Sweatpants', to: '/custom-streetwear-apparel?sub=Tracksuits' },
+          { label: 'Cargo Streetwear Trousers', to: '/custom-streetwear-apparel?sub=Tracksuits' },
+          { label: 'Denim Jeans Pants', to: '/custom-streetwear-apparel?sub=Tracksuits' }
         ]
       },
       {
         name: 'Shorts & Outerwear',
-        to: '/streetwear?sub=Tracksuits',
+        to: '/custom-streetwear-apparel?sub=Tracksuits',
         subs: [
-          { label: 'Workout Training Shorts', to: '/streetwear?sub=Tracksuits' },
-          { label: '3-Quarter Cargo Shorts', to: '/streetwear?sub=Tracksuits' },
-          { label: 'Custom Denim Shorts', to: '/streetwear?sub=Tracksuits' },
-          { label: 'Windbreaker Sets (Jacket & Pants)', to: '/streetwear?sub=Tracksuits' },
-          { label: 'Complete Team Tracksuits', to: '/streetwear?sub=Tracksuits' }
+          { label: 'Workout Training Shorts', to: '/custom-streetwear-apparel?sub=Tracksuits' },
+          { label: '3-Quarter Cargo Shorts', to: '/custom-streetwear-apparel?sub=Tracksuits' },
+          { label: 'Custom Denim Shorts', to: '/custom-streetwear-apparel?sub=Tracksuits' },
+          { label: 'Windbreaker Sets (Jacket & Pants)', to: '/custom-streetwear-apparel?sub=Tracksuits' },
+          { label: 'Complete Team Tracksuits', to: '/custom-streetwear-apparel?sub=Tracksuits' }
         ]
       }
     ]
