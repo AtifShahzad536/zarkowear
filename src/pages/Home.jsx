@@ -40,7 +40,7 @@ const Home = () => {
           setDbCategoryImages(data.categoryImages);
         }
       })
-      .catch(() => {});
+      .catch(() => { });
   }, []);
 
   useEffect(() => {
@@ -61,7 +61,7 @@ const Home = () => {
         <div className="absolute bottom-0 right-1/4 w-[500px] h-[350px] bg-indigo-600/10 rounded-full blur-[140px] pointer-events-none" />
 
         <div className="max-w-[94%] xl:max-w-7xl 2xl:max-w-[1440px] mx-auto px-4 relative z-10">
-          
+
           {/* Header Area */}
           <div className="text-center relative mb-10 sm:mb-12">
             {/* Top Pill Badge */}
@@ -289,103 +289,123 @@ const Home = () => {
                 <tbody className="divide-y divide-slate-100 text-slate-700">
                   <tr className="hover:bg-slate-50 transition-colors">
                     <td className="py-3 px-4 font-bold text-slate-900">
-                      Soccer Matchday Kit <span className="block text-[11px] font-normal text-slate-500">Sublimated Jersey + Match Shorts</span>
+                      Soccer Complete Match Kit <span className="block text-[11px] font-normal text-slate-500">160 GSM Pro Jersey + Match Shorts + Sublimated Socks</span>
                     </td>
-                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Full Set</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$34.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$29.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$26.99</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$23.99</td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-900 text-white px-2 py-0.5 rounded">Full Kit</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$79.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$74.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$69.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$64.99</td>
                   </tr>
                   <tr className="hover:bg-slate-50 transition-colors">
                     <td className="py-3 px-4 font-bold text-slate-900">
-                      Soccer Pro Game Jersey <span className="block text-[11px] font-normal text-slate-500">160 GSM moisture-wicking interlock</span>
+                      Soccer Pro Matchday Jersey <span className="block text-[11px] font-normal text-slate-500">V-Neck or Crewneck moisture-wicking interlock</span>
                     </td>
                     <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">Single Jersey</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$22.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$19.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$17.99</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$15.99</td>
-                  </tr>
-                  <tr className="hover:bg-slate-50 transition-colors">
-                    <td className="py-3 px-4 font-bold text-slate-900">
-                      Basketball Game Uniform <span className="block text-[11px] font-normal text-slate-500">Pro-mesh top + game shorts</span>
-                    </td>
-                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Full Set</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$39.99</td>
                     <td className="py-3 px-3 text-center font-semibold">$36.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$31.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$27.99</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$24.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$34.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$28.99</td>
                   </tr>
                   <tr className="hover:bg-slate-50 transition-colors">
                     <td className="py-3 px-4 font-bold text-slate-900">
-                      Basketball Pro Jersey Only <span className="block text-[11px] font-normal text-slate-500">Wide-armhole athletic cut</span>
+                      Basketball Team Uniform Set <span className="block text-[11px] font-normal text-slate-500">Pro-mesh athletic tank top + lightweight game shorts</span>
+                    </td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-900 text-white px-2 py-0.5 rounded">Full Set</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$69.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$64.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$62.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$59.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3 px-4 font-bold text-slate-900">
+                      Basketball Pro Game Jersey Only <span className="block text-[11px] font-normal text-slate-500">Wide-armhole athletic cut with team script & numbers</span>
                     </td>
                     <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">Single Jersey</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$23.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$20.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$18.49</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$16.49</td>
+                    <td className="py-3 px-3 text-center font-semibold">$44.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$42.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$39.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$36.99</td>
                   </tr>
                   <tr className="hover:bg-slate-50 transition-colors">
                     <td className="py-3 px-4 font-bold text-slate-900">
-                      Football Full Uniform <span className="block text-[11px] font-normal text-slate-500">Heavy dazzle jersey + 7-pad slotted pants</span>
+                      Football Complete Game Uniform Set <span className="block text-[11px] font-normal text-slate-500">Heavy dazzle jersey + 7-pad slotted stretch game pants</span>
                     </td>
-                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Full Set</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$64.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$57.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$51.99</td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-900 text-white px-2 py-0.5 rounded">Full Set</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$97.98</td>
+                    <td className="py-3 px-3 text-center font-semibold">$90.98</td>
+                    <td className="py-3 px-3 text-center font-semibold">$82.98</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$72.98</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3 px-4 font-bold text-slate-900">
+                      Football Pro Game Jersey Only <span className="block text-[11px] font-normal text-slate-500">Double-ply pad shoulders, spandex inserts & player names</span>
+                    </td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">Single Jersey</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$49.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$44.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$39.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$34.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3 px-4 font-bold text-slate-900">
+                      Baseball Full-Button Uniform Set <span className="block text-[11px] font-normal text-slate-500">Full-button front jersey + heavy-duty piped game pants</span>
+                    </td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-900 text-white px-2 py-0.5 rounded">Full Set</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$92.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$89.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$84.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$79.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3 px-4 font-bold text-slate-900">
+                      Baseball Full-Button Game Jersey <span className="block text-[11px] font-normal text-slate-500">Set-in sleeves with sublimated tackle-twill chest script</span>
+                    </td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">Single Jersey</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$44.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$42.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$41.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$39.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3 px-4 font-bold text-slate-900">
+                      Wrestling Elite Team Singlet <span className="block text-[11px] font-normal text-slate-500">280 GSM heavyweight quad-stretch Lycra, flatlock seams</span>
+                    </td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">One-Piece</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$54.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$52.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$49.99</td>
                     <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$46.99</td>
                   </tr>
                   <tr className="hover:bg-slate-50 transition-colors">
                     <td className="py-3 px-4 font-bold text-slate-900">
-                      Football Game Jersey <span className="block text-[11px] font-normal text-slate-500">Double-ply yoke, pad-compatible cut</span>
+                      Rugby Standard Uniform Set <span className="block text-[11px] font-normal text-slate-500">Reinforced 320 GSM tackle jersey + heavy twill match shorts</span>
                     </td>
-                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">Single Jersey</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$38.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$34.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$30.99</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$26.99</td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-900 text-white px-2 py-0.5 rounded">Full Set</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$83.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$77.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$71.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$67.99</td>
                   </tr>
                   <tr className="hover:bg-slate-50 transition-colors">
                     <td className="py-3 px-4 font-bold text-slate-900">
-                      Baseball Full-Button Set <span className="block text-[11px] font-normal text-slate-500">Button-down jersey + piped pants</span>
+                      Volleyball Competition Uniform Set <span className="block text-[11px] font-normal text-slate-500">Short sleeve athletic jersey + high-stretch poly-spandex shorts</span>
                     </td>
-                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Full Set</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$54.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$48.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$43.99</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$38.99</td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-900 text-white px-2 py-0.5 rounded">Full Set</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$85.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$80.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$75.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$72.99</td>
                   </tr>
                   <tr className="hover:bg-slate-50 transition-colors">
                     <td className="py-3 px-4 font-bold text-slate-900">
-                      Baseball Game Jersey Only <span className="block text-[11px] font-normal text-slate-500">Full button or two-button pullover</span>
+                      Lacrosse Standard Team Uniform Set <span className="block text-[11px] font-normal text-slate-500">Ultra-breathable eyelet mesh game top + team match shorts</span>
                     </td>
-                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">Single Jersey</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$32.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$28.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$25.49</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$22.49</td>
-                  </tr>
-                  <tr className="hover:bg-slate-50 transition-colors">
-                    <td className="py-3 px-4 font-bold text-slate-900">
-                      Wrestling Elite Singlet <span className="block text-[11px] font-normal text-slate-500">280 GSM quad-stretch lycra, flatlock seams</span>
-                    </td>
-                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded">One-Piece</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$34.00</td>
-                    <td className="py-3 px-3 text-center font-semibold">$29.90</td>
-                    <td className="py-3 px-3 text-center font-semibold">$27.20</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$23.80</td>
-                  </tr>
-                  <tr className="hover:bg-slate-50 transition-colors">
-                    <td className="py-3 px-4 font-bold text-slate-900">
-                      Rugby Match Kit <span className="block text-[11px] font-normal text-slate-500">Heavy-duty 320 GSM jersey + match shorts</span>
-                    </td>
-                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">Full Set</span></td>
-                    <td className="py-3 px-3 text-center font-semibold">$44.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$39.99</td>
-                    <td className="py-3 px-3 text-center font-semibold">$35.99</td>
-                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$31.99</td>
+                    <td className="py-3 px-2.5 text-center"><span className="text-[10px] font-bold bg-slate-900 text-white px-2 py-0.5 rounded">Full Set</span></td>
+                    <td className="py-3 px-3 text-center font-semibold">$79.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$76.99</td>
+                    <td className="py-3 px-3 text-center font-semibold">$74.99</td>
+                    <td className="py-3 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$69.99</td>
                   </tr>
                 </tbody>
               </table>
@@ -421,12 +441,12 @@ const Home = () => {
 
         <div className="relative max-w-[94%] mx-auto px-4">
           <div className="grid gap-12 lg:grid-cols-[0.35fr_0.35fr_0.3fr] items-start">
-            
+
             {/* LEFT COLUMN (35%) */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              
+
               transition={{ duration: 0.5 }}
               className="space-y-6 text-left"
             >
@@ -495,7 +515,7 @@ const Home = () => {
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
-              
+
               transition={{ duration: 0.6 }}
               className="relative flex flex-col items-center justify-center min-h-[360px] select-none"
             >
@@ -548,7 +568,7 @@ const Home = () => {
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
-              
+
               transition={{ duration: 0.5, delay: 0.1 }}
             >
               <div className="bg-white/5 border border-white/10 p-7 md:p-8 rounded-none shadow-2xl backdrop-blur-md text-left space-y-6">
@@ -623,7 +643,7 @@ const Home = () => {
             <span className="text-[9px] uppercase tracking-[0.25em] font-extrabold text-indigo-400 block">
               Trusted by Clubs & Leagues Across
             </span>
-            
+
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 items-center justify-items-center max-w-5xl mx-auto">
               {/* USA */}
               <div className="flex items-center gap-2.5">
@@ -682,7 +702,7 @@ const Home = () => {
           </div>
         </div>
       </section>
-        {/* Premium Trust & Manufacturing Certifications (E-E-A-T) */}
+      {/* Premium Trust & Manufacturing Certifications (E-E-A-T) */}
       <section className="bg-slate-50 py-16 border-b border-slate-200">
         <div className="max-w-[94%] mx-auto px-4">
           <div className="flex flex-col items-center text-center mb-12 space-y-4">
@@ -803,7 +823,7 @@ const Home = () => {
       {/* Value Props & Stats Redesign */}
       <section className="bg-white border-b border-slate-200 py-20 sm:py-28">
         <div className="max-w-[94%] mx-auto px-4">
-          
+
           {/* Header Area */}
           <div className="flex flex-col items-center text-center mb-16 space-y-4">
             <span className="text-[10px] uppercase tracking-[0.25em] font-extrabold text-indigo-600 block">
