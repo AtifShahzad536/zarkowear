@@ -119,10 +119,10 @@ const homeSeo = {
         },
         {
           '@type': 'Question',
-          name: 'Is there really no minimum order, even for a single jersey?',
+          name: 'What is the minimum order quantity (MOQ) for custom team uniforms?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Our standard customized runs require a minimum order quantity (MOQ) of 15 pieces per customized design layout. However, we do offer physical custom sampling/mockups for team evaluations before full production starts.',
+            text: 'Our standard customized runs require a minimum order quantity (MOQ) of 15 sets per customized design layout. We also provide initial digital 3D mockups in 12 hours and sample physical proofs for program evaluation before mass run.',
           },
         },
         {

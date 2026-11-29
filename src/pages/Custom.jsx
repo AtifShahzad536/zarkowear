@@ -204,7 +204,7 @@ const Custom = ({ isEmbedded = false }) => {
             <div className="flex flex-col items-center text-center p-4">
               <div className="h-10 w-10 bg-indigo-600 text-white flex items-center justify-center font-bold text-sm mb-4 rounded-none">2</div>
               <h3 className="font-semibold text-xs text-slate-700">Approve Design</h3>
-              <p className="text-[10px] text-slate-400 mt-2">Our team sends high-resolution mockups within 24h for your signoff.</p>
+              <p className="text-[10px] text-slate-400 mt-2">Our team sends high-resolution mockups within 12 hours for your signoff.</p>
             </div>
             <div className="flex flex-col items-center text-center p-4">
               <div className="h-10 w-10 bg-indigo-600 text-white flex items-center justify-center font-bold text-sm mb-4 rounded-none">3</div>

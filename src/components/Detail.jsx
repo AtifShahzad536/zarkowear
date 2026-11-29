@@ -1009,7 +1009,7 @@ const ProductDetail = () => {
                           Thank you, <strong className="text-slate-900">{inquirySuccess.name}</strong>. Your custom inquiry for <strong className="text-slate-900">{inquirySuccess.product}</strong> has been logged in our factory system.
                         </p>
                         <p className="text-[11px] text-slate-500">
-                          Our production team will contact you at <span className="font-semibold text-slate-700">{inquirySuccess.email}</span> with a custom 3D digital mockup & pricing breakdown within 24 hours.
+                          Our production team will contact you at <span className="font-semibold text-slate-700">{inquirySuccess.email}</span> with a custom 3D digital mockup & pricing breakdown within 12 hours.
                         </p>
                       </div>
 

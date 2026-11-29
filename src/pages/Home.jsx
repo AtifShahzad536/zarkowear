@@ -18,6 +18,7 @@ const Testimonials = lazyWithRetry(() => import('../components/Home/Customer'), 
 const Videos = lazyWithRetry(() => import('../components/Home/Videos'), 'HomeVideos');
 const FAQ = lazyWithRetry(() => import('../components/Home/Faq'), 'HomeFaq');
 const BlogPreview = lazyWithRetry(() => import('../components/Home/BlogPreview'), 'HomeBlogPreview');
+const Custom = lazyWithRetry(() => import('../pages/Custom'), 'HomeCustomQuote');
 
 const JERSEYS = [
   '/images/hero_football.webp',
@@ -278,6 +279,137 @@ const Home = () => {
       <Suspense fallback={<div className="min-h-[100px]" />}>
         <FeaturedCategories />
       </Suspense>
+
+      {/* ── PUBLISHED FACTORY-DIRECT WHOLESALE PRICING TABLE ── */}
+      <section className="bg-white py-16 sm:py-20 border-y border-slate-200">
+        <div className="max-w-[94%] mx-auto px-4">
+          <div className="flex flex-col items-center text-center mb-10 space-y-3">
+            <span className="text-[10px] uppercase tracking-[0.22em] font-extrabold text-indigo-600 bg-indigo-50 border border-indigo-100 px-3 py-1 rounded-full">
+              Transparent Factory Pricing • No Hidden Costs
+            </span>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-slate-900 uppercase" style={{ fontFamily: "'Outfit', sans-serif" }}>
+              Official 2026 Wholesale Tier Matrix
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-500 max-w-2xl font-medium">
+              Factory-direct wholesale rates in USD per player. Low 15-set MOQ. Air express delivery & US import duties (DDP door-to-door) are completely included in landed pricing.
+            </p>
+          </div>
+
+          <div className="max-w-5xl mx-auto overflow-hidden bg-white border border-slate-200 rounded-lg shadow-xs">
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-slate-900 text-white uppercase text-[11px] tracking-wider">
+                    <th className="py-3.5 px-4 font-bold">Sport / Product Layout</th>
+                    <th className="py-3.5 px-3 text-center font-bold">15–24 Sets</th>
+                    <th className="py-3.5 px-3 text-center font-bold">25–50 Sets</th>
+                    <th className="py-3.5 px-3 text-center font-bold">51–100 Sets</th>
+                    <th className="py-3.5 px-3 text-center font-bold bg-indigo-600 text-white">101+ Sets (Club Bulk)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100 text-slate-700">
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3.5 px-4 font-bold text-slate-900">
+                      Soccer Matchday Kit <span className="block text-[11px] font-normal text-slate-500">Sublimated Jersey + Match Shorts</span>
+                    </td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$34.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$29.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$26.99</td>
+                    <td className="py-3.5 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$23.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3.5 px-4 font-bold text-slate-900">
+                      Soccer Pro Game Jersey Only <span className="block text-[11px] font-normal text-slate-500">Dye-sublimated moisture-wicking interlock</span>
+                    </td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$22.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$19.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$17.99</td>
+                    <td className="py-3.5 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$15.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3.5 px-4 font-bold text-slate-900">
+                      Basketball Game Uniform <span className="block text-[11px] font-normal text-slate-500">Pro-mesh breathable top + athletic shorts</span>
+                    </td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$36.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$31.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$27.99</td>
+                    <td className="py-3.5 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$24.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3.5 px-4 font-bold text-slate-900">
+                      Football Full Uniform <span className="block text-[11px] font-normal text-slate-500">Heavy dazzle jersey + 7-pad slotted game pants</span>
+                    </td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$64.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$57.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$51.99</td>
+                    <td className="py-3.5 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$46.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3.5 px-4 font-bold text-slate-900">
+                      Baseball Full-Button Set <span className="block text-[11px] font-normal text-slate-500">Piped button-down jersey + piped pants</span>
+                    </td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$54.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$48.99</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$43.99</td>
+                    <td className="py-3.5 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$38.99</td>
+                  </tr>
+                  <tr className="hover:bg-slate-50 transition-colors">
+                    <td className="py-3.5 px-4 font-bold text-slate-900">
+                      Wrestling Elite Singlet <span className="block text-[11px] font-normal text-slate-500">280 GSM quad-stretch lycra, flatlock seams</span>
+                    </td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$34.00</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$29.90</td>
+                    <td className="py-3.5 px-3 text-center font-semibold">$27.20</td>
+                    <td className="py-3.5 px-3 text-center font-black text-indigo-600 bg-indigo-50/50">$23.80</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div className="bg-slate-50 p-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-600">
+              <div className="flex flex-wrap items-center gap-4">
+                <span className="flex items-center gap-1.5 font-bold text-emerald-700">
+                  <FaCheckCircle className="text-emerald-600" /> Free 12-Hour Digital Mockup
+                </span>
+                <span className="flex items-center gap-1.5 font-bold text-slate-700">
+                  <FaCheckCircle className="text-indigo-600" /> Low 15-Set MOQ
+                </span>
+                <span className="flex items-center gap-1.5 font-bold text-slate-700">
+                  <FaCheckCircle className="text-indigo-600" /> 8–12 Business Days Production
+                </span>
+              </div>
+              <a
+                href="#homepage-quote-form"
+                className="font-bold text-indigo-600 hover:text-indigo-800 transition uppercase tracking-wider flex items-center gap-1"
+              >
+                Request Custom Quote Below <FaArrowRight className="text-[10px]" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── EMBEDDED HOMEPAGE QUOTE FORM ── */}
+      <section id="homepage-quote-form" className="bg-slate-50 py-16 sm:py-20 border-b border-slate-200 scroll-mt-10">
+        <div className="max-w-[94%] mx-auto px-4">
+          <div className="flex flex-col items-center text-center mb-10 space-y-3">
+            <span className="text-[10px] uppercase tracking-[0.22em] font-extrabold text-indigo-600 bg-white border border-slate-200 px-3 py-1 rounded-full shadow-2xs">
+              Direct Factory Inquiry
+            </span>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-slate-900 uppercase" style={{ fontFamily: "'Outfit', sans-serif" }}>
+              Request a Free Custom Teamwear Quote
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-500 max-w-xl font-medium">
+              Share your team roster requirements, color ideas, or sketches. Our production department will send your custom 3D mockup and landed pricing breakdown within 12 hours.
+            </p>
+          </div>
+
+          <div className="max-w-4xl mx-auto bg-white border border-slate-200 p-6 sm:p-10 rounded-xl shadow-xs">
+            <Suspense fallback={<div className="min-h-[300px] flex items-center justify-center text-xs text-slate-400">Loading quote form...</div>}>
+              <Custom isEmbedded={true} />
+            </Suspense>
+          </div>
+        </div>
+      </section>
       {/* Redesigned Premium Teamwear Section */}
       <section className="relative overflow-hidden bg-[#0A0C16] text-white py-16 sm:py-24">
         {/* Deep background purple/indigo spotlight glows */}
@@ -745,7 +877,7 @@ const Home = () => {
             {[
               { stat: '95%', label: 'Customer Satisfaction' },
               { stat: '30+', label: 'Countries Served' },
-              { stat: '7-9 Days', label: 'Rapid Turnaround' },
+              { stat: '8-12 Days', label: 'Factory Turnaround' },
               { stat: '500+', label: 'Athletic Teams Served' }
             ].map(({ stat, label }) => (
               <div key={label} className="px-6 flex flex-col items-center justify-center space-y-1">

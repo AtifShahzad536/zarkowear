@@ -5,6 +5,39 @@ import { FaArrowRight, FaEye } from 'react-icons/fa';
 import { FiCheckCircle } from 'react-icons/fi';
 import { getProductUrl } from '../utils/seoUrls';
 
+// Official published starting tier rates (USD per unit at 101+ sets / landed DDP door-to-door)
+const STARTING_PRICES = {
+  soccer: { set: 23.99, jersey: 15.99 },
+  basketball: { set: 24.99, jersey: 16.49 },
+  football: { set: 46.99, jersey: 26.99 },
+  baseball: { set: 38.99, jersey: 22.49 },
+  softball: { set: 38.99, jersey: 22.49 },
+  volleyball: { set: 26.49, jersey: 16.99 },
+  cricket: { set: 28.00, jersey: 18.00 },
+  rugby: { set: 36.00, jersey: 24.00 },
+  wrestling: { set: 23.80, jersey: 23.80 },
+  'ice-hockey': { set: 48.00, jersey: 32.00 },
+  default: { set: 26.99, jersey: 16.99 },
+};
+
+function getDisplayPrice(price, categorySlug, sportName, productName) {
+  if (price && typeof price === 'number' && price > 0) {
+    return `$${price.toFixed(2)}`;
+  }
+  const cleanKey = (categorySlug || sportName || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  let matchKey = 'default';
+  for (const k of Object.keys(STARTING_PRICES)) {
+    if (cleanKey.includes(k.replace(/[^a-z0-9]/g, ''))) {
+      matchKey = k;
+      break;
+    }
+  }
+  const isJerseyOnly = /jersey|top|shirt/i.test(productName || '');
+  const rates = STARTING_PRICES[matchKey] || STARTING_PRICES.default;
+  const num = isJerseyOnly ? rates.jersey : rates.set;
+  return `From $${num.toFixed(2)}`;
+}
+
 const ProductCard = ({
   id,
   image,
@@ -22,6 +55,7 @@ const ProductCard = ({
   const productSlug = id || (name ? name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '') : 'sportswear-item');
   const targetUrl = getProductUrl({ id, name, categorySlug, sport: sportName }, categorySlug);
 
+  const displayPrice = getDisplayPrice(price, categorySlug, sportName, name);
   const productData = { id, name, image, description, price, discount, categorySlug, sportName };
 
   const handleQuickViewClick = (e) => {
@@ -85,9 +119,9 @@ const ProductCard = ({
 
         <div className="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2.5 shrink-0 w-full sm:w-auto pt-3 sm:pt-0 border-t sm:border-t-0 border-slate-100">
           <div className="text-left sm:text-right">
-            <span className="block text-[10px] font-bold uppercase tracking-wider text-slate-400">Order MOQ</span>
-            <span className="text-xs font-black text-slate-900 uppercase">
-              15 Sets / Design
+            <span className="block text-[10px] font-bold uppercase tracking-wider text-emerald-600">{displayPrice} / set</span>
+            <span className="text-[11px] font-bold text-slate-700 uppercase">
+              Low 15-Set MOQ
             </span>
           </div>
 
@@ -161,6 +195,15 @@ const ProductCard = ({
             <p className="text-slate-400 text-[10px] sm:text-[11px] font-medium tracking-wide uppercase">
               Custom {sportName} Uniform
             </p>
+
+            <div className="pt-1 flex items-center justify-center gap-2">
+              <span className="text-xs sm:text-sm font-black text-indigo-600 bg-indigo-50 border border-indigo-100 px-2 py-0.5 rounded-[3px]">
+                {displayPrice}
+              </span>
+              <span className="text-[10px] text-slate-500 font-semibold uppercase">
+                MOQ 15
+              </span>
+            </div>
           </div>
 
           {/* Zarko Brand Indigo-Navy Action Button (NO RED) */}
