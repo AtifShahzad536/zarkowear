@@ -18,7 +18,7 @@ const Testimonials = lazyWithRetry(() => import('../components/Home/Customer'), 
 const Videos = lazyWithRetry(() => import('../components/Home/Videos'), 'HomeVideos');
 const FAQ = lazyWithRetry(() => import('../components/Home/Faq'), 'HomeFaq');
 const BlogPreview = lazyWithRetry(() => import('../components/Home/BlogPreview'), 'HomeBlogPreview');
-const Custom = lazyWithRetry(() => import('../pages/Custom'), 'HomeCustomQuote');
+const HomeQuoteSection = lazyWithRetry(() => import('../components/Home/HomeQuoteSection'), 'HomeQuoteSection');
 
 const JERSEYS = [
   '/images/hero_football.webp',
@@ -413,28 +413,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ── EMBEDDED HOMEPAGE QUOTE FORM ── */}
-      <section id="homepage-quote-form" className="bg-slate-50 py-16 sm:py-20 border-b border-slate-200 scroll-mt-10">
-        <div className="max-w-[94%] mx-auto px-4">
-          <div className="flex flex-col items-center text-center mb-10 space-y-3">
-            <span className="text-[10px] uppercase tracking-[0.22em] font-extrabold text-indigo-600 bg-white border border-slate-200 px-3 py-1 rounded-full shadow-2xs">
-              Direct Factory Inquiry
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-slate-900 uppercase" style={{ fontFamily: "'Outfit', sans-serif" }}>
-              Request a Free Custom Teamwear Quote
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-500 max-w-xl font-medium">
-              Share your team roster requirements, color ideas, or sketches. Our production department will send your custom 3D mockup and landed pricing breakdown within 12 hours.
-            </p>
-          </div>
-
-          <div className="max-w-4xl mx-auto bg-white border border-slate-200 p-6 sm:p-10 rounded-xl shadow-xs">
-            <Suspense fallback={<div className="min-h-[300px] flex items-center justify-center text-xs text-slate-400">Loading quote form...</div>}>
-              <Custom isEmbedded={true} />
-            </Suspense>
-          </div>
-        </div>
-      </section>
       {/* Redesigned Premium Teamwear Section */}
       <section className="relative overflow-hidden bg-[#0A0C16] text-white py-16 sm:py-24">
         {/* Deep background purple/indigo spotlight glows */}
@@ -1001,6 +979,11 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* ── DEDICATED PREMIUM HOMEPAGE INQUIRY SECTION (BOTTOM - ABOVE FOOTER) ── */}
+      <Suspense fallback={<div className="min-h-[200px]" />}>
+        <HomeQuoteSection />
+      </Suspense>
 
       {/* Document Freshness & Last Modified Signal */}
       <footer className="bg-slate-50 py-6 border-t border-slate-200 text-center">
