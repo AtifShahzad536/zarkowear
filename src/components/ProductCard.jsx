@@ -5,23 +5,29 @@ import { FaArrowRight, FaEye } from 'react-icons/fa';
 import { FiCheckCircle } from 'react-icons/fi';
 import { getProductUrl } from '../utils/seoUrls';
 
-// Official published starting tier rates (USD per unit at 101+ sets / landed DDP door-to-door)
+// Official published starting tier rates (USD per unit at 101+ sets / landed DDP door-to-door from catalog)
 // Separated clearly into individual pieces (jersey, shorts, pants, hoodie) vs full matched uniform sets
 const STARTING_PRICES = {
-  soccer: { set: 23.99, jersey: 15.99, shorts: 10.99, socks: 6.49 },
-  basketball: { set: 24.99, jersey: 16.49, shorts: 12.49 },
-  football: { set: 46.99, jersey: 26.99, pants: 24.49 },
-  baseball: { set: 38.99, jersey: 22.49, pants: 19.99 },
-  softball: { set: 36.99, jersey: 19.99, pants: 19.99 },
-  volleyball: { set: 26.49, jersey: 16.99, shorts: 12.49 },
-  cricket: { set: 28.00, jersey: 18.00, pants: 16.00 },
-  rugby: { set: 31.99, jersey: 20.99, shorts: 13.49 },
-  wrestling: { set: 35.99, singlet: 23.80, jersey: 18.99, shorts: 18.99 },
-  'ice-hockey': { set: 42.99, jersey: 27.99, shell: 18.99 },
-  'flag-football': { set: 33.99, jersey: 18.99, shorts: 15.99 },
-  esports: { set: 35.99, jersey: 16.99, hoodie: 26.99, joggers: 19.99 },
-  lacrosse: { set: 33.99, jersey: 18.99, pinnie: 15.99, shorts: 15.99 },
-  default: { set: 26.99, jersey: 16.99, shorts: 12.99 },
+  soccer: { set: 69.99, jersey: 34.99, shorts: 34.99, socks: 14.99, hoodie: 39.99 },
+  basketball: { set: 59.99, jersey: 36.99, shorts: 29.99, socks: 14.99, hoodie: 39.99 },
+  football: { set: 72.98, jersey: 34.99, pants: 39.99, gloves: 19.99, hoodie: 39.99 },
+  baseball: { set: 79.99, jersey: 39.99, pants: 39.99, socks: 19.99, hoodie: 39.99 },
+  softball: { set: 67.99, jersey: 29.99, pants: 39.99, shorts: 26.99, socks: 14.99 },
+  volleyball: { set: 72.99, jersey: 37.99, shorts: 37.99, socks: 14.99, hoodie: 39.99 },
+  cricket: { set: 69.99, jersey: 34.99, pants: 36.99 },
+  rugby: { set: 67.99, jersey: 34.99, shorts: 34.99, hoodie: 39.99 },
+  wrestling: { set: 74.99, singlet: 46.99, jersey: 36.99, shorts: 39.99, pants: 34.99 },
+  'ice-hockey': { set: 52.99, jersey: 39.99, shell: 36.99, socks: 14.99 },
+  'flag-football': { set: 77.99, jersey: 39.99, shorts: 39.99, pants: 36.99 },
+  esports: { set: 59.99, jersey: 27.99, hoodie: 39.99, joggers: 36.99, shorts: 26.99 },
+  lacrosse: { set: 69.99, jersey: 36.99, pinnie: 39.99, shorts: 32.99, pants: 34.99 },
+  shoes: { shoes: 49.99, socks: 14.99 },
+  gloves: { gloves: 19.99 },
+  caps: { caps: 19.99, beanies: 16.99 },
+  bags: { bags: 34.99, duffle: 74.99, backpack: 64.99 },
+  streetwear: { hoodie: 39.99, joggers: 36.99, shorts: 26.99, shirt: 24.99 },
+  gym: { jersey: 24.99, shorts: 26.99, tights: 29.99 },
+  default: { set: 69.99, jersey: 34.99, shorts: 29.99 },
 };
 
 function getDisplayPrice(price, categorySlug, sportName, productName) {

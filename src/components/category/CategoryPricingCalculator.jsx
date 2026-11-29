@@ -6,122 +6,114 @@ const PRICING_DATA = {
     sportName: 'Soccer',
     leadTitle: 'Soccer uniforms before your first whistle.',
     items: [
-      { id: 'full-kit', name: 'Matchday Kit (Jersey + Shorts)', t1: 34.99, t2: 29.99, t3: 26.99, t4: 23.99 },
-      { id: 'jersey', name: 'Pro Game Jersey (Single / Top Only)', t1: 22.99, t2: 19.99, t3: 17.99, t4: 15.99 },
-      { id: 'shorts', name: 'Performance Match Shorts (Individual)', t1: 16.99, t2: 14.99, t3: 12.99, t4: 10.99 },
-      { id: 'gk-kit', name: 'Padded Goalkeeper Kit (Padded Top + Shorts)', t1: 42.99, t2: 37.99, t3: 34.99, t4: 31.99 },
-      { id: 'socks', name: 'Custom Sublimated Team Socks (Pair)', t1: 9.99, t2: 8.49, t3: 7.49, t4: 6.49 },
+      { id: 'full-kit', name: 'Matchday Kit (Jersey + Shorts + Socks)', t1: 79.99, t2: 74.99, t3: 69.99, t4: 64.99 },
+      { id: 'jersey', name: 'Pro Game Jersey (Single / Top Only)', t1: 44.99, t2: 42.99, t3: 39.99, t4: 34.99 },
+      { id: 'shorts', name: 'Performance Match Shorts (Individual)', t1: 42.99, t2: 39.99, t3: 36.99, t4: 34.99 },
+      { id: 'gk-kit', name: 'Padded Goalkeeper Kit (Padded Top + Shorts)', t1: 89.99, t2: 84.99, t3: 79.99, t4: 74.99 },
+      { id: 'socks', name: 'Custom Sublimated Team Socks (Pair)', t1: 22.99, t2: 19.99, t3: 18.99, t4: 14.99 },
     ]
   },
   basketball: {
     sportName: 'Basketball',
     leadTitle: 'Team jerseys before your next tip-off.',
     items: [
-      { id: 'full-kit', name: 'Game Uniform Set (Pro-Mesh Top + Shorts)', t1: 36.99, t2: 31.99, t3: 27.99, t4: 24.99 },
-      { id: 'jersey', name: 'Pro Game Jersey (Single / Top Only)', t1: 23.99, t2: 20.99, t3: 18.49, t4: 16.49 },
-      { id: 'shorts', name: 'Performance Team Shorts (Individual)', t1: 18.99, t2: 16.49, t3: 14.49, t4: 12.49 },
-      { id: 'reversible', name: 'Dual-Layer Reversible Set (Home & Away)', t1: 46.99, t2: 41.99, t3: 37.99, t4: 33.99 },
-      { id: 'warmup', name: 'Shooting Shirt / Warmup Top (Individual)', t1: 27.99, t2: 24.99, t3: 21.99, t4: 18.99 },
+      { id: 'full-kit', name: 'Game Uniform Set (Pro-Mesh Top + Shorts)', t1: 69.99, t2: 64.99, t3: 62.99, t4: 59.99 },
+      { id: 'jersey', name: 'Pro Game Jersey (Single / Top Only)', t1: 44.99, t2: 42.99, t3: 39.99, t4: 36.99 },
+      { id: 'shorts', name: 'Performance Team Shorts (Individual)', t1: 39.99, t2: 34.99, t3: 32.99, t4: 29.99 },
+      { id: 'reversible', name: 'Dual-Layer Reversible Set (Home & Away)', t1: 99.99, t2: 94.99, t3: 92.99, t4: 89.99 },
+      { id: 'warmup', name: 'Shooting Shirt / Warmup Top (Individual)', t1: 34.99, t2: 32.99, t3: 29.99, t4: 26.99 },
     ]
   },
   football: {
     sportName: 'American Football',
     leadTitle: 'Gridiron battle-ready uniforms before opening kickoff.',
     items: [
-      { id: 'full-kit', name: 'Full Uniform (Heavy Dazzle Jersey + 7-Pad Pants)', t1: 64.99, t2: 57.99, t3: 51.99, t4: 46.99 },
-      { id: 'jersey', name: 'Championship Game Jersey (Single / Top Only)', t1: 38.99, t2: 34.99, t3: 30.99, t4: 26.99 },
-      { id: 'pants', name: 'Integrated 7-Pad Slotted Game Pants (Individual)', t1: 34.99, t2: 30.99, t3: 27.49, t4: 24.49 },
-      { id: 'practice', name: 'Porthole Mesh Practice / Fan Jersey (Single)', t1: 24.99, t2: 21.99, t3: 19.49, t4: 16.99 },
+      { id: 'full-kit', name: 'Full Uniform (Heavy Dazzle Jersey + 7-Pad Pants)', t1: 97.98, t2: 90.98, t3: 82.98, t4: 72.98 },
+      { id: 'jersey', name: 'Championship Game Jersey (Single / Top Only)', t1: 49.99, t2: 44.99, t3: 39.99, t4: 34.99 },
+      { id: 'pants', name: 'Integrated 7-Pad Slotted Game Pants (Individual)', t1: 49.99, t2: 47.99, t3: 44.99, t4: 39.99 },
+      { id: 'practice', name: 'Porthole Mesh Practice / Fan Jersey (Single)', t1: 44.99, t2: 42.99, t3: 39.99, t4: 36.99 },
     ]
   },
   baseball: {
     sportName: 'Baseball',
     leadTitle: 'Bespoke jerseys before opening day.',
     items: [
-      { id: 'full-kit', name: 'Full-Button Set (Piped Jersey + Knickers/Pants)', t1: 54.99, t2: 48.99, t3: 43.99, t4: 38.99 },
-      { id: 'jersey', name: 'Full Button-Down Jersey (Single / Top Only)', t1: 32.99, t2: 28.99, t3: 25.49, t4: 22.49 },
-      { id: 'twobutton', name: 'Two-Button Pullover Travel Jersey (Single)', t1: 24.99, t2: 21.99, t3: 19.49, t4: 16.99 },
-      { id: 'pants', name: 'Heavy Double-Knit Piped Baseball Pants (Individual)', t1: 28.99, t2: 25.49, t3: 22.99, t4: 19.99 },
+      { id: 'full-kit', name: 'Full-Button Set (Piped Jersey + Knickers/Pants)', t1: 92.99, t2: 89.99, t3: 84.99, t4: 79.99 },
+      { id: 'jersey', name: 'Full Button-Down Jersey (Single / Top Only)', t1: 44.99, t2: 42.99, t3: 41.99, t4: 39.99 },
+      { id: 'twobutton', name: 'Two-Button Pullover Travel Jersey (Single)', t1: 44.99, t2: 42.99, t3: 41.99, t4: 34.99 },
+      { id: 'pants', name: 'Heavy Double-Knit Piped Baseball Pants (Individual)', t1: 49.99, t2: 47.99, t3: 44.99, t4: 39.99 },
     ]
   },
   softball: {
     sportName: 'Softball',
     leadTitle: 'Fastpitch & slowpitch jerseys before tournament weekend.',
     items: [
-      { id: 'full-kit', name: 'Fastpitch Uniform Set (Jersey + Shorts/Pants)', t1: 52.99, t2: 46.99, t3: 41.99, t4: 36.99 },
-      { id: 'jersey', name: 'V-Neck / Racerback Game Jersey (Single Only)', t1: 28.99, t2: 25.99, t3: 22.99, t4: 19.99 },
-      { id: 'twobutton', name: 'Two-Button / Full-Button Jersey (Single Only)', t1: 32.99, t2: 28.99, t3: 25.49, t4: 22.49 },
-      { id: 'pants', name: 'Fastpitch Double-Knit Pants (Individual)', t1: 28.99, t2: 25.49, t3: 22.99, t4: 19.99 },
+      { id: 'full-kit', name: 'Sublimated Fastpitch Uniform Set', t1: 89.99, t2: 79.99, t3: 74.99, t4: 67.99 },
+      { id: 'jersey', name: 'Fastpitch Button / V-Neck Jersey (Single)', t1: 41.99, t2: 39.99, t3: 36.99, t4: 29.99 },
+      { id: 'pants', name: 'Double-Knit Softball Pants with Pockets', t1: 49.99, t2: 47.99, t3: 44.99, t4: 39.99 },
     ]
   },
   volleyball: {
     sportName: 'Volleyball',
-    leadTitle: 'Court uniforms before your first March tournament.',
+    leadTitle: 'Court-ready uniforms before match point.',
     items: [
-      { id: 'full-kit', name: 'Match Set (Racerback/Sleeveless Top + Spandex Shorts)', t1: 38.99, t2: 33.99, t3: 29.99, t4: 26.49 },
-      { id: 'jersey', name: 'Sleeveless / Short Sleeve Game Jersey (Single Only)', t1: 24.99, t2: 21.99, t3: 19.49, t4: 16.99 },
-      { id: 'longsleeve', name: 'Long-Sleeve / Libero Sublimated Jersey (Single Only)', t1: 28.99, t2: 25.49, t3: 22.99, t4: 19.99 },
-      { id: 'shorts', name: 'Performance Spandex Compression Shorts (Individual)', t1: 18.99, t2: 16.49, t3: 14.49, t4: 12.49 },
+      { id: 'full-kit', name: 'Volleyball Match Uniform Set', t1: 85.99, t2: 80.99, t3: 75.99, t4: 72.99 },
+      { id: 'jersey', name: 'Short Sleeve / Cap Sleeve Match Jersey', t1: 44.99, t2: 42.99, t3: 39.99, t4: 37.99 },
+      { id: 'shorts', name: 'High-Stretch Poly-Spandex Shorts', t1: 44.99, t2: 42.99, t3: 39.99, t4: 37.99 },
     ]
   },
   wrestling: {
     sportName: 'Wrestling',
-    leadTitle: 'Mat-tested singlets and fight gear before season weigh-in.',
+    leadTitle: 'NFHS compliant singlets before your first dual meet.',
     items: [
-      { id: 'singlet', name: 'Elite Wrestling Singlet (One-Piece 280 GSM)', t1: 34.00, t2: 29.90, t3: 27.20, t4: 23.80 },
-      { id: 'fight-shorts', name: 'Wrestling Fight Shorts (Individual)', t1: 26.99, t2: 23.99, t3: 21.49, t4: 18.99 },
-      { id: 'twopiece', name: 'Two-Piece Uniform Set (Compression Top + Fight Shorts)', t1: 48.99, t2: 43.99, t3: 39.99, t4: 35.99 },
-      { id: 'compression', name: 'Compression Wrestling Top (Single / Rashguard)', t1: 26.99, t2: 23.99, t3: 21.49, t4: 18.99 },
+      { id: 'singlet', name: 'Elite 280 GSM Team Singlet (Quad-Stretch)', t1: 54.99, t2: 52.99, t3: 49.99, t4: 46.99 },
+      { id: 'fight-shorts', name: 'Wrestling Fight & Board Shorts (Pair)', t1: 48.99, t2: 44.99, t3: 42.99, t4: 39.99 },
+      { id: 'warmup', name: 'Tear-Away Warmup Pants (Individual)', t1: 54.99, t2: 52.99, t3: 49.99, t4: 42.99 },
     ]
   },
   rugby: {
     sportName: 'Rugby',
-    leadTitle: 'Heavy-duty match kits built for full contact.',
+    leadTitle: 'Scrum-tested rugby kits before kickoff.',
     items: [
-      { id: 'full-kit', name: 'Standard Match Set (Heavy 320 GSM Jersey + Shorts)', t1: 44.99, t2: 39.99, t3: 35.99, t4: 31.99 },
-      { id: 'jersey', name: 'Pro Rugby Game Jersey (Single / Top Only)', t1: 29.99, t2: 26.99, t3: 23.99, t4: 20.99 },
-      { id: 'shorts', name: 'Heavy-Duty Reinforced Rugby Shorts (Individual)', t1: 19.99, t2: 17.49, t3: 15.49, t4: 13.49 },
-      { id: 'warmup', name: 'Sublimated Rugby Warmup / Track Top (Single)', t1: 32.99, t2: 28.99, t3: 25.49, t4: 22.99 },
-    ]
-  },
-  'ice-hockey': {
-    sportName: 'Ice Hockey',
-    leadTitle: 'Pro-air knit game jerseys with reinforced elbows and shoulders.',
-    items: [
-      { id: 'jersey', name: 'Pro-Air Knit Game Jersey (Single / Top Only)', t1: 38.99, t2: 34.99, t3: 31.99, t4: 27.99 },
-      { id: 'full-kit', name: 'Full Uniform (Game Jersey + Hockey Shell Cover)', t1: 58.99, t2: 52.99, t3: 47.99, t4: 42.99 },
-      { id: 'shell', name: 'Sublimated Hockey Pant Shell Cover (Individual)', t1: 26.99, t2: 23.99, t3: 21.49, t4: 18.99 },
-      { id: 'reversible', name: 'Reversible Hockey Practice Jersey (Single)', t1: 44.99, t2: 39.99, t3: 35.99, t4: 31.99 },
-    ]
-  },
-  'flag-football': {
-    sportName: 'Flag Football',
-    leadTitle: '7v7 tournament uniforms and zero-snag flag kits.',
-    items: [
-      { id: 'full-kit', name: 'Flag Tournament Set (Fitted Jersey + Pocketless Shorts)', t1: 46.99, t2: 41.99, t3: 37.99, t4: 33.99 },
-      { id: 'jersey', name: 'Fitted 7v7 / Flag Game Jersey (Single / Top Only)', t1: 26.99, t2: 23.99, t3: 21.49, t4: 18.99 },
-      { id: 'shorts', name: 'Pocketless Tournament Shorts (Individual)', t1: 22.99, t2: 19.99, t3: 17.99, t4: 15.99 },
-      { id: 'compression', name: 'Padded Compression Girdle / Shorts (Individual)', t1: 28.99, t2: 25.49, t3: 22.99, t4: 19.99 },
-    ]
-  },
-  esports: {
-    sportName: 'Esports',
-    leadTitle: 'Tournament-ready pro gaming jerseys and streaming hoodies.',
-    items: [
-      { id: 'jersey', name: 'Pro Gaming Jersey (Single / Top Only with Gamertag)', t1: 24.99, t2: 21.99, t3: 19.49, t4: 16.99 },
-      { id: 'hoodie', name: 'Custom Esports Zip / Pullover Hoodie (Individual)', t1: 38.99, t2: 34.99, t3: 30.99, t4: 26.99 },
-      { id: 'full-kit', name: 'Pro Team Bundle (Gaming Jersey + Jogger Pants)', t1: 49.99, t2: 44.99, t3: 39.99, t4: 35.99 },
-      { id: 'joggers', name: 'Esports Team Jogger Pants (Individual)', t1: 28.99, t2: 25.49, t3: 22.99, t4: 19.99 },
+      { id: 'full-kit', name: 'Standard Match Kit (Jersey + Drill Shorts)', t1: 83.99, t2: 77.99, t3: 71.99, t4: 67.99 },
+      { id: 'jersey', name: 'Heavy-Duty 320 GSM Match Jersey', t1: 44.99, t2: 42.99, t3: 39.99, t4: 36.99 },
+      { id: 'shorts', name: 'Heavy Cotton Twill Rugby Shorts', t1: 42.99, t2: 39.99, t3: 36.99, t4: 34.99 },
     ]
   },
   lacrosse: {
     sportName: 'Lacrosse',
-    leadTitle: 'Pinnies, shooter shirts, and game uniforms.',
+    leadTitle: 'Game jerseys & pinnies before season opener.',
     items: [
-      { id: 'full-kit', name: 'Game Uniform Set (Jersey + Shorts or Skort)', t1: 46.99, t2: 41.99, t3: 37.99, t4: 33.99 },
-      { id: 'jersey', name: 'Lacrosse Game Jersey / Top (Single Only)', t1: 27.99, t2: 24.99, t3: 21.99, t4: 18.99 },
-      { id: 'pinnie', name: 'Reversible Mesh Practice Pinnie (Single Only)', t1: 22.99, t2: 19.99, t3: 17.99, t4: 15.99 },
-      { id: 'shorts', name: 'Lacrosse Team Shorts / Skort (Individual)', t1: 22.99, t2: 19.99, t3: 17.99, t4: 15.99 },
+      { id: 'full-kit', name: 'Standard Team Uniform Set', t1: 79.99, t2: 76.99, t3: 74.99, t4: 69.99 },
+      { id: 'jersey', name: 'Vented Poly-Mesh Game Jersey', t1: 44.99, t2: 42.99, t3: 39.99, t4: 36.99 },
+      { id: 'pinnie', name: 'Dual-Layer Reversible Practice Pinnie', t1: 49.99, t2: 44.99, t3: 42.99, t4: 39.99 },
+    ]
+  },
+  'ice-hockey': {
+    sportName: 'Ice Hockey',
+    leadTitle: 'Heavy pro-knit sweaters before you hit the ice.',
+    items: [
+      { id: 'full-kit', name: 'Custom Ice Hockey Home Uniform Set', t1: 70.99, t2: 64.99, t5: 59.99, t4: 52.99 },
+      { id: 'jersey', name: '260 GSM Pro-Knit Game Day Jersey', t1: 49.99, t2: 46.99, t3: 42.99, t4: 39.99 },
+      { id: 'socks', name: 'Sublimated Pro-Knit Hockey Socks', t1: 22.99, t2: 19.99, t3: 18.99, t4: 14.99 },
+    ]
+  },
+  'flag-football': {
+    sportName: 'Flag Football',
+    leadTitle: '7v7 battle sets before tournament kickoff.',
+    items: [
+      { id: 'full-kit', name: '7v7 Tournament Uniform Set', t1: 89.99, t2: 84.99, t3: 82.99, t4: 77.99 },
+      { id: 'jersey', name: 'Snag-Free 7v7 Game Jersey', t1: 46.99, t2: 44.99, t3: 42.99, t4: 39.99 },
+      { id: 'shorts', name: 'Pocketless 7v7 Game Shorts', t1: 46.99, t2: 44.99, t3: 42.99, t4: 39.99 },
+    ]
+  },
+  esports: {
+    sportName: 'Esports',
+    leadTitle: 'Championship gaming jerseys before LAN finals.',
+    items: [
+      { id: 'full-kit', name: 'Pro Gaming Team Bundle (Jersey + Pants)', t1: 69.99, t2: 64.99, t3: 62.99, t4: 59.99 },
+      { id: 'jersey', name: 'Custom Esports Short Sleeve Jersey', t1: 32.99, t2: 31.99, t3: 29.99, t4: 27.99 },
+      { id: 'hoodie', name: 'Gaming Pullover / Zip Tech Hoodie', t1: 49.99, t2: 47.99, t3: 42.99, t4: 39.99 },
     ]
   }
 };

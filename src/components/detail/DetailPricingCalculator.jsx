@@ -3,19 +3,19 @@ import { FiDollarSign, FiClock, FiShield, FiTruck, FiArrowRight, FiCheck } from 
 import { FaWhatsapp } from 'react-icons/fa';
 
 const SPORT_BASE_PRICES = {
-  soccer: { jersey: 22.99, set: 34.99, shorts: 16.99 },
-  football: { jersey: 38.99, set: 64.99, pants: 34.99 },
-  basketball: { jersey: 23.99, set: 36.99, shorts: 18.99 },
-  baseball: { jersey: 32.99, set: 54.99, pants: 28.99 },
-  softball: { jersey: 28.99, set: 52.99, pants: 28.99 },
-  volleyball: { jersey: 24.99, set: 38.99, shorts: 18.99 },
-  cricket: { jersey: 24.99, set: 39.99, pants: 22.99 },
-  rugby: { jersey: 29.99, set: 44.99, shorts: 19.99 },
-  wrestling: { jersey: 26.99, set: 48.99, singlet: 34.00, shorts: 26.99 },
-  'ice-hockey': { jersey: 38.99, set: 58.99, shell: 26.99 },
-  'flag-football': { jersey: 26.99, set: 46.99, shorts: 22.99 },
-  esports: { jersey: 24.99, set: 49.99, hoodie: 38.99 },
-  lacrosse: { jersey: 27.99, set: 46.99, pinnie: 22.99 },
+  soccer: { jersey: 44.99, set: 79.99, shorts: 42.99, socks: 22.99 },
+  football: { jersey: 49.99, set: 97.98, pants: 49.99, practice: 44.99 },
+  basketball: { jersey: 42.99, set: 69.99, shorts: 39.99, reversible: 99.99 },
+  baseball: { jersey: 44.99, set: 92.99, pants: 49.99, cage: 48.99 },
+  softball: { jersey: 41.99, set: 89.99, pants: 49.99, shorts: 34.99 },
+  volleyball: { jersey: 44.99, set: 85.99, shorts: 44.99 },
+  cricket: { jersey: 44.99, set: 79.99, pants: 44.99 },
+  rugby: { jersey: 42.99, set: 83.99, shorts: 42.99 },
+  wrestling: { jersey: 42.99, set: 89.99, singlet: 54.99, shorts: 48.99 },
+  'ice-hockey': { jersey: 49.99, set: 70.99, shell: 44.99, socks: 22.99 },
+  'flag-football': { jersey: 46.99, set: 89.99, shorts: 46.99 },
+  esports: { jersey: 32.99, set: 69.99, hoodie: 49.99, shorts: 32.99 },
+  lacrosse: { jersey: 44.99, set: 79.99, pinnie: 49.99, shorts: 39.99 },
 };
 
 export default function DetailPricingCalculator({ productName = 'Custom Team Uniform', sportSlug = 'soccer', cleanSport = 'Soccer' }) {
