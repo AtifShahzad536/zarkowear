@@ -163,7 +163,14 @@ export default function WholesalePriceMatrix() {
 
         {/* Pricing Table */}
         <div className="max-w-6xl mx-auto overflow-hidden bg-white border border-slate-200 rounded-lg shadow-xs">
-          <div className="overflow-x-auto max-h-[560px] overflow-y-auto">
+          <div
+            className="overflow-x-auto max-h-[560px] overflow-y-auto overscroll-contain"
+            data-lenis-prevent="true"
+            onWheel={(e) => {
+              e.stopPropagation();
+            }}
+            style={{ overscrollBehavior: 'contain', WebkitOverflowScrolling: 'touch' }}
+          >
             <table className="w-full text-left border-collapse text-xs sm:text-sm">
               <thead className="sticky top-0 z-10">
                 <tr className="bg-slate-900 text-white uppercase text-[11px] tracking-wider">
