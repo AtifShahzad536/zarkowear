@@ -116,6 +116,12 @@ const router = createBrowserRouter([
       { path: "custom-sports-caps-headwear", element: <CategoryRoute slug="caps" /> },
       { path: "custom-sports-gear-bags", element: <CategoryRoute slug="bags" /> },
       { path: "custom-sports-gloves", element: <CategoryRoute slug="gloves" /> },
+      { path: "custom-esports-uniforms", element: <CategoryRoute slug="esports" /> },
+      { path: "esports", element: <Navigate to="/custom-esports-uniforms" replace /> },
+      { path: "custom-flag-football-uniforms", element: <CategoryRoute slug="flag-football" /> },
+      { path: "flag-football", element: <Navigate to="/custom-flag-football-uniforms" replace /> },
+      { path: "custom-field-hockey-uniforms", element: <CategoryRoute slug="field-hockey" /> },
+      { path: "field-hockey", element: <Navigate to="/custom-field-hockey-uniforms" replace /> },
 
       // ✅ Hierarchical Product Detail Routes (Matching Competitor Hamco SEO Architecture)
       // e.g. /custom-baseball-uniforms/custom-baseball-cage-batting-jackets-01

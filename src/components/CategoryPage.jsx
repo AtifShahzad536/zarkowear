@@ -396,7 +396,7 @@ const CategoryPage = ({ slug }) => {
     technicalSpecs,
   } = data;
 
-  const pageTitle = fallbackConfig?.seoTitle || `Custom ${cleanSport} Uniforms & Jerseys Manufacturer | Factory-Direct USA Wholesale | Zarko`;
+  const pageTitle = fallbackConfig?.seoTitle || `Custom ${cleanSport} Uniforms & Jerseys Manufacturer | Zarko`;
   const pageDescription = fallbackConfig?.seoDescription || `Order factory-direct custom ${cleanSport.toLowerCase()} uniforms, sublimated jerseys, and team packages for USA high schools, youth travel leagues, and clubs. Low 15-set MOQ, NFHS compliant, 4K Italian sublimation, and express DDP delivery to USA.`;
 
   const pageKeywords = [

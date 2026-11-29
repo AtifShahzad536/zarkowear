@@ -197,6 +197,17 @@ const megaCategories = {
         ]
       },
       {
+        name: 'Esports & Flag Football',
+        to: '/custom-esports-uniforms',
+        subs: [
+          { label: 'Custom Esports Jerseys', to: '/custom-esports-uniforms' },
+          { label: 'Pro Gaming Hoodies', to: '/custom-esports-uniforms' },
+          { label: 'Flag Football Uniform Sets', to: '/custom-flag-football-uniforms' },
+          { label: '7v7 Compression Tops', to: '/custom-flag-football-uniforms' },
+          { label: 'Field Hockey Uniforms & Skorts', to: '/custom-field-hockey-uniforms' }
+        ]
+      },
+      {
         name: 'Wrestling & Others',
         to: '/custom-wrestling-singlets',
         subs: [

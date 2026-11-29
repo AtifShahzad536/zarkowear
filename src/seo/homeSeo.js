@@ -1,5 +1,5 @@
 const homeSeo = {
-  title: "Custom Team Sports Uniforms — Factory Direct, No Middleman | Zarko",
+  title: "Custom Team Sports Uniforms — Factory Direct | Zarko",
   description:
     "Factory-direct custom team uniforms from Sialkot to the USA. Free 12-hour mockups, DDP door-to-door delivery with duties paid, low 15-set MOQ. Get your free quote today.",
   canonical: "https://www.zarkosportswear.com/",
@@ -12,7 +12,7 @@ const homeSeo = {
   siteName: "Zarko Sportswear",
   locale: "en_US",
   openGraph: {
-    'og:title': 'Custom Team Sports Uniforms — Factory Direct, No Middleman | Zarko',
+    'og:title': 'Custom Team Sports Uniforms — Factory Direct | Zarko',
     'og:description':
       'Factory-direct custom team uniforms from Sialkot to the USA. Free 12-hour mockups, DDP door-to-door delivery with duties paid, low 15-set MOQ. Get your free quote today.',
     'og:url': 'https://www.zarkosportswear.com/',
@@ -24,7 +24,7 @@ const homeSeo = {
     'og:locale': 'en_US',
   },
   twitter: {
-    'twitter:title': 'Custom Team Sports Uniforms — Factory Direct, No Middleman | Zarko',
+    'twitter:title': 'Custom Team Sports Uniforms — Factory Direct | Zarko',
     'twitter:description':
       'Factory-direct custom team uniforms from Sialkot to the USA. Free 12-hour mockups, DDP door-to-door delivery with duties paid, low 15-set MOQ. Get your free quote today.',
     'twitter:card': 'summary_large_image',

@@ -54,28 +54,6 @@ const Home = () => {
 
       <Hero />
 
-      {/* Key Takeaway / AI Summary Block */}
-      <section className="bg-slate-50 border-b border-slate-200 py-10 relative overflow-hidden">
-        <div className="max-w-[94%] mx-auto px-4">
-          <div className="bg-white border-l-4 border-indigo-600 p-6 shadow-sm rounded-r-xl">
-            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-600 block mb-2">Bottom Line & Key Takeaways</span>
-            <p className="text-gray-800 text-sm sm:text-base md:text-lg font-semibold leading-relaxed mb-4">
-              Zarko Sportswear manufactures custom team uniforms for US schools and clubs, factory-direct from Sialkot, Pakistan, with an 8–12 day standard turnaround. Factory-direct custom sportswear means uniforms are designed, cut, printed, and sewn at the manufacturer, without a reseller markup in between. This service is engineered specifically for US high school and college athletic programs, club leagues, coaches, and team parents managing bulk teamwear orders of 15+ matching units (e.g. before the start of a new sports season).
-            </p>
-            <div className="grid md:grid-cols-2 gap-4 text-xs font-bold text-gray-600 border-t border-slate-100 pt-4">
-              <div>
-                <span className="text-[#0A0C16] block uppercase tracking-wider text-[10px] mb-1">Core Offering:</span>
-                NFHS-compliant team jerseys, custom wrestling singlets, and training gear kits.
-              </div>
-              <div>
-                <span className="text-[#0A0C16] block uppercase tracking-wider text-[10px] mb-1">Turnaround & Shipping:</span>
-                8–12 business days standard production with 3–5 days DHL express shipping to the USA.
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Explore Our Sportswear Collections Section - Dark Blue Theme with Compact Image Cards */}
       <section className="bg-gradient-to-b from-[#070B16] via-[#0C1428] to-[#070B16] border-b border-blue-900/40 py-14 sm:py-20 relative overflow-hidden text-white">
         {/* Subtle Ambient Glows */}

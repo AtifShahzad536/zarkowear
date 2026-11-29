@@ -191,6 +191,28 @@
     <priority>0.80</priority>
   </url>
 
+  <!-- New High-Demand Sport Categories -->
+  <url>
+    <loc>https://www.zarkosportswear.com/custom-esports-uniforms</loc>
+    <lastmod>2026-11-29T00:00:00+05:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zarkosportswear.com/custom-flag-football-uniforms</loc>
+    <lastmod>2026-11-29T00:00:00+05:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zarkosportswear.com/custom-field-hockey-uniforms</loc>
+    <lastmod>2026-11-29T00:00:00+05:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
   <!-- Content & Legal -->
   <url>
     <loc>https://www.zarkosportswear.com/blogs</loc>

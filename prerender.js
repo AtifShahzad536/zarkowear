@@ -43,7 +43,7 @@ const routesData = {
     `
   },
   '/contact': {
-    title: 'Contact Zarko Sportswear — Free Custom Uniform Quote in 2–4 Hours',
+    title: 'Contact Zarko Sportswear — Custom Uniform Quote in 2-4 Hours',
     description: 'Contact Zarko Sportswear for a free custom uniform quote. WhatsApp +92-303-9200750 or email zarkosportswear@gmail.com — replies within 2–4 business hours.',
     canonical: 'https://www.zarkosportswear.com/contact',
     h1: 'Contact Zarko Sportswear — Free Custom Uniform Quote in 2–4 Hours',
@@ -96,7 +96,7 @@ const routesData = {
     `
   },
   '/builder': {
-    title: '3D Custom Sports Jersey & Uniform Builder USA | Zarko Sportswear',
+    title: '3D Custom Sports Jersey & Uniform Builder USA | Zarko',
     description: 'Design custom sports jerseys & team uniforms online in real-time 3D. Full-dye sublimation, team colors, vector crests & fast factory-direct USA shipping.',
     canonical: 'https://www.zarkosportswear.com/builder',
     h1: '3D Custom Sports Jersey & Uniform Builder - Factory Direct USA Supply',
@@ -127,7 +127,7 @@ const routesData = {
     `
   },
   '/builder/models': {
-    title: '3D Custom Sports Uniform Templates & Kit Catalog USA | Zarko Sportswear',
+    title: '3D Custom Uniform Templates & Catalog USA | Zarko Sportswear',
     description: 'Browse 3D custom uniform templates for soccer, wrestling, basketball, baseball, cricket & gym. Launch 3D designer with factory-direct USA shipping.',
     canonical: 'https://www.zarkosportswear.com/builder/models',
     h1: '3D Sports Uniform Templates & Custom Jersey Base Models Catalog',
@@ -150,7 +150,7 @@ const routesData = {
     `
   },
   '/blogs': {
-    title: 'Custom Sportswear Blog — Uniform Guides, Costs & Design Tips | Zarko',
+    title: 'Custom Sportswear Blog — Uniform Guides & Cost Breakdown | Zarko',
     description: 'Guides on custom team uniforms: costs, fabrics, sizing, NFHS rules & design ideas for coaches, clubs & schools. New guides from the Zarko factory team.',
     canonical: 'https://www.zarkosportswear.com/blogs',
     h1: 'Custom Sportswear Blog & Uniform Guides',
@@ -173,7 +173,7 @@ const routesData = {
     `
   },
   '/blogs/why-custom-sportswear-is-essential-for-modern-teams-1': {
-    title: 'Why Custom Sportswear is Essential for Modern Teams | Zarko Sportswear',
+    title: 'Why Custom Sportswear is Essential for Modern Teams | Zarko',
     description: 'Discover why custom sportswear is essential for modern teams. Advanced moisture-wicking fabrics, fully personalized designs, team unity, and factory-direct pricing.',
     canonical: 'https://www.zarkosportswear.com/blogs/why-custom-sportswear-is-essential-for-modern-teams-1',
     h1: 'Why Custom Sportswear is Essential for Modern Teams',
@@ -201,7 +201,7 @@ const routesData = {
     `
   },
   '/blogs/how-to-choose-the-best-custom-wrestling-gear-for-your-team': {
-    title: 'How to Choose the Best Custom Wrestling Gear for Your Team | Zarko Sportswear',
+    title: 'How to Choose the Best Custom Wrestling Gear | Zarko Sportswear',
     description: 'Guide to choosing custom wrestling gear: singlets, 2-piece fight sets, 280 GSM 4-way stretch fabrics, NFHS compliance, flatlock stitching, and custom design tips.',
     canonical: 'https://www.zarkosportswear.com/blogs/how-to-choose-the-best-custom-wrestling-gear-for-your-team',
     h1: 'How to Choose the Best Custom Wrestling Gear for Your Team',
@@ -229,7 +229,7 @@ const routesData = {
     `
   },
   '/blogs/custom-team-uniform-cost-guide-2026': {
-    title: 'Custom Team Uniform Cost Guide 2026: Factory-Direct Pricing per Player | Zarko',
+    title: 'Custom Uniform Cost Guide 2026: Factory-Direct Pricing | Zarko',
     description: 'Complete 2026 breakdown of custom team uniform costs per player: soccer kits from $23.99, basketball sets from $24.99, football gear from $46.99. DDP express delivery included.',
     canonical: 'https://www.zarkosportswear.com/blogs/custom-team-uniform-cost-guide-2026',
     h1: 'Custom Team Uniform Cost Guide 2026: Factory-Direct Pricing per Player',
@@ -263,7 +263,7 @@ const routesData = {
     `
   },
   '/blogs/how-zarko-sportswear-delivers-factory': {
-    title: 'Custom Sportswear USA: How Zarko Delivers Factory Direct | Zarko Sportswear',
+    title: 'Custom Sportswear USA: How Zarko Delivers Factory Direct',
     description: 'How USA teams order custom sportswear direct from Zarko Sportswear: fabric specs, sizing guide, low MOQs, ethical manufacturing, and DDP shipping to the USA.',
     canonical: 'https://www.zarkosportswear.com/blogs/how-zarko-sportswear-delivers-factory',
     h1: 'Custom Sportswear USA: How Zarko Sportswear Delivers Factory Direct Service',
@@ -340,7 +340,7 @@ const routesData = {
   },
   // Sports category pages
   '/custom-football-uniforms': {
-    title: 'Football Uniform Manufacturer | Custom Team Kits & Jerseys | Zarko',
+    title: 'Custom Football Uniforms — Heavy Dazzle & Pad Pants | Zarko',
     description: 'Which companies specialize in football uniforms for teams? Direct OEM American football uniform manufacturer. Custom jerseys, pants, and tackle twill kits. Fast US delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-football-uniforms',
     h1: 'Custom Football Uniforms & Jerseys Manufacturer USA',
@@ -364,7 +364,7 @@ const routesData = {
     `
   },
   '/football': {
-    title: 'Football Uniform Manufacturer | Custom Team Kits & Jerseys | Zarko',
+    title: 'Custom Football Uniforms — Heavy Dazzle & Pad Pants | Zarko',
     description: 'Which companies specialize in football uniforms for teams? Direct OEM American football uniform manufacturer. Custom jerseys, pants, and tackle twill kits. Fast US delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-football-uniforms',
     h1: 'Custom Football Uniforms & Jerseys Manufacturer USA',
@@ -388,7 +388,7 @@ const routesData = {
     `
   },
   '/custom-baseball-uniforms': {
-    title: 'Custom Baseball Jerseys & Uniforms — Sublimated & Tackle Twill | Zarko',
+    title: 'Custom Baseball Uniforms & Full-Button Jerseys | Zarko',
     description: 'Custom baseball jerseys & full-button uniform sets for youth, travel ball & high school teams. Sublimation or tackle twill, free mockup, DDP USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-baseball-uniforms',
     h1: 'Custom Baseball Jerseys & Uniforms Manufacturer USA',
@@ -411,7 +411,7 @@ const routesData = {
     `
   },
   '/baseball': {
-    title: 'Custom Baseball Jerseys & Uniforms — Sublimated & Tackle Twill | Zarko',
+    title: 'Custom Baseball Uniforms & Full-Button Jerseys | Zarko',
     description: 'Custom baseball jerseys & full-button uniform sets for youth, travel ball & high school teams. Sublimation or tackle twill, free mockup, DDP USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-baseball-uniforms',
     h1: 'Custom Baseball Jerseys & Uniforms Manufacturer USA',
@@ -434,7 +434,7 @@ const routesData = {
     `
   },
   '/custom-wrestling-singlets': {
-    title: 'Custom Wrestling Singlets & Gear — High Durability 4-Way Stretch | Zarko',
+    title: 'Custom Wrestling Singlets & Gear — 280 GSM Lycra | Zarko',
     description: 'Custom wrestling singlets, 2-piece fight gear & compression wear for youth, high school & college teams. 280 GSM Lycra, flatlock stitching, DDP USA shipping.',
     canonical: 'https://www.zarkosportswear.com/custom-wrestling-singlets',
     h1: 'Custom Wrestling Singlets & Team Gear Manufacturer USA',
@@ -458,7 +458,7 @@ const routesData = {
     `
   },
   '/wrestling': {
-    title: 'Custom Wrestling Singlets & Gear — High Durability 4-Way Stretch | Zarko',
+    title: 'Custom Wrestling Singlets & Gear — 280 GSM Lycra | Zarko',
     description: 'Custom wrestling singlets, 2-piece fight gear & compression wear for youth, high school & college teams. 280 GSM Lycra, flatlock stitching, DDP USA shipping.',
     canonical: 'https://www.zarkosportswear.com/custom-wrestling-singlets',
     h1: 'Custom Wrestling Singlets & Team Gear Manufacturer USA',
@@ -482,7 +482,7 @@ const routesData = {
     `
   },
   '/custom-cricket-uniforms': {
-    title: 'Custom Cricket Uniforms & Team Kits — Sublimated T20 & Whites | Zarko',
+    title: 'Custom Cricket Uniforms & Sublimated Kits — T20 Whites | Zarko',
     description: 'Custom sublimation cricket uniforms, test whites, and T20 team kits. 150-160 GSM honeycomb mesh, UV 50+ sun protection, fast DDP USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-cricket-uniforms',
     h1: 'Custom Cricket Uniforms & Team Kits Manufacturer USA',
@@ -505,7 +505,7 @@ const routesData = {
     `
   },
   '/cricket': {
-    title: 'Custom Cricket Uniforms & Team Kits — Sublimated T20 & Whites | Zarko',
+    title: 'Custom Cricket Uniforms & Sublimated Kits — T20 Whites | Zarko',
     description: 'Custom sublimation cricket uniforms, test whites, and T20 team kits. 150-160 GSM honeycomb mesh, UV 50+ sun protection, fast DDP USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-cricket-uniforms',
     h1: 'Custom Cricket Uniforms & Team Kits Manufacturer USA',
@@ -528,7 +528,7 @@ const routesData = {
     `
   },
   '/custom-basketball-uniforms': {
-    title: 'Custom Basketball Uniforms & Jerseys — AAU, High School & Reversibles | Zarko',
+    title: 'Custom Basketball Uniforms & Reversible Sets | Zarko',
     description: 'Custom basketball jerseys, reversible tops & pro-mesh shorts for AAU, high school & youth teams. 180-220 GSM pro-mesh, NFHS compliant, DDP shipping to USA.',
     canonical: 'https://www.zarkosportswear.com/custom-basketball-uniforms',
     h1: 'Custom Basketball Uniforms & Wholesale Team Jerseys Manufacturer USA',
@@ -551,7 +551,7 @@ const routesData = {
     `
   },
   '/basketball': {
-    title: 'Custom Basketball Uniforms & Jerseys — AAU, High School & Reversibles | Zarko',
+    title: 'Custom Basketball Uniforms & Reversible Sets | Zarko',
     description: 'Custom basketball jerseys, reversible tops & pro-mesh shorts for AAU, high school & youth teams. 180-220 GSM pro-mesh, NFHS compliant, DDP shipping to USA.',
     canonical: 'https://www.zarkosportswear.com/custom-basketball-uniforms',
     h1: 'Custom Basketball Uniforms & Wholesale Team Jerseys Manufacturer USA',
@@ -574,7 +574,7 @@ const routesData = {
     `
   },
   '/custom-rugby-uniforms': {
-    title: 'Custom Rugby Uniforms & Heavy-Duty Jerseys — 320 GSM Reinforced | Zarko',
+    title: 'Custom Rugby Uniforms & Reinforced Jerseys — 320 GSM | Zarko',
     description: 'Custom rugby uniforms and heavy-duty jerseys with reinforced shoulders, scrum shorts & team kits. 280-320 GSM poly-elastane, low 15-kit MOQ, fast USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-rugby-uniforms',
     h1: 'Custom Rugby Uniforms & Jersey Manufacturer — OEM Teamwear USA',
@@ -599,7 +599,7 @@ const routesData = {
     `
   },
   '/rugby': {
-    title: 'Custom Rugby Uniforms & Heavy-Duty Jerseys — 320 GSM Reinforced | Zarko',
+    title: 'Custom Rugby Uniforms & Reinforced Jerseys — 320 GSM | Zarko',
     description: 'Custom rugby uniforms and heavy-duty jerseys with reinforced shoulders, scrum shorts & team kits. 280-320 GSM poly-elastane, low 15-kit MOQ, fast USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-rugby-uniforms',
     h1: 'Custom Rugby Uniforms & Jersey Manufacturer — OEM Teamwear USA',
@@ -624,7 +624,7 @@ const routesData = {
     `
   },
   '/custom-tennis-apparel': {
-    title: 'Custom Tennis Apparel & Team Uniforms — Performance Courtwear | Zarko',
+    title: 'Custom Tennis Apparel & Teamwear — UV Protection | Zarko',
     description: 'Premium custom tennis shirts, polos, skirts, and athletic apparel for clubs and schools. 140 GSM UV-protective fabrics with fast USA turnaround.',
     canonical: 'https://www.zarkosportswear.com/custom-tennis-apparel',
     h1: 'Custom Tennis Apparel & Teamwear Manufacturer USA',
@@ -646,7 +646,7 @@ const routesData = {
     `
   },
   '/tennis': {
-    title: 'Custom Tennis Apparel & Team Uniforms — Performance Courtwear | Zarko',
+    title: 'Custom Tennis Apparel & Teamwear — UV Protection | Zarko',
     description: 'Premium custom tennis shirts, polos, skirts, and athletic apparel for clubs and schools. 140 GSM UV-protective fabrics with fast USA turnaround.',
     canonical: 'https://www.zarkosportswear.com/custom-tennis-apparel',
     h1: 'Custom Tennis Apparel & Teamwear Manufacturer USA',
@@ -668,7 +668,7 @@ const routesData = {
     `
   },
   '/custom-running-apparel': {
-    title: 'Custom Running Apparel & Track Uniforms — Cross-Country Singlets | Zarko',
+    title: 'Custom Running Apparel & Cross-Country Singlets | Zarko',
     description: 'Custom running singlets, track uniforms, and athletic shorts. 120-130 GSM micro-mesh, anti-chafe flatlock seams, fast express shipping across USA.',
     canonical: 'https://www.zarkosportswear.com/custom-running-apparel',
     h1: 'Custom Track & Field Running Uniforms Manufacturer USA',
@@ -690,7 +690,7 @@ const routesData = {
     `
   },
   '/running': {
-    title: 'Custom Running Apparel & Track Uniforms — Cross-Country Singlets | Zarko',
+    title: 'Custom Running Apparel & Cross-Country Singlets | Zarko',
     description: 'Custom running singlets, track uniforms, and athletic shorts. 120-130 GSM micro-mesh, anti-chafe flatlock seams, fast express shipping across USA.',
     canonical: 'https://www.zarkosportswear.com/custom-running-apparel',
     h1: 'Custom Track & Field Running Uniforms Manufacturer USA',
@@ -734,7 +734,7 @@ const routesData = {
     `
   },
   '/custom-softball-uniforms': {
-    title: 'Custom Fastpitch Softball Uniforms & Manhattan NY Team Packages | Zarko',
+    title: 'Custom Softball Uniforms & Fastpitch Team Kits | Zarko',
     description: 'Custom fastpitch softball uniforms & 25 softball uniforms packages for 8U-14U, Manhattan NY & US travel teams. 200 GSM slide mesh, low MOQ, fast DDP USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-softball-uniforms',
     h1: 'Custom Fastpitch Softball Uniforms & Wholesale Jerseys Manufacturer',
@@ -759,7 +759,7 @@ const routesData = {
     `
   },
   '/softball': {
-    title: 'Custom Fastpitch Softball Uniforms & Manhattan NY Team Packages | Zarko',
+    title: 'Custom Softball Uniforms & Fastpitch Team Kits | Zarko',
     description: 'Custom fastpitch softball uniforms & 25 softball uniforms packages for 8U-14U, Manhattan NY & US travel teams. 200 GSM slide mesh, low MOQ, fast DDP USA delivery.',
     canonical: 'https://www.zarkosportswear.com/custom-softball-uniforms',
     h1: 'Custom Fastpitch Softball Uniforms & Wholesale Jerseys Manufacturer',
@@ -853,7 +853,7 @@ const routesData = {
     `
   },
   '/custom-volleyball-uniforms': {
-    title: 'Volleyball Apparel Manufacturer | Custom Flexible Team Uniforms | Zarko',
+    title: 'Custom Volleyball Uniforms & Libero Match Sets | Zarko',
     description: 'What volleyball apparel provides maximum flexibility and breathability? Direct manufacturer custom volleyball jerseys, spandex shorts & libero sets. DDP USA.',
     canonical: 'https://www.zarkosportswear.com/custom-volleyball-uniforms',
     h1: 'Volleyball Apparel Manufacturer — High Flexibility & Breathability USA',
@@ -875,7 +875,7 @@ const routesData = {
     `
   },
   '/volleyball': {
-    title: 'Volleyball Apparel Manufacturer | Custom Flexible Team Uniforms | Zarko',
+    title: 'Custom Volleyball Uniforms & Libero Match Sets | Zarko',
     description: 'What volleyball apparel provides maximum flexibility and breathability? Direct manufacturer custom volleyball jerseys, spandex shorts & libero sets. DDP USA.',
     canonical: 'https://www.zarkosportswear.com/custom-volleyball-uniforms',
     h1: 'Volleyball Apparel Manufacturer — High Flexibility & Breathability USA',
@@ -897,7 +897,7 @@ const routesData = {
     `
   },
   '/custom-ice-hockey-uniforms': {
-    title: 'Custom Ice Hockey Jerseys & Uniforms — Heavy Pro-Air Knit 260 GSM | Zarko',
+    title: 'Custom Ice Hockey Jerseys & Uniforms — 260 GSM Knit | Zarko',
     description: 'Heavyweight custom ice hockey jerseys and team uniforms. 260 GSM pro-air knit mesh, fight straps, reinforced elbows, and fast DDP delivery to USA teams.',
     canonical: 'https://www.zarkosportswear.com/custom-ice-hockey-uniforms',
     h1: 'Custom Ice Hockey Jerseys & Team Uniforms Manufacturer USA',
@@ -919,7 +919,7 @@ const routesData = {
     `
   },
   '/ice-hockey': {
-    title: 'Custom Ice Hockey Jerseys & Uniforms — Heavy Pro-Air Knit 260 GSM | Zarko',
+    title: 'Custom Ice Hockey Jerseys & Uniforms — 260 GSM Knit | Zarko',
     description: 'Heavyweight custom ice hockey jerseys and team uniforms. 260 GSM pro-air knit mesh, fight straps, reinforced elbows, and fast DDP delivery to USA teams.',
     canonical: 'https://www.zarkosportswear.com/custom-ice-hockey-uniforms',
     h1: 'Custom Ice Hockey Jerseys & Team Uniforms Manufacturer USA',
@@ -1095,7 +1095,7 @@ const routesData = {
     `
   },
   '/custom-lacrosse-uniforms': {
-    title: 'Custom Lacrosse Uniforms & Sublimated Jerseys Wholesale | Zarko Sportswear',
+    title: 'Custom Lacrosse Uniforms & Pinnies — Reversible Kits | Zarko',
     description: 'Direct factory manufacturer of custom lacrosse jerseys, shorts, skorts, and reversible pinnies for USA high schools, colleges, and clubs. Low 15-set MOQ.',
     canonical: 'https://www.zarkosportswear.com/custom-lacrosse-uniforms',
     h1: 'Custom Lacrosse Uniforms & Sublimated Team Jerseys Manufacturer USA',
@@ -1117,7 +1117,7 @@ const routesData = {
     `
   },
   '/custom-streetwear-apparel': {
-    title: 'Custom Sportswear & Streetwear Manufacturer Wholesale | Zarko Sportswear',
+    title: 'Custom Streetwear & Activewear Manufacturer Wholesale | Zarko',
     description: 'OEM private label manufacturer of heavyweight French terry hoodies, sweatshirts, polo shirts, tracksuits, and activewear for USA brands and sports clubs.',
     canonical: 'https://www.zarkosportswear.com/custom-streetwear-apparel',
     h1: 'Custom Sportswear & Athleisure Streetwear Manufacturer Wholesale USA',
@@ -1135,6 +1135,66 @@ const routesData = {
         </ul>
 
         <p>Launch your private label streetwear brand with direct factory manufacturing in Sialkot. Low 15-piece MOQ, custom tech pack development, and door-to-door USA air freight.</p>
+      </section>
+    `
+  },
+  '/custom-esports-uniforms': {
+    title: 'Custom Esports Jerseys & Gaming Teamwear — Pro Fit | Zarko',
+    description: 'Custom esports jerseys, gaming hoodies & streaming apparel. 160 GSM anti-snag mesh, sponsor logo panels, custom gamertags, low 15-piece MOQ, DDP USA shipping.',
+    canonical: 'https://www.zarkosportswear.com/custom-esports-uniforms',
+    h1: 'Custom Esports Jerseys & Gaming Teamwear Manufacturer USA',
+    bodyContent: `
+      <section class="seo-content-block">
+        <h2>Pro Tournament Esports Jerseys, Streamer Hoodies & Gaming Teamwear</h2>
+        <p>Zarko Sportswear manufactures championship-grade custom esports jerseys, gamer hoodies, and competitive streaming teamwear for esports organizations, high school esports leagues, collegiate gaming clubs, and content creators across the United States. Designed with specialized seated ergonomics, sponsor chest panels, and individual gamertags.</p>
+
+        <h2>Esports Jersey Engineering & Technical Specs</h2>
+        <ul>
+          <li><strong>160 GSM Breathable Anti-Snag Micro-Interlock:</strong> Ultra-lightweight moisture-wicking polyester keeps players cool during multi-hour tournament brackets.</li>
+          <li><strong>Sponsor Panels & Gamertag Customization:</strong> Sublimated sponsor logos, national flags, player gamertags, and roster numbers embedded directly into the fabric fibers at zero extra charge.</li>
+          <li><strong>Seated Ergonomic Pattern:</strong> Torso length and shoulder seams contoured specifically for seated posture to eliminate fabric bunching at the waist.</li>
+          <li><strong>Low 15-Piece MOQ & Fast Mockups:</strong> Order custom gaming teamwear starting at just 15 units with free 12-hour 3D mockup proofs.</li>
+        </ul>
+      </section>
+    `
+  },
+  '/custom-flag-football-uniforms': {
+    title: 'Custom Flag Football Uniforms & 7v7 Tournament Sets | Zarko',
+    description: 'Custom flag football uniforms, 7v7 compression jerseys & pocketless shorts. Zero-snag cuts, sublimated graphics, low 15-set MOQ, and fast DDP USA delivery.',
+    canonical: 'https://www.zarkosportswear.com/custom-flag-football-uniforms',
+    h1: 'Custom Flag Football Uniforms & 7v7 Gear Manufacturer USA',
+    bodyContent: `
+      <section class="seo-content-block">
+        <h2>Custom Sublimated Flag Football & 7v7 Non-Contact Uniforms</h2>
+        <p>Equip your team with championship custom flag football uniforms and 7v7 tournament jerseys manufactured by Zarko Sportswear. Tailored for youth leagues, high school girls' flag programs, adult recreation circuits, and competitive 7-on-7 squads across the United States.</p>
+
+        <h2>Flag Football Uniform Features & League Compliance</h2>
+        <ul>
+          <li><strong>Zero-Snag Fitted Jersey Cut:</strong> Streamlined silhouettes ensure defenders grab flags, not fabric, adhering strictly to official tournament rules.</li>
+          <li><strong>Pocketless Tournament Game Shorts:</strong> Essential rule compliance preventing finger snag injuries during flag pulls.</li>
+          <li><strong>180–220 GSM High-Tensile Interlock:</strong> Moisture-wicking 4-way stretch fabric withstands aggressive competitive grabs without tearing.</li>
+          <li><strong>Full Dye-Sublimation:</strong> Vibrant permanent colors, custom school mascots, front/back numbers, and team names included.</li>
+        </ul>
+      </section>
+    `
+  },
+  '/custom-field-hockey-uniforms': {
+    title: 'Custom Field Hockey Uniforms & Skorts — Breathable Kits | Zarko',
+    description: 'Custom field hockey jerseys, racerbacks & match skorts for high school and college teams. 180 GSM moisture-wicking fabrics, low 15-set MOQ, and express DDP USA delivery.',
+    canonical: 'https://www.zarkosportswear.com/custom-field-hockey-uniforms',
+    h1: 'Custom Field Hockey Uniforms & Team Skorts Manufacturer USA',
+    bodyContent: `
+      <section class="seo-content-block">
+        <h2>Custom Field Hockey Teamwear, Racerback Jerseys & 2-in-1 Skorts</h2>
+        <p>Zarko Sportswear is a direct factory manufacturer of custom field hockey jerseys, reversible practice pinnies, match tops, and integrated performance skorts for high schools, collegiate clubs, and youth academies across the United States.</p>
+
+        <h2>Technical Specs & Matchday Performance</h2>
+        <ul>
+          <li><strong>180 GSM High-Filament Interlock:</strong> Advanced moisture management keeps athletes cool and dry during high-intensity turf competition.</li>
+          <li><strong>Ergonomic 2-in-1 Performance Skorts:</strong> Lightweight woven outer skirt with built-in compression spandex under-shorts for total coverage and agility.</li>
+          <li><strong>NFHS Uniform Compliance:</strong> Legal contrast numbers, neckline specifications, and team cresting.</li>
+          <li><strong>All-Inclusive Landed Pricing:</strong> Free 12-hour digital mockup, low 15-set MOQ, and door-to-door express delivery with all US duties pre-paid (DDP).</li>
+        </ul>
       </section>
     `
   }

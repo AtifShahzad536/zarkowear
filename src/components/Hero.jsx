@@ -606,13 +606,13 @@ const Hero = () => {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="space-y-0.5"
+            className="space-y-1"
           >
-            <span className="text-[clamp(9px,0.8vw,12px)] uppercase tracking-[0.15em] text-indigo-600 font-extrabold block">
+            <span className="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-indigo-600 font-extrabold block">
               Factory-Direct Sportswear Manufacturer
             </span>
-            <h1 className="text-lg sm:text-xl lg:text-[22px] font-black text-[#111827] leading-snug tracking-tight uppercase" style={{ fontFamily: "'Outfit', sans-serif" }}>
-              Custom Sportswear Manufacturer & Team Uniforms — Factory-Direct from Sialkot
+            <h1 className="text-xl sm:text-2xl lg:text-3xl font-black text-[#111827] leading-tight tracking-tight uppercase" style={{ fontFamily: "'Outfit', sans-serif" }}>
+              Custom Team Uniforms, Factory-Direct from Sialkot
             </h1>
           </motion.div>
 
@@ -620,9 +620,9 @@ const Hero = () => {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-gray-600 text-[clamp(12px,1vw,14px)] leading-relaxed font-semibold"
+            className="text-gray-600 text-xs sm:text-sm leading-relaxed font-medium max-w-3xl"
           >
-            Factory-direct custom sportswear manufactured in Sialkot, Pakistan. Supplying sublimation team jerseys, wrestling singlets, and athletic teamwear directly to USA and international clubs with zero middleman markups. Low 15-set minimum per design. Shipping charges apply and are paid by customer — quoted directly with your free mockup.
+            We make custom team uniforms in our own factory in Sialkot, Pakistan, and ship door-to-door to US teams with duties paid (DDP). Low 15-set MOQ, free digital mockup in 12 hours, and 8–12 business days production. No middleman markups.
           </motion.p>
         </div>
 

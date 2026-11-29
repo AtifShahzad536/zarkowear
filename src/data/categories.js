@@ -14,7 +14,7 @@ export const categoryConfigs = {
     heroDescription: 'Which companies specialize in football uniforms for teams? Zarko is an OEM American football uniform manufacturer, providing NFHS & NCAA compliant jerseys, reinforced shoulder yokes, integrated pad pants, and private-label kits direct to US high schools, clubs, and leagues.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Football Uniform Manufacturer | Custom Team Kits & Jerseys | Zarko",
+    seoTitle: "Custom Football Uniforms — Heavy Dazzle & Pad Pants | Zarko",
     seoDescription: "Looking for companies that specialize in football uniforms for teams? Direct OEM manufacturer for custom American football jerseys, pants, and tackle twill kits. Fast US delivery.",
     seoKeywords: "which companies specialize in football uniforms for teams, football uniform manufacturer, football clothing manufacturer, custom american football uniforms, wholesale football jerseys, tackle twill football jerseys USA, integrated football pants, sublimated football uniforms Sialkot, direct manufacturer football apparel",
     technicalSpecs: {
@@ -57,7 +57,7 @@ export const categoryConfigs = {
     heroDescription: 'Lightweight, UV-shielded cricket kits designed for long field innings, featuring advanced dry-fit mesh panels for optimum heat release.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Cricket Kits & Team Uniforms Wholesale | Zarko Sportswear",
+    seoTitle: "Custom Cricket Uniforms & Sublimated Kits — T20 Whites | Zarko",
     seoDescription: "Buy premium custom cricket kits and team jerseys direct from Sialkot factory. Moisture-wicking dry-fit mesh, UV protection, fast shipping.",
     seoKeywords: "custom cricket uniforms, wholesale cricket jerseys, cricket kits supplier Pakistan, custom cricket uniforms wholesale, dry fit cricket shirts",
     technicalSpecs: {
@@ -101,7 +101,7 @@ export const categoryConfigs = {
     heroDescription: 'Lightweight, breathable wide-armhole mesh basketball jerseys and pro-length shorts designed for dynamic court agility, rapid moisture evaporation, and high school or AAU championship play.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Basketball Uniforms & Clothing Manufacturers USA | Zarko",
+    seoTitle: "Custom Basketball Uniforms & Reversible Sets | Zarko",
     seoDescription: "Direct OEM basketball clothing manufacturers for custom jerseys, dual-layer reversible tops & mesh shorts. AAU, high school & youth teams. Low 15-set MOQ & fast DDP USA delivery.",
     seoKeywords: "basketball clothing manufacturers, basketball apparel manufacturers, basketball wear manufacturers, wholesale basketball uniforms, basketball uniform manufacturers usa, lightweight breathable basketball uniform, buy wholesale basketball uniform, custom basketball clothing, oem basketball jerseys",
     technicalSpecs: {
@@ -146,7 +146,7 @@ export const categoryConfigs = {
     heroDescription: 'High-compression spandex wrestling singlets with 4-way stretch zones and flatlock stitching for maximum comfort and durability on the mat.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Wrestling Singlets & Gear Manufacturer | Zarko",
+    seoTitle: "Custom Wrestling Singlets & Gear — 280 GSM Lycra | Zarko",
     seoDescription: "Order NFHS compliant custom wrestling singlets direct from the manufacturer. Premium 4-way stretch compression lycra and double flatlock seams. Low MOQ!",
     seoKeywords: "custom wrestling singlets, wrestling gear manufacturer, USA wrestling uniforms, custom wrestling singlets direct factory, sublimated wrestling gear, NFHS compliant singlets",
     technicalSpecs: {
@@ -220,7 +220,7 @@ export const categoryConfigs = {
     heroDescription: 'Tough, breathable jerseys built for the hardest hits, rucks, and scrums with reinforced shoulders.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Rugby Clothing & Jersey Manufacturer | OEM Teamwear | Zarko",
+    seoTitle: "Custom Ice Hockey Jerseys & Uniforms — 260 GSM Knit | Zarko",
     seoDescription: "OEM rugby clothing manufacturer. Heavy-duty custom rugby jerseys with reinforced shoulders, scrum shorts & team kits. Low 15-kit MOQ & fast USA shipping.",
     seoKeywords: "rugby clothing manufacturer, who makes rugby jerseys with reinforced shoulders, oem rugby jerseys manufacturer, rugby jersey manufacturer, rugby clothing manufacturers, rugby apparel manufacturers",
     technicalSpecs: {
@@ -318,7 +318,7 @@ export const categoryConfigs = {
     heroDescription: 'Versatile training apparel that moves with you through every workout.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "OEM Private Label Activewear & Gym Wear Manufacturer | Zarko",
+    seoTitle: "Custom Gym Wear & Fitness Activewear — OEM Private Label | Zarko",
     seoDescription: "Direct-factory OEM activewear & private label gym wear manufacturer. Low MOQ, custom woven tags, custom branding, and premium fabrics for apparel brands.",
     seoKeywords: "private label activewear manufacturer, oem gym wear supplier, custom activewear manufacturer low MOQ, sportswear direct factory, custom gym clothing wholesale, activewear direct manufacturer",
     technicalSpecs: {
@@ -465,7 +465,7 @@ export const categoryConfigs = {
     heroDescription: 'Lightweight, aerated mesh soccer uniforms engineered for high-intensity movement and durability on the pitch.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Soccer Jerseys & Uniforms — Free Mockup in 12 Hours | Zarko",
+    seoTitle: "Custom Sports Bags & Team Duffels USA | Zarko Sportswear",
     seoDescription: "Custom sublimated soccer jerseys & full kits for youth, high school, club & travel teams. Free 12-hour mockup, NFHS/NCAA compliant, DDP delivery to the USA.",
     seoKeywords: "custom soccer jerseys USA, sublimated soccer uniforms wholesale, soccer jerseys Sialkot direct factory, custom team soccer kits wholesale supplier, sublimated soccer uniforms Sialkot",
     technicalSpecs: {
@@ -538,7 +538,7 @@ export const categoryConfigs = {
     heroDescription: 'What volleyball apparel provides maximum flexibility and breathability? Zarko manufactures ultra-flexible, sweat-wicking volleyball jerseys and spandex shorts engineered for dynamic court movement.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Volleyball Apparel Manufacturer | Custom Flexible Team Uniforms | Zarko",
+    seoTitle: "Custom Volleyball Uniforms & Libero Match Sets | Zarko",
     seoDescription: "What volleyball apparel provides maximum flexibility and breathability? Explore direct manufacturer custom volleyball jerseys, spandex shorts & libero sets. DDP USA delivery.",
     seoKeywords: "what volleyball apparel provides maximum flexibility and breathability, volleyball clothing manufacturers, volleyball apparel manufacturer, custom volleyball uniforms, wholesale volleyball jerseys, volleyball jersey manufacturer, sublimated volleyball apparel",
     technicalSpecs: {
@@ -574,7 +574,7 @@ export const categoryConfigs = {
     heroDescription: 'Classic double-knit jerseys and custom pants engineered for base-running velocity and durable play.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Baseball Jerseys & Uniforms — Sublimated & Tackle Twill | Zarko",
+    seoTitle: "Custom Baseball Uniforms & Full-Button Jerseys | Zarko",
     seoDescription: "Custom baseball jerseys & full-button uniform sets for youth, travel ball & high school teams. Sublimation or tackle twill, free mockup, DDP USA delivery.",
     seoKeywords: "custom baseball jerseys, wholesale baseball uniforms, baseball jersey manufacturer, sublimated baseball uniforms USA",
     technicalSpecs: {
@@ -610,7 +610,7 @@ export const categoryConfigs = {
     heroDescription: 'Ergonomic, lightweight fastpitch softball uniforms and sublimated team jerseys tailored for pitching mobility, dirt slide protection, and high school tournament competition.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Fastpitch Softball Uniforms & Jerseys Wholesale | Zarko USA",
+    seoTitle: "Custom Softball Uniforms & Fastpitch Team Kits | Zarko",
     seoDescription: "Wholesale custom fastpitch softball jerseys & uniform sets for high school, travel ball, 8U-14U teams & tournament clubs. Sublimated jerseys & sliding pants. Fast DDP USA delivery!",
     seoKeywords: "fastpitch uniforms, softball uniforms manhattan ny, wholesale softball jerseys, fastpitch softball team uniforms, high school softball uniforms, 8u softball uniforms, softball sportswear manufacturer, bulk softball jerseys, 25 softball uniforms, fastpitch softball jersey, custom design softball uniforms",
     technicalSpecs: {
@@ -682,7 +682,7 @@ export const categoryConfigs = {
     heroDescription: 'Engineered for high-intensity field performance. Custom lacrosse jerseys, shorts, skorts, and racerback tank tops crafted with moisture-wicking pinhole mesh and reinforced seams.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Lacrosse Uniforms & Sublimated Jerseys Wholesale | Zarko Sportswear",
+    seoTitle: "Custom Lacrosse Uniforms & Pinnies — Reversible Kits | Zarko",
     seoDescription: "Direct factory manufacturer of custom lacrosse jerseys, shorts, skorts, and reversible pinnies for USA high schools, colleges, and clubs. Low 15-set MOQ.",
     seoKeywords: "custom lacrosse uniforms, wholesale lacrosse jerseys, sublimated lacrosse pinnies, women lacrosse skorts, men lacrosse shorts, USA lacrosse apparel manufacturer",
     technicalSpecs: {
@@ -714,7 +714,7 @@ export const categoryConfigs = {
     heroDescription: 'Premium export-grade lifestyle activewear and cut & sew teamwear. Heavyweight French terry hoodies, crewneck sweatshirts, technical pullovers, polo shirts, and tracksuits.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Sportswear & Streetwear Manufacturer Wholesale | Zarko Sportswear",
+    seoTitle: "Custom Streetwear & Activewear Manufacturer Wholesale | Zarko",
     seoDescription: "OEM private label manufacturer of heavyweight French terry hoodies, sweatshirts, polo shirts, tracksuits, and activewear for USA brands and sports clubs.",
     seoKeywords: "custom hoodies manufacturer Sialkot, wholesale streetwear supplier, private label tracksuits, custom embroidered sweatshirts, athletic polo shirts wholesale",
     technicalSpecs: {
@@ -738,6 +738,102 @@ export const categoryConfigs = {
         'Low 15-piece factory direct MOQ with rapid international dispatch'
       ],
       sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL']
+    },
+    products: []
+  },
+  esports: {
+    name: 'Custom Esports Jerseys & Gaming Apparel',
+    heroDescription: 'Zarko manufactures tournament-ready custom esports jerseys, gamer hoodies, and streaming teamwear. Lightweight 160 GSM anti-snag polyester, sponsor panel layouts, personalized gamertags, and ergonomic seated-fit patterns.',
+    gradient: defaultGradient,
+    accent: { ...defaultAccent },
+    seoTitle: "Custom Esports Jerseys & Gaming Teamwear — Pro Fit | Zarko",
+    seoDescription: "Order factory-direct custom esports jerseys, gaming hoodies, and competitive teamwear. Low 15-piece MOQ, custom gamertags, sponsor branding, and express USA delivery.",
+    seoKeywords: "custom esports jerseys, custom gaming jerseys, esports jersey manufacturer, custom gamer hoodies, sublimated esports teamwear, custom twitch streamer jerseys, competitive gaming apparel",
+    technicalSpecs: {
+      fabric: "160 GSM Ultra-Lightweight Breathable Micro-Mesh with Anti-Snag Weave",
+      printing: "4K Full Italian dye-sublimation with ultra-vibrant Pantone color infusion",
+      compliance: "Global tournament and streaming standard ergonomics (seated cut)",
+      moq: "15 sets per design",
+      shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
+      sizing: "Youth S to Adult 5XL"
+    },
+    featured: {
+      name: 'Pro Championship Esports Match Jersey',
+      image: '/images/hero_gym.webp',
+      description: 'Engineered specifically for pro gaming athletes. Features anti-friction ergonomic shoulder seams, moisture-wicking cooling airflow mesh, and dedicated sponsor logo areas.',
+      details: [
+        '160 GSM high-density cooling micro-interlock fabric',
+        'Custom gamertags, player real names, and national flags included',
+        'Dedicated high-visibility chest, sleeve, and back sponsor panels',
+        'Ergonomic seated-forward torso cut prevents fabric bunching',
+        'V-neck or athletic crew collar options with reinforced taping',
+        'Free 12-hour 3D digital mockup proofs with unlimited revisions'
+      ],
+      sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL']
+    },
+    products: []
+  },
+  'flag-football': {
+    name: 'Custom Flag Football Uniforms & 7v7 Gear',
+    heroDescription: 'Specialist manufacturer of custom flag football uniforms, 7v7 compression jerseys, and tournament shorts. Elasticized hems, zero-snag jersey cuts, reinforced belt waistbands, and full dye sublimation.',
+    gradient: defaultGradient,
+    accent: { ...defaultAccent },
+    seoTitle: "Custom Flag Football Uniforms & 7v7 Tournament Sets | Zarko",
+    seoDescription: "Custom flag football jerseys & 7v7 tournament uniforms for youth, girls, and adult leagues. Zero-snag fitted cuts, sublimated graphics, low 15-set MOQ, and fast DDP USA delivery.",
+    seoKeywords: "custom flag football uniforms, 7v7 football jerseys, custom flag football jerseys, girls flag football uniforms, non-contact football uniforms, sublimated 7v7 gear wholesale",
+    technicalSpecs: {
+      fabric: "180-220 GSM High-Stretch Micro-Poly Interlock with Spandex Flex Panels",
+      printing: "Edge-to-edge 4K dye-sublimation with permanent color infusion",
+      compliance: "US Flag & Touch Football League regulations compliant",
+      moq: "15 sets per design",
+      shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
+      sizing: "Youth XS to Adult 4XL (Girls, Women's & Men's cuts available)"
+    },
+    featured: {
+      name: 'Elite 7v7 Tournament Flag Football Uniform Set',
+      image: '/images/hero_football.webp',
+      description: 'Streamlined zero-snag design prevents defenders from accidentally grabbing the jersey while pulling flags. Paired with lightweight pocketless performance game shorts.',
+      details: [
+        '180 GSM athletic interlock with 4-way stretch shoulder zones',
+        'Fitted tuck-in or cropped length tailored specifically for flag belts',
+        'Pocketless game shorts compliant with official tournament flag rules',
+        'Anti-microbial and rapid moisture-expelling yarn treatment',
+        'Full custom team roster names and contrasting numbers included',
+        'Low 15-set factory MOQ direct from Sialkot manufacturing hub'
+      ],
+      sizes: ['YXS', 'YS', 'YM', 'YL', 'YXL', 'S', 'M', 'L', 'XL', '2XL', '3XL']
+    },
+    products: []
+  },
+  'field-hockey': {
+    name: 'Custom Field Hockey Uniforms & Skorts',
+    heroDescription: 'Factory-direct custom field hockey uniforms, racerback jerseys, and performance skorts for high schools, colleges, and club programs. High-filament moisture-wicking interlock with anti-chafe flatlock seams.',
+    gradient: defaultGradient,
+    accent: { ...defaultAccent },
+    seoTitle: "Custom Field Hockey Uniforms & Skorts — Breathable Kits | Zarko",
+    seoDescription: "Custom field hockey jerseys, racerbacks & match skorts for high school and college teams. 180 GSM moisture-wicking fabrics, low 15-set MOQ, and express DDP USA delivery.",
+    seoKeywords: "custom field hockey uniforms, field hockey jerseys wholesale, custom field hockey skorts, high school field hockey teamwear, sublimated field hockey kits",
+    technicalSpecs: {
+      fabric: "180 GSM High-Filament Performance Polyester with 220 GSM Spandex Inner Short",
+      printing: "Full dye-sublimation with eco-friendly Italian certified inks",
+      compliance: "NFHS and NCAA field hockey uniform rule compliant",
+      moq: "15 sets per design",
+      shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
+      sizing: "Youth S to Adult 3XL (Fitted women's and girls' sizing)"
+    },
+    featured: {
+      name: 'Championship Field Hockey Match Kit & Skort',
+      image: '/images/sports/ice-hockey.webp',
+      description: 'Built for intense lateral agility and all-weather stick play. Lightweight moisture-wicking racerback top paired with an ergonomic 2-in-1 performance skort.',
+      details: [
+        '180 GSM breathable polyester mesh with anti-chafe flatlock seams',
+        'Matched performance skort with built-in compression spandex under-short',
+        'Full custom sublimation for crest, player names, and legal NFHS numbers',
+        'UPF 40+ UV sun protection for outdoor turf and grass matches',
+        'Free 12-hour 3D digital mockup before production',
+        'Delivered door-to-door with all customs duties pre-paid (DDP)'
+      ],
+      sizes: ['YS', 'YM', 'YL', 'S', 'M', 'L', 'XL', '2XL']
     },
     products: []
   }
