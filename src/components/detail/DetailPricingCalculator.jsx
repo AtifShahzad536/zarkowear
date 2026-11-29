@@ -3,16 +3,19 @@ import { FiDollarSign, FiClock, FiShield, FiTruck, FiArrowRight, FiCheck } from 
 import { FaWhatsapp } from 'react-icons/fa';
 
 const SPORT_BASE_PRICES = {
-  soccer: { jersey: 34.0, set: 58.0 },
-  football: { jersey: 42.0, set: 72.0 },
-  basketball: { jersey: 32.0, set: 54.0 },
-  baseball: { jersey: 36.0, set: 62.0 },
-  softball: { jersey: 35.0, set: 60.0 },
-  volleyball: { jersey: 30.0, set: 52.0 },
-  cricket: { jersey: 28.0, set: 48.0 },
-  rugby: { jersey: 36.0, set: 58.0 },
-  wrestling: { jersey: 34.0, set: 55.0 },
-  'ice-hockey': { jersey: 48.0, set: 78.0 },
+  soccer: { jersey: 22.99, set: 34.99, shorts: 16.99 },
+  football: { jersey: 38.99, set: 64.99, pants: 34.99 },
+  basketball: { jersey: 23.99, set: 36.99, shorts: 18.99 },
+  baseball: { jersey: 32.99, set: 54.99, pants: 28.99 },
+  softball: { jersey: 28.99, set: 52.99, pants: 28.99 },
+  volleyball: { jersey: 24.99, set: 38.99, shorts: 18.99 },
+  cricket: { jersey: 24.99, set: 39.99, pants: 22.99 },
+  rugby: { jersey: 29.99, set: 44.99, shorts: 19.99 },
+  wrestling: { jersey: 26.99, set: 48.99, singlet: 34.00, shorts: 26.99 },
+  'ice-hockey': { jersey: 38.99, set: 58.99, shell: 26.99 },
+  'flag-football': { jersey: 26.99, set: 46.99, shorts: 22.99 },
+  esports: { jersey: 24.99, set: 49.99, hoodie: 38.99 },
+  lacrosse: { jersey: 27.99, set: 46.99, pinnie: 22.99 },
 };
 
 export default function DetailPricingCalculator({ productName = 'Custom Team Uniform', sportSlug = 'soccer', cleanSport = 'Soccer' }) {
@@ -21,7 +24,7 @@ export default function DetailPricingCalculator({ productName = 'Custom Team Uni
   const [decoration, setDecoration] = useState('sublimation'); // 'sublimation' | 'tackle-twill'
 
   const basePrice = useMemo(() => {
-    const prices = SPORT_BASE_PRICES[sportSlug] || { jersey: 34.0, set: 58.0 };
+    const prices = SPORT_BASE_PRICES[sportSlug] || { jersey: 22.99, set: 34.99 };
     return itemType === 'set' ? prices.set : prices.jersey;
   }, [sportSlug, itemType]);
 

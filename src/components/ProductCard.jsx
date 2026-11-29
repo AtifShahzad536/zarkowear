@@ -6,23 +6,27 @@ import { FiCheckCircle } from 'react-icons/fi';
 import { getProductUrl } from '../utils/seoUrls';
 
 // Official published starting tier rates (USD per unit at 101+ sets / landed DDP door-to-door)
+// Separated clearly into individual pieces (jersey, shorts, pants, hoodie) vs full matched uniform sets
 const STARTING_PRICES = {
-  soccer: { set: 23.99, jersey: 15.99 },
-  basketball: { set: 24.99, jersey: 16.49 },
-  football: { set: 46.99, jersey: 26.99 },
-  baseball: { set: 38.99, jersey: 22.49 },
-  softball: { set: 38.99, jersey: 22.49 },
-  volleyball: { set: 26.49, jersey: 16.99 },
-  cricket: { set: 28.00, jersey: 18.00 },
-  rugby: { set: 36.00, jersey: 24.00 },
-  wrestling: { set: 23.80, jersey: 23.80 },
-  'ice-hockey': { set: 48.00, jersey: 32.00 },
-  default: { set: 26.99, jersey: 16.99 },
+  soccer: { set: 23.99, jersey: 15.99, shorts: 10.99, socks: 6.49 },
+  basketball: { set: 24.99, jersey: 16.49, shorts: 12.49 },
+  football: { set: 46.99, jersey: 26.99, pants: 24.49 },
+  baseball: { set: 38.99, jersey: 22.49, pants: 19.99 },
+  softball: { set: 36.99, jersey: 19.99, pants: 19.99 },
+  volleyball: { set: 26.49, jersey: 16.99, shorts: 12.49 },
+  cricket: { set: 28.00, jersey: 18.00, pants: 16.00 },
+  rugby: { set: 31.99, jersey: 20.99, shorts: 13.49 },
+  wrestling: { set: 35.99, singlet: 23.80, jersey: 18.99, shorts: 18.99 },
+  'ice-hockey': { set: 42.99, jersey: 27.99, shell: 18.99 },
+  'flag-football': { set: 33.99, jersey: 18.99, shorts: 15.99 },
+  esports: { set: 35.99, jersey: 16.99, hoodie: 26.99, joggers: 19.99 },
+  lacrosse: { set: 33.99, jersey: 18.99, pinnie: 15.99, shorts: 15.99 },
+  default: { set: 26.99, jersey: 16.99, shorts: 12.99 },
 };
 
 function getDisplayPrice(price, categorySlug, sportName, productName) {
   if (price && typeof price === 'number' && price > 0) {
-    return `$${price.toFixed(2)}`;
+    return { label: `$${price.toFixed(2)}`, type: 'piece' };
   }
   const cleanKey = (categorySlug || sportName || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   let matchKey = 'default';
@@ -32,10 +36,34 @@ function getDisplayPrice(price, categorySlug, sportName, productName) {
       break;
     }
   }
-  const isJerseyOnly = /jersey|top|shirt/i.test(productName || '');
   const rates = STARTING_PRICES[matchKey] || STARTING_PRICES.default;
-  const num = isJerseyOnly ? rates.jersey : rates.set;
-  return `From $${num.toFixed(2)}`;
+  const nameLower = (productName || '').toLowerCase();
+
+  // Determine if product is a single item (shorts, pants, hoodie, socks, single jersey) or full set
+  if (/socks?/i.test(nameLower) && rates.socks) {
+    return { label: `From $${rates.socks.toFixed(2)}`, type: 'Single (Pair)' };
+  }
+  if (/shorts?/i.test(nameLower) && !/set|kit|uniform/i.test(nameLower) && rates.shorts) {
+    return { label: `From $${rates.shorts.toFixed(2)}`, type: 'Single (Shorts)' };
+  }
+  if (/pants?|trousers?|knickers?|shell/i.test(nameLower) && !/set|kit|uniform/i.test(nameLower) && (rates.pants || rates.shell)) {
+    return { label: `From $${(rates.pants || rates.shell).toFixed(2)}`, type: 'Single (Pants)' };
+  }
+  if (/hoodie|jacket|sweatshirt|joggers?/i.test(nameLower) && !/set|kit|uniform/i.test(nameLower) && (rates.hoodie || rates.joggers)) {
+    return { label: `From $${(rates.hoodie || rates.joggers).toFixed(2)}`, type: 'Single (Item)' };
+  }
+  if (/singlet/i.test(nameLower) && rates.singlet) {
+    return { label: `From $${rates.singlet.toFixed(2)}`, type: 'Single (Singlet)' };
+  }
+  if (/pinnie|bib/i.test(nameLower) && rates.pinnie) {
+    return { label: `From $${rates.pinnie.toFixed(2)}`, type: 'Single (Pinnie)' };
+  }
+  if (/jersey|shirt|top/i.test(nameLower) && !/set|kit|uniform/i.test(nameLower)) {
+    return { label: `From $${rates.jersey.toFixed(2)}`, type: 'Single (Jersey Only)' };
+  }
+
+  // Full Uniform Sets (Jersey + Shorts / Pants)
+  return { label: `From $${rates.set.toFixed(2)}`, type: 'Full Uniform Set' };
 }
 
 const ProductCard = ({
@@ -119,9 +147,9 @@ const ProductCard = ({
 
         <div className="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center gap-2.5 shrink-0 w-full sm:w-auto pt-3 sm:pt-0 border-t sm:border-t-0 border-slate-100">
           <div className="text-left sm:text-right">
-            <span className="block text-[10px] font-bold uppercase tracking-wider text-emerald-600">{displayPrice} / set</span>
-            <span className="text-[11px] font-bold text-slate-700 uppercase">
-              Low 15-Set MOQ
+            <span className="block text-[10px] font-bold uppercase tracking-wider text-emerald-600">{displayPrice.label}</span>
+            <span className="text-[10px] font-semibold text-slate-500 uppercase block">
+              {displayPrice.type} • MOQ 15
             </span>
           </div>
 
@@ -196,12 +224,12 @@ const ProductCard = ({
               Custom {sportName} Uniform
             </p>
 
-            <div className="pt-1 flex items-center justify-center gap-2">
-              <span className="text-xs sm:text-sm font-black text-indigo-600 bg-indigo-50 border border-indigo-100 px-2 py-0.5 rounded-[3px]">
-                {displayPrice}
+            <div className="pt-1 flex flex-col items-center justify-center gap-1">
+              <span className="text-xs sm:text-sm font-black text-indigo-600 bg-indigo-50 border border-indigo-100 px-2.5 py-0.5 rounded-[3px]">
+                {displayPrice.label}
               </span>
-              <span className="text-[10px] text-slate-500 font-semibold uppercase">
-                MOQ 15
+              <span className="text-[9px] text-slate-500 font-bold uppercase tracking-wider">
+                {displayPrice.type} • MOQ 15
               </span>
             </div>
           </div>
