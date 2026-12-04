@@ -38,6 +38,7 @@ const SUBCATEGORY_MAP = {
   soccer: ['All', 'Jerseys', 'Shorts', 'Goalkeeper Kits', 'Tracksuits'],
   volleyball: ['All', 'Jerseys', 'Sleeveless Tops', 'Shorts'],
   'ice-hockey': ['All', 'Sweaters', 'Jerseys', 'Socks'],
+  'field-hockey': ['All', 'Uniforms', 'Racerbacks', 'Skorts & Kilts', 'Pinnies', 'Outerwear'],
   lacrosse: ['All', 'Jerseys', 'Shorts', 'Skorts', 'Tanktops'],
   streetwear: ['All', 'Hoodies', 'Polo Shirts', 'Pullovers', 'Sweatshirts', 'Tracksuits'],
   cricket: ['All', 'T20 Jerseys', 'Test Shirts', 'Match Pants', 'Training Kits'],

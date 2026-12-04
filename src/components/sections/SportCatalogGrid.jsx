@@ -71,6 +71,7 @@ const EDITORIAL_SPORTS = [
 const SECONDARY_CATEGORIES = [
   { label: 'Softball', to: '/custom-softball-uniforms' },
   { label: 'Ice hockey', to: '/custom-ice-hockey-uniforms' },
+  { label: 'Field hockey', to: '/custom-field-hockey-uniforms' },
   { label: 'Lacrosse', to: '/custom-lacrosse-uniforms' },
   { label: 'Tennis', to: '/custom-tennis-apparel' },
   { label: 'Running', to: '/custom-running-apparel' },

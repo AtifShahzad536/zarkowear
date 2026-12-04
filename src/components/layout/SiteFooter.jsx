@@ -14,6 +14,8 @@ const DEFAULT_SPORTS = [
   { label: 'Rugby', url: '/custom-rugby-uniforms' },
   { label: 'Cricket', url: '/custom-cricket-uniforms' },
   { label: 'Volleyball', url: '/custom-volleyball-uniforms' },
+  { label: 'Field Hockey', url: '/custom-field-hockey-uniforms' },
+  { label: 'Tennis', url: '/custom-tennis-apparel' },
 ];
 
 const DEFAULT_COMPANY = [

@@ -14,6 +14,16 @@
       "permanent": true
     },
     {
+      "source": "/custom-wrestling-uniforms",
+      "destination": "/custom-wrestling-singlets",
+      "permanent": true
+    },
+    {
+      "source": "/terms-conditions",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
       "source": "/custom-wrestling-gear",
       "destination": "/custom-wrestling-singlets",
       "permanent": true
@@ -85,6 +95,11 @@
     },
     {
       "source": "/tennis",
+      "destination": "/custom-tennis-apparel",
+      "permanent": true
+    },
+    {
+      "source": "/custom-tennis-uniforms",
       "destination": "/custom-tennis-apparel",
       "permanent": true
     },
