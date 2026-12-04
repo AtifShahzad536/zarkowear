@@ -1,4 +1,12 @@
-const API_BASE = (import.meta.env?.VITE_API_BASE || 'http://localhost:4001').replace(/\/+$/, '');
+const getCmsApiBase = () => {
+  const envBase = (import.meta.env?.VITE_API_BASE || '').trim();
+  if (envBase) return envBase.replace(/\/+$/, '');
+  if (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
+    return 'http://localhost:4001';
+  }
+  return '';
+};
+const API_BASE = getCmsApiBase();
 const TOKEN_KEY = 'zarko_admin_token';
 
 export function getAdminToken() {
