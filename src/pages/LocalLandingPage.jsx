@@ -56,7 +56,7 @@ export default function LocalLandingPage() {
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'ManufacturingBusiness',
+    '@type': 'Organization',
     name: `Zarko Sportswear — ${stateData.name} Supply`,
     url: canonicalUrl,
     telephone: '+92 303 9200750',

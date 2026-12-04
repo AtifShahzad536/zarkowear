@@ -35,7 +35,7 @@ const homeSeo = {
   jsonLd: [
     {
       '@context': 'https://schema.org',
-      '@type': ['Organization', 'ManufacturingBusiness'],
+      '@type': 'Organization',
       '@id': 'https://www.zarkosportswear.com/#organization',
       name: 'Zarko Sportswear',
       url: 'https://www.zarkosportswear.com/',
