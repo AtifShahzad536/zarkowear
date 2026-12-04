@@ -1,13 +1,12 @@
 import React from 'react';
 import { Navigate, Outlet, useLocation } from 'react-router-dom';
-import { getAuthToken } from '../../services/api';
+import { getAdminToken } from '../../services/cmsApi';
 
 export default function RequireAdmin() {
-  const token = getAuthToken();
+  const token = getAdminToken();
   const location = useLocation();
   if (!token) {
     return <Navigate to="/admin/login" replace state={{ from: location.pathname }} />;
   }
   return <Outlet />;
 }
-

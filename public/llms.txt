@@ -1,10 +1,52 @@
 # Zarko Sportswear
 
-Premium custom sports uniforms and teamwear manufacturer in the USA.
+> Custom team sports uniforms and activewear manufacturer based in Sialkot, Pakistan, serving schools, athletic clubs, leagues, and sports brands across the USA, UK, Canada, and Australia with 15-set minimum orders, 12-hour digital mockups, 10–12 business day production, and Delivered Duty Paid (DDP) air shipping.
 
-## Core Services
+## Manufacturing & Ordering Overview
 
-- [3D Customizer](https://www.zarkosportswear.com/builder) - interactive 3D kit designer.
-- [Custom Orders](https://www.zarkosportswear.com/custom) - place custom sublimated orders.
-- [About Us](https://www.zarkosportswear.com/about) - our factory, team and craftsmanship.
-- [Contact Us](https://www.zarkosportswear.com/contact) - get in touch with our support team.
+- [Homepage](https://www.zarkosportswear.com/): Custom sportswear manufacturer overview, sport collections, and direct factory quote form.
+- [Sportswear Fabrics & GSM Specs](https://www.zarkosportswear.com/sportswear-fabrics): Athletic fabric weights from 150 GSM micro-mesh to 320 GSM poly-elastane collision blends, plus seam specs.
+- [Full-Dye Sublimation Printing](https://www.zarkosportswear.com/sublimation-sportswear): Comparison of 4K full-dye sublimation, stitched tackle twill, 3D embroidery, and screen printing.
+- [About Zarko Sportswear](https://www.zarkosportswear.com/about): Sialkot cut-and-sew production atelier, quality checkpoints, and DDP export workflow.
+- [3D Custom Jersey Builder](https://www.zarkosportswear.com/builder): Interactive 3D uniform customizer for colours, patterns, and team layouts.
+- [3D Uniform Templates Catalog](https://www.zarkosportswear.com/builder/models): Base 3D uniform templates across major team sports.
+- [Start Custom Order](https://www.zarkosportswear.com/custom): Submit sport, colours, logo, and roster quantities (15-set MOQ).
+- [Club & Store Wholesale Accounts](https://www.zarkosportswear.com/register-club-store): Volume partner registration for schools, clubs, and sporting goods dealers.
+- [Contact Factory Desk](https://www.zarkosportswear.com/contact): Direct WhatsApp (+92 303 9200750) and email (zarkosportswear@gmail.com) sales support.
+
+## Primary Sport Uniform Collections
+
+- [Custom Soccer Uniforms](https://www.zarkosportswear.com/custom-soccer-uniforms): 150–160 GSM sublimated jerseys, shorts, and youth/varsity team kits.
+- [Custom American Football Uniforms](https://www.zarkosportswear.com/custom-football-uniforms): 240–260 GSM interlock & dazzle cowl jerseys, tackle twill, and 7-pad pants.
+- [Custom Basketball Uniforms](https://www.zarkosportswear.com/custom-basketball-uniforms): Single-layer open-cell mesh and dual-layer reversible AAU/school sets.
+- [Custom Rugby Uniforms](https://www.zarkosportswear.com/custom-rugby-uniforms): 280–320 GSM poly-elastane collision jerseys with bar-tacked seams and reinforced neck loops.
+- [Custom Wrestling Singlets](https://www.zarkosportswear.com/custom-wrestling-singlets): 280 GSM 4-way stretch lycra singlets and 2-piece compression gear.
+- [Custom Cricket Uniforms](https://www.zarkosportswear.com/custom-cricket-uniforms): UPF-shielded T20 coloured kits and test whites.
+- [Custom Baseball Uniforms](https://www.zarkosportswear.com/custom-baseball-uniforms): Full-button, two-button, and piped double-knit game pants.
+- [Custom Softball Uniforms](https://www.zarkosportswear.com/custom-softball-uniforms): Fastpitch racerback jerseys, two-button tops, and double-knee sliding pants.
+- [Custom Volleyball Uniforms](https://www.zarkosportswear.com/custom-volleyball-uniforms): Stretch game jerseys, contrasting libero kits, and court shorts.
+- [Custom Lacrosse Uniforms](https://www.zarkosportswear.com/custom-lacrosse-uniforms): Pinhole mesh game jerseys, reversible pinnies, shorts, and skorts.
+- [Custom Ice Hockey Jerseys](https://www.zarkosportswear.com/custom-ice-hockey-uniforms): Heavyweight 220–260 GSM sweaters with double-layer elbows and goalie cuts.
+- [Custom Flag Football Uniforms](https://www.zarkosportswear.com/custom-flag-football-uniforms): Zero-snag fitted 7v7 jerseys and pocketless tournament shorts.
+- [Custom Esports Jerseys](https://www.zarkosportswear.com/custom-esports-uniforms): 160 GSM anti-snag jerseys with gamertags and sponsor panels.
+- [Custom Goalkeeper Kits](https://www.zarkosportswear.com/custom-goalkeeper-uniforms): Padded goalkeeper tops, shorts, and latex match gloves.
+- [Custom Field Hockey Uniforms](https://www.zarkosportswear.com/custom-field-hockey-uniforms): Racerback tops and 2-in-1 performance skorts.
+
+## Activewear & Team Accessories
+
+- [Custom Gym & Private Label Activewear](https://www.zarkosportswear.com/custom-gym-fitness-wear): OEM activewear with custom neck labels and stretch fabrics.
+- [Custom Streetwear & Team Hoodies](https://www.zarkosportswear.com/custom-streetwear-apparel): Heavyweight French terry hoodies, fleece, tracksuits, and polos.
+- [Custom Tennis Apparel](https://www.zarkosportswear.com/custom-tennis-apparel) | [Custom Running Uniforms](https://www.zarkosportswear.com/custom-running-apparel) | [Athletic Shoes](https://www.zarkosportswear.com/shoes) | [Sports Gloves](https://www.zarkosportswear.com/custom-sports-gloves) | [Team Caps](https://www.zarkosportswear.com/custom-sports-caps-headwear) | [Sports Gear Bags](https://www.zarkosportswear.com/custom-sports-gear-bags)
+
+## Buying & Manufacturing Guides
+
+- [All Guides & Specs](https://www.zarkosportswear.com/blogs)
+- [Custom Team Uniform Cost Guide 2026](https://www.zarkosportswear.com/blogs/custom-team-uniform-cost-guide-2026)
+- [How to Choose Custom Wrestling Gear](https://www.zarkosportswear.com/blogs/how-to-choose-the-best-custom-wrestling-gear-for-your-team)
+- [How Zarko Delivers Factory Direct](https://www.zarkosportswear.com/blogs/how-zarko-sportswear-delivers-factory)
+- [Why Custom Sportswear Matters for Teams](https://www.zarkosportswear.com/blogs/why-custom-sportswear-is-essential-for-modern-teams-1)
+
+## Extended Technical Reference
+
+- [Full Technical & Catalog Reference (llms-full.txt)](https://www.zarkosportswear.com/llms-full.txt)
+- [XML Sitemap](https://www.zarkosportswear.com/sitemap.xml)

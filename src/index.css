@@ -2,208 +2,122 @@
 @tailwind components;
 @tailwind utilities;
 
-html,
-body {
-  background-color: #fcfcfc;
-  color: #0f172a;
-  backface-visibility: hidden;
-  font-family:  "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Roboto", "Helvetica Neue", sans-serif;
+@layer base {
+  :root {
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F5F5F5;
+    --bg-subtle: #FAFAFA;
+    --ink-primary: #000000;
+    --ink-muted: #525252;
+    --border-light: #E5E5E5;
+    --border-heavy: #000000;
+    --radius-base: 6px;
+  }
+
+  html,
+  body {
+    background-color: #FFFFFF;
+    color: #000000;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 400;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Barlow Condensed', 'Inter', sans-serif;
+    letter-spacing: -0.015em;
+  }
+
+  /* Consistent 6px corner radius on interactive controls */
+  button,
+  input,
+  select,
+  textarea {
+    border-radius: 6px;
+  }
+
+  /* Minimal circular dot exception for hero slide indicators */
+  .hero-dot {
+    border-radius: 9999px !important;
+  }
 }
 
-/* Custom premium thin scrollbar rules globally */
+/* Monochrome Scrollbars */
 *::-webkit-scrollbar {
-  width: 4px !important;
-  height: 4px !important;
+  width: 6px;
+  height: 6px;
 }
 
 *::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.02) !important;
-  border-radius: 99px !important;
+  background: #F5F5F5;
 }
 
 *::-webkit-scrollbar-thumb {
-  background: rgba(99, 102, 241, 0.25) !important;
-  border-radius: 99px !important;
+  background: #000000;
+  border-radius: 6px;
 }
 
 *::-webkit-scrollbar-thumb:hover {
-  background: rgba(99, 102, 241, 0.6) !important;
+  background: #525252;
 }
 
-/* Firefox */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: rgba(99, 102, 241, 0.25) rgba(255, 255, 255, 0.02);
+/* Range Input Monochrome Styling */
+input[type='range'].mono-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #E5E5E5;
+  height: 4px;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-.clip-polygon {
-  clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
-}
-.name-corner {
-  clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
-}
-.category-name-clip {
-  clip-path: polygon(0 0, 100% 0, 90% 100%, 0% 100%);
-}
-.heading-clip {
-  clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+input[type='range'].mono-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #000000;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-@keyframes floatJersey {
-  0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-10px); }
-}
-.float-jersey-anim {
-  animation: floatJersey 4s ease-in-out infinite;
-  will-change: transform;
-}
-
-@keyframes jersey-float {
-  0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-8px); }
+input[type='range'].mono-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #000000;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-.will-change-transform {
-  will-change: transform;
+/* Enterprise Admin Light Theme (Scoped strictly to /admin routes) */
+.admin-shell {
+  --admin-bg: #F7F7F9;
+  --admin-surface: #FFFFFF;
+  --admin-ink: #111111;
+  --admin-muted: #64748B;
+  --admin-accent: #4822A5;
+  --admin-accent-hover: #3B1B88;
+  --admin-border: #E2E8F0;
+  background-color: var(--admin-bg);
+  color: var(--admin-ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
-.typing-text {
-  overflow: hidden;
-  white-space: nowrap;
-  border-right: 2px solid white;
-  animation: typing 2s steps(20, end), blink 0.7s step-end infinite;
-  transform: translateZ(0);
-  backface-visibility: hidden;
+.admin-shell h1,
+.admin-shell h2,
+.admin-shell h3,
+.admin-shell h4 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: -0.02em;
 }
 
-@keyframes typing {
-  from { width: 0 }
-  to { width: 100% }
-}
-
-@keyframes blink {
-  50% { border-color: transparent }
-}
-
-/* Optimize motion elements */
-.motion-div {
-  will-change: transform;
-}
-
-/* Lenis smooth scroll styles */
-html.lenis {
-  height: auto;
-}
-
-.lenis.lenis-smooth {
-  scroll-behavior: auto;
-}
-
-/* Modern Design Utilities */
-.glass {
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.glass-dark {
-  background: rgba(0, 0, 0, 0.1);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.gradient-modern {
-  background: linear-gradient(135deg,
-    rgba(99, 102, 241, 0.1) 0%,
-    rgba(168, 85, 247, 0.1) 25%,
-    rgba(236, 72, 153, 0.05) 50%,
-    rgba(99, 102, 241, 0.1) 100%);
-}
-
-.shadow-modern {
-  box-shadow:
-    0 4px 6px -1px rgba(0, 0, 0, 0.1),
-    0 2px 4px -2px rgba(0, 0, 0, 0.1),
-    0 0 0 1px rgba(255, 255, 255, 0.1);
-}
-
-.btn-modern {
-  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
-  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.btn-modern:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.6);
-}
-
-.text-gradient-modern {
-  background: linear-gradient(135deg, #1e1b4b 0%, #7c3aed 50%, #ec4899 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-/* Custom premium thin scrollbar rules for panels and containers */
-.custom-scrollbar::-webkit-scrollbar,
-[class*="overflow-y-auto"]::-webkit-scrollbar,
-[class*="overflow-x-auto"]::-webkit-scrollbar,
-.overflow-y-auto::-webkit-scrollbar,
-.overflow-x-auto::-webkit-scrollbar {
-  width: 4px !important;
-  height: 4px !important;
-}
-
-.custom-scrollbar::-webkit-scrollbar-track,
-[class*="overflow-y-auto"]::-webkit-scrollbar-track,
-[class*="overflow-x-auto"]::-webkit-scrollbar-track,
-.overflow-y-auto::-webkit-scrollbar-track,
-.overflow-x-auto::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.02) !important;
-  border-radius: 99px !important;
-}
-
-.custom-scrollbar::-webkit-scrollbar-thumb,
-[class*="overflow-y-auto"]::-webkit-scrollbar-thumb,
-[class*="overflow-x-auto"]::-webkit-scrollbar-thumb,
-.overflow-y-auto::-webkit-scrollbar-thumb,
-.overflow-x-auto::-webkit-scrollbar-thumb {
-  background: rgba(99, 102, 241, 0.3) !important;
-  border-radius: 99px !important;
-}
-
-.custom-scrollbar::-webkit-scrollbar-thumb:hover,
-[class*="overflow-y-auto"]::-webkit-scrollbar-thumb:hover,
-[class*="overflow-x-auto"]::-webkit-scrollbar-thumb:hover,
-.overflow-y-auto::-webkit-scrollbar-thumb:hover,
-.overflow-x-auto::-webkit-scrollbar-thumb:hover {
-  background: rgba(99, 102, 241, 0.65) !important;
-}
-
-/* Make sure no-scrollbar hides elements perfectly */
-.no-scrollbar::-webkit-scrollbar {
-  display: none !important;
-  width: 0 !important;
-  height: 0 !important;
-}
-.no-scrollbar {
-  -ms-overflow-style: none !important;
-  scrollbar-width: none !important;
-}
-
-/* Premium accordion collapse and expand animation classes */
-.acc-body {
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  pointer-events: none;
-  transition: max-height 0.25s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s linear;
-}
-
-.acc-body.open {
-  max-height: 1500px;
-  opacity: 1;
-  pointer-events: auto;
-  transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s linear;
+.admin-shell button,
+.admin-shell input,
+.admin-shell select,
+.admin-shell textarea {
+  border-radius: 8px;
 }

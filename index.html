@@ -2,12 +2,10 @@
 <html lang="en-US">
 
 <head>
-  <!-- ✅ Character Encoding & Viewport -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <script>
-    // Automatically catch stale chunk errors on new deployment and reload immediately
     window.addEventListener('vite:preloadError', function(event) {
       event.preventDefault();
       var key = 'vite_chunk_preload_ts';
@@ -20,35 +18,184 @@
     });
   </script>
 
-  <!-- Google Fonts & API Preconnect -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Fonts & API Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://wear-backend-seven.vercel.app" crossorigin />
   <link rel="dns-prefetch" href="https://wear-backend-seven.vercel.app" />
   <link rel="dns-prefetch" href="https://res.cloudinary.com" />
 
-  <!-- ✅ LCP Hero Image Preload -->
-  <link rel="preload" as="image" href="/images/hero_football.webp" type="image/webp" fetchpriority="high" />
+  <!-- LCP Hero Image Preload -->
+  <link rel="preload" as="image" href="/images/hero/zarko-hero-football-jersey.webp" type="image/webp" fetchpriority="high" />
 
-  <!-- ✅ Google Fonts (Async with font-display: swap) -->
+  <!-- Fonts: Barlow Condensed + Inter -->
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;700;800&family=Poppins:wght@400;600;700&display=swap"
-    media="print" onload="this.media='all'">
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    media="print" onload="this.media='all'" />
   <noscript>
     <link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;700;800&family=Poppins:wght@400;600;700&display=swap">
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
   </noscript>
 
-  <!-- ✅ Primary Meta Tags (Optimized with Primary Money Keywords: Custom Team Uniforms & Sportswear Manufacturer) -->
-  <title>Custom Team Uniforms — Factory-Direct Sportswear | Zarko</title>
+  <!-- Primary Meta Tags -->
+  <title>Custom Sportswear Manufacturer | ZARKO Sportswear</title>
   <meta name="description"
-    content="Factory-direct custom team uniforms made in Sialkot. Free 12-hour mockup, 15-set MOQ, DDP USA delivery with duties pre-paid. Shipping charges apply." />
-  <meta name="keywords" content="custom team uniforms, custom sportswear manufacturer, sublimated team jerseys, wholesale athletic uniforms, private label sportswear USA, Sialkot sports apparel factory" />
+    content="Direct Sialkot sportswear manufacturer for schools, clubs, and brands. Custom team uniforms with 15-set MOQ, 12h mockups, and DDP air shipping." />
+  <meta name="keywords"
+    content="custom sportswear manufacturer, custom team uniforms, Sialkot sportswear factory, custom sports uniforms, DDP air shipping uniforms" />
   <meta name="author" content="Zarko Sportswear" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-  <meta name="theme-color" content="#4338CA" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="theme-color" content="#000000" />
+  <script>
+    (function () {
+      var docEl = document.documentElement;
+      docEl.classList.add('zarko-preload-active', 'zarko-preload-lock');
+      window.__zarkoPreloadStart = Date.now();
+    })();
+  </script>
+  <style id="zarko-preloader-styles">
+    html.zarko-preload-lock,
+    html.zarko-preload-lock body {
+      overflow: hidden !important;
+      height: 100%;
+    }
+    #zarko-preloader {
+      display: none;
+    }
+    html.zarko-preload-active #zarko-preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 999999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #000000;
+      color: #ffffff;
+      padding: 24px;
+      user-select: none;
+      -webkit-font-smoothing: antialiased;
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1), transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    html.zarko-preload-active #zarko-preloader.is-done {
+      opacity: 0;
+      transform: translate3d(0, -10px, 0);
+      pointer-events: none;
+    }
+    .zp-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      width: 100%;
+      max-width: 560px;
+    }
+    .zp-brand {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.62);
+      margin-bottom: 14px;
+      opacity: 0;
+      animation: zpFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .zp-stage {
+      position: relative;
+      width: 100%;
+      height: clamp(44px, 8vw, 72px);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .zp-word {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(32px, 6.5vw, 58px);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #ffffff;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translate3d(0, 100%, 0);
+      will-change: transform, opacity;
+    }
+    .zp-word-1 {
+      animation: zpWordCycle 0.34s cubic-bezier(0.16, 1, 0.3, 1) 0.00s forwards;
+    }
+    .zp-word-2 {
+      animation: zpWordCycle 0.35s cubic-bezier(0.16, 1, 0.3, 1) 0.31s forwards;
+    }
+    .zp-word-3 {
+      animation: zpWordHold 0.37s cubic-bezier(0.16, 1, 0.3, 1) 0.63s forwards;
+    }
+    .zp-bar {
+      width: 168px;
+      height: 2px;
+      background: rgba(255, 255, 255, 0.16);
+      margin-top: 22px;
+      overflow: hidden;
+      border-radius: 9999px;
+    }
+    .zp-bar-fill {
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+      transform-origin: left center;
+      transform: scaleX(0);
+      animation: zpProgress 0.96s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      will-change: transform;
+    }
+    @keyframes zpFadeIn {
+      from { opacity: 0; transform: translate3d(0, 6px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes zpWordCycle {
+      0% { opacity: 0; transform: translate3d(0, 100%, 0); }
+      24% { opacity: 1; transform: translate3d(0, 0, 0); }
+      76% { opacity: 1; transform: translate3d(0, 0, 0); }
+      100% { opacity: 0; transform: translate3d(0, -100%, 0); }
+    }
+    @keyframes zpWordHold {
+      0% { opacity: 0; transform: translate3d(0, 100%, 0); }
+      35% { opacity: 1; transform: translate3d(0, 0, 0); }
+      100% { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+    @keyframes zpProgress {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .zp-brand,
+      .zp-word,
+      .zp-bar-fill {
+        animation: none !important;
+      }
+      .zp-brand {
+        opacity: 1;
+      }
+      .zp-word-3 {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+      .zp-bar-fill {
+        transform: scaleX(1);
+      }
+    }
+  </style>
 
-  <!-- ✅ Canonical & Alternate URLs -->
+  <!-- Canonical & Hreflang -->
   <link rel="canonical" href="https://www.zarkosportswear.com/" />
   <link rel="alternate" hreflang="en-US" href="https://www.zarkosportswear.com/" />
   <link rel="alternate" hreflang="x-default" href="https://www.zarkosportswear.com/" />
@@ -57,79 +204,84 @@
   <link rel="icon" type="image/png" href="/new-logo.png" />
   <link rel="shortcut icon" type="image/png" href="/new-logo.png" />
   <link rel="apple-touch-icon" href="/new-logo.png" />
-  <meta name="theme-color" content="#4338CA" />
 
-
-  <!-- ✅ DNS Prefetch -->
-  <link rel="dns-prefetch" href="https://www.google-analytics.com" />
-  <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-
-  <!-- ✅ Open Graph / Facebook -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.zarkosportswear.com/" />
-  <meta property="og:title" content="Custom Team Sports Uniforms — Factory Direct, No Middleman | Zarko" />
+  <meta property="og:title" content="Custom Sportswear Manufacturer | ZARKO Sportswear" />
   <meta property="og:description"
-    content="Factory-direct custom team uniforms from Sialkot to the USA. Free 12-hour mockups, DDP door-to-door delivery with duties paid, low 15-set MOQ. Get your free quote today." />
-  <meta property="og:image" content="https://www.zarkosportswear.com/new-logo.png" />
-  <meta property="og:image:secure_url" content="https://www.zarkosportswear.com/new-logo.png" />
-  <meta property="og:image:width" content="512" />
-  <meta property="og:image:height" content="512" />
-  <meta property="og:image:alt" content="Zarko Sportswear - Custom Team Sports Uniforms" />
+    content="Direct Sialkot sportswear manufacturer for schools, clubs, and brands. Custom team uniforms with 15-set MOQ, 12h mockups, and DDP air shipping." />
+  <meta property="og:image" content="https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp" />
+  <meta property="og:image:secure_url" content="https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt" content="Zarko Sportswear custom factory football jersey" />
   <meta property="og:site_name" content="Zarko Sportswear" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:updated_time" content="2026-10-10T12:00:00+05:00" />
 
-  <!-- ✅ Twitter Card -->
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://www.zarkosportswear.com/" />
-  <meta name="twitter:title" content="Custom Team Sports Uniforms — Factory Direct, No Middleman | Zarko" />
+  <meta name="twitter:title" content="Custom Sportswear Manufacturer | ZARKO Sportswear" />
   <meta name="twitter:description"
-    content="Factory-direct custom team uniforms from Sialkot to the USA. Free 12-hour mockups, DDP door-to-door delivery with duties paid, low 15-set MOQ. Get your free quote today." />
-  <meta name="twitter:image" content="https://www.zarkosportswear.com/new-logo.png" />
-  <meta name="twitter:image:alt" content="Zarko Sportswear - Custom Sportswear Manufacturer" />
+    content="Direct Sialkot sportswear manufacturer for schools, clubs, and brands. Custom team uniforms with 15-set MOQ, 12h mockups, and DDP air shipping." />
+  <meta name="twitter:image" content="https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp" />
+  <meta name="twitter:image:alt" content="Zarko Sportswear B2B Uniform Manufacturing" />
   <meta name="twitter:site" content="@zarkosportswear" />
   <meta name="twitter:creator" content="@zarkosportswear" />
 
-  <!-- ✅ Additional SEO -->
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-  <meta name="googlebot" content="index, follow" />
-
-  <!-- ✅ Structured Data -->
+  <!-- Structured Data: Organization + WebSite -->
   <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "@id": "https://www.zarkosportswear.com/#organization",
-        "name": "Zarko Sportswear",
-        "url": "https://www.zarkosportswear.com/",
-        "logo": "https://www.zarkosportswear.com/new-logo.png",
-        "description": "Custom sportswear manufacturer based in Sialkot, Pakistan, producing factory-direct sports uniforms, wrestling singlets, and athletic apparel for teams across the USA and worldwide.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Motra",
-          "addressLocality": "Sialkot",
-          "addressRegion": "Punjab",
-          "postalCode": "51040",
-          "addressCountry": "PK"
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["Organization", "ManufacturingBusiness"],
+          "@id": "https://www.zarkosportswear.com/#organization",
+          "name": "Zarko Sportswear",
+          "url": "https://www.zarkosportswear.com/",
+          "logo": "https://www.zarkosportswear.com/new-logo.png",
+          "description": "Custom sportswear manufacturer in Sialkot, Pakistan producing custom team uniforms for schools, clubs, and brands with DDP air delivery to the USA, UK, Canada, and Australia.",
+          "email": "zarkosportswear@gmail.com",
+          "telephone": "+92 303 9200750",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Motra",
+            "addressLocality": "Sialkot",
+            "addressRegion": "Punjab",
+            "postalCode": "51040",
+            "addressCountry": "PK"
+          },
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+92 303 9200750",
+              "email": "zarkosportswear@gmail.com",
+              "contactType": "sales",
+              "areaServed": ["US", "GB", "CA", "AU", "PK"],
+              "availableLanguage": ["English", "Urdu"]
+            }
+          ],
+          "sameAs": [
+            "https://www.facebook.com/zarkosportswear",
+            "https://www.instagram.com/zarko_sports.wear/",
+            "https://www.linkedin.com/in/atif-shahzad903/"
+          ]
         },
-        "contactPoint": [
-          {
-            "@type": "ContactPoint",
-            "telephone": "+92-303-9200750",
-            "contactType": "Customer Support",
-            "areaServed": ["US", "GB", "PK"],
-            "availableLanguage": ["English", "Urdu"]
+        {
+          "@type": "WebSite",
+          "@id": "https://www.zarkosportswear.com/#website",
+          "url": "https://www.zarkosportswear.com/",
+          "name": "Zarko Sportswear",
+          "publisher": {
+            "@id": "https://www.zarkosportswear.com/#organization"
           }
-        ],
-        "sameAs": [
-          "https://www.facebook.com/zarkosportswear",
-          "https://www.instagram.com/zarko_sports.wear/",
-          "https://www.linkedin.com/in/atif-shahzad903/"
-        ]
-      }
-    </script>
+        }
+      ]
+    }
+  </script>
 
-  <!-- ✅ Lazy Loaded Google Tag Manager to keep CPU idle and eliminate unused JS -->
+  <!-- Lazy Loaded Google Analytics -->
   <script>
     (function () {
       var loaded = false;
@@ -140,18 +292,15 @@
         script.async = true;
         script.src = 'https://www.googletagmanager.com/gtag/js?id=G-VDLCM1KWVN';
         document.head.appendChild(script);
-
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         window.gtag = gtag;
         gtag('js', new Date());
         gtag('config', 'G-VDLCM1KWVN', { 'page_path': window.location.pathname });
       }
-
       ['scroll', 'mousemove', 'touchstart', 'click', 'keydown'].forEach(function (e) {
         window.addEventListener(e, loadGtag, { once: true, passive: true });
       });
-
       if ('requestIdleCallback' in window) {
         requestIdleCallback(function () { setTimeout(loadGtag, 3500); });
       } else {
@@ -161,109 +310,118 @@
   </script>
 </head>
 
-<body>
-  <div id="root">
-    <!-- App Shell / Skeleton matching exact Header and Hero dimensions for 0.00 CLS (Zero Layout Shift) -->
-    <style>
-      .app-shell { display: flex; flex-direction: column; min-height: 100vh; background: #fff; font-family: Outfit, system-ui, sans-serif; }
-      .shell-topbar { height: 32px; background: #1e1b4b; width: 100%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; }
-      .shell-header { height: 80px; background: #0A0C16; display: flex; align-items: center; justify-content: space-between; padding: 0 5%; width: 100%; box-sizing: border-box; }
-      .shell-hero { flex: 1; min-height: 80vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; text-align: center; }
-      .shell-badge { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.15em; color: #4F46E5; background: #EEF2FF; padding: 4px 12px; border-radius: 9999px; margin-bottom: 8px; display: inline-block; }
-      .shell-title { font-size: clamp(20px, 3.5vw, 36px); font-weight: 900; color: #111827; margin: 0 0 16px 0; text-transform: uppercase; }
-      .shell-img-box { width: 280px; height: 280px; display: flex; align-items: center; justify-content: center; }
-    </style>
-    <div class="app-shell">
-      <div class="shell-topbar">
-        ★ SIALKOT FACTORY DIRECT | DOOR-TO-DOOR DDP EXPRESS TO USA (ALL DUTIES PRE-PAID) ★
+<body class="bg-white text-black antialiased">
+  <div id="zarko-preloader" role="status" aria-label="Loading Zarko Sportswear">
+    <div class="zp-inner">
+      <span class="zp-brand">ZARKO SPORTSWEAR</span>
+      <div class="zp-stage" aria-hidden="true">
+        <span class="zp-word zp-word-1">YOUR TEAM.</span>
+        <span class="zp-word zp-word-2">YOUR COLOURS.</span>
+        <span class="zp-word zp-word-3">OUR FACTORY.</span>
       </div>
-      <div class="shell-header">
-        <img src="/new-logo.webp" alt="Zarko Sportswear" width="140" height="36" style="height: 36px; width: auto; object-fit: contain;" />
-        <div style="color: #ffffff; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">
-          Direct Factory to USA Teams
-        </div>
-      </div>
-      <div class="shell-hero">
-        <span class="shell-badge">Custom Sportswear Manufacturer</span>
-        <h1 class="shell-title">Custom Sportswear Manufacturer &amp; Team Uniforms</h1>
-        <div class="shell-img-box">
-          <img src="/images/hero_football.webp" alt="Elite Football Jersey" width="280" height="280" fetchpriority="high" loading="eager" decoding="sync" style="width: 100%; height: 100%; object-fit: contain;" />
-        </div>
-      </div>
-      <div class="shell-footer" style="padding: 18px 5%; background: #0A0C16; color: #94a3b8; font-size: 11px; text-align: center; border-top: 1px solid rgba(255,255,255,0.06);">
-        <div style="margin-bottom: 8px; font-weight: 700; color: #818cf8; text-transform: uppercase; letter-spacing: 0.1em;">Custom Sports Uniform Catalog</div>
-        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px;">
-          <a href="/custom-football-uniforms" style="color: #cbd5e1; text-decoration: none;">Football</a>
-          <a href="/custom-soccer-uniforms" style="color: #cbd5e1; text-decoration: none;">Soccer</a>
-          <a href="/custom-wrestling-singlets" style="color: #cbd5e1; text-decoration: none;">Wrestling</a>
-          <a href="/custom-baseball-uniforms" style="color: #cbd5e1; text-decoration: none;">Baseball</a>
-          <a href="/custom-softball-uniforms" style="color: #cbd5e1; text-decoration: none;">Softball</a>
-          <a href="/custom-basketball-uniforms" style="color: #cbd5e1; text-decoration: none;">Basketball</a>
-          <a href="/custom-cricket-uniforms" style="color: #cbd5e1; text-decoration: none;">Cricket</a>
-          <a href="/custom-volleyball-uniforms" style="color: #cbd5e1; text-decoration: none;">Volleyball</a>
-          <a href="/custom-ice-hockey-uniforms" style="color: #cbd5e1; text-decoration: none;">Ice Hockey</a>
-          <a href="/custom-ice-hockey-uniforms" style="color: #cbd5e1; text-decoration: none;">Field Hockey</a>
-          <a href="/custom-rugby-uniforms" style="color: #cbd5e1; text-decoration: none;">Rugby</a>
-          <a href="/custom-tennis-apparel" style="color: #cbd5e1; text-decoration: none;">Tennis</a>
-          <a href="/custom-running-apparel" style="color: #cbd5e1; text-decoration: none;">Running</a>
-          <a href="/custom-gym-fitness-wear" style="color: #cbd5e1; text-decoration: none;">Gym & Activewear</a>
-          <a href="/custom-goalkeeper-uniforms" style="color: #cbd5e1; text-decoration: none;">Goalkeeper</a>
-          <a href="/custom-lacrosse-uniforms" style="color: #cbd5e1; text-decoration: none;">Lacrosse</a>
-          <a href="/custom-streetwear-apparel" style="color: #cbd5e1; text-decoration: none;">Streetwear</a>
-          <a href="/shoes" style="color: #cbd5e1; text-decoration: none;">Shoes</a>
-          <a href="/custom-sports-gloves" style="color: #cbd5e1; text-decoration: none;">Gloves</a>
-          <a href="/custom-sports-caps-headwear" style="color: #cbd5e1; text-decoration: none;">Caps</a>
-          <a href="/custom-sports-gear-bags" style="color: #cbd5e1; text-decoration: none;">Bags</a>
-          <a href="/builder" style="color: #cbd5e1; text-decoration: none;">3D Builder</a>
-          <a href="/builder/models" style="color: #cbd5e1; text-decoration: none;">3D Kit Catalog</a>
-          <a href="/custom" style="color: #cbd5e1; text-decoration: none;">Custom Orders</a>
-          <a href="/blogs" style="color: #cbd5e1; text-decoration: none;">Blog</a>
-          <a href="/about" style="color: #cbd5e1; text-decoration: none;">About</a>
-          <a href="/contact" style="color: #cbd5e1; text-decoration: none;">Contact</a>
-        </div>
+      <div class="zp-bar" aria-hidden="true">
+        <div class="zp-bar-fill"></div>
       </div>
     </div>
   </div>
+  <script>
+    (function () {
+      var preloader = document.getElementById('zarko-preloader');
+      var docEl = document.documentElement;
+      if (!preloader) return;
 
-  <noscript>
-    <div class="noscript-seo" style="max-width: 900px; margin: 30px auto; padding: 24px; text-align: center; font-family: Outfit, sans-serif; line-height: 1.8;">
-      <h2>Zarko Sportswear — Custom Sports Uniforms & Teamwear Manufacturer</h2>
-      <p>
-        Factory-direct custom sports uniforms, team jerseys, wrestling singlets, and athletic apparel manufactured in Sialkot, Pakistan. Supplying teams, schools, and brands across the USA and worldwide.
-      </p>
-      <div style="margin: 20px 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; font-size: 13px;">
-        <a href="/custom-football-uniforms">Custom Football Uniforms</a> |
-        <a href="/custom-soccer-uniforms">Custom Soccer Kits</a> |
-        <a href="/custom-wrestling-singlets">Custom Wrestling Singlets</a> |
-        <a href="/custom-baseball-uniforms">Custom Baseball Uniforms</a> |
-        <a href="/custom-softball-uniforms">Custom Softball Uniforms</a> |
-        <a href="/custom-basketball-uniforms">Custom Basketball Uniforms</a> |
-        <a href="/custom-cricket-uniforms">Custom Cricket Kits</a> |
-        <a href="/custom-volleyball-uniforms">Custom Volleyball Jerseys</a> |
-        <a href="/custom-ice-hockey-uniforms">Custom Ice Hockey Jerseys</a> |
-        <a href="/custom-ice-hockey-uniforms">Custom Field Hockey Kits</a> |
-        <a href="/custom-rugby-uniforms">Custom Rugby Jerseys</a> |
-        <a href="/custom-tennis-apparel">Custom Tennis Apparel</a> |
-        <a href="/custom-running-apparel">Custom Running Wear</a> |
-        <a href="/custom-gym-fitness-wear">Custom Gym & Activewear</a> |
-        <a href="/custom-goalkeeper-uniforms">Custom Goalkeeper Kits</a> |
-        <a href="/custom-lacrosse-uniforms">Custom Lacrosse Uniforms</a> |
-        <a href="/custom-streetwear-apparel">Custom Streetwear & Hoodies</a> |
-        <a href="/shoes">Athletic Shoes</a> |
-        <a href="/custom-sports-gloves">Sports Gloves</a> |
-        <a href="/custom-sports-caps-headwear">Team Caps</a> |
-        <a href="/custom-sports-gear-bags">Sports Bags</a> |
-        <a href="/builder">3D Uniform Builder</a> |
-        <a href="/builder/models">3D Uniform Catalog</a> |
-        <a href="/custom">Start Custom Order</a> |
-        <a href="/blogs">Manufacturing Blog</a> |
-        <a href="/about">About Us</a> |
-        <a href="/contact">Contact Support</a> |
-        <a href="/privacy-policy">Privacy Policy</a> |
-        <a href="/terms">Terms of Service</a>
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var minDuration = reducedMotion ? 200 : 1000;
+      var maxDuration = 2500;
+      var startTime = window.__zarkoPreloadStart || Date.now();
+      var dismissed = false;
+
+      function areStylesReady() {
+        var links = document.querySelectorAll('head link[rel="stylesheet"]');
+        for (var i = 0; i < links.length; i++) {
+          var link = links[i];
+          if (link.media === 'print') continue;
+          if (link.href && link.href.indexOf('fonts.googleapis.com') !== -1) continue;
+          try {
+            if (!link.sheet) return false;
+          } catch (e) {}
+        }
+        return true;
+      }
+
+      function cleanup() {
+        docEl.classList.remove('zarko-preload-active', 'zarko-preload-lock');
+        if (preloader && preloader.parentNode) {
+          preloader.parentNode.removeChild(preloader);
+        }
+        var styleEl = document.getElementById('zarko-preloader-styles');
+        if (styleEl && styleEl.parentNode) {
+          styleEl.parentNode.removeChild(styleEl);
+        }
+      }
+
+      function dismiss() {
+        if (dismissed) return;
+        dismissed = true;
+        docEl.classList.remove('zarko-preload-lock');
+        preloader.classList.add('is-done');
+        setTimeout(cleanup, reducedMotion ? 80 : 300);
+      }
+
+      function checkReady() {
+        if (dismissed) return;
+        var elapsed = Date.now() - startTime;
+        if (elapsed >= maxDuration) {
+          dismiss();
+          return;
+        }
+        if (elapsed >= minDuration && window.__zarkoAppMounted && areStylesReady()) {
+          requestAnimationFrame(dismiss);
+          return;
+        }
+        setTimeout(checkReady, 50);
+      }
+
+      window.addEventListener('zarko:ready', function () {
+        window.__zarkoAppMounted = true;
+        var remaining = minDuration - (Date.now() - startTime);
+        if (remaining <= 0 && areStylesReady()) {
+          requestAnimationFrame(dismiss);
+        }
+      }, { once: true });
+
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted) cleanup();
+      });
+
+      setTimeout(checkReady, minDuration);
+      setTimeout(dismiss, maxDuration);
+    })();
+  </script>
+  <div id="root">
+    <!-- Pure Monochrome Static Shell (Zero CLS, Zero Colors) -->
+    <style>
+      .zarko-shell { display: flex; flex-direction: column; min-height: 100vh; background: #ffffff; color: #000000; font-family: Inter, system-ui, sans-serif; }
+      .zarko-shell-bar { background: #000000; color: #ffffff; border-bottom: 1px solid #000000; padding: 8px 16px; text-align: center; font-family: Inter, system-ui, sans-serif; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+      .zarko-shell-header { height: 72px; background: #ffffff; border-bottom: 1px solid #000000; display: flex; align-items: center; justify-content: space-between; padding: 0 32px; }
+      .zarko-shell-main { flex: 1; display: grid; grid-template-columns: 1fr; max-width: 1280px; margin: 0 auto; width: 100%; padding: 48px 32px; gap: 32px; align-items: center; box-sizing: border-box; }
+      .zarko-shell-title { font-family: "Barlow Condensed", sans-serif; font-size: clamp(40px, 6vw, 72px); font-weight: 800; line-height: 0.95; text-transform: uppercase; letter-spacing: -0.02em; margin: 0 0 16px 0; }
+    </style>
+    <div class="zarko-shell">
+      <div class="zarko-shell-bar">Made in Sialkot. Delivered to your door in the USA with duties paid.</div>
+      <div class="zarko-shell-header">
+        <span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.06em;">ZARKO</span>
+        <span style="font-family: Inter, system-ui, sans-serif; font-size: 11px; text-transform: uppercase; border: 1px solid #000; padding: 8px 14px;">Get a quote</span>
+      </div>
+      <div class="zarko-shell-main">
+        <div>
+          <h1 class="zarko-shell-title">CUSTOM SPORTSWEAR MANUFACTURER FOR TEAMS &amp; CLUBS</h1>
+          <p style="color: #525252; font-size: 16px; max-width: 520px; margin: 0;">Custom uniforms for schools, clubs and brands, ordered direct from our Sialkot factory with DDP air delivery.</p>
+        </div>
       </div>
     </div>
-  </noscript>
+    <!-- PRERENDER_NOSCRIPT -->
+  </div>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 

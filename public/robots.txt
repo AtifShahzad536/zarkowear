@@ -1,7 +1,46 @@
+# Zarko Sportswear — robots.txt
+# https://www.zarkosportswear.com/
+
 User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /images/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /sitemap.xml
+Disallow: /admin
+Disallow: /admin/
+Disallow: /api/
+Disallow: /404
+Disallow: /*?q=
+Disallow: /*?sub=
+Disallow: /*?category=
+
+# Search & AI Answer Crawlers
+User-agent: Googlebot
 Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-# Sitemaps
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# Sitemap
 Sitemap: https://www.zarkosportswear.com/sitemap.xml

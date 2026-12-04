@@ -4,13 +4,13 @@ import { HiArrowRight, HiArrowLeft, HiSearch, HiX, HiOutlineColorSwatch, HiOutli
 import { FaChevronDown } from 'react-icons/fa';
 import Card2DPreview from '../features/builder/Card2DPreview';
 import { useSelector } from 'react-redux';
-import SeoHead from '../components/SeoHead';
+import SeoHead from '../components/ui/SeoHead';
 import MaintenancePage from './MaintenancePage';
 
 const FAQItem = ({ question, answer }) => {
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <div className="border border-white/10 bg-[#0c0e1a]/70 rounded-none overflow-hidden transition-colors hover:border-indigo-500/40">
+    <div className="border border-white/10 bg-[#0c0e1a]/70 rounded-[6px] overflow-hidden transition-colors hover:border-indigo-500/40">
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="w-full text-left p-4 md:p-4.5 flex items-center justify-between gap-4 cursor-pointer"
@@ -129,19 +129,18 @@ export const ModelSelectionPage = () => {
   };
 
   const seoData = useMemo(() => {
-    const categoryTitle = categoryParam && categoryParam.toLowerCase() !== 'all' ? categoryParam.toUpperCase() : 'Sports Uniform';
-    const hasCategory = categoryParam && categoryParam.toLowerCase() !== 'all';
-    const canonicalUrl = hasCategory 
-      ? `https://www.zarkosportswear.com/builder/models?category=${encodeURIComponent(categoryParam)}`
-      : 'https://www.zarkosportswear.com/builder/models';
+    const categoryTitle = categoryParam && categoryParam.toLowerCase() !== 'all' ? categoryParam : 'Sports Uniform';
+    const canonicalUrl = 'https://www.zarkosportswear.com/builder/models';
+    const rawTitle = `3D ${categoryTitle} Templates & Catalog | ZARKO`;
+    const pageTitle = rawTitle.length > 62 ? '3D Uniform Templates & Model Catalog | ZARKO' : rawTitle;
     return {
-      title: `3D Custom ${categoryTitle} Templates & Models Catalog USA | Zarko`,
-      description: `Browse 3D custom ${categoryTitle.toLowerCase()} templates. Real-time 3D jersey customizer with 4K sublimation printing, vector logos, and fast USA delivery.`,
-      keywords: `3d custom ${categoryTitle.toLowerCase()} templates, 3d sports uniforms catalog, custom jerseys builder models usa, teamwear 3d design templates, zarko sportswear`,
+      title: pageTitle,
+      description: `Browse base 3D uniform templates for soccer, football, basketball, wrestling, and baseball. Customize any cut in real-time 3D before ordering.`,
+      keywords: `3d custom ${categoryTitle.toLowerCase()} templates, 3d sports uniforms catalog, custom jerseys builder models`,
       canonical: canonicalUrl,
       openGraph: {
-        'og:title': `3D Custom ${categoryTitle} Templates & Models Catalog USA | Zarko`,
-        'og:description': `Select a base 3D model template and design your custom ${categoryTitle.toLowerCase()} online in real-time. Direct factory USA supply.`,
+        'og:title': pageTitle,
+        'og:description': `Select a base 3D model template and customize your team uniform online in real-time before submitting your factory roster.`,
         'og:type': 'website',
         'og:url': canonicalUrl
       },
@@ -191,7 +190,7 @@ export const ModelSelectionPage = () => {
           <div className="flex flex-col sm:flex-row sm:items-center gap-4">
             <button
               onClick={() => navigate('/builder')}
-              className="inline-flex items-center gap-2 px-3.5 py-2 bg-white/5 hover:bg-white/10 border border-white/10 text-[11px] font-bold text-slate-300 uppercase tracking-wider transition-colors cursor-pointer w-fit"
+              className="inline-flex items-center gap-2 px-3.5 py-2 bg-white/5 hover:bg-white/10 border border-white/10 text-[11px] font-bold text-slate-300 uppercase tracking-wider transition-colors cursor-pointer w-fit rounded-[6px]"
             >
               <HiArrowLeft size={14} /> Back to 3D Hub
             </button>
@@ -213,7 +212,7 @@ export const ModelSelectionPage = () => {
                 placeholder="Search templates (e.g. soccer, singlet, shorts)..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full bg-[#121626] border border-white/10 px-4 py-2.5 pl-10 pr-10 text-xs text-white rounded-none outline-none focus:border-indigo-500 transition-colors placeholder-slate-500 font-medium"
+                className="w-full bg-[#121626] border border-white/10 px-4 py-2.5 pl-10 pr-10 text-xs text-white rounded-[6px] outline-none focus:border-indigo-500 transition-colors placeholder-slate-500 font-medium"
               />
               <HiSearch className="absolute left-3 top-3 text-slate-500" size={16} />
               {searchQuery && (
@@ -248,7 +247,7 @@ export const ModelSelectionPage = () => {
                 }`}
               >
                 <span>{cat}</span>
-                <span className={`px-1.5 py-0.2 rounded-none text-[8.5px] ${isSelected ? 'bg-indigo-800 text-white' : 'bg-black/40 text-slate-400'}`}>
+                <span className={`px-1.5 py-0.2 rounded-[6px] text-[8.5px] ${isSelected ? 'bg-indigo-800 text-white' : 'bg-black/40 text-slate-400'}`}>
                   {count}
                 </span>
               </button>
@@ -274,15 +273,19 @@ export const ModelSelectionPage = () => {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5 gap-3 sm:gap-4 md:gap-4.5">
+          <section aria-labelledby="catalog-models-heading" className="space-y-4">
+            <h2 id="catalog-models-heading" className="sr-only">
+              Available 3D Uniform Base Templates
+            </h2>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5 gap-3 sm:gap-4 md:gap-4.5">
             {filteredModels.map((model) => (
               <div
                 key={model.id}
                 onClick={() => handleSelectModel(model.id)}
-                className="group flex flex-col gap-2.5 bg-[#0c0e1a] p-3 rounded-none border border-white/5 hover:border-indigo-500/50 hover:shadow-[0_0_25px_rgba(99,102,241,0.15)] transition-all duration-300 cursor-pointer select-none"
+                className="group flex flex-col gap-2.5 bg-[#0c0e1a] p-3 rounded-[6px] border border-white/5 hover:border-indigo-500/50 hover:shadow-[0_0_25px_rgba(99,102,241,0.15)] transition-all duration-300 cursor-pointer select-none"
               >
                 {/* 2D Canvas Preview Area */}
-                <div className="aspect-[4/5] relative bg-slate-950/40 rounded-none overflow-hidden border border-white/5 flex items-center justify-center">
+                <div className="aspect-[4/5] relative bg-slate-950/40 rounded-[6px] overflow-hidden border border-white/5 flex items-center justify-center">
                   <Card2DPreview
                     modelUrl={model.modelUrl}
                     mapping={model.mapping}
@@ -301,7 +304,7 @@ export const ModelSelectionPage = () => {
                   />
 
                   {/* Pro Kit Badge */}
-                  <div className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#0c0e1a]/90 border border-white/10 text-indigo-400 rounded-none text-[8px] font-black uppercase tracking-widest max-w-[100px] truncate">
+                  <div className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#0c0e1a]/90 border border-white/10 text-indigo-400 rounded-[6px] text-[8px] font-black uppercase tracking-widest max-w-[100px] truncate">
                     {model.category ? model.category.toUpperCase() : "PRO KIT"}
                   </div>
 
@@ -324,39 +327,40 @@ export const ModelSelectionPage = () => {
                 </div>
               </div>
             ))}
-          </div>
+            </div>
+          </section>
         )}
 
         {/* ── SEO Rich Content & FAQ Section ── */}
         <section className="mt-12 pt-10 border-t border-white/10 flex flex-col gap-8">
-          
+          <h2 className="text-lg font-black text-white uppercase tracking-tight">3D Customization &amp; Factory Standards</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            <div className="p-4 bg-[#0c0e1a]/70 border border-white/5 flex items-start gap-3">
+            <div className="p-4 bg-[#0c0e1a]/70 border border-white/5 flex items-start gap-3 rounded-[6px]">
               <div className="p-2 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
                 <HiOutlineSparkles size={18} />
               </div>
               <div className="flex flex-col gap-1">
-                <h4 className="text-xs font-black text-white uppercase tracking-wide">4K Full Sublimation</h4>
+                <h3 className="text-xs font-black text-white uppercase tracking-wide">4K Full Sublimation</h3>
                 <p className="text-[11px] text-slate-400 leading-relaxed">Colors, vector sponsor graphics, and roster names infused permanently into moisture-wicking fabrics.</p>
               </div>
             </div>
 
-            <div className="p-4 bg-[#0c0e1a]/70 border border-white/5 flex items-start gap-3">
+            <div className="p-4 bg-[#0c0e1a]/70 border border-white/5 flex items-start gap-3 rounded-[6px]">
               <div className="p-2 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
                 <HiOutlineShieldCheck size={18} />
               </div>
               <div className="flex flex-col gap-1">
-                <h4 className="text-xs font-black text-white uppercase tracking-wide">Low 15-Piece MOQ</h4>
+                <h3 className="text-xs font-black text-white uppercase tracking-wide">Low 15-Piece MOQ</h3>
                 <p className="text-[11px] text-slate-400 leading-relaxed">Direct factory manufacturing with flexible low minimum order quantities for sports clubs and school teams.</p>
               </div>
             </div>
 
-            <div className="p-4 bg-[#0c0e1a]/70 border border-white/5 flex items-start gap-3">
+            <div className="p-4 bg-[#0c0e1a]/70 border border-white/5 flex items-start gap-3 rounded-[6px]">
               <div className="p-2 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
                 <HiOutlineTruck size={18} />
               </div>
               <div className="flex flex-col gap-1">
-                <h4 className="text-xs font-black text-white uppercase tracking-wide">Direct USA Express Shipping</h4>
+                <h3 className="text-xs font-black text-white uppercase tracking-wide">Direct USA Express Shipping</h3>
                 <p className="text-[11px] text-slate-400 leading-relaxed">Door-to-door express international air delivery across all 50 US states with real-time tracking support.</p>
               </div>
             </div>

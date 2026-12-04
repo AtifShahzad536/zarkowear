@@ -205,7 +205,7 @@ const Pattern2DView = ({
             >
               <HiOutlineZoomOut size={13} />
             </button>
-            <span className="px-2 py-1 text-[8.5px] font-mono text-indigo-400 font-bold">
+            <span className="px-2 py-1 text-[8.5px] font-sans text-indigo-400 font-bold">
               {Math.round(zoom * 100)}%
             </span>
             <button
@@ -239,13 +239,13 @@ const Pattern2DView = ({
       {/* Rulers Container */}
       <div className="flex-1 flex flex-col min-h-0 relative">
         {/* Top Horizontal Centimeter Ruler */}
-        <div className="h-5 border-b border-white/5 bg-[#090b17] flex items-center justify-between px-6 text-[7px] font-bold text-slate-500 font-mono flex-shrink-0 pl-16">
+        <div className="h-5 border-b border-white/5 bg-[#090b17] flex items-center justify-between px-6 text-[7px] font-bold text-slate-500 font-sans flex-shrink-0 pl-16">
           <span>0cm</span><span>20cm</span><span>40cm</span><span>60cm</span><span>80cm</span><span>100cm</span><span>120cm</span><span>140cm</span><span>160cm</span>
         </div>
 
         <div className="flex-1 flex flex-row min-h-0 relative">
           {/* Left Vertical Centimeter Ruler */}
-          <div className="w-10 border-r border-white/5 bg-[#090b17] flex flex-col justify-between py-8 items-center text-[7px] font-bold text-slate-500 font-mono flex-shrink-0">
+          <div className="w-10 border-r border-white/5 bg-[#090b17] flex flex-col justify-between py-8 items-center text-[7px] font-bold text-slate-500 font-sans flex-shrink-0">
             <span>0cm</span><span>20cm</span><span>40cm</span><span>60cm</span><span>80cm</span><span>100cm</span>
           </div>
 
@@ -266,7 +266,7 @@ const Pattern2DView = ({
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
                       <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">FRONT LEFT LEG</span>
-                      <span className="text-[7px] font-bold text-slate-500 font-mono">CUT 1 (PAIR)</span>
+                      <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 (PAIR)</span>
                     </div>
 
                     <div className="relative w-44 h-64 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
@@ -315,7 +315,7 @@ const Pattern2DView = ({
                       </div>
 
                       {showDimensions && (
-                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-mono text-indigo-400 font-bold whitespace-nowrap">
+                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-indigo-400 font-bold whitespace-nowrap">
                           W: 32.5 CM • L: 48.0 CM
                         </div>
                       )}
@@ -326,7 +326,7 @@ const Pattern2DView = ({
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
                       <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">BACK LEFT LEG</span>
-                      <span className="text-[7px] font-bold text-slate-500 font-mono">CUT 1 (PAIR)</span>
+                      <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 (PAIR)</span>
                     </div>
 
                     <div className="relative w-44 h-64 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
@@ -365,7 +365,7 @@ const Pattern2DView = ({
                       </div>
 
                       {showDimensions && (
-                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-mono text-indigo-400 font-bold whitespace-nowrap">
+                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-indigo-400 font-bold whitespace-nowrap">
                           W: 36.0 CM • L: 52.0 CM
                         </div>
                       )}
@@ -378,7 +378,7 @@ const Pattern2DView = ({
                     <div className="flex flex-col items-center gap-1.5">
                       <div className="flex items-center justify-between w-full px-1">
                         <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">ELASTIC WAISTBAND</span>
-                        <span className="text-[7px] font-bold text-slate-500 font-mono">CUT 1 ON FOLD</span>
+                        <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
                       </div>
                       <div 
                         className="w-56 h-12 border border-indigo-500/30 p-1 flex items-center justify-center shadow-lg relative overflow-hidden"
@@ -386,12 +386,12 @@ const Pattern2DView = ({
                       >
                         <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent,transparent_6px,rgba(255,255,255,0.06)_6px,rgba(255,255,255,0.06)_12px)]" />
                         <div className="flex items-center gap-3 z-10">
-                          <span className="text-[7.5px] font-mono text-white/80 font-bold">4.0CM ELASTIC CHANNEL</span>
-                          <span className="text-[6.5px] font-mono text-indigo-300">| DRAWSTRING NOTCH |</span>
+                          <span className="text-[7.5px] font-sans text-white/80 font-bold">4.0CM ELASTIC CHANNEL</span>
+                          <span className="text-[6.5px] font-sans text-indigo-300">| DRAWSTRING NOTCH |</span>
                         </div>
                       </div>
                       {showDimensions && (
-                        <span className="text-[6.5px] font-mono text-indigo-400">LENGTH: 86.0 CM • WIDTH: 8.0 CM</span>
+                        <span className="text-[6.5px] font-sans text-indigo-400">LENGTH: 86.0 CM • WIDTH: 8.0 CM</span>
                       )}
                     </div>
 
@@ -399,7 +399,7 @@ const Pattern2DView = ({
                     <div className="flex flex-col items-center gap-1.5">
                       <div className="flex items-center justify-between w-full px-1">
                         <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">SIDE STRIPES (L & R)</span>
-                        <span className="text-[7px] font-bold text-slate-500 font-mono">CUT 2</span>
+                        <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 2</span>
                       </div>
                       <div className="flex items-center gap-3">
                         <div 
@@ -429,7 +429,7 @@ const Pattern2DView = ({
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
                       <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">SINGLET FRONT BODY</span>
-                      <span className="text-[7px] font-bold text-slate-500 font-mono">CUT 1 ON FOLD</span>
+                      <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
                     </div>
 
                     <div className="relative w-48 h-72 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
@@ -472,7 +472,7 @@ const Pattern2DView = ({
                       </div>
 
                       {showDimensions && (
-                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-mono text-indigo-400 font-bold whitespace-nowrap">
+                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-indigo-400 font-bold whitespace-nowrap">
                           W: 42.0 CM • L: 84.0 CM
                         </div>
                       )}
@@ -483,7 +483,7 @@ const Pattern2DView = ({
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
                       <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">SINGLET RACERBACK</span>
-                      <span className="text-[7px] font-bold text-slate-500 font-mono">CUT 1 ON FOLD</span>
+                      <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
                     </div>
 
                     <div className="relative w-48 h-72 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
@@ -531,13 +531,13 @@ const Pattern2DView = ({
                           className="w-24 h-10 border border-indigo-500/30 flex items-center justify-center shadow-lg"
                           style={{ background: renderFillStyle(accentColor) }}
                         >
-                          <span className="text-[7px] font-mono text-white/80">L. GRIPPER</span>
+                          <span className="text-[7px] font-sans text-white/80">L. GRIPPER</span>
                         </div>
                         <div 
                           className="w-24 h-10 border border-indigo-500/30 flex items-center justify-center shadow-lg"
                           style={{ background: renderFillStyle(accentColor) }}
                         >
-                          <span className="text-[7px] font-mono text-white/80">R. GRIPPER</span>
+                          <span className="text-[7px] font-sans text-white/80">R. GRIPPER</span>
                         </div>
                       </div>
                     </div>
@@ -548,7 +548,7 @@ const Pattern2DView = ({
                         className="w-52 h-8 border border-indigo-500/30 flex items-center justify-center shadow-lg"
                         style={{ background: renderFillStyle(secondaryColor) }}
                       >
-                        <span className="text-[7px] font-mono text-white/80">1.8CM ELASTANE BINDING STRIP</span>
+                        <span className="text-[7px] font-sans text-white/80">1.8CM ELASTANE BINDING STRIP</span>
                       </div>
                     </div>
                   </div>
@@ -564,7 +564,7 @@ const Pattern2DView = ({
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
                       <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">FRONT PANEL</span>
-                      <span className="text-[7.5px] font-bold text-slate-500 font-mono">CUT 1 ON FOLD</span>
+                      <span className="text-[7.5px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
                     </div>
 
                     <div className="relative w-44 h-64 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
@@ -608,7 +608,7 @@ const Pattern2DView = ({
                       </div>
 
                       {showDimensions && (
-                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-mono text-indigo-400 font-bold whitespace-nowrap">
+                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-indigo-400 font-bold whitespace-nowrap">
                           W: 54.0 CM • L: 72.0 CM
                         </div>
                       )}
@@ -619,7 +619,7 @@ const Pattern2DView = ({
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
                       <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">BACK PANEL</span>
-                      <span className="text-[7.5px] font-bold text-slate-500 font-mono">CUT 1 ON FOLD</span>
+                      <span className="text-[7.5px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
                     </div>
 
                     <div className="relative w-44 h-64 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
@@ -670,7 +670,7 @@ const Pattern2DView = ({
                     <div className="flex flex-col items-center gap-2">
                       <div className="flex items-center justify-between w-full px-1">
                         <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">SLEEVES (L & R)</span>
-                        <span className="text-[7.5px] font-bold text-slate-500 font-mono">CUT 2 (PAIR)</span>
+                        <span className="text-[7.5px] font-bold text-slate-500 font-sans">CUT 2 (PAIR)</span>
                       </div>
 
                       <div className="flex items-center gap-3">
@@ -704,7 +704,7 @@ const Pattern2DView = ({
                     <div className="flex flex-col items-center gap-1.5">
                       <div className="flex items-center justify-between w-full px-1">
                         <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">COLLAR RIB TRIM</span>
-                        <span className="text-[7.5px] font-bold text-slate-500 font-mono">CUT 1</span>
+                        <span className="text-[7.5px] font-bold text-slate-500 font-sans">CUT 1</span>
                       </div>
                       <div 
                         className="w-full h-9 border border-indigo-500/30 flex items-center justify-center shadow-lg relative overflow-hidden"
@@ -724,7 +724,7 @@ const Pattern2DView = ({
       </div>
 
       {/* Footer Info Strip */}
-      <div className="h-7 bg-[#070914] border-t border-white/5 px-4 flex items-center justify-between text-[7.5px] font-mono text-slate-500 z-20 flex-shrink-0">
+      <div className="h-7 bg-[#070914] border-t border-white/5 px-4 flex items-center justify-between text-[7.5px] font-sans text-slate-500 z-20 flex-shrink-0">
         <div className="flex items-center gap-3">
           <span className="text-indigo-400">ACTIVE BLUEPRINT: {activeGarment.toUpperCase()}_PATTERN_ENGINE</span>
           <span>FORMAT: DXF / PDF / GERBER_COMPATIBLE</span>

@@ -252,7 +252,7 @@
       "destination": "/index.html"
     },
     {
-      "source": "/((?!assets/|images/|videos/|favicon|robots|sitemap).*)",
+      "source": "/((?!assets/|images/|videos/|favicon|robots|sitemap|llms).*)",
       "destination": "/index.html"
     }
   ]

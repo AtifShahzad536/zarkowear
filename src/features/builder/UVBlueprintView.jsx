@@ -401,7 +401,7 @@ const UVBlueprintView = ({
             <span>REALISTIC UV BLUEPRINT</span>
           </div>
           {uvData && (
-            <span className="text-[8.5px] font-bold text-slate-400 font-mono hidden sm:inline">
+            <span className="text-[8.5px] font-bold text-slate-400 font-sans hidden sm:inline">
               {uvData.meshUVs.length} UV Islands • {uvData.totalVertices.toLocaleString()} Vertices • {uvData.totalTriangles.toLocaleString()} Polys
             </span>
           )}
@@ -444,7 +444,7 @@ const UVBlueprintView = ({
             >
               <HiOutlineZoomOut size={13} />
             </button>
-            <span className="px-2 py-1 text-[8.5px] font-mono text-indigo-400 font-bold">
+            <span className="px-2 py-1 text-[8.5px] font-sans text-indigo-400 font-bold">
               {Math.round(zoom * 100)}%
             </span>
             <button
@@ -495,16 +495,16 @@ const UVBlueprintView = ({
             />
 
             {/* Corner Coordinate Badges */}
-            <span className="absolute top-1 left-2 text-[7.5px] font-mono text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 0.0, V: 1.0</span>
-            <span className="absolute top-1 right-2 text-[7.5px] font-mono text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 1.0, V: 1.0</span>
-            <span className="absolute bottom-1 left-2 text-[7.5px] font-mono text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 0.0, V: 0.0</span>
-            <span className="absolute bottom-1 right-2 text-[7.5px] font-mono text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 1.0, V: 0.0</span>
+            <span className="absolute top-1 left-2 text-[7.5px] font-sans text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 0.0, V: 1.0</span>
+            <span className="absolute top-1 right-2 text-[7.5px] font-sans text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 1.0, V: 1.0</span>
+            <span className="absolute bottom-1 left-2 text-[7.5px] font-sans text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 0.0, V: 0.0</span>
+            <span className="absolute bottom-1 right-2 text-[7.5px] font-sans text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 1.0, V: 0.0</span>
           </div>
         )}
       </div>
 
       {/* Footer Info Strip */}
-      <div className="h-7 bg-[#070914] border-t border-white/5 px-4 flex items-center justify-between text-[7.5px] font-mono text-slate-500 z-20 flex-shrink-0">
+      <div className="h-7 bg-[#070914] border-t border-white/5 px-4 flex items-center justify-between text-[7.5px] font-sans text-slate-500 z-20 flex-shrink-0">
         <div className="flex items-center gap-3">
           <span className="text-indigo-400">ENGINE: 3D_GLTF_MATHEMATICAL_UV_UNWRAP</span>
           <span>PRECISION: FLOAT32_UV_BUFFER</span>

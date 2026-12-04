@@ -1,99 +1,54 @@
 import React from 'react';
-import { FiCheckCircle, FiShield, FiAlertCircle, FiDroplet, FiSun } from 'react-icons/fi';
 
 export default function DetailCareGuide({ cleanSport = 'Sports' }) {
   const checks = [
-    {
-      num: '01',
-      title: 'Determine Fit & Biomechanics',
-      desc: 'Choose between athletic semi-fitted cuts for competitive mobility or loose traditional cuts for practice layering. Ensure shoulder seams accommodate pads if required for your sport.'
-    },
-    {
-      num: '02',
-      title: 'Verify Federation Regulation Compliance',
-      desc: 'Check NFHS or NCAA number sizing rules (e.g., minimum 8-inch back numbers, 4-inch front numbers) and home/away color contrast before approving artwork.'
-    },
-    {
-      num: '03',
-      title: 'Select Appropriate GSM Fabric Weight',
-      desc: 'High friction turf sports perform best with 220–260 GSM interlock, while indoor high-ventilation sports excel with 160–180 GSM open-cell air-mesh.'
-    },
-    {
-      num: '04',
-      title: 'Schedule Around Season Deadlines',
-      desc: 'Order 3 to 4 weeks before your team’s media day or first scrimmage to allow standard 8–12 business day manufacturing and 3–5 day DDP air express transit.'
-    },
-    {
-      num: '05',
-      title: 'Collect Exact Player Roster Sizes Early',
-      desc: 'Use our printable measurement guide so parents and players test chest widths directly rather than guessing retail shirt sizes.'
-    }
+    { num: '01', title: 'Confirm Fit & Pad Clearance', desc: 'Select semi-fitted cuts for speed positions or wide articulated shoulder yokes for padded contact play.' },
+    { num: '02', title: 'Check NFHS / NCAA Rules', desc: 'Verify 4-inch front / 8-inch back number contrast requirements before approving your mockup.' },
+    { num: '03', title: 'Select Right GSM Weight', desc: 'Heavy contact turf sports perform best with 240–320 GSM interlock; indoor court play excels with 160–180 GSM air mesh.' },
+    { num: '04', title: 'Schedule Season Lead Time', desc: 'Allow 10–12 business days production plus 4–6 days DDP air shipping before team media day.' },
+    { num: '05', title: 'Lock Roster Sizes Early', desc: 'Use chest/waist tape measurements instead of guessing retail shirt sizes for youth and adult rosters.' },
   ];
 
   const careTips = [
-    { title: 'Cold Water Wash Only', desc: 'Wash inside-out in cold water (max 30°C / 85°F) to protect dye vibrancy.' },
-    { title: 'No Fabric Softener', desc: 'Liquid softeners coat polyester wicking pores and reduce sweat breathability.' },
-    { title: 'Air Hang Dry', desc: 'Hang dry in shade or tumble dry on ultra-low heat. High heat can damage spandex elastane.' },
-    { title: 'Zero Ironing on Graphics', desc: 'Never iron directly over sublimation or tackle twill embroidery patches.' },
+    { title: 'Cold Water Wash', desc: 'Wash inside-out in cold water (max 30°C / 85°F) after matchday use.' },
+    { title: 'No Softener', desc: 'Avoid fabric softeners that coat moisture-wicking polyester fibers.' },
+    { title: 'Air Hang Dry', desc: 'Hang dry in shade or use ultra-low tumble dry to protect elastane stretch.' },
+    { title: 'Zero Direct Iron', desc: 'Never apply a hot iron directly onto tackle twill or sublimated crests.' },
   ];
 
   return (
-    <section className="space-y-6">
-      {/* 5-Step Buying Checklist */}
-      <div className="bg-white rounded-xl border border-slate-200/90 p-5 sm:p-7 shadow-2xs space-y-5">
-        <div>
-          <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-600 block mb-1">
-            ✦ Coach &amp; Athletic Director Guide
-          </span>
-          <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight" style={{ fontFamily: "'Outfit', sans-serif" }}>
-            How To Choose The Perfect Custom {cleanSport} Uniform (5 Essential Checks)
+    <section className="space-y-8">
+      <div className="py-8 border-t border-[#E5E5E5] space-y-5">
+        <div className="border-b border-black pb-4">
+          <h2 className="font-display text-3xl font-extrabold uppercase tracking-tight text-black">
+            How To Order Custom {cleanSport} Uniforms
           </h2>
-          <p className="text-xs text-slate-500 font-normal mt-0.5">
-            Key factors verified by over 500 US high schools and competitive clubs before placing bulk team orders.
-          </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
           {checks.map((chk) => (
-            <div key={chk.num} className="p-4 rounded-lg bg-slate-50/80 border border-slate-200/70 space-y-2">
-              <span className="text-xs font-black text-indigo-600 bg-white border border-indigo-100 px-2 py-0.5 rounded-[4px] inline-block">
-                Check {chk.num}
+            <div key={chk.num} className="p-4 border border-[#E5E5E5] bg-[#FAFAFA] space-y-2 rounded-[6px]">
+              <span className="font-sans text-xs font-bold border border-black bg-white px-2 py-0.5 inline-block rounded-[6px]">
+                {chk.num}
               </span>
-              <h3 className="text-sm font-bold text-slate-900" style={{ fontFamily: "'Outfit', sans-serif" }}>
+              <h3 className="font-display text-lg font-bold uppercase text-black leading-tight">
                 {chk.title}
               </h3>
-              <p className="text-xs text-slate-600 leading-relaxed font-normal">
-                {chk.desc}
-              </p>
+              <p className="text-xs text-[#525252] leading-relaxed">{chk.desc}</p>
             </div>
           ))}
         </div>
       </div>
 
-      {/* Care & Durability Guidelines */}
-      <div className="bg-white rounded-xl border border-slate-200/90 p-5 sm:p-7 shadow-2xs space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100">
-          <div>
-            <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-indigo-600 block">
-              ✦ Long-Lasting Durability
-            </span>
-            <h2 className="text-lg sm:text-xl font-bold text-slate-900" style={{ fontFamily: "'Outfit', sans-serif" }}>
-              Garment Care &amp; Multi-Season Wash Instructions
-            </h2>
-          </div>
-          <span className="text-xs text-slate-500">Sublimation will never crack, peel, or bleed when washed properly</span>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 pt-1">
-          {careTips.map((tip, i) => (
-            <div key={i} className="p-3.5 rounded-lg border border-slate-100 bg-slate-50 space-y-1">
-              <div className="flex items-center gap-2 text-indigo-600 font-bold text-xs">
-                <FiCheckCircle className="text-sm" />
-                <span>{tip.title}</span>
-              </div>
-              <p className="text-[11px] text-slate-600 font-normal leading-relaxed">
-                {tip.desc}
-              </p>
+      <div className="py-8 border-t border-[#E5E5E5] space-y-5">
+        <h2 className="font-display text-2xl font-bold uppercase text-black">
+          Garment Care &amp; Wash Instructions
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {careTips.map((tip) => (
+            <div key={tip.title} className="p-4 border border-[#E5E5E5] bg-white space-y-1 rounded-[6px]">
+              <div className="font-sans text-xs font-bold uppercase text-black">{tip.title}</div>
+              <p className="text-xs text-[#525252] leading-relaxed">{tip.desc}</p>
             </div>
           ))}
         </div>
@@ -101,4 +56,3 @@ export default function DetailCareGuide({ cleanSport = 'Sports' }) {
     </section>
   );
 }
-

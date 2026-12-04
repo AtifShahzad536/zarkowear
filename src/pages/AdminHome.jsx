@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useLocation, useNavigate, Link } from 'react-router-dom';
 import { adminGetHome, adminUpdateHome, adminListUploads, adminUploadFile } from '../services/api';
 import { imageUrl } from '../services/api';
+import SeoHead from '../components/ui/SeoHead';
 
 export default function AdminHome() {
   const location = useLocation();
@@ -98,6 +99,7 @@ export default function AdminHome() {
 
   return (
     <main className="max-w-6xl mx-auto px-4 py-10">
+      <SeoHead title="Admin Dashboard | ZARKO Sportswear" robots="noindex, nofollow" />
       <h1 className="text-2xl font-bold mb-6">Admin • Home Settings</h1>
       {loading && <div className="mb-3 text-sm text-gray-500">Working...</div>}
       {error && <div className="mb-3 text-sm text-rose-600">{error}</div>}

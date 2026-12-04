@@ -1,43 +1,50 @@
-import React, { Suspense, lazy, useEffect, useState } from 'react';
-import Header from './components/Header';
-import Footer from './components/Footer';
+import React, { Suspense, useEffect, useState } from 'react';
+import SiteHeader from './components/layout/SiteHeader';
+import SiteFooter from './components/layout/SiteFooter';
 import { Outlet, useLocation } from 'react-router-dom';
-import ScrollTopButton from './components/ScrollTopButton';
+import ScrollToTopButton from './components/layout/ScrollToTopButton';
 import { Toaster } from 'react-hot-toast';
+import { lazyWithRetry } from './utils/lazy-retry';
+import { useSiteConfig } from './context/SiteConfigContext';
+import MaintenancePage from './pages/MaintenancePage';
 
-// Create a context to track content loading state
 export const ContentLoadedContext = React.createContext({
   markAsLoaded: () => {},
-  isContentLoaded: true
+  isContentLoaded: true,
 });
 
-import { lazyWithRetry } from './utils/lazyRetry';
+const ChatbotWidget = lazyWithRetry(() => import('./components/ui/ChatbotWidget'), 'ChatbotWidget');
 
-const ChatbotWidget = lazyWithRetry(() => import('./components/ChatbotWidget'), 'ChatbotWidget');
-
-function App() {
+export default function App() {
   const [contentLoaded, setContentLoaded] = useState(true);
   const location = useLocation();
-
+  const { siteSettings } = useSiteConfig();
   const markContentAsLoaded = () => setContentLoaded(true);
 
+  const isAdminRoute = location.pathname.startsWith('/admin');
   const isBuilderRoute = location.pathname.startsWith('/builder');
   const is3DEditor = /^\/builder\/.+/.test(location.pathname) && !location.pathname.startsWith('/builder/models');
+  const isMaintenanceMode = Boolean(siteSettings?.systemFeatures?.maintenanceMode) && !isAdminRoute;
+  const aiEnabled = siteSettings?.systemFeatures?.aiAssistantEnabled !== false;
 
   const [loadChatbot, setLoadChatbot] = useState(false);
 
   useEffect(() => {
+    window.__zarkoAppMounted = true;
+    window.dispatchEvent(new Event('zarko:ready'));
+  }, []);
+
+  useEffect(() => {
     const handleInteraction = () => setLoadChatbot(true);
     const events = ['scroll', 'mousemove', 'touchstart', 'click'];
-    events.forEach(e => window.addEventListener(e, handleInteraction, { once: true, passive: true }));
+    events.forEach((e) => window.addEventListener(e, handleInteraction, { once: true, passive: true }));
     const timer = setTimeout(() => setLoadChatbot(true), 8000);
     return () => {
-      events.forEach(e => window.removeEventListener(e, handleInteraction));
+      events.forEach((e) => window.removeEventListener(e, handleInteraction));
       clearTimeout(timer);
     };
   }, []);
 
-  // Lenis smooth scrolling (initialized on demand without blocking React)
   useEffect(() => {
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const hasFinePointer = window.matchMedia('(pointer: fine)').matches;
@@ -49,7 +56,7 @@ function App() {
 
     import('lenis').then(({ default: Lenis }) => {
       if (cancelled) return;
-      lenis = new Lenis({ duration: 1.2, smoothWheel: true, smoothTouch: false });
+      lenis = new Lenis({ duration: 1.1, smoothWheel: true, smoothTouch: false });
       const loop = (time) => {
         lenis?.raf(time);
         raf = requestAnimationFrame(loop);
@@ -65,41 +72,49 @@ function App() {
   }, []);
 
   return (
-    <ContentLoadedContext.Provider value={{
-      markAsLoaded: markContentAsLoaded,
-      isContentLoaded: contentLoaded
-    }}>
-      {isBuilderRoute ? (
-        <div className={`transition-opacity duration-500 opacity-100 ${is3DEditor ? 'h-[100vh] overflow-hidden' : 'min-h-screen'}`}>
+    <ContentLoadedContext.Provider
+      value={{
+        markAsLoaded: markContentAsLoaded,
+        isContentLoaded: contentLoaded,
+      }}
+    >
+      {isAdminRoute ? (
+        <div className="min-h-screen">
+          <Outlet />
+          <Toaster position="bottom-right" />
+        </div>
+      ) : isMaintenanceMode ? (
+        <MaintenancePage />
+      ) : isBuilderRoute ? (
+        <div className={is3DEditor ? 'h-[100vh] overflow-hidden' : 'min-h-screen'}>
           <main className="h-full w-full">
             <Outlet />
           </main>
         </div>
       ) : (
-        <div className="transition-opacity duration-500 opacity-100">
-          <Header />
-          <main className="min-h-screen">
-            {loadChatbot && (
+        <div className="bg-white text-black min-h-screen flex flex-col">
+          <SiteHeader />
+          <div className="flex-1">
+            {loadChatbot && aiEnabled && (
               <Suspense fallback={null}>
                 <ChatbotWidget />
               </Suspense>
             )}
             <Outlet />
-          </main>
-          <Footer />
-          <ScrollTopButton />
+          </div>
+          <SiteFooter />
+          <ScrollToTopButton />
           <Toaster
             position="bottom-right"
             toastOptions={{
               duration: 3500,
               style: {
-                borderRadius: '5px',
-                background: '#0f172a',
-                color: '#ffffff',
+                borderRadius: '6px',
+                background: '#000000',
+                color: '#FFFFFF',
+                border: '1px solid #000000',
                 fontSize: '12px',
-                fontWeight: '500',
-                border: '1px solid rgba(255,255,255,0.1)',
-                boxShadow: '0 10px 25px -5px rgba(0,0,0,0.3)',
+                fontFamily: 'Inter, system-ui, sans-serif',
               },
             }}
           />
@@ -108,6 +123,3 @@ function App() {
     </ContentLoadedContext.Provider>
   );
 }
-
-export default App;
-

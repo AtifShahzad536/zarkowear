@@ -234,8 +234,8 @@ const MeshProperties = ({
       <SecHeader label="Fill Color" icon={<VscSymbolColor />} isOpen={openSections.includes('fill')} onToggle={() => toggleSection('fill')} />
       <div className={`acc-body ${openSections.includes('fill') ? 'open' : ''}`}>
         <div className="p-5 bg-[#0A0C16] border-b border-white/5">
-          <div className="flex items-center gap-4 p-3 bg-[#0e101f] border border-white/5 rounded-none mb-4">
-            <div className="w-10 h-10 rounded-none border border-white shadow-sm flex-shrink-0" style={{ backgroundColor: state.color }} />
+          <div className="flex items-center gap-4 p-3 bg-[#0e101f] border border-white/5 rounded-[6px] mb-4">
+            <div className="w-10 h-10 rounded-[6px] border border-white shadow-sm flex-shrink-0" style={{ backgroundColor: state.color }} />
             <div>
               <div className="text-[8px] font-semibold text-slate-500 uppercase tracking-widest">Active Material</div>
               <div className="text-[12px] font-semibold text-white tracking-wider">{getColorName(state.color)}</div>
@@ -271,7 +271,7 @@ const MeshProperties = ({
                   key={fab.key}
                   type="button"
                   onClick={() => updateProp('fabricTexture', fab.key)}
-                  className={`flex flex-col items-center gap-1.5 p-3 border rounded-none transition-all duration-200 cursor-pointer text-center
+                  className={`flex flex-col items-center gap-1.5 p-3 border rounded-[6px] transition-all duration-200 cursor-pointer text-center
                     ${isActive
                       ? 'border-indigo-500 bg-indigo-500/10/40 shadow-[0_0_8px_rgba(37,99,235,0.15)]'
                       : 'border-white/5 hover:border-white/10 bg-[#0A0C16] hover:bg-[#0e101f]/50'
@@ -292,12 +292,12 @@ const MeshProperties = ({
       <div className={`acc-body ${openSections.includes('grad') ? 'open' : ''}`}>
         <div className="p-5 bg-[#0A0C16] border-b border-white/5">
           <div className="flex gap-2 mb-5">
-            <button onClick={() => updateProp('isGrad', false)} className={`flex-1 py-2 rounded-none text-[9px] font-semibold tracking-widest border transition-all ${!state.isGrad ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400 shadow-sm' : 'border-white/5 text-slate-500'}`}>SOLID</button>
-            <button onClick={() => updateProp('isGrad', true)} className={`flex-1 py-2 rounded-none text-[9px] font-semibold tracking-widest border transition-all ${state.isGrad ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400 shadow-sm' : 'border-white/5 text-slate-500'}`}>GRADIENT</button>
+            <button onClick={() => updateProp('isGrad', false)} className={`flex-1 py-2 rounded-[6px] text-[9px] font-semibold tracking-widest border transition-all ${!state.isGrad ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400 shadow-sm' : 'border-white/5 text-slate-500'}`}>SOLID</button>
+            <button onClick={() => updateProp('isGrad', true)} className={`flex-1 py-2 rounded-[6px] text-[9px] font-semibold tracking-widest border transition-all ${state.isGrad ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400 shadow-sm' : 'border-white/5 text-slate-500'}`}>GRADIENT</button>
           </div>
           {state.isGrad && (
             <div className="fade-up space-y-5">
-              <div className="h-6 rounded-none border border-white/5 shadow-inner" style={{ background: `linear-gradient(to right, ${state.grad1}, ${state.grad2})` }} />
+              <div className="h-6 rounded-[6px] border border-white/5 shadow-inner" style={{ background: `linear-gradient(to right, ${state.grad1}, ${state.grad2})` }} />
               <ColorGrid selected={state.grad1} onSelect={(val) => updateProp('grad1', val)} />
               <ColorGrid selected={state.grad2} onSelect={(val) => updateProp('grad2', val)} />
             </div>
@@ -308,13 +308,13 @@ const MeshProperties = ({
       <SecHeader label="Pattern Overlay" icon={<HiOutlinePhotograph />} isOpen={openSections.includes('pat')} onToggle={() => toggleSection('pat')} />
       <div className={`acc-body ${openSections.includes('pat') ? 'open' : ''}`}>
         <div className="p-5 bg-[#0A0C16] border-b border-white/5">
-          <div className="p-3 bg-indigo-500/10/50 border border-indigo-500/20 rounded-none text-[8.5px] text-indigo-400/80 font-bold uppercase tracking-wider flex items-center gap-2 mb-4">
+          <div className="p-3 bg-indigo-500/10/50 border border-indigo-500/20 rounded-[6px] text-[8.5px] text-indigo-400/80 font-bold uppercase tracking-wider flex items-center gap-2 mb-4">
             <span className="text-xs">💡</span>
             <span>Patterns are now placed as interactive layers! Scale, rotate, tint, and click to position them anywhere on the model.</span>
           </div>
 
           <div className="flex gap-3 mb-2">
-            <label className="flex-1 h-14 rounded-none border border-dashed border-white/10 flex flex-col items-center justify-center gap-1 cursor-pointer hover:border-indigo-500 hover:bg-indigo-500/10 transition-all text-gray-300 group">
+            <label className="flex-1 h-14 rounded-[6px] border border-dashed border-white/10 flex flex-col items-center justify-center gap-1 cursor-pointer hover:border-indigo-500 hover:bg-indigo-500/10 transition-all text-gray-300 group">
               <HiOutlinePlus className="text-lg group-hover:text-indigo-400" />
               <span className="text-[9px] font-bold group-hover:text-indigo-400 uppercase">Upload Pattern Layer</span>
               <input
@@ -384,7 +384,7 @@ const MeshProperties = ({
                     key={pat.id}
                     type="button"
                     onClick={() => addDecal('pattern', pat.name, pat.imageUrl, activeMesh)}
-                    className="aspect-square bg-[#0e101f] border border-white/5 rounded-none p-1.5 hover:border-indigo-500 hover:bg-indigo-500/10 transition-all flex flex-col items-center justify-center gap-1 group cursor-pointer"
+                    className="aspect-square bg-[#0e101f] border border-white/5 rounded-[6px] p-1.5 hover:border-indigo-500 hover:bg-indigo-500/10 transition-all flex flex-col items-center justify-center gap-1 group cursor-pointer"
                     title={pat.name}
                   >
                     <img src={pat.imageUrl} alt={pat.name ? `${pat.name} pattern` : "Pattern texture"} title={pat.name} className="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" />
@@ -400,7 +400,7 @@ const MeshProperties = ({
             <div className="mt-4 pt-4 border-t border-white/5">
               <h4 className="text-[8.5px] font-bold text-slate-500 uppercase tracking-widest mb-3 flex items-center justify-between">
                 <span>Active Pattern Layers</span>
-                <span className="text-[8px] bg-slate-950/40 px-2 py-0.5 rounded-none text-slate-500 border border-white/5">{patternDecals.length}</span>
+                <span className="text-[8px] bg-slate-950/40 px-2 py-0.5 rounded-[6px] text-slate-500 border border-white/5">{patternDecals.length}</span>
               </h4>
               <div className="space-y-1.5">
                 {patternDecals.map(d => (
@@ -416,17 +416,17 @@ const MeshProperties = ({
                         }
                       }
                     }}
-                    className={`p-3.5 rounded-none border transition-all flex items-center justify-between bg-[#0A0C16] cursor-pointer ${selectedDecalId === d.id ? 'border-indigo-500 bg-indigo-500/10/20' : 'border-white/5 hover:border-white/5'}`}
+                    className={`p-3.5 rounded-[6px] border transition-all flex items-center justify-between bg-[#0A0C16] cursor-pointer ${selectedDecalId === d.id ? 'border-indigo-500 bg-indigo-500/10/20' : 'border-white/5 hover:border-white/5'}`}
                   >
                     <div className="flex items-center gap-3">
-                      <div className="w-8 h-8 rounded-none border border-white/5 bg-cover bg-center flex-shrink-0" style={{ backgroundImage: `url(${d.imageUrl})` }} />
+                      <div className="w-8 h-8 rounded-[6px] border border-white/5 bg-cover bg-center flex-shrink-0" style={{ backgroundImage: `url(${d.imageUrl})` }} />
                       <div className="flex flex-col text-left">
                         <span className="text-[10px] font-semibold truncate max-w-[150px]">{d.text || 'Pattern Layer'}</span>
                         <span className="text-[7px] font-semibold text-gray-300 uppercase mt-0.5">SIZE {((d.decalScale || 0.8) * 100).toFixed(0)}%</span>
                       </div>
                     </div>
                     <div className="flex items-center gap-3">
-                      <div className="w-4 h-4 rounded-none border border-white shadow-sm flex-shrink-0" style={{ backgroundColor: d.color }} />
+                      <div className="w-4 h-4 rounded-[6px] border border-white shadow-sm flex-shrink-0" style={{ backgroundColor: d.color }} />
                       <button onClick={(e) => { e.stopPropagation(); removeDecal(d.id); }} className="w-5 h-5 flex items-center justify-center text-gray-200 hover:text-red-500 transition-colors"><BiTrash /></button>
                     </div>
                   </div>
@@ -436,9 +436,9 @@ const MeshProperties = ({
           )}
 
           {selectedPattern && (
-            <div className="mt-6 p-4 bg-[#0e101f] rounded-none border border-white/5 space-y-6 text-left">
+            <div className="mt-6 p-4 bg-[#0e101f] rounded-[6px] border border-white/5 space-y-6 text-left">
               {/* Tip Banner */}
-              <div className="p-3 bg-indigo-500/10/50 border border-indigo-500/20 rounded-none text-[8.5px] text-indigo-400/80 font-bold uppercase tracking-wider flex items-center gap-2">
+              <div className="p-3 bg-indigo-500/10/50 border border-indigo-500/20 rounded-[6px] text-[8.5px] text-indigo-400/80 font-bold uppercase tracking-wider flex items-center gap-2">
                 <span className="text-xs">💡</span>
                 <span>Tip: click anywhere on the 3D model to move this layer.</span>
               </div>
@@ -479,7 +479,7 @@ const MeshProperties = ({
                     min="0.03"
                     max="4.0"
                     step="0.01"
-                    className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                    className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                     value={selectedPattern.decalScale || 0.8}
                     onChange={(e) => {
                       const v = parseFloat(e.target.value);
@@ -505,7 +505,7 @@ const MeshProperties = ({
                         min="0.03"
                         max="4.0"
                         step="0.01"
-                        className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                        className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                         value={selectedPattern.decalScaleX !== undefined ? selectedPattern.decalScaleX : (selectedPattern.decalScale || 0.8)}
                         onChange={(e) => updateDecal(selectedPattern.id, { decalScaleX: parseFloat(e.target.value) })}
                       />
@@ -522,7 +522,7 @@ const MeshProperties = ({
                         min="0.03"
                         max="4.0"
                         step="0.01"
-                        className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                        className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                         value={selectedPattern.decalScaleY !== undefined ? selectedPattern.decalScaleY : (selectedPattern.decalScale || 0.8)}
                         onChange={(e) => updateDecal(selectedPattern.id, { decalScaleY: parseFloat(e.target.value) })}
                       />
@@ -547,7 +547,7 @@ const MeshProperties = ({
                       min="0.0"
                       max="1.0"
                       step="0.01"
-                      className="w-full h-1 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                      className="w-full h-1 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                       value={selectedPattern.pFadeTop || 0.0}
                       onChange={(e) => updateDecal(selectedPattern.id, { pFadeTop: parseFloat(e.target.value) })}
                     />
@@ -564,7 +564,7 @@ const MeshProperties = ({
                       min="0.0"
                       max="1.0"
                       step="0.01"
-                      className="w-full h-1 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                      className="w-full h-1 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                       value={selectedPattern.pFadeBottom || 0.0}
                       onChange={(e) => updateDecal(selectedPattern.id, { pFadeBottom: parseFloat(e.target.value) })}
                     />
@@ -581,7 +581,7 @@ const MeshProperties = ({
                       min="0.0"
                       max="1.0"
                       step="0.01"
-                      className="w-full h-1 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                      className="w-full h-1 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                       value={selectedPattern.pFadeLeft || 0.0}
                       onChange={(e) => updateDecal(selectedPattern.id, { pFadeLeft: parseFloat(e.target.value) })}
                     />
@@ -598,7 +598,7 @@ const MeshProperties = ({
                       min="0.0"
                       max="1.0"
                       step="0.01"
-                      className="w-full h-1 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                      className="w-full h-1 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                       value={selectedPattern.pFadeRight || 0.0}
                       onChange={(e) => updateDecal(selectedPattern.id, { pFadeRight: parseFloat(e.target.value) })}
                     />
@@ -615,7 +615,7 @@ const MeshProperties = ({
                       min="0.0"
                       max="1.0"
                       step="0.01"
-                      className="w-full h-1 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                      className="w-full h-1 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                       value={selectedPattern.pFadeTopLeft || 0.0}
                       onChange={(e) => updateDecal(selectedPattern.id, { pFadeTopLeft: parseFloat(e.target.value) })}
                     />
@@ -632,7 +632,7 @@ const MeshProperties = ({
                       min="0.0"
                       max="1.0"
                       step="0.01"
-                      className="w-full h-1 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                      className="w-full h-1 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                       value={selectedPattern.pFadeTopRight || 0.0}
                       onChange={(e) => updateDecal(selectedPattern.id, { pFadeTopRight: parseFloat(e.target.value) })}
                     />
@@ -649,7 +649,7 @@ const MeshProperties = ({
                       min="0.0"
                       max="1.0"
                       step="0.01"
-                      className="w-full h-1 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                      className="w-full h-1 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                       value={selectedPattern.pFadeBottomLeft || 0.0}
                       onChange={(e) => updateDecal(selectedPattern.id, { pFadeBottomLeft: parseFloat(e.target.value) })}
                     />
@@ -666,7 +666,7 @@ const MeshProperties = ({
                       min="0.0"
                       max="1.0"
                       step="0.01"
-                      className="w-full h-1 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                      className="w-full h-1 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                       value={selectedPattern.pFadeBottomRight || 0.0}
                       onChange={(e) => updateDecal(selectedPattern.id, { pFadeBottomRight: parseFloat(e.target.value) })}
                     />
@@ -685,7 +685,7 @@ const MeshProperties = ({
                   min="-180"
                   max="180"
                   step="1"
-                  className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                  className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                   value={Math.round((selectedPattern.rotation || 0) * 180 / Math.PI)}
                   onChange={(e) => updateDecal(selectedPattern.id, { rotation: parseFloat(e.target.value) * Math.PI / 180 })}
                 />
@@ -737,7 +737,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
         <button
           key={c.hex + i}
           onClick={() => safeUpdate({ [targetProp]: c.hex })}
-          className={`w-7 h-7 rounded-none border cursor-pointer transition-all hover:scale-110 ${selected?.[targetProp] === c.hex ? 'border-indigo-500 shadow-lg ring-1 ring-blue-100 z-10' : 'border-white/10 hover:border-gray-400'}`}
+          className={`w-7 h-7 rounded-[6px] border cursor-pointer transition-all hover:scale-110 ${selected?.[targetProp] === c.hex ? 'border-indigo-500 shadow-lg ring-1 ring-blue-100 z-10' : 'border-white/10 hover:border-gray-400'}`}
           style={{ backgroundColor: c.hex }}
           title={c.name}
         />
@@ -770,14 +770,14 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
       <div className="p-6 bg-[#0A0C16] border-b border-white/5">
         <h3 className="text-[9px] font-semibold text-slate-500 uppercase tracking-widest mb-4 flex items-center justify-between">
           <span>Active Text Layers</span>
-          <span className="text-[8px] bg-slate-950/40 px-2 py-0.5 rounded-none text-slate-500 border border-white/5">{textDecals.length} TOTAL</span>
+          <span className="text-[8px] bg-slate-950/40 px-2 py-0.5 rounded-[6px] text-slate-500 border border-white/5">{textDecals.length} TOTAL</span>
         </h3>
         <div className="space-y-1.5">
           {textDecals.map((d, i) => (
             <div
               key={d.id}
               onClick={() => setSelectedDecalId(d.id)}
-              className={`p-3.5 rounded-none border transition-all flex items-center justify-between bg-[#0A0C16] cursor-pointer
+              className={`p-3.5 rounded-[6px] border transition-all flex items-center justify-between bg-[#0A0C16] cursor-pointer
                 ${selectedDecalId === d.id ? 'border-indigo-500 bg-indigo-500/10/20' : 'border-white/5 hover:border-white/5'}`}
             >
               <div className="flex flex-col">
@@ -785,13 +785,13 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
                 <span className="text-[7px] font-semibold text-gray-300 uppercase tracking-widest mt-0.5">{d.font} • SIZE {((d.decalScale || 0.38) * 100).toFixed(0)}%</span>
               </div>
               <div className="flex items-center gap-3">
-                <div className="w-4 h-4 rounded-none border border-white shadow-sm" style={{ backgroundColor: d.color }} />
+                <div className="w-4 h-4 rounded-[6px] border border-white shadow-sm" style={{ backgroundColor: d.color }} />
                 <button onClick={(e) => { e.stopPropagation(); removeDecal(d.id); }} className="w-5 h-5 flex items-center justify-center text-gray-200 hover:text-red-500 transition-colors"><HiOutlineTrash /></button>
               </div>
             </div>
           ))}
           {textDecals.length === 0 && (
-            <div className="text-center py-10 border border-dashed border-white/5 rounded-none bg-[#0e101f]/30">
+            <div className="text-center py-10 border border-dashed border-white/5 rounded-[6px] bg-[#0e101f]/30">
               <p className="text-[8px] font-semibold text-gray-300 uppercase tracking-widest">No Text Layers Added</p>
             </div>
           )}
@@ -803,7 +803,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
           <input
             type="text"
             placeholder="TYPE HERE..."
-            className="flex-1 bg-[#0e101f] border border-white/5 rounded-none px-4 py-3 text-[10px] font-semibold uppercase tracking-widest text-slate-200 focus:border-indigo-500 focus:bg-[#0A0C16] outline-none transition-all"
+            className="flex-1 bg-[#0e101f] border border-white/5 rounded-[6px] px-4 py-3 text-[10px] font-semibold uppercase tracking-widest text-slate-200 focus:border-indigo-500 focus:bg-[#0A0C16] outline-none transition-all"
             onChange={(e) => {
               const val = e.target.value.toUpperCase();
               setLocalText(val);
@@ -814,7 +814,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
           />
           <button
             onClick={() => addDecal('text', localText || 'TEAM NAME', null, activeMesh)}
-            className="px-6 bg-gray-800 text-white rounded-none text-[10px] font-semibold uppercase tracking-widest hover:bg-indigo-600 transition-all active:scale-95"
+            className="px-6 bg-gray-800 text-white rounded-[6px] text-[10px] font-semibold uppercase tracking-widest hover:bg-indigo-600 transition-all active:scale-95"
           >
             ADD
           </button>
@@ -835,7 +835,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
                   <button
                     key={f}
                     onClick={() => safeUpdate({ font: f })}
-                    className={`py-3 rounded-none border text-[10px] font-semibold cursor-pointer transition-all ${selected?.font === f ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400' : 'border-white/5 text-slate-400 hover:border-white/30'}`}
+                    className={`py-3 rounded-[6px] border text-[10px] font-semibold cursor-pointer transition-all ${selected?.font === f ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400' : 'border-white/5 text-slate-400 hover:border-white/30'}`}
                     style={{ fontFamily: f }}
                   >
                     {f}
@@ -848,11 +848,11 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
 
         {renderSection('outline', 'Outline Layer 1', (
           <div className="space-y-5">
-            <div className="flex items-center justify-between bg-[#0e101f] p-3 rounded-none">
+            <div className="flex items-center justify-between bg-[#0e101f] p-3 rounded-[6px]">
               <p className="text-[9px] font-semibold text-slate-500 uppercase">Thickness</p>
-              <span className="text-[10px] font-semibold text-indigo-400 bg-[#0A0C16] px-2 py-1 rounded-none shadow-sm">{selected?.outline1Width || 0}PX</span>
+              <span className="text-[10px] font-semibold text-indigo-400 bg-[#0A0C16] px-2 py-1 rounded-[6px] shadow-sm">{selected?.outline1Width || 0}PX</span>
             </div>
-            <input type="range" min="0" max="12" step="1" className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500" value={selected?.outline1Width || 0} onChange={(e) => safeUpdate({ outline1Width: parseInt(e.target.value) })} />
+            <input type="range" min="0" max="12" step="1" className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500" value={selected?.outline1Width || 0} onChange={(e) => safeUpdate({ outline1Width: parseInt(e.target.value) })} />
             <div>
               <p className="text-[9px] font-semibold text-slate-500 uppercase mb-3">Outline Color</p>
               {renderColorGrid('outline1Color')}
@@ -862,11 +862,11 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
 
         {renderSection('outline2', 'Outline Layer 2', (
           <div className="space-y-5">
-            <div className="flex items-center justify-between bg-[#0e101f] p-3 rounded-none">
+            <div className="flex items-center justify-between bg-[#0e101f] p-3 rounded-[6px]">
               <p className="text-[9px] font-semibold text-slate-500 uppercase">Outer Thickness</p>
-              <span className="text-[10px] font-semibold text-indigo-400 bg-[#0A0C16] px-2 py-1 rounded-none shadow-sm">{selected?.outline2Width || 0}PX</span>
+              <span className="text-[10px] font-semibold text-indigo-400 bg-[#0A0C16] px-2 py-1 rounded-[6px] shadow-sm">{selected?.outline2Width || 0}PX</span>
             </div>
-            <input type="range" min="0" max="12" step="1" className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500" value={selected?.outline2Width || 0} onChange={(e) => safeUpdate({ outline2Width: parseInt(e.target.value) })} />
+            <input type="range" min="0" max="12" step="1" className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500" value={selected?.outline2Width || 0} onChange={(e) => safeUpdate({ outline2Width: parseInt(e.target.value) })} />
             <div>
               <p className="text-[9px] font-semibold text-slate-500 uppercase mb-3">Outer Color</p>
               {renderColorGrid('outline2Color')}
@@ -876,7 +876,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
 
         {renderSection('effect', 'Text Curvature', (
           <div className="space-y-4">
-            <div className="flex items-center justify-between p-4 rounded-none border border-white/5 bg-[#0A0C16]">
+            <div className="flex items-center justify-between p-4 rounded-[6px] border border-white/5 bg-[#0A0C16]">
               <span className="text-[10px] font-semibold text-slate-300 uppercase tracking-wider">Arch Effect</span>
               <button
                 onClick={() => safeUpdate({ effect: selected?.effect === 'arch' ? 'none' : 'arch' })}
@@ -891,7 +891,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
                   <p className="text-[9px] font-semibold text-slate-500 uppercase">Bend Intensity</p>
                   <span className="text-[10px] font-semibold text-indigo-400">{((selected?.effectIntensity || 0.5) * 100).toFixed(0)}%</span>
                 </div>
-                <input type="range" min="0.1" max="1.5" step="0.1" className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500" value={selected?.effectIntensity || 0.5} onChange={(e) => safeUpdate({ effectIntensity: parseFloat(e.target.value) })} />
+                <input type="range" min="0.1" max="1.5" step="0.1" className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500" value={selected?.effectIntensity || 0.5} onChange={(e) => safeUpdate({ effectIntensity: parseFloat(e.target.value) })} />
               </div>
             )}
           </div>
@@ -900,7 +900,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
         {renderSection('transform', 'Layer Size & Rotation', (
           <div className="space-y-6">
             {/* Tip Banner */}
-            <div className="p-3 bg-indigo-500/10/50 border border-indigo-500/20 rounded-none text-[8.5px] text-indigo-400/80 font-bold uppercase tracking-wider flex items-center gap-2">
+            <div className="p-3 bg-indigo-500/10/50 border border-indigo-500/20 rounded-[6px] text-[8.5px] text-indigo-400/80 font-bold uppercase tracking-wider flex items-center gap-2">
               <span className="text-xs">💡</span>
               <span>Tip: Drag the text directly on the 3D model to position it anywhere.</span>
             </div>
@@ -916,7 +916,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
                   min="0.05"
                   max="1.5"
                   step="0.01"
-                  className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                  className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                   value={selected?.decalScale || 0.38}
                   onChange={(e) => {
                     const v = parseFloat(e.target.value);
@@ -935,7 +935,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
                   min="0.05"
                   max="1.5"
                   step="0.01"
-                  className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                  className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                   value={selected?.decalScaleX !== undefined ? selected.decalScaleX : (selected?.decalScale || 0.38)}
                   onChange={(e) => safeUpdate({ decalScaleX: parseFloat(e.target.value) })}
                 />
@@ -951,7 +951,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
                   min="0.05"
                   max="1.5"
                   step="0.01"
-                  className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                  className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                   value={selected?.decalScaleY !== undefined ? selected.decalScaleY : (selected?.decalScale || 0.38)}
                   onChange={(e) => safeUpdate({ decalScaleY: parseFloat(e.target.value) })}
                 />
@@ -967,7 +967,7 @@ const NamesNumbersTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal
                   min="-180"
                   max="180"
                   step="1"
-                  className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                  className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                   value={Math.round((selected?.rotation || 0) * 180 / Math.PI)}
                   onChange={(e) => safeUpdate({ rotation: parseFloat(e.target.value) * Math.PI / 180 })}
                 />
@@ -1109,9 +1109,9 @@ const LogosFlagsTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal, 
       {/* ADD LOGO UPLOAD */}
       <div className="p-6 bg-[#0A0C16] border-b border-white/5">
         <h3 className="text-[9px] font-semibold text-slate-500 uppercase tracking-widest mb-4">Add Components</h3>
-        <label className="group relative flex flex-col items-center justify-center py-10 border border-dashed border-white/10 rounded-none bg-[#0e101f]/30 hover:bg-indigo-500/10/30 hover:border-indigo-500 transition-all cursor-pointer overflow-hidden">
+        <label className="group relative flex flex-col items-center justify-center py-10 border border-dashed border-white/10 rounded-[6px] bg-[#0e101f]/30 hover:bg-indigo-500/10/30 hover:border-indigo-500 transition-all cursor-pointer overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-b from-transparent to-blue-50/10 opacity-0 group-hover:opacity-100 transition-opacity" />
-          <div className="w-12 h-12 rounded-none bg-[#0A0C16] shadow-sm border border-white/5 flex items-center justify-center text-slate-500 group-hover:text-indigo-400 group-hover:scale-110 transition-all mb-4">
+          <div className="w-12 h-12 rounded-[6px] bg-[#0A0C16] shadow-sm border border-white/5 flex items-center justify-center text-slate-500 group-hover:text-indigo-400 group-hover:scale-110 transition-all mb-4">
             <HiOutlineCloudUpload size={24} className="animate-bounce-subtle" />
           </div>
           <div className="text-center relative z-10">
@@ -1127,17 +1127,17 @@ const LogosFlagsTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal, 
         <div className="p-6 bg-[#0A0C16] border-b border-white/5">
           <h3 className="text-[9px] font-semibold text-slate-500 uppercase tracking-widest mb-4 flex items-center justify-between">
             <span>Active Logos</span>
-            <span className="text-[8px] bg-slate-950/40 px-2 py-0.5 rounded-none text-slate-500 border border-white/5">{imageDecals.length}</span>
+            <span className="text-[8px] bg-slate-950/40 px-2 py-0.5 rounded-[6px] text-slate-500 border border-white/5">{imageDecals.length}</span>
           </h3>
           <div className="space-y-1.5">
             {imageDecals.map(d => (
               <div
                 key={d.id}
                 onClick={() => setSelectedDecalId(d.id)}
-                className={`p-3.5 rounded-none border transition-all flex items-center justify-between bg-[#0A0C16] cursor-pointer ${selectedDecalId === d.id ? 'border-indigo-500 bg-indigo-500/10/20' : 'border-white/5 hover:border-white/5'}`}
+                className={`p-3.5 rounded-[6px] border transition-all flex items-center justify-between bg-[#0A0C16] cursor-pointer ${selectedDecalId === d.id ? 'border-indigo-500 bg-indigo-500/10/20' : 'border-white/5 hover:border-white/5'}`}
               >
                 <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-none border border-white/5 bg-cover bg-center flex-shrink-0" style={{ backgroundImage: `url(${d.imageUrl})` }} />
+                  <div className="w-8 h-8 rounded-[6px] border border-white/5 bg-cover bg-center flex-shrink-0" style={{ backgroundImage: `url(${d.imageUrl})` }} />
                   <div className="flex flex-col text-left">
                     <span className="text-[10px] font-semibold truncate max-w-[150px]">{d.text || 'Logo'}</span>
                     <span className="text-[7px] font-semibold text-gray-300 uppercase mt-0.5">SIZE {((d.decalScale || 0.12) * 100).toFixed(0)}%</span>
@@ -1149,9 +1149,9 @@ const LogosFlagsTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal, 
           </div>
 
           {selected && (
-            <div className="mt-6 p-4 bg-[#0e101f] rounded-none border border-white/5 space-y-6 text-left">
+            <div className="mt-6 p-4 bg-[#0e101f] rounded-[6px] border border-white/5 space-y-6 text-left">
               {/* Tip Banner */}
-              <div className="p-3 bg-indigo-500/10/50 border border-indigo-500/20 rounded-none text-[8.5px] text-indigo-400/80 font-bold uppercase tracking-wider flex items-center gap-2">
+              <div className="p-3 bg-indigo-500/10/50 border border-indigo-500/20 rounded-[6px] text-[8.5px] text-indigo-400/80 font-bold uppercase tracking-wider flex items-center gap-2">
                 <span className="text-xs">💡</span>
                 <span>Tip: Drag the graphic directly on the 3D model to position it anywhere.</span>
               </div>
@@ -1171,7 +1171,7 @@ const LogosFlagsTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal, 
                     min="0.05"
                     max="0.8"
                     step="0.01"
-                    className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                    className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                     value={selected.decalScale || 0.12}
                     onChange={(e) => {
                       const val = parseFloat(e.target.value);
@@ -1192,7 +1192,7 @@ const LogosFlagsTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal, 
                   min="-180"
                   max="180"
                   step="1"
-                  className="w-full h-1.5 bg-gray-200 rounded-none appearance-none cursor-pointer accent-indigo-500"
+                  className="w-full h-1.5 bg-gray-200 rounded-[6px] appearance-none cursor-pointer accent-indigo-500"
                   value={Math.round((selected.rotation || 0) * 180 / Math.PI)}
                   onChange={(e) => safeUpdate({ rotation: parseFloat(e.target.value) * Math.PI / 180 })}
                 />
@@ -1206,7 +1206,7 @@ const LogosFlagsTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal, 
       <div className="p-6 space-y-4">
         <p className="text-[9px] font-semibold text-slate-500 uppercase tracking-widest mb-3">Graphic Library</p>
         {mergedLogoCategories.map((cat, i) => (
-          <div key={cat.name} className="border border-white/5 rounded-none overflow-hidden">
+          <div key={cat.name} className="border border-white/5 rounded-[6px] overflow-hidden">
             <button
               onClick={() => setExpandedCat(expandedCat === i ? null : i)}
               className={`w-full flex items-center justify-between p-3.5 bg-[#0A0C16] hover:bg-[#0e101f] transition-colors cursor-pointer ${expandedCat === i ? 'bg-[#0e101f]' : ''}`}
@@ -1224,7 +1224,7 @@ const LogosFlagsTab = ({ decals, selectedDecalId, setSelectedDecalId, addDecal, 
                     <button
                       key={idx}
                       onClick={() => addDecal('image', item.name, item.url, activeMesh)}
-                      className="aspect-square bg-[#0e101f] border border-white/5 rounded-none p-2 hover:border-indigo-500 hover:bg-indigo-500/10 transition-all flex flex-col items-center justify-center gap-1 group cursor-pointer"
+                      className="aspect-square bg-[#0e101f] border border-white/5 rounded-[6px] p-2 hover:border-indigo-500 hover:bg-indigo-500/10 transition-all flex flex-col items-center justify-center gap-1 group cursor-pointer"
                     >
                       <img src={item.url} alt={item.name ? `${item.name} graphic` : "Graphic icon"} title={item.name} className="w-full h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity" />
                       <span className="text-[6px] font-semibold text-slate-500 uppercase truncate w-full text-center group-hover:text-indigo-400">{item.name}</span>
@@ -1267,28 +1267,28 @@ const StudioConfigTab = ({ globalPattern, setGlobalPattern, lightingPreset, setL
       {renderSection('pattern', 'Fabric Options', <HiOutlineCube />, (
         <div className="grid grid-cols-2 gap-2">
           {['none', 'carbon', 'camo', 'dots'].map(p => (
-            <button key={p} onClick={() => setGlobalPattern(p === 'none' ? null : p)} className={`py-3 rounded-none text-[9px] font-semibold uppercase tracking-widest border transition-all ${globalPattern === p || (p === 'none' && !globalPattern) ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400' : 'border-white/5 text-slate-500 hover:border-white/30'}`}>{p}</button>
+            <button key={p} onClick={() => setGlobalPattern(p === 'none' ? null : p)} className={`py-3 rounded-[6px] text-[9px] font-semibold uppercase tracking-widest border transition-all ${globalPattern === p || (p === 'none' && !globalPattern) ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400' : 'border-white/5 text-slate-500 hover:border-white/30'}`}>{p}</button>
           ))}
         </div>
       ))}
       {renderSection('finish', 'Material Finish', <HiOutlineColorSwatch />, (
         <div className="grid grid-cols-3 gap-2">
           {['matte', 'gloss', 'metallic'].map(f => (
-            <button key={f} onClick={() => setMaterialFinish(f)} className={`py-3 rounded-none text-[9px] font-semibold uppercase tracking-widest border transition-all ${materialFinish === f ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400' : 'border-white/5 text-slate-500 hover:border-white/30'}`}>{f}</button>
+            <button key={f} onClick={() => setMaterialFinish(f)} className={`py-3 rounded-[6px] text-[9px] font-semibold uppercase tracking-widest border transition-all ${materialFinish === f ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400' : 'border-white/5 text-slate-500 hover:border-white/30'}`}>{f}</button>
           ))}
         </div>
       ))}
       {renderSection('lighting', 'Studio Lighting', <HiOutlineLightningBolt />, (
         <div className="grid grid-cols-3 gap-2">
           {['city', 'studio', 'night'].map(l => (
-            <button key={l} onClick={() => setLightingPreset(l)} className={`py-3 rounded-none text-[9px] font-semibold uppercase tracking-widest border transition-all ${lightingPreset === l ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400' : 'border-white/5 text-slate-500 hover:border-white/30'}`}>{l}</button>
+            <button key={l} onClick={() => setLightingPreset(l)} className={`py-3 rounded-[6px] text-[9px] font-semibold uppercase tracking-widest border transition-all ${lightingPreset === l ? 'border-indigo-500 bg-indigo-500/10 text-indigo-400' : 'border-white/5 text-slate-500 hover:border-white/30'}`}>{l}</button>
           ))}
         </div>
       ))}
       {renderSection('interaction', 'Viewport Settings', <HiOutlineCursorClick />, (
         <div className="space-y-4">
-          <button onClick={() => setMouseFollow(!mouseFollow)} className={`w-full py-3.5 rounded-none text-[10px] font-semibold uppercase tracking-widest border transition-all flex items-center justify-center gap-3 ${mouseFollow ? 'bg-indigo-600 text-white border-indigo-500' : 'bg-[#0A0C16] text-slate-500 border-white/5 hover:border-indigo-500'}`}>
-            <div className={`w-2 h-2 rounded-none ${mouseFollow ? 'bg-[#0A0C16]' : 'bg-gray-200'}`} />
+          <button onClick={() => setMouseFollow(!mouseFollow)} className={`w-full py-3.5 rounded-[6px] text-[10px] font-semibold uppercase tracking-widest border transition-all flex items-center justify-center gap-3 ${mouseFollow ? 'bg-indigo-600 text-white border-indigo-500' : 'bg-[#0A0C16] text-slate-500 border-white/5 hover:border-indigo-500'}`}>
+            <div className={`w-2 h-2 rounded-[6px] ${mouseFollow ? 'bg-[#0A0C16]' : 'bg-gray-200'}`} />
             360 Mouse Follow: {mouseFollow ? 'ACTIVE' : 'OFF'}
           </button>
         </div>
@@ -1311,11 +1311,11 @@ const CheckoutRosterTab = ({ roster, setRoster, onCheckout }) => {
             <h3 className="text-[10px] font-semibold uppercase tracking-widest text-white">Order Roster</h3>
             <p className="text-[8px] font-semibold text-slate-500 uppercase mt-1">{roster.length} Total Units</p>
           </div>
-          <button onClick={addRow} className="flex items-center gap-2 px-3 py-2 bg-indigo-600 text-white rounded-none text-[9px] font-semibold uppercase tracking-widest shadow-lg shadow-blue-500/10"><HiOutlineUserAdd /> Add Unit</button>
+          <button onClick={addRow} className="flex items-center gap-2 px-3 py-2 bg-indigo-600 text-white rounded-[6px] text-[9px] font-semibold uppercase tracking-widest shadow-lg shadow-blue-500/10"><HiOutlineUserAdd /> Add Unit</button>
         </div>
-        <div className="flex items-center justify-between bg-[#0e101f] rounded-none p-3 border border-white/5">
+        <div className="flex items-center justify-between bg-[#0e101f] rounded-[6px] p-3 border border-white/5">
           <div className="flex items-center gap-3">
-            <div className={`w-8 h-8 rounded-none flex items-center justify-center text-sm ${isPersonalized ? 'bg-indigo-500/20 text-indigo-400' : 'bg-gray-200 text-slate-500'}`}><BiText /></div>
+            <div className={`w-8 h-8 rounded-[6px] flex items-center justify-center text-sm ${isPersonalized ? 'bg-indigo-500/20 text-indigo-400' : 'bg-gray-200 text-slate-500'}`}><BiText /></div>
             <div>
               <p className="text-[9px] font-semibold uppercase tracking-widest text-slate-300">Personalization</p>
               <p className="text-[7px] font-semibold text-slate-500 uppercase">Names & Numbers</p>
@@ -1326,9 +1326,9 @@ const CheckoutRosterTab = ({ roster, setRoster, onCheckout }) => {
       </div>
       <div className="flex-1 overflow-y-auto h-[calc(100%-10rem)] p-4 py-12 space-y-3 right-scroll" data-lenis-prevent>
         {roster.map((row, index) => (
-          <div key={row.id} className="bg-[#0A0C16] rounded-none border border-white/5 p-3 relative group">
+          <div key={row.id} className="bg-[#0A0C16] rounded-[6px] border border-white/5 p-3 relative group">
             <div className="flex items-center gap-3">
-              <div className="w-6 h-6 rounded-none bg-[#0e101f] flex items-center justify-center text-[9px] font-semibold text-slate-500 border border-white/5">{index + 1}</div>
+              <div className="w-6 h-6 rounded-[6px] bg-[#0e101f] flex items-center justify-center text-[9px] font-semibold text-slate-500 border border-white/5">{index + 1}</div>
               <div className="flex-1 grid grid-cols-12 gap-2">
                 {isPersonalized ? (
                   <>
@@ -1346,7 +1346,7 @@ const CheckoutRosterTab = ({ roster, setRoster, onCheckout }) => {
         ))}
       </div>
       <div className="p-6 bg-[#0A0C16] border-t border-white/5">
-        <button onClick={onCheckout} className="w-full bg-indigo-600 text-white py-4 rounded-none text-[11px] font-semibold uppercase tracking-[0.2em] shadow-xl shadow-blue-500/20 hover:bg-indigo-700 transition-all flex items-center justify-center gap-3">Finalize & Checkout <div className="w-1.5 h-1.5 rounded-full bg-[#0A0C16] animate-pulse" /></button>
+        <button onClick={onCheckout} className="w-full bg-indigo-600 text-white py-4 rounded-[6px] text-[11px] font-semibold uppercase tracking-[0.2em] shadow-xl shadow-blue-500/20 hover:bg-indigo-700 transition-all flex items-center justify-center gap-3">Finalize & Checkout <div className="w-1.5 h-1.5 rounded-full bg-[#0A0C16] animate-pulse" /></button>
       </div>
     </div>
   );
@@ -1383,7 +1383,7 @@ const ModelViewTab = ({ uvView, flatView, modelName }) => {
             <button
               onClick={() => setActiveView('uv')}
               disabled={!hasUV}
-              className={`flex-1 py-1.5 text-[8px] font-bold uppercase tracking-widest rounded-none transition
+              className={`flex-1 py-1.5 text-[8px] font-bold uppercase tracking-widest rounded-[6px] transition
                 ${activeView === 'uv' ? 'bg-indigo-600 text-white' : 'bg-[#0A0C16] text-slate-500 hover:text-white border border-white/5'}
                 ${!hasUV ? 'opacity-30 cursor-not-allowed' : 'cursor-pointer'}`}
             >
@@ -1392,7 +1392,7 @@ const ModelViewTab = ({ uvView, flatView, modelName }) => {
             <button
               onClick={() => setActiveView('flat')}
               disabled={!hasFlat}
-              className={`flex-1 py-1.5 text-[8px] font-bold uppercase tracking-widest rounded-none transition
+              className={`flex-1 py-1.5 text-[8px] font-bold uppercase tracking-widest rounded-[6px] transition
                 ${activeView === 'flat' ? 'bg-indigo-600 text-white' : 'bg-[#0A0C16] text-slate-500 hover:text-white border border-white/5'}
                 ${!hasFlat ? 'opacity-30 cursor-not-allowed' : 'cursor-pointer'}`}
             >
@@ -1407,7 +1407,7 @@ const ModelViewTab = ({ uvView, flatView, modelName }) => {
         {!hasAny ? (
           /* No images uploaded yet */
           <div className="flex flex-col items-center gap-4 py-12 text-center">
-            <div className="w-16 h-16 rounded-none bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center">
+            <div className="w-16 h-16 rounded-[6px] bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center">
               <BiMapAlt size={28} className="text-indigo-400/50" />
             </div>
             <div>
@@ -1421,7 +1421,7 @@ const ModelViewTab = ({ uvView, flatView, modelName }) => {
           <div className="w-full">
             {activeView === 'uv' && hasUV && (
               <div className="flex flex-col items-center gap-3">
-                <div className="w-full bg-[#0e101f] border border-white/5 rounded-none overflow-hidden">
+                <div className="w-full bg-[#0e101f] border border-white/5 rounded-[6px] overflow-hidden">
                   <img
                     src={uvView}
                     alt="UV Layout"
@@ -1434,7 +1434,7 @@ const ModelViewTab = ({ uvView, flatView, modelName }) => {
             )}
             {activeView === 'flat' && hasFlat && (
               <div className="flex flex-col items-center gap-3">
-                <div className="w-full bg-[#0e101f] border border-white/5 rounded-none overflow-hidden">
+                <div className="w-full bg-[#0e101f] border border-white/5 rounded-[6px] overflow-hidden">
                   <img
                     src={flatView}
                     alt="2D Flat View"
@@ -1491,7 +1491,7 @@ const RightPanel = (props) => {
         {/* Workspace details header */}
         <div className="px-5 py-3.5 border-b border-white/5 flex items-center justify-between bg-[#0e101f] flex-shrink-0">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-none bg-indigo-500/10 flex items-center justify-center text-indigo-400 border border-indigo-500/20"><BiCube size={18} /></div>
+            <div className="w-8 h-8 rounded-[6px] bg-indigo-500/10 flex items-center justify-center text-indigo-400 border border-indigo-500/20"><BiCube size={18} /></div>
             <div>
               <div className="text-[9px] font-bold text-white uppercase tracking-widest truncate max-w-[160px]">
                 {activeMeshDisplayName}
@@ -1499,7 +1499,7 @@ const RightPanel = (props) => {
               <div className="text-[7.5px] font-bold text-indigo-400 uppercase tracking-widest mt-0.5">Active Component</div>
             </div>
           </div>
-          <div className="px-2 py-0.5 rounded-none border border-indigo-500/20 bg-indigo-500/10 text-indigo-400 text-[8px] font-bold tracking-widest uppercase">Live Customizer</div>
+          <div className="px-2 py-0.5 rounded-[6px] border border-indigo-500/20 bg-indigo-500/10 text-indigo-400 text-[8px] font-bold tracking-widest uppercase">Live Customizer</div>
         </div>
 
         {/* Tab contents scroll pane */}
@@ -1565,7 +1565,7 @@ const RightPanel = (props) => {
           <button
             key={tab.id}
             onClick={() => setActiveTab(tab.id)}
-            className={`w-12 h-12 flex flex-col items-center justify-center gap-1 transition-all rounded-none cursor-pointer relative group flex-shrink-0
+            className={`w-12 h-12 flex flex-col items-center justify-center gap-1 transition-all rounded-[6px] cursor-pointer relative group flex-shrink-0
               ${activeTab === tab.id 
                 ? 'text-indigo-400 bg-indigo-500/10 shadow-inner border-b-2 md:border-b-0 md:border-l-2 border-indigo-500' 
                 : 'text-slate-500 hover:text-white hover:bg-[#0A0C16]/5'}`}
@@ -1576,7 +1576,7 @@ const RightPanel = (props) => {
             </span>
             
             {/* Tooltip */}
-            <div className="absolute right-full mr-2 px-2.5 py-1.5 bg-slate-900 border border-white/10 text-white text-[8px] font-bold uppercase tracking-wider rounded-none opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity whitespace-nowrap z-50 shadow-xl">
+            <div className="absolute right-full mr-2 px-2.5 py-1.5 bg-slate-900 border border-white/10 text-white text-[8px] font-bold uppercase tracking-wider rounded-[6px] opacity-0 pointer-events-none group-hover:opacity-100 transition-opacity whitespace-nowrap z-50 shadow-xl">
               {tab.label}
             </div>
           </button>

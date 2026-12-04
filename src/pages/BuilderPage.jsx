@@ -3,17 +3,17 @@ import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate, useParams } from 'react-router-dom';
 import Navbar from '../features/builder/Navbar';
 import toast from 'react-hot-toast';
-import SeoHead from '../components/SeoHead';
+import SeoHead from '../components/ui/SeoHead';
 import MaintenancePage from './MaintenancePage';
 
-import { lazyWithRetry } from '../utils/lazyRetry';
+import { lazyWithRetry } from '../utils/lazy-retry';
 
 // Lazy load builder engine with retry
 const Builder = lazyWithRetry(() => import('../features/builder/Builder'), 'BuilderEngine');
 const LandingPage = lazyWithRetry(() => import('../features/builder/LandingPage'), 'BuilderLanding');
 
-import { 
-  setSelectedDesign, 
+import {
+  setSelectedDesign,
   setPrimaryColor, setPrimaryIsGrad, setPrimaryColor2,
   setSecondaryColor, setSecondaryIsGrad, setSecondaryColor2,
   setThirdColor, setThirdIsGrad, setThirdColor2,
@@ -27,7 +27,7 @@ export const BuilderPage = () => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const { selectedDesign, refreshKey, fromPage, ...builderState } = useSelector((state) => state.builder);
-  
+
   const [config, setConfig] = useState({
     dynamicDesigns: [],
     defaultPatterns: [],
@@ -42,15 +42,18 @@ export const BuilderPage = () => {
 
   const seoData = useMemo(() => {
     if (isBuilderView) {
-      const designName = selectedDesign?.name ? selectedDesign.name.toUpperCase() : 'Sports Jersey';
+      const rawDesign = selectedDesign?.name ? selectedDesign.name : 'Sports Jersey';
+      const baseTitle = `3D Custom ${rawDesign}`;
+      const pageTitle = baseTitle.length > 52 ? `${baseTitle.slice(0, 52).trim()} | ZARKO` : `${baseTitle} | ZARKO Sportswear`;
+      const designName = rawDesign.toUpperCase();
       return {
-        title: `Design Custom ${designName} Online | 3D Customizer USA | Zarko`,
-        description: `Customize your ${designName} in real-time 3D with custom Pantone colors, vector team logos, and player numbers. Factory direct USA delivery with low MOQ.`,
-        keywords: `design custom ${designName.toLowerCase()} usa, custom ${designName.toLowerCase()} 3d, 3d jersey builder, team jersey maker online, sublimation jersey customizer usa, zarko sportswear`,
+        title: pageTitle,
+        description: `Customize your ${rawDesign.toLowerCase()} in real-time 3D with Pantone colours, vector team logos, and player numbers. Direct factory 15-set MOQ.`,
+        keywords: `design custom ${designName.toLowerCase()}, custom ${designName.toLowerCase()} 3d, 3d jersey builder, sublimation jersey customizer`,
         canonical: `https://www.zarkosportswear.com/builder/${id}`,
         openGraph: {
-          'og:title': `Design Custom ${designName} Online | 3D Customizer USA | Zarko`,
-          'og:description': `Fully personalize your ${designName} online in 360° 3D. Direct factory sublimation manufacturing and fast USA shipping.`,
+          'og:title': pageTitle,
+          'og:description': `Customize your ${rawDesign.toLowerCase()} online in 360° 3D with factory sublimation manufacturing and DDP shipping.`,
           'og:type': 'website',
           'og:url': `https://www.zarkosportswear.com/builder/${id}`
         },
@@ -85,13 +88,13 @@ export const BuilderPage = () => {
       };
     } else {
       return {
-        title: '3D Custom Sports Jersey & Uniform Builder USA | Zarko Sportswear',
-        description: 'Design custom sports jerseys & team uniforms online in real-time 3D. Full-dye sublimation, team colors, vector crests & fast factory-direct USA shipping.',
-        keywords: '3d jersey builder, custom sports jerseys usa, 3d uniform builder usa, design sports jersey online 3d, custom team jersey maker with logo, custom soccer jerseys 3d, custom wrestling singlet builder, sublimation jersey creator, team kit designer usa, zarko sportswear builder',
+        title: '3D Custom Jersey & Uniform Builder | ZARKO',
+        description: 'Design custom sports jerseys and team uniforms online in real-time 3D. Pick colours, upload crests, preview 360°, and request a factory quote.',
+        keywords: '3d jersey builder, custom sports jerseys, 3d uniform builder, design sports jersey online 3d, custom team jersey maker',
         canonical: 'https://www.zarkosportswear.com/builder',
         openGraph: {
-          'og:title': '3D Custom Sports Jersey & Uniform Builder USA | Zarko Sportswear',
-          'og:description': 'Design custom sports jerseys & team uniforms in real-time with our 3D customizer. Full sublimation printing and express USA shipping.',
+          'og:title': '3D Custom Jersey & Uniform Builder | ZARKO',
+          'og:description': 'Design custom sports jerseys and team uniforms in real-time with our 3D customizer. Full sublimation printing and express USA delivery.',
           'og:type': 'website',
           'og:url': 'https://www.zarkosportswear.com/builder'
         },

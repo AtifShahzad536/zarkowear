@@ -94,7 +94,7 @@ const ActivityBtn = ({ icon, label, onClick, active = false }) => (
   >
     <span className="text-xl">{icon}</span>
     {active && <div className="absolute left-0 top-0 bottom-0 w-0.5 bg-indigo-500 shadow-[2px_0_8px_rgba(99,102,241,0.4)]" />}
-    <div className="absolute left-full ml-2 px-2 py-1 bg-slate-900 text-white text-[8px] font-bold uppercase tracking-widest rounded-none opacity-0 group-hover:opacity-100 pointer-events-none whitespace-nowrap z-50 transition-opacity">
+    <div className="absolute left-full ml-2 px-2 py-1 bg-slate-900 text-white text-[8px] font-bold uppercase tracking-widest rounded-[6px] opacity-0 group-hover:opacity-100 pointer-events-none whitespace-nowrap z-50 transition-opacity">
       {label}
     </div>
   </button>
@@ -204,7 +204,7 @@ const LeftPanel = ({
           <span className="text-[9px] font-bold text-slate-400 uppercase tracking-widest">OUTLINER & PROP</span>
           <button
             onClick={() => setIsSidebarOpen(false)}
-            className="text-slate-400 hover:text-white transition-colors p-1 hover:bg-white/5 rounded-none cursor-pointer"
+            className="text-slate-400 hover:text-white transition-colors p-1 hover:bg-white/5 rounded-[6px] cursor-pointer"
           >
             {isMobile ? <HiOutlineX size={16} /> : <VscMenu size={12} />}
           </button>
@@ -271,11 +271,11 @@ const LeftPanel = ({
                               }
                             }
                           }}
-                          className={`group flex items-center gap-2 px-2.5 py-1.5 transition-all text-left relative outline-none rounded-none cursor-pointer
+                          className={`group flex items-center gap-2 px-2.5 py-1.5 transition-all text-left relative outline-none rounded-[6px] cursor-pointer
                             ${isActive ? 'bg-indigo-500/10 text-indigo-400 font-semibold border border-indigo-500/20' : 'text-slate-400 hover:bg-white/5 hover:text-white border border-transparent'}`}
                         >
                           <div 
-                            className="w-2 h-2 rounded-none flex-shrink-0"
+                            className="w-2 h-2 rounded-[6px] flex-shrink-0"
                             style={{ backgroundColor: meshStates[info.id]?.color || '#ffffff' }}
                           />
                           <div className="flex flex-col leading-none overflow-hidden flex-grow">
@@ -374,7 +374,7 @@ const LeftPanel = ({
                       step={0.05}
                       value={activeState.roughness !== undefined ? activeState.roughness : 0.8}
                       onChange={(e) => updateMeshProp?.(activeMesh, 'roughness', parseFloat(e.target.value))}
-                      className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-none outline-none appearance-none cursor-pointer"
+                      className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
                     />
                   </div>
 
@@ -391,7 +391,7 @@ const LeftPanel = ({
                       step={0.05}
                       value={activeState.opacity !== undefined ? activeState.opacity : 1.0}
                       onChange={(e) => updateMeshProp?.(activeMesh, 'opacity', parseFloat(e.target.value))}
-                      className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-none outline-none appearance-none cursor-pointer"
+                      className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
                     />
                   </div>
                 </div>
@@ -415,7 +415,7 @@ const LeftPanel = ({
                   <button
                     key={assetTab}
                     onClick={() => setAssetSubTab(assetTab)}
-                    className={`w-full py-1.5 px-3 text-left text-[9px] font-bold uppercase tracking-wider transition-colors cursor-pointer rounded-none border border-transparent
+                    className={`w-full py-1.5 px-3 text-left text-[9px] font-bold uppercase tracking-wider transition-colors cursor-pointer rounded-[6px] border border-transparent
                       ${assetSubTab === assetTab 
                         ? 'text-indigo-400 bg-indigo-500/10 border-indigo-500/25 font-black' 
                         : 'text-slate-400 hover:bg-white/5 hover:text-white'}`}
@@ -461,7 +461,7 @@ const LeftPanel = ({
                   <BiPalette size={13} className="text-indigo-400" />
                   <span>{isHUDVisible ? 'Hide Tools' : 'Show Tools'}</span>
                 </button>
-                <button className="hidden md:block px-2.5 h-6 bg-slate-950/40 border border-white/5 text-[9px] font-bold uppercase tracking-wider text-slate-400 hover:text-white rounded-none cursor-pointer">
+                <button className="hidden md:block px-2.5 h-6 bg-slate-950/40 border border-white/5 text-[9px] font-bold uppercase tracking-wider text-slate-400 hover:text-white rounded-[6px] cursor-pointer">
                   Select
                 </button>
                 {/* Blueprint tabs (3D View, UV View, 2D Pattern) - hidden on mobile so mobile stays clean & 100% focused on 3D Customization */}
@@ -475,7 +475,7 @@ const LeftPanel = ({
                           toast.success(`${tab} blueprint mode activated!`, { id: 'tab-toast', icon: '📐' });
                         }
                       }}
-                      className={`px-3 py-1 text-[8.5px] font-bold uppercase tracking-wider rounded-none transition-colors cursor-pointer whitespace-nowrap
+                      className={`px-3 py-1 text-[8.5px] font-bold uppercase tracking-wider rounded-[6px] transition-colors cursor-pointer whitespace-nowrap
                         ${activeTab === tab ? 'bg-indigo-500/10 border border-indigo-500/20 text-indigo-400' : 'text-slate-400 hover:text-white'}`}
                     >
                       {tab}
@@ -560,21 +560,21 @@ const LeftPanel = ({
                 <div className="flex items-center gap-1.5 flex-shrink-0">
                   <button 
                     onClick={() => setIsPlaying(!isPlaying)}
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-none flex items-center justify-center cursor-pointer"
+                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center cursor-pointer"
                     title={isPlaying ? "Pause Simulation" : "Play Simulation"}
                   >
                     {isPlaying ? <HiOutlinePause size={13} /> : <HiOutlinePlay size={13} />}
                   </button>
                   <button 
                     onClick={() => setTimelineVal(Math.max(0, timelineVal - 10))}
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-none flex items-center justify-center cursor-pointer"
+                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center cursor-pointer"
                     title="Step Backward"
                   >
                     <HiOutlineChevronLeft size={13} />
                   </button>
                   <button 
                     onClick={() => setTimelineVal(Math.min(100, timelineVal + 10))}
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-none flex items-center justify-center cursor-pointer"
+                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center cursor-pointer"
                     title="Step Forward"
                   >
                     <HiOutlineChevronRight size={13} />
@@ -589,7 +589,7 @@ const LeftPanel = ({
                     max={100}
                     value={timelineVal}
                     onChange={(e) => setTimelineVal(parseInt(e.target.value))}
-                    className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-none outline-none appearance-none cursor-pointer"
+                    className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
                   />
                   <div className="flex justify-between text-[6.5px] font-bold text-slate-600 px-0.5">
                     {[0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100].map(val => (
@@ -602,7 +602,7 @@ const LeftPanel = ({
                 <div className="flex items-center gap-1.5 pl-4 border-l border-white/10 flex-shrink-0">
                   <button 
                     onClick={() => window.dispatchEvent(new CustomEvent('eay:resetCamera'))} 
-                    className="px-2.5 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-none flex items-center gap-1.5 transition-all cursor-pointer text-[8px] font-bold uppercase tracking-wider"
+                    className="px-2.5 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center gap-1.5 transition-all cursor-pointer text-[8px] font-bold uppercase tracking-wider"
                     title="Reset Camera View"
                   >
                     <HiOutlineCamera size={12} />
@@ -610,14 +610,14 @@ const LeftPanel = ({
                   </button>
                   <button 
                     onClick={() => window.dispatchEvent(new CustomEvent('eay:zoom', { detail: -0.3 }))} 
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-none flex items-center justify-center transition-all cursor-pointer text-[11px] font-bold"
+                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center transition-all cursor-pointer text-[11px] font-bold"
                     title="Zoom In"
                   >
                     +
                   </button>
                   <button 
                     onClick={() => window.dispatchEvent(new CustomEvent('eay:zoom', { detail: 0.3 }))} 
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-none flex items-center justify-center transition-all cursor-pointer text-[11px] font-bold"
+                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center transition-all cursor-pointer text-[11px] font-bold"
                     title="Zoom Out"
                   >
                     −

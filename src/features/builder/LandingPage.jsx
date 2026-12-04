@@ -5,19 +5,19 @@ import { HiArrowRight, HiViewGrid, HiOutlineCube, HiOutlineLightningBolt, HiOutl
 import { FaChevronDown } from 'react-icons/fa';
 
 const ColorGridMini = ({ label, selected, onSelect, isGrad, onToggleGrad, selected2, onSelect2 }) => (
-  <div className="flex flex-col gap-3 p-4 bg-slate-950/40 border border-white/5 rounded-none shadow-sm">
+  <div className="flex flex-col gap-3 p-4 bg-slate-950/40 border border-white/5 rounded-[6px] shadow-sm">
     <div className="flex justify-between items-center pb-2 border-b border-white/5">
       <span className="text-[10px] font-black text-white uppercase tracking-wider">{label} Color</span>
-      <div className="flex border border-white/10 p-0.5 bg-slate-900/60 rounded-none">
-        <button onClick={() => isGrad && onToggleGrad()} className={`px-2.5 py-1 rounded-none text-[8px] font-bold uppercase transition-all ${!isGrad ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-400 hover:text-white'}`}>Solid</button>
-        <button onClick={() => !isGrad && onToggleGrad()} className={`px-2.5 py-1 rounded-none text-[8px] font-bold uppercase transition-all ${isGrad ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-400 hover:text-white'}`}>Grad</button>
+      <div className="flex border border-white/10 p-0.5 bg-slate-900/60 rounded-[6px]">
+        <button onClick={() => isGrad && onToggleGrad()} className={`px-2.5 py-1 rounded-[6px] text-[8px] font-bold uppercase transition-all ${!isGrad ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-400 hover:text-white'}`}>Solid</button>
+        <button onClick={() => !isGrad && onToggleGrad()} className={`px-2.5 py-1 rounded-[6px] text-[8px] font-bold uppercase transition-all ${isGrad ? 'bg-indigo-600 text-white shadow-sm' : 'text-slate-400 hover:text-white'}`}>Grad</button>
       </div>
     </div>
 
     <div className="flex flex-col gap-2">
       <div className="flex items-center justify-between gap-2">
         <span className="text-[9px] font-bold text-slate-400 uppercase tracking-widest">{isGrad ? 'Start Color' : 'Color'}</span>
-        <div className="relative w-5 h-5 rounded-none border border-white/10 overflow-hidden">
+        <div className="relative w-5 h-5 rounded-[6px] border border-white/10 overflow-hidden">
           <input type="color" value={selected} onChange={(e) => onSelect(e.target.value)} className="absolute inset-0 w-[150%] h-[150%] -top-[25%] -left-[25%] cursor-pointer border-none p-0 bg-transparent" />
         </div>
       </div>
@@ -26,7 +26,7 @@ const ColorGridMini = ({ label, selected, onSelect, isGrad, onToggleGrad, select
           <button
             key={i}
             onClick={() => onSelect(c.hex)}
-            className={`w-full aspect-square rounded-none border transition-all ${selected === c.hex ? 'border-indigo-500 scale-105 z-10 shadow-sm' : 'border-transparent'}`}
+            className={`w-full aspect-square rounded-[6px] border transition-all ${selected === c.hex ? 'border-indigo-500 scale-105 z-10 shadow-sm' : 'border-transparent'}`}
             style={{ backgroundColor: c.hex }}
           />
         ))}
@@ -37,7 +37,7 @@ const ColorGridMini = ({ label, selected, onSelect, isGrad, onToggleGrad, select
       <div className="flex flex-col gap-2 pt-2 border-t border-white/5">
         <div className="flex items-center justify-between gap-2">
           <span className="text-[9px] font-bold text-slate-400 uppercase tracking-widest">End Color</span>
-          <div className="relative w-5 h-5 rounded-none border border-white/10 overflow-hidden">
+          <div className="relative w-5 h-5 rounded-[6px] border border-white/10 overflow-hidden">
             <input type="color" value={selected2} onChange={(e) => onSelect2(e.target.value)} className="absolute inset-0 w-[150%] h-[150%] -top-[25%] -left-[25%] cursor-pointer border-none p-0 bg-transparent" />
           </div>
         </div>
@@ -46,7 +46,7 @@ const ColorGridMini = ({ label, selected, onSelect, isGrad, onToggleGrad, select
             <button
               key={i}
               onClick={() => onSelect2(c.hex)}
-              className={`w-full aspect-square rounded-none border transition-all ${selected2 === c.hex ? 'border-indigo-500 scale-105 z-10 shadow-sm' : 'border-transparent'}`}
+              className={`w-full aspect-square rounded-[6px] border transition-all ${selected2 === c.hex ? 'border-indigo-500 scale-105 z-10 shadow-sm' : 'border-transparent'}`}
               style={{ backgroundColor: c.hex }}
             />
           ))}
@@ -80,7 +80,7 @@ const DesignCard = ({
       className="group flex flex-col gap-3 cursor-pointer"
       onClick={() => onSelectDesign(design)}
     >
-      <div className={`aspect-[4/5] relative bg-slate-950/20 rounded-none border border-white/5 transition-all duration-500 overflow-hidden ${comparing.includes(design.id) ? 'ring-2 ring-indigo-500' : 'hover:shadow-[0_0_30px_rgba(99,102,241,0.12)] hover:border-white/15'}`}>
+      <div className={`aspect-[4/5] relative bg-slate-950/20 rounded-[6px] border border-white/5 transition-all duration-500 overflow-hidden ${comparing.includes(design.id) ? 'ring-2 ring-indigo-500' : 'hover:shadow-[0_0_30px_rgba(99,102,241,0.12)] hover:border-white/15'}`}>
         <Card2DPreview
           modelUrl={design.modelUrl}
           mapping={design.mapping}
@@ -98,7 +98,7 @@ const DesignCard = ({
           layersMetadata={design.layers_metadata || {}}
         />
 
-        <div className="absolute top-4 left-4 px-2.5 py-1 bg-[#0c0e1a]/90 rounded-none border border-white/10 shadow-sm max-w-[120px] truncate" title={design.id}>
+        <div className="absolute top-4 left-4 px-2.5 py-1 bg-[#0c0e1a]/90 rounded-[6px] border border-white/10 shadow-sm max-w-[120px] truncate" title={design.id}>
           <span className="text-[9px] font-black text-indigo-400 uppercase tracking-widest block truncate">
             {design.category ? design.category.toUpperCase() : "PRO KIT"}
           </span>
@@ -106,13 +106,13 @@ const DesignCard = ({
 
         <button
           onClick={(e) => { e.stopPropagation(); toggleCompare(design.id); }}
-          className={`absolute top-4 right-4 w-8 h-8 rounded-none flex items-center justify-center backdrop-blur-md border transition-all duration-300 ${comparing.includes(design.id) ? 'bg-indigo-600 border-indigo-600 text-white' : 'bg-slate-900/80 border-white/10 text-slate-300 opacity-0 group-hover:opacity-100 hover:scale-105'}`}
+          className={`absolute top-4 right-4 w-8 h-8 rounded-[6px] flex items-center justify-center backdrop-blur-md border transition-all duration-300 ${comparing.includes(design.id) ? 'bg-indigo-600 border-indigo-600 text-white' : 'bg-slate-900/80 border-white/10 text-slate-300 opacity-0 group-hover:opacity-100 hover:scale-105'}`}
         >
           <HiViewGrid size={14} />
         </button>
 
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-3 group-hover:translate-y-0">
-          <div className="flex items-center gap-2 bg-indigo-600 text-white px-5 py-2 rounded-none shadow-lg font-black text-[9px] uppercase tracking-wider hover:bg-indigo-700 transition-all duration-300">
+          <div className="flex items-center gap-2 bg-indigo-600 text-white px-5 py-2 rounded-[6px] shadow-lg font-black text-[9px] uppercase tracking-wider hover:bg-indigo-700 transition-all duration-300">
             Customize <HiArrowRight size={10} />
           </div>
         </div>
@@ -129,7 +129,7 @@ const DesignCard = ({
 const FAQItem = ({ question, answer }) => {
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <div className="border border-white/10 bg-[#0c0e1a]/70 rounded-none overflow-hidden transition-colors hover:border-indigo-500/40">
+    <div className="border border-white/10 bg-[#0c0e1a]/70 rounded-[6px] overflow-hidden transition-colors hover:border-indigo-500/40">
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="w-full text-left p-4 md:p-5 flex items-center justify-between gap-4 cursor-pointer"
@@ -228,7 +228,7 @@ const LandingPage = ({
           {/* Close button for mobile drawer */}
           <button
             onClick={() => setIsDrawerOpen(false)}
-            className="lg:hidden text-slate-400 hover:text-white p-2 rounded-none hover:bg-white/5 transition-colors"
+            className="lg:hidden text-slate-400 hover:text-white p-2 rounded-[6px] hover:bg-white/5 transition-colors"
           >
             <HiOutlineX size={20} />
           </button>
@@ -243,7 +243,7 @@ const LandingPage = ({
               <span>💡</span> Studio Lighting & Finishes
             </span>
 
-            <div className="flex flex-col gap-2.5 p-3.5 bg-slate-950/40 rounded-none border border-white/5">
+            <div className="flex flex-col gap-2.5 p-3.5 bg-slate-950/40 rounded-[6px] border border-white/5">
               {/* Lighting Preset */}
               <div className="flex flex-col gap-1">
                 <span className="text-[8px] font-black uppercase tracking-widest text-slate-400">Environment Lighting</span>
@@ -252,7 +252,7 @@ const LandingPage = ({
                     <button
                       key={l}
                       onClick={() => setLightingPreset(l)}
-                      className={`py-1.5 rounded-none border text-[8px] font-extrabold uppercase tracking-wider transition-all cursor-pointer ${lightingPreset === l
+                      className={`py-1.5 rounded-[6px] border text-[8px] font-extrabold uppercase tracking-wider transition-all cursor-pointer ${lightingPreset === l
                           ? 'bg-indigo-500/25 border-indigo-500 text-white shadow-sm'
                           : 'bg-slate-900/40 border-white/10 text-slate-400 hover:text-white hover:border-white/20'
                         }`}
@@ -271,7 +271,7 @@ const LandingPage = ({
                     <button
                       key={f}
                       onClick={() => setMaterialFinish(f)}
-                      className={`py-1.5 rounded-none border text-[8px] font-extrabold uppercase tracking-wider transition-all cursor-pointer ${materialFinish === f
+                      className={`py-1.5 rounded-[6px] border text-[8px] font-extrabold uppercase tracking-wider transition-all cursor-pointer ${materialFinish === f
                           ? 'bg-indigo-500/25 border-indigo-500 text-white shadow-sm'
                           : 'bg-slate-900/40 border-white/10 text-slate-400 hover:text-white hover:border-white/20'
                         }`}
@@ -285,7 +285,7 @@ const LandingPage = ({
               {/* Mouse Follow */}
               <button
                 onClick={() => setMouseFollow(!mouseFollow)}
-                className={`w-full py-2 mt-1.5 rounded-none text-[8.5px] font-extrabold uppercase tracking-wider border transition-all flex items-center justify-center gap-2 cursor-pointer ${mouseFollow
+                className={`w-full py-2 mt-1.5 rounded-[6px] text-[8.5px] font-extrabold uppercase tracking-wider border transition-all flex items-center justify-center gap-2 cursor-pointer ${mouseFollow
                     ? 'bg-indigo-500/25 border-indigo-500 text-white'
                     : 'bg-slate-900/40 border-white/10 text-slate-400 hover:text-white hover:border-white/20'
                   }`}
@@ -306,7 +306,7 @@ const LandingPage = ({
                 <button
                   key={p}
                   onClick={() => setGlobalPattern(p === 'none' ? null : p)}
-                  className={`py-1.5 rounded-none border text-[8px] font-extrabold uppercase tracking-wider transition-all cursor-pointer ${globalPattern === p || (p === 'none' && !globalPattern)
+                  className={`py-1.5 rounded-[6px] border text-[8px] font-extrabold uppercase tracking-wider transition-all cursor-pointer ${globalPattern === p || (p === 'none' && !globalPattern)
                       ? 'bg-indigo-500/25 border-indigo-500 text-white shadow-sm'
                       : 'bg-slate-900/40 border-white/10 text-slate-400 hover:text-white hover:border-white/20'
                     }`}
@@ -454,7 +454,7 @@ const LandingPage = ({
                 { step: '04', title: 'Roster & Production', desc: 'Save your 3D blueprint, add team player names/numbers, and submit for factory direct manufacturing with fast USA shipping.' }
               ].map((s) => (
                 <div key={s.step} className="p-5 bg-[#0c0e1a] border border-white/5 flex flex-col gap-3 relative overflow-hidden group hover:border-indigo-500/40 transition-colors">
-                  <span className="text-2xl font-black text-indigo-500/40 group-hover:text-indigo-400 transition-colors font-mono">{s.step}</span>
+                  <span className="text-2xl font-black text-indigo-500/40 group-hover:text-indigo-400 transition-colors font-sans">{s.step}</span>
                   <h3 className="text-sm font-extrabold text-white uppercase tracking-wide">{s.title}</h3>
                   <p className="text-xs text-slate-400 leading-relaxed">{s.desc}</p>
                 </div>
@@ -540,57 +540,56 @@ const LandingPage = ({
           {/* Section: FAQ Accordion for Search Engine Rich Snippets */}
           <section className="pt-6 flex flex-col gap-5" aria-label="Frequently Asked Questions">
             <div className="flex flex-col gap-1">
-              <span className="text-[10px] font-black text-indigo-400 uppercase tracking-widest">Got Questions?</span>
               <h2 className="text-xl md:text-2xl font-black text-white uppercase tracking-tight">
-                Frequently Asked Questions (FAQ) - 3D Customizer
+                Frequently Asked Questions - 3D Customizer
               </h2>
-              <p className="text-xs md:text-sm text-slate-400">
-                Everything you need to know about designing custom team jerseys, sublimation printing, and USA shipping.
+              <p className="text-xs md:text-sm text-neutral-400">
+                Answers on file formats, 15-set minimums, sublimation colour matching, and 10–12 day factory production.
               </p>
             </div>
 
             <div className="flex flex-col gap-3">
               <FAQItem
                 question="How does the 3D Custom Jersey Builder work?"
-                answer="Our online 3D customizer lets you choose from professional base sportswear models, select primary, secondary, and gradient colors, choose textures and lighting presets, and preview your design from every 360-degree angle in real-time. Once finalized, you can save your blueprint or submit your roster for factory manufacturing."
+                answer="Pick a jersey template, assign panel colours and graphics, inspect the layout in 3D from front and back angles, and submit your mockup directly to our Sialkot factory desk."
               />
               <FAQItem
                 question="What is the Minimum Order Quantity (MOQ) for custom team uniforms?"
-                answer="We offer flexible low MOQs starting at just 15 units per order for customized team kits, jerseys, and wrestling singlets. We also cater to large school districts, collegiate programs, and league-wide orders exceeding 5,000+ units with tiered wholesale pricing."
+                answer="Custom team orders start at 15 sets per design. Schools and league accounts scaling past 500 units qualify for tiered factory volume rates."
               />
               <FAQItem
                 question="Can I add team logos, sponsor graphics, and individual player rosters?"
-                answer="Yes! We support full vector graphics (AI, PDF, SVG, high-res PNG). Every jersey can be customized with individual player names, numbers, and specific sizing across your full team roster without extra setup fees."
+                answer="Yes. Upload AI, PDF, SVG, or high-resolution PNG logos. Every shirt carries unique player names, numbers, and mixed Youth YXS to Adult 4XL sizes with zero setup fees."
               />
               <FAQItem
                 question="How long does manufacturing and delivery take to the United States?"
-                answer="Standard production and express door-to-door air freight to the USA takes approximately 10 to 14 business days from mockup approval. Rush delivery options are also available for urgent tournaments."
+                answer="Production takes 10 to 12 business days from mockup sign-off, followed by 3 to 5 business days via DHL or FedEx DDP air express with import duties already paid."
               />
               <FAQItem
                 question="Will the physical uniform match my 3D customizer colors?"
-                answer="Yes. Our 3D customizer color values are calibrated to exact CMYK and Pantone sublimation print formulas. We use high-grade Japanese dye-sublimation inks that bond permanently with the polyester fabric fibers for vibrant, fade-proof colors."
+                answer="Yes. Before cutting begins, we calibrate CMYK and Pantone ink targets across a single fabric dye lot so every jersey in your roster matches."
               />
               <FAQItem
-                question="What performance fabrics are used for jerseys and singlets?"
-                answer="We use premium moisture-wicking interlock polyester (140–180 GSM) for soccer and basketball kits, 4-way stretch compression spandex/lycra (220–280 GSM) with silicone leg grippers for wrestling singlets, and breathable pro-mesh for baseball and football uniforms."
+                question="What fabrics are used for jerseys and singlets?"
+                answer="Soccer and basketball kits run 160–180 GSM moisture-wicking interlock polyester, football and rugby collision cuts run 260–320 GSM heavy dazzle or poly-elastane, and wrestling singlets run 280 GSM 92/8 poly-spandex."
               />
             </div>
           </section>
 
           {/* Section: Call-To-Action Banner */}
-          <section className="mt-4 p-8 bg-gradient-to-r from-indigo-900/60 to-purple-900/40 border border-indigo-500/30 flex flex-col md:flex-row items-center justify-between gap-6">
+          <section className="mt-4 p-8 bg-black border border-neutral-800 rounded-[6px] flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex flex-col gap-2 text-center md:text-left">
               <h2 className="text-xl md:text-2xl font-black text-white uppercase tracking-tight">
-                Need a Custom Team Mockup or Bulk Quote?
+                Need a Custom Team Mockup or Quote?
               </h2>
-              <p className="text-xs text-indigo-200 max-w-xl">
-                Have specific design requirements, complex sponsor graphics, or ordering for an entire league? Connect with our USA customer support team for an instant quote.
+              <p className="text-xs text-neutral-400 max-w-xl">
+                Send your artwork or size list directly to our factory sales desk for a free digital mockup within 12 hours.
               </p>
             </div>
             <div className="flex items-center gap-3 flex-shrink-0">
               <a
                 href="/custom"
-                className="px-5 py-2.5 bg-white hover:bg-slate-100 text-indigo-950 font-black text-xs uppercase tracking-wider transition-all shadow-lg hover:scale-105"
+                className="px-5 py-2.5 bg-white hover:bg-neutral-200 text-black font-black text-xs uppercase tracking-wider rounded-[6px] transition-colors"
               >
                 Submit Custom Order
               </a>
@@ -598,7 +597,7 @@ const LandingPage = ({
                 href="https://wa.me/923039200750"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-2.5 bg-green-600 hover:bg-green-500 text-white font-black text-xs uppercase tracking-wider transition-all shadow-lg hover:scale-105"
+                className="px-5 py-2.5 bg-neutral-900 border border-white text-white hover:bg-white hover:text-black font-black text-xs uppercase tracking-wider rounded-[6px] transition-colors"
               >
                 WhatsApp Direct
               </a>

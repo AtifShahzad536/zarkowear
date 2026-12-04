@@ -1,7 +1,36 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { getBlogs, adminCreateBlog, adminUpdateBlog, adminDeleteBlog, adminUploadFile, imageUrl } from '../services/api';
 import toast from 'react-hot-toast';
-import { FaPlus, FaEdit, FaTrash, FaTimes, FaUpload, FaCheckCircle, FaFileAlt } from 'react-icons/fa';
+import { FaPlus, FaEdit, FaTrash, FaTimes, FaUpload, FaCheckCircle, FaFileAlt, FaExclamationTriangle } from 'react-icons/fa';
+import SeoHead from '../components/ui/SeoHead';
+
+const EMPTY_FORM = {
+  title: '',
+  slug: '',
+  coverImage: '',
+  coverImageAlt: '',
+  excerpt: '',
+  content: '',
+  author: 'Zarko Sportswear Editorial',
+  tags: '',
+  seoTitle: '',
+  metaDescription: '',
+  canonicalUrl: '',
+  robots: 'index, follow',
+  ogTitle: '',
+  ogDescription: '',
+  ogImage: '',
+  primaryKeyword: '',
+  secondaryKeywords: '',
+};
+
+function slugifyInput(str) {
+  return String(str || '')
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)+/g, '');
+}
 
 export default function AdminBlogs() {
   const [blogs, setBlogs] = useState([]);
@@ -10,16 +39,8 @@ export default function AdminBlogs() {
   
   // Form/Modal state
   const [modalOpen, setModalOpen] = useState(false);
-  const [editingBlog, setEditingBlog] = useState(null); // null means creating new
-  const [form, setForm] = useState({
-    title: '',
-    slug: '',
-    coverImage: '',
-    excerpt: '',
-    content: '',
-    author: 'ZarkoWear Admin',
-    tags: ''
-  });
+  const [editingBlog, setEditingBlog] = useState(null);
+  const [form, setForm] = useState(EMPTY_FORM);
   
   const [uploadingImage, setUploadingImage] = useState(false);
 
@@ -42,15 +63,7 @@ export default function AdminBlogs() {
 
   const openCreateModal = () => {
     setEditingBlog(null);
-    setForm({
-      title: '',
-      slug: '',
-      coverImage: '',
-      excerpt: '',
-      content: '',
-      author: 'ZarkoWear Admin',
-      tags: ''
-    });
+    setForm(EMPTY_FORM);
     setModalOpen(true);
   };
 
@@ -60,10 +73,20 @@ export default function AdminBlogs() {
       title: blog.title || '',
       slug: blog.slug || '',
       coverImage: blog.coverImage || '',
+      coverImageAlt: blog.coverImageAlt || '',
       excerpt: blog.excerpt || '',
       content: blog.content || '',
-      author: blog.author || 'ZarkoWear Admin',
-      tags: blog.tags ? blog.tags.join(', ') : ''
+      author: blog.author || 'Zarko Sportswear Editorial',
+      tags: blog.tags ? blog.tags.join(', ') : '',
+      seoTitle: blog.seoTitle || '',
+      metaDescription: blog.metaDescription || '',
+      canonicalUrl: blog.canonicalUrl || '',
+      robots: blog.robots || 'index, follow',
+      ogTitle: blog.ogTitle || '',
+      ogDescription: blog.ogDescription || '',
+      ogImage: blog.ogImage || '',
+      primaryKeyword: blog.primaryKeyword || '',
+      secondaryKeywords: Array.isArray(blog.secondaryKeywords) ? blog.secondaryKeywords.join(', ') : (blog.secondaryKeywords || ''),
     });
     setModalOpen(true);
   };
@@ -84,6 +107,45 @@ export default function AdminBlogs() {
     }
   };
 
+  const resolvedSlug = form.slug.trim() || slugifyInput(form.title);
+  const effectiveSeoTitle = (form.seoTitle || form.title || '').trim();
+  const effectiveMetaDesc = (form.metaDescription || form.excerpt || '').trim();
+  const effectiveCanonical = (form.canonicalUrl || (resolvedSlug ? `https://www.zarkosportswear.com/blogs/${resolvedSlug}` : '')).trim();
+
+  const seoWarnings = useMemo(() => {
+    const warnings = [];
+    if (!effectiveSeoTitle) {
+      warnings.push('Missing SEO title or article title.');
+    } else if (effectiveSeoTitle.length > 67) {
+      warnings.push(`SEO Title is ${effectiveSeoTitle.length} chars (keep <= 67 chars to avoid search truncation).`);
+    }
+    if (!effectiveMetaDesc) {
+      warnings.push('Missing Meta Description or Excerpt.');
+    } else if (effectiveMetaDesc.length > 160) {
+      warnings.push(`Meta Description is ${effectiveMetaDesc.length} chars (recommended 140–160 chars).`);
+    } else if (effectiveMetaDesc.length < 110) {
+      warnings.push(`Meta Description is short (${effectiveMetaDesc.length} chars; aim for 140–160 chars).`);
+    }
+    if (form.coverImage && !form.coverImageAlt.trim()) {
+      warnings.push('Missing Cover Image Alt Text for image accessibility and SEO.');
+    }
+    if (form.content && !/<h2\b/i.test(form.content)) {
+      warnings.push('Body HTML has no <h2> section headings for clear semantic hierarchy.');
+    }
+    const otherBlogs = blogs.filter((b) => !editingBlog || b._id !== editingBlog._id);
+    if (resolvedSlug && otherBlogs.some((b) => (b.slug || '').toLowerCase() === resolvedSlug.toLowerCase())) {
+      warnings.push(`Duplicate slug "${resolvedSlug}" already exists on another article.`);
+    }
+    if (effectiveSeoTitle && otherBlogs.some((b) => ((b.seoTitle || b.title || '').trim().toLowerCase() === effectiveSeoTitle.toLowerCase()))) {
+      warnings.push('Duplicate SEO Title matches an existing article.');
+    }
+    const kw = form.primaryKeyword.trim().toLowerCase();
+    if (kw && otherBlogs.some((b) => (b.primaryKeyword || '').trim().toLowerCase() === kw)) {
+      warnings.push(`Potential keyword cannibalization: "${form.primaryKeyword}" is already assigned to another post.`);
+    }
+    return warnings;
+  }, [effectiveSeoTitle, effectiveMetaDesc, form.coverImage, form.coverImageAlt, form.content, form.primaryKeyword, resolvedSlug, blogs, editingBlog]);
+
   const handleFormSubmit = async (e) => {
     e.preventDefault();
     if (!form.title || !form.content || !form.excerpt) {
@@ -93,6 +155,11 @@ export default function AdminBlogs() {
 
     const payload = {
       ...form,
+      slug: resolvedSlug,
+      seoTitle: effectiveSeoTitle,
+      metaDescription: effectiveMetaDesc,
+      canonicalUrl: effectiveCanonical,
+      dateModified: new Date().toISOString(),
       tags: form.tags ? form.tags.split(',').map(t => t.trim()).filter(Boolean) : []
     };
 
@@ -130,6 +197,7 @@ export default function AdminBlogs() {
 
   return (
     <div className="max-w-6xl mx-auto px-4 py-8">
+      <SeoHead title="Manage Blogs & SEO | ZARKO Admin" robots="noindex, nofollow" />
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-4">
         <div>
           <h1 className="text-2xl font-black text-indigo-950 uppercase tracking-tight" style={{ fontFamily: "'Outfit', sans-serif" }}>
@@ -325,6 +393,143 @@ export default function AdminBlogs() {
                     </div>
                   )}
                 </div>
+                <div className="mt-3">
+                  <label className="block mb-1.5 text-slate-500 uppercase tracking-wider text-[10px]">Cover Image Alt Text</label>
+                  <input
+                    type="text"
+                    value={form.coverImageAlt}
+                    onChange={(e) => setForm(prev => ({ ...prev, coverImageAlt: e.target.value }))}
+                    placeholder="Describe what the image shows (e.g. Custom sublimated blue soccer jersey front view)"
+                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none transition-colors"
+                  />
+                </div>
+              </div>
+
+              {/* Search & Social Metadata (SEO Panel) */}
+              <div className="p-4 sm:p-5 bg-slate-50 border border-slate-200 rounded-2xl space-y-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
+                  <span className="text-[11px] font-black uppercase tracking-wider text-indigo-950">
+                    Search &amp; Social Metadata (SEO)
+                  </span>
+                  <span className="text-[10px] text-slate-500">
+                    Technical clarity &amp; SERP preview (not a ranking score)
+                  </span>
+                </div>
+
+                {/* Live SERP Preview */}
+                <div className="bg-white border border-slate-200 rounded-xl p-4 space-y-1">
+                  <div className="text-[10px] uppercase tracking-wider text-slate-400">Google Search Preview</div>
+                  <div className="text-[11px] text-emerald-700 truncate">{effectiveCanonical || 'https://www.zarkosportswear.com/blogs/your-slug'}</div>
+                  <div className="text-sm font-bold text-indigo-700 truncate">{effectiveSeoTitle || 'Article SEO Title | ZARKO'}</div>
+                  <div className="text-xs text-slate-600 line-clamp-2">{effectiveMetaDesc || 'Meta description summary appears here...'}</div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <div className="flex justify-between mb-1.5">
+                      <label className="text-slate-500 uppercase tracking-wider text-[10px]">SEO Title (Max 67 chars)</label>
+                      <span className={`text-[10px] ${effectiveSeoTitle.length > 67 ? 'text-rose-600 font-bold' : 'text-slate-500'}`}>
+                        {effectiveSeoTitle.length}/67
+                      </span>
+                    </div>
+                    <input
+                      type="text"
+                      value={form.seoTitle}
+                      onChange={(e) => setForm(prev => ({ ...prev, seoTitle: e.target.value }))}
+                      placeholder="Unique concise title | ZARKO"
+                      className="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block mb-1.5 text-slate-500 uppercase tracking-wider text-[10px]">Robots Directive</label>
+                    <select
+                      value={form.robots}
+                      onChange={(e) => setForm(prev => ({ ...prev, robots: e.target.value }))}
+                      className="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none"
+                    >
+                      <option value="index, follow">index, follow (Public)</option>
+                      <option value="noindex, nofollow">noindex, nofollow (Draft / Utility)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <div className="flex justify-between mb-1.5">
+                    <label className="text-slate-500 uppercase tracking-wider text-[10px]">Meta Description (140–160 chars)</label>
+                    <span className={`text-[10px] ${effectiveMetaDesc.length > 160 ? 'text-rose-600 font-bold' : 'text-slate-500'}`}>
+                      {effectiveMetaDesc.length}/160
+                    </span>
+                  </div>
+                  <textarea
+                    rows={2}
+                    value={form.metaDescription}
+                    onChange={(e) => setForm(prev => ({ ...prev, metaDescription: e.target.value }))}
+                    placeholder="Summarize the real value of this guide in 140–160 characters..."
+                    className="w-full px-3 py-2 bg-white border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none"
+                  />
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block mb-1.5 text-slate-500 uppercase tracking-wider text-[10px]">Canonical URL</label>
+                    <input
+                      type="url"
+                      value={form.canonicalUrl}
+                      onChange={(e) => setForm(prev => ({ ...prev, canonicalUrl: e.target.value }))}
+                      placeholder="Auto-generated from slug if empty"
+                      className="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block mb-1.5 text-slate-500 uppercase tracking-wider text-[10px]">Primary Topic / Keyword Note</label>
+                    <input
+                      type="text"
+                      value={form.primaryKeyword}
+                      onChange={(e) => setForm(prev => ({ ...prev, primaryKeyword: e.target.value }))}
+                      placeholder="e.g. basketball jersey material"
+                      className="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none"
+                    />
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block mb-1.5 text-slate-500 uppercase tracking-wider text-[10px]">Secondary Keywords (Notes)</label>
+                    <input
+                      type="text"
+                      value={form.secondaryKeywords}
+                      onChange={(e) => setForm(prev => ({ ...prev, secondaryKeywords: e.target.value }))}
+                      placeholder="e.g. reversible mesh, GSM fabric"
+                      className="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="block mb-1.5 text-slate-500 uppercase tracking-wider text-[10px]">Open Graph Title (Optional)</label>
+                    <input
+                      type="text"
+                      value={form.ogTitle}
+                      onChange={(e) => setForm(prev => ({ ...prev, ogTitle: e.target.value }))}
+                      placeholder="Defaults to SEO Title"
+                      className="w-full px-3 py-2.5 bg-white border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none"
+                    />
+                  </div>
+                </div>
+
+                {seoWarnings.length > 0 && (
+                  <div className="p-3 bg-amber-50 border border-amber-200 rounded-xl space-y-1">
+                    <div className="flex items-center gap-1.5 text-[11px] font-bold text-amber-900">
+                      <FaExclamationTriangle size={12} />
+                      <span>Pre-Publish SEO Quality Checks ({seoWarnings.length})</span>
+                    </div>
+                    <ul className="list-disc pl-4 text-[11px] text-amber-800 space-y-0.5">
+                      {seoWarnings.map((w) => (
+                        <li key={w}>{w}</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
 
               {/* Excerpt */}
@@ -350,7 +555,7 @@ export default function AdminBlogs() {
                   value={form.content}
                   onChange={(e) => setForm(prev => ({ ...prev, content: e.target.value }))}
                   placeholder="Write the full body content here..."
-                  className="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none transition-colors font-mono"
+                  className="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:border-indigo-400 focus:outline-none transition-colors font-sans"
                 />
               </div>
 

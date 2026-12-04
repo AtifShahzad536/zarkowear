@@ -1,165 +1,209 @@
-import { StrictMode, StrictMode as ReactStrictMode, Suspense } from 'react'
-import { createRoot } from 'react-dom/client'
-import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom'
-import './index.css'
-import App from './App.jsx'
-import RequireAdmin from './components/admin/RequireAdmin.jsx'
-import { ToastProvider } from './components/Toast.jsx'
-import { Provider } from 'react-redux'
-import { store } from './store/index.js'
-import ErrorBoundary from './components/ErrorBoundary.jsx'
-import RouteErrorBoundary from './components/RouteErrorBoundary.jsx'
-import { lazyWithRetry } from './utils/lazyRetry.js'
+import { StrictMode, Suspense } from 'react';
+import { createRoot } from 'react-dom/client';
+import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom';
+import './index.css';
+import App from './App.jsx';
+import RequireAdmin from './components/admin/RequireAdmin.jsx';
+import { ToastProvider } from './components/ui/ToastProvider.jsx';
+import { SiteConfigProvider } from './context/SiteConfigContext.jsx';
+import { Provider } from 'react-redux';
+import { store } from './store/index.js';
+import ErrorBoundary from './components/ui/ErrorBoundary.jsx';
+import RouteErrorBoundary from './components/ui/RouteErrorBoundary.jsx';
+import { lazyWithRetry } from './utils/lazy-retry.js';
 
-// Automatically reload stale pages if a new deployment changed asset hashes
 if (typeof window !== 'undefined') {
   window.addEventListener('vite:preloadError', (event) => {
     event.preventDefault();
-    console.warn('Vite asset preload failed (new deployment). Reloading page...');
     window.location.reload();
   });
 }
 
-import Home from './pages/Home.jsx'
-const ProductInquiry = lazyWithRetry(() => import('./components/Detail.jsx'), 'Detail')
-const Custom = lazyWithRetry(() => import('./pages/Custom.jsx'), 'Custom')
-const Contact = lazyWithRetry(() => import('./pages/Contact.jsx'), 'Contact')
-const About = lazyWithRetry(() => import('./pages/About.jsx'), 'About')
-const CategoryRoute = lazyWithRetry(() => import('./pages/CategoryRoute.jsx'), 'CategoryRoute')
-const AdminHome = lazyWithRetry(() => import('./pages/AdminHome.jsx'), 'AdminHome')
-const AdminLayout = lazyWithRetry(() => import('./components/admin/AdminLayout.jsx'), 'AdminLayout')
-const AdminLogin = lazyWithRetry(() => import('./pages/AdminLogin.jsx'), 'AdminLogin')
-const NotFound = lazyWithRetry(() => import('./pages/NotFound.jsx'), 'NotFound')
-const BuilderPage = lazyWithRetry(() => import('./pages/BuilderPage.jsx'), 'BuilderPage')
+import HomePage from './pages/HomePage.jsx';
+const ProductDetailView = lazyWithRetry(() => import('./components/detail/ProductDetailView.jsx'), 'ProductDetailView');
+const CustomOrderPage = lazyWithRetry(() => import('./pages/CustomOrderPage.jsx'), 'CustomOrderPage');
+const ContactPage = lazyWithRetry(() => import('./pages/ContactPage.jsx'), 'ContactPage');
+const AboutPage = lazyWithRetry(() => import('./pages/AboutPage.jsx'), 'AboutPage');
+const RegisterClubStorePage = lazyWithRetry(() => import('./pages/RegisterClubStorePage.jsx'), 'RegisterClubStorePage');
+const CategoryRoutePage = lazyWithRetry(() => import('./pages/CategoryRoutePage.jsx'), 'CategoryRoutePage');
+const AdminLayout = lazyWithRetry(() => import('./components/admin/AdminLayout.jsx'), 'AdminLayout');
+const AdminLogin = lazyWithRetry(() => import('./pages/AdminLogin.jsx'), 'AdminLogin');
+const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage.jsx'), 'NotFoundPage');
+const BuilderPage = lazyWithRetry(() => import('./pages/BuilderPage.jsx'), 'BuilderPage');
+const ModelSelectionPage = lazyWithRetry(() => import('./pages/ModelSelectionPage.jsx'), 'ModelSelectionPage');
+const BlogsPage = lazyWithRetry(() => import('./pages/BlogsPage.jsx'), 'BlogsPage');
+const BlogDetailPage = lazyWithRetry(() => import('./pages/BlogDetailPage.jsx'), 'BlogDetailPage');
+const PrivacyPolicyPage = lazyWithRetry(() => import('./pages/PrivacyPolicyPage.jsx'), 'PrivacyPolicyPage');
+const TermsPage = lazyWithRetry(() => import('./pages/TermsPage.jsx'), 'TermsPage');
+const SportswearFabricsPage = lazyWithRetry(() => import('./pages/SportswearFabricsPage.jsx'), 'SportswearFabricsPage');
+const SublimationSportswearPage = lazyWithRetry(() => import('./pages/SublimationSportswearPage.jsx'), 'SublimationSportswearPage');
+const AllProductsPage = lazyWithRetry(() => import('./pages/AllProductsPage.jsx'), 'AllProductsPage');
+const ManufacturingPage = lazyWithRetry(() => import('./pages/ManufacturingPage.jsx'), 'ManufacturingPage');
+const ShippingPage = lazyWithRetry(() => import('./pages/ShippingPage.jsx'), 'ShippingPage');
+const FaqPage = lazyWithRetry(() => import('./pages/FaqPage.jsx'), 'FaqPage');
+const SearchPage = lazyWithRetry(() => import('./pages/SearchPage.jsx'), 'SearchPage');
+const DynamicCmsPage = lazyWithRetry(() => import('./pages/DynamicCmsPage.jsx'), 'DynamicCmsPage');
 
-const ModelSelectionPage = lazyWithRetry(() => import('./pages/ModelSelectionPage.jsx'), 'ModelSelection')
-const Blogs = lazyWithRetry(() => import('./pages/Blogs.jsx'), 'Blogs')
-const BlogDetail = lazyWithRetry(() => import('./pages/BlogDetail.jsx'), 'BlogDetail')
-const AdminBlogs = lazyWithRetry(() => import('./pages/AdminBlogs.jsx'), 'AdminBlogs')
-const PrivacyPolicy = lazyWithRetry(() => import('./pages/PrivacyPolicy.jsx'), 'PrivacyPolicy')
-const Terms = lazyWithRetry(() => import('./pages/Terms.jsx'), 'Terms')
+// Enterprise 16-Module Admin Workspaces
+const AdminDashboardPage = lazyWithRetry(() => import('./modules/admin/AdminDashboardPage.jsx'), 'AdminDashboardPage');
+const AdminPagesPage = lazyWithRetry(() => import('./modules/admin/AdminPagesPage.jsx'), 'AdminPagesPage');
+const AdminPageEditorPage = lazyWithRetry(() => import('./modules/admin/AdminPageEditorPage.jsx'), 'AdminPageEditorPage');
+const AdminNavigationPage = lazyWithRetry(() => import('./modules/admin/AdminNavigationPage.jsx'), 'AdminNavigationPage');
+const AdminProductsPage = lazyWithRetry(() => import('./modules/admin/AdminProductsPage.jsx'), 'AdminProductsPage');
+const AdminCategoriesPage = lazyWithRetry(() => import('./modules/admin/AdminCategoriesPage.jsx'), 'AdminCategoriesPage');
+const AdminInquiriesPage = lazyWithRetry(() => import('./modules/admin/AdminInquiriesPage.jsx'), 'AdminInquiriesPage');
+const AdminMediaPage = lazyWithRetry(() => import('./modules/admin/AdminMediaPage.jsx'), 'AdminMediaPage');
+const AdminSocialPage = lazyWithRetry(() => import('./modules/admin/AdminSocialPage.jsx'), 'AdminSocialPage');
+const AdminSeoPage = lazyWithRetry(() => import('./modules/admin/AdminSeoPage.jsx'), 'AdminSeoPage');
+const AdminSettingsPage = lazyWithRetry(() => import('./modules/admin/AdminSettingsPage.jsx'), 'AdminSettingsPage');
+const AdminBlogsPage = lazyWithRetry(() => import('./modules/admin/AdminBlogsPage.jsx'), 'AdminBlogsPage');
+const AdminUsersPage = lazyWithRetry(() => import('./modules/admin/AdminUsersPage.jsx'), 'AdminUsersPage');
+const AdminReportsPage = lazyWithRetry(() => import('./modules/admin/AdminReportsPage.jsx'), 'AdminReportsPage');
+const AdminNotificationsPage = lazyWithRetry(() => import('./modules/admin/AdminNotificationsPage.jsx'), 'AdminNotificationsPage');
+const AdminActivityLogsPage = lazyWithRetry(() => import('./modules/admin/AdminActivityLogsPage.jsx'), 'AdminActivityLogsPage');
+const AdminSystemPage = lazyWithRetry(() => import('./modules/admin/AdminSystemPage.jsx'), 'AdminSystemPage');
 
-
-// Define routes
 const router = createBrowserRouter([
   {
-    path: "/",
+    path: '/',
     element: <App />,
     errorElement: <RouteErrorBoundary />,
     children: [
-      { path: "admin/login", element: <AdminLogin /> },
-      { index: true, element: <Home /> },
-      { path: "about", element: <About /> },
-      { path: "about-us", element: <About /> },
-      { path: "contact", element: <Contact /> },       // ✅ Contact Us
-      { path: "custom", element: <Custom /> }, // ✅ Custom Orders
-      { path: "detail", element: <ProductInquiry /> },
-      { path: "blogs", element: <Blogs /> },
-      { path: "blogs/:slug", element: <BlogDetail /> },
-      { path: "blog", element: <Navigate to="/blogs" replace /> },
-      { path: "blog/:slug", element: <Navigate to="/blogs" replace /> },
-      { path: "custom-sportswear-:state", element: <Navigate to="/custom" replace /> },
-      { path: "privacy-policy", element: <PrivacyPolicy /> },
-      { path: "terms", element: <Terms /> },
+      { path: 'admin/login', element: <AdminLogin /> },
+      { index: true, element: <HomePage /> },
+      { path: 'about', element: <AboutPage /> },
+      { path: 'about-us', element: <AboutPage /> },
+      { path: 'contact', element: <ContactPage /> },
+      { path: 'custom', element: <CustomOrderPage /> },
+      { path: 'register-club-store', element: <RegisterClubStorePage /> },
+      { path: 'register', element: <Navigate to="/register-club-store" replace /> },
+      { path: 'detail', element: <ProductDetailView /> },
+      { path: 'blogs', element: <BlogsPage /> },
+      { path: 'blogs/:slug', element: <BlogDetailPage /> },
+      { path: 'blog', element: <Navigate to="/blogs" replace /> },
+      { path: 'blog/:slug', element: <Navigate to="/blogs" replace /> },
+      { path: 'custom-sportswear-:state', element: <Navigate to="/custom" replace /> },
+      { path: 'privacy-policy', element: <PrivacyPolicyPage /> },
+      { path: 'terms', element: <TermsPage /> },
+      { path: 'sportswear-fabrics', element: <SportswearFabricsPage /> },
+      { path: 'fabric', element: <SportswearFabricsPage /> },
+      { path: 'sublimation-sportswear', element: <SublimationSportswearPage /> },
+      { path: 'products', element: <AllProductsPage /> },
+      { path: 'manufacturing', element: <ManufacturingPage /> },
+      { path: 'how-it-works', element: <ManufacturingPage /> },
+      { path: 'shipping', element: <ShippingPage /> },
+      { path: 'faq', element: <FaqPage /> },
+      { path: 'search', element: <SearchPage /> },
+      { path: 'p/:slug', element: <DynamicCmsPage /> },
 
-      // ✅ Sports Kits (301 Permanent Redirects from short slugs to Canonical Competitor URLs)
-      { path: "football", element: <Navigate to="/custom-football-uniforms" replace /> },
-      { path: "custom-football-uniforms", element: <CategoryRoute slug="football" /> },
-      { path: "wrestling", element: <Navigate to="/custom-wrestling-singlets" replace /> },
-      { path: "custom-wrestling-gear", element: <Navigate to="/custom-wrestling-singlets" replace /> },
-      { path: "custom-wrestling-singlets-manufacturer", element: <Navigate to="/custom-wrestling-singlets" replace /> },
-      { path: "cricket", element: <Navigate to="/custom-cricket-uniforms" replace /> },
-      { path: "basketball", element: <Navigate to="/custom-basketball-uniforms" replace /> },
-      { path: "custom-basketball-uniforms", element: <CategoryRoute slug="basketball" /> },
-      { path: "hockey", element: <CategoryRoute slug="hockey" /> },
-      { path: "rugby", element: <Navigate to="/custom-rugby-uniforms" replace /> },
-      { path: "tennis", element: <Navigate to="/custom-tennis-apparel" replace /> },
-      { path: "running", element: <Navigate to="/custom-running-apparel" replace /> },
-      { path: "gym", element: <Navigate to="/custom-gym-fitness-wear" replace /> },
-      { path: "oem-private-label-sportswear", element: <Navigate to="/custom-gym-fitness-wear" replace /> },
-      { path: "private-label-activewear-low-moq", element: <Navigate to="/custom-gym-fitness-wear" replace /> },
-      { path: "softball", element: <Navigate to="/custom-softball-uniforms" replace /> },
-      { path: "custom-softball-uniforms", element: <CategoryRoute slug="softball" /> },
-      { path: "soccer", element: <Navigate to="/custom-soccer-uniforms" replace /> },
-      { path: "custom-soccer-uniforms", element: <CategoryRoute slug="soccer" /> },
-      { path: "sublimated-soccer-jerseys-wholesale", element: <Navigate to="/custom-soccer-uniforms" replace /> },
-      { path: "goalkeeper", element: <Navigate to="/custom-goalkeeper-uniforms" replace /> },
-      { path: "custom-goalkeeper-uniforms", element: <CategoryRoute slug="goalkeeper" /> },
-      { path: "volleyball", element: <Navigate to="/custom-volleyball-uniforms" replace /> },
-      { path: "custom-volleyball-uniforms", element: <CategoryRoute slug="volleyball" /> },
-      { path: "ice-hockey", element: <Navigate to="/custom-ice-hockey-uniforms" replace /> },
-      { path: "baseball", element: <Navigate to="/custom-baseball-uniforms" replace /> },
-      { path: "custom-baseball-uniforms", element: <CategoryRoute slug="baseball" /> },
-      { path: "lacrosse", element: <Navigate to="/custom-lacrosse-uniforms" replace /> },
-      { path: "streetwear", element: <Navigate to="/custom-streetwear-apparel" replace /> },
-      { path: "sports-wears", element: <Navigate to="/custom-streetwear-apparel" replace /> },
+      // Sports Catalogs & Redirects
+      { path: 'football', element: <Navigate to="/custom-football-uniforms" replace /> },
+      { path: 'custom-football-uniforms', element: <CategoryRoutePage slug="football" /> },
+      { path: 'wrestling', element: <Navigate to="/custom-wrestling-singlets" replace /> },
+      { path: 'custom-wrestling-gear', element: <Navigate to="/custom-wrestling-singlets" replace /> },
+      { path: 'custom-wrestling-singlets-manufacturer', element: <Navigate to="/custom-wrestling-singlets" replace /> },
+      { path: 'custom-wrestling-singlets', element: <CategoryRoutePage slug="wrestling" /> },
+      { path: 'cricket', element: <Navigate to="/custom-cricket-uniforms" replace /> },
+      { path: 'custom-cricket-uniforms', element: <CategoryRoutePage slug="cricket" /> },
+      { path: 'basketball', element: <Navigate to="/custom-basketball-uniforms" replace /> },
+      { path: 'custom-basketball-uniforms', element: <CategoryRoutePage slug="basketball" /> },
+      { path: 'hockey', element: <Navigate to="/custom-ice-hockey-uniforms" replace /> },
+      { path: 'rugby', element: <Navigate to="/custom-rugby-uniforms" replace /> },
+      { path: 'custom-rugby-uniforms', element: <CategoryRoutePage slug="rugby" /> },
+      { path: 'tennis', element: <Navigate to="/custom-tennis-apparel" replace /> },
+      { path: 'custom-tennis-apparel', element: <CategoryRoutePage slug="tennis" /> },
+      { path: 'running', element: <Navigate to="/custom-running-apparel" replace /> },
+      { path: 'custom-running-apparel', element: <CategoryRoutePage slug="running" /> },
+      { path: 'gym', element: <Navigate to="/custom-gym-fitness-wear" replace /> },
+      { path: 'custom-gym-fitness-wear', element: <CategoryRoutePage slug="gym" /> },
+      { path: 'oem-private-label-sportswear', element: <Navigate to="/custom-gym-fitness-wear" replace /> },
+      { path: 'private-label-activewear-low-moq', element: <Navigate to="/custom-gym-fitness-wear" replace /> },
+      { path: 'softball', element: <Navigate to="/custom-softball-uniforms" replace /> },
+      { path: 'custom-softball-uniforms', element: <CategoryRoutePage slug="softball" /> },
+      { path: 'soccer', element: <Navigate to="/custom-soccer-uniforms" replace /> },
+      { path: 'custom-soccer-uniforms', element: <CategoryRoutePage slug="soccer" /> },
+      { path: 'sublimated-soccer-jerseys-wholesale', element: <Navigate to="/custom-soccer-uniforms" replace /> },
+      { path: 'goalkeeper', element: <Navigate to="/custom-goalkeeper-uniforms" replace /> },
+      { path: 'custom-goalkeeper-uniforms', element: <CategoryRoutePage slug="goalkeeper" /> },
+      { path: 'volleyball', element: <Navigate to="/custom-volleyball-uniforms" replace /> },
+      { path: 'custom-volleyball-uniforms', element: <CategoryRoutePage slug="volleyball" /> },
+      { path: 'ice-hockey', element: <Navigate to="/custom-ice-hockey-uniforms" replace /> },
+      { path: 'custom-ice-hockey-uniforms', element: <CategoryRoutePage slug="ice-hockey" /> },
+      { path: 'baseball', element: <Navigate to="/custom-baseball-uniforms" replace /> },
+      { path: 'custom-baseball-uniforms', element: <CategoryRoutePage slug="baseball" /> },
+      { path: 'lacrosse', element: <Navigate to="/custom-lacrosse-uniforms" replace /> },
+      { path: 'custom-lacrosse-uniforms', element: <CategoryRoutePage slug="lacrosse" /> },
+      { path: 'streetwear', element: <Navigate to="/custom-streetwear-apparel" replace /> },
+      { path: 'custom-streetwear-apparel', element: <CategoryRoutePage slug="streetwear" /> },
+      { path: 'sports-wears', element: <Navigate to="/custom-streetwear-apparel" replace /> },
 
-      // ✅ Accessories
-      { path: "shoes", element: <CategoryRoute slug="shoes" /> },
-      { path: "gloves", element: <CategoryRoute slug="gloves" /> },
-      { path: "caps", element: <CategoryRoute slug="caps" /> },
-      { path: "bags", element: <CategoryRoute slug="bags" /> },
-      { path: "headwear", element: <Navigate to="/caps" replace /> },
-      { path: "varsity-jackets", element: <Navigate to="/custom" replace /> },
-      { path: "workwear", element: <Navigate to="/custom" replace /> },
+      // Accessories & Additional Categories
+      { path: 'shoes', element: <CategoryRoutePage slug="shoes" /> },
+      { path: 'gloves', element: <CategoryRoutePage slug="gloves" /> },
+      { path: 'custom-sports-gloves', element: <CategoryRoutePage slug="gloves" /> },
+      { path: 'caps', element: <CategoryRoutePage slug="caps" /> },
+      { path: 'custom-sports-caps-headwear', element: <CategoryRoutePage slug="caps" /> },
+      { path: 'bags', element: <CategoryRoutePage slug="bags" /> },
+      { path: 'custom-sports-gear-bags', element: <CategoryRoutePage slug="bags" /> },
+      { path: 'headwear', element: <Navigate to="/caps" replace /> },
+      { path: 'varsity-jackets', element: <Navigate to="/custom" replace /> },
+      { path: 'workwear', element: <Navigate to="/custom" replace /> },
+      { path: 'custom-esports-uniforms', element: <CategoryRoutePage slug="esports" /> },
+      { path: 'esports', element: <Navigate to="/custom-esports-uniforms" replace /> },
+      { path: 'custom-flag-football-uniforms', element: <CategoryRoutePage slug="flag-football" /> },
+      { path: 'flag-football', element: <Navigate to="/custom-flag-football-uniforms" replace /> },
+      { path: 'custom-field-hockey-uniforms', element: <CategoryRoutePage slug="field-hockey" /> },
+      { path: 'field-hockey', element: <Navigate to="/custom-field-hockey-uniforms" replace /> },
 
-      // ✅ Additional Competitor/SEO Parent Category Slugs
-      { path: "custom-cricket-uniforms", element: <CategoryRoute slug="cricket" /> },
-      { path: "custom-ice-hockey-uniforms", element: <CategoryRoute slug="ice-hockey" /> },
-      { path: "custom-lacrosse-uniforms", element: <CategoryRoute slug="lacrosse" /> },
-      { path: "custom-rugby-uniforms", element: <CategoryRoute slug="rugby" /> },
-      { path: "custom-tennis-apparel", element: <CategoryRoute slug="tennis" /> },
-      { path: "custom-running-apparel", element: <CategoryRoute slug="running" /> },
-      { path: "custom-gym-fitness-wear", element: <CategoryRoute slug="gym" /> },
-      { path: "custom-streetwear-apparel", element: <CategoryRoute slug="streetwear" /> },
-      { path: "custom-wrestling-singlets", element: <CategoryRoute slug="wrestling" /> },
-      { path: "custom-sports-caps-headwear", element: <CategoryRoute slug="caps" /> },
-      { path: "custom-sports-gear-bags", element: <CategoryRoute slug="bags" /> },
-      { path: "custom-sports-gloves", element: <CategoryRoute slug="gloves" /> },
-      { path: "custom-esports-uniforms", element: <CategoryRoute slug="esports" /> },
-      { path: "esports", element: <Navigate to="/custom-esports-uniforms" replace /> },
-      { path: "custom-flag-football-uniforms", element: <CategoryRoute slug="flag-football" /> },
-      { path: "flag-football", element: <Navigate to="/custom-flag-football-uniforms" replace /> },
-      { path: "custom-field-hockey-uniforms", element: <CategoryRoute slug="field-hockey" /> },
-      { path: "field-hockey", element: <Navigate to="/custom-field-hockey-uniforms" replace /> },
+      // Hierarchical Product Detail Route
+      { path: ':categorySlug/:productSlug', element: <ProductDetailView /> },
 
-      // ✅ Hierarchical Product Detail Routes (Matching Competitor Hamco SEO Architecture)
-      // e.g. /custom-baseball-uniforms/custom-baseball-cage-batting-jackets-01
-      // e.g. /baseball/custom-baseball-cage-batting-jackets-01
-      { path: ":categorySlug/:productSlug", element: <ProductInquiry /> },
+      // 3D Builder Routes
+      { path: 'builder', element: <BuilderPage /> },
+      { path: 'builder/models', element: <ModelSelectionPage /> },
+      { path: 'builder/:id', element: <BuilderPage /> },
 
-      // ✅ 3D Jersey Builder
-      { path: "builder", element: <BuilderPage /> },
-      { path: "builder/models", element: <ModelSelectionPage /> },
-      { path: "builder/:id", element: <BuilderPage /> },
+      // Admin Routes
       {
-        path: "admin",
+        path: 'admin',
         element: <RequireAdmin />,
         children: [
           {
-            path: "",
+            path: '',
             element: <AdminLayout />,
             children: [
-              { path: "home", element: <AdminHome /> },
-              { path: "testimonials", element: <AdminHome /> },
-              { path: "top-selling", element: <AdminHome /> },
-              { path: "blogs", element: <AdminBlogs /> },
-            ]
-          }
-        ]
+              { index: true, element: <AdminDashboardPage /> },
+              { path: 'pages', element: <AdminPagesPage /> },
+              { path: 'pages/:id', element: <AdminPageEditorPage /> },
+              { path: 'navigation', element: <AdminNavigationPage /> },
+              { path: 'products', element: <AdminProductsPage /> },
+              { path: 'categories', element: <AdminCategoriesPage /> },
+              { path: 'inquiries', element: <AdminInquiriesPage /> },
+              { path: 'media', element: <AdminMediaPage /> },
+              { path: 'social', element: <AdminSocialPage /> },
+              { path: 'seo', element: <AdminSeoPage /> },
+              { path: 'settings', element: <AdminSettingsPage /> },
+              { path: 'home', element: <AdminSettingsPage /> },
+              { path: 'testimonials', element: <AdminSettingsPage /> },
+              { path: 'top-selling', element: <AdminSettingsPage /> },
+              { path: 'blogs', element: <AdminBlogsPage /> },
+              { path: 'users', element: <AdminUsersPage /> },
+              { path: 'reports', element: <AdminReportsPage /> },
+              { path: 'notifications', element: <AdminNotificationsPage /> },
+              { path: 'activity-logs', element: <AdminActivityLogsPage /> },
+              { path: 'system', element: <AdminSystemPage /> },
+            ],
+          },
+        ],
       },
-      { path: '*', element: <NotFound /> },
+      { path: '*', element: <NotFoundPage /> },
     ],
   },
-])
+]);
 
-// SEO-friendly loading fallback
-const SEOLoadingFallback = () => (
-  <div className="min-h-screen flex items-center justify-center">
-    <div className="text-center">
-      <div className="inline-block w-8 h-8 border-2 border-indigo-500 border-t-transparent rounded-full animate-spin mb-4"></div>
-      <p className="text-sm text-gray-600">Loading Zarko Sportswear...</p>
-    </div>
+const LoadingFallback = () => (
+  <div className="min-h-screen bg-white text-black flex items-center justify-center font-sans text-xs uppercase tracking-widest">
+    Loading Zarko Sportswear...
   </div>
 );
 
@@ -167,38 +211,14 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Provider store={store}>
       <ErrorBoundary>
-        <Suspense fallback={<SEOLoadingFallback />}>
-          <ToastProvider>
-            <RouterProvider router={router} />
-          </ToastProvider>
+        <Suspense fallback={<LoadingFallback />}>
+          <SiteConfigProvider>
+            <ToastProvider>
+              <RouterProvider router={router} />
+            </ToastProvider>
+          </SiteConfigProvider>
         </Suspense>
       </ErrorBoundary>
     </Provider>
   </StrictMode>
-)
-
-// Bot detection for SEO-friendly loading
-if (typeof window !== 'undefined') {
-  // Detect common bot user agents
-  const botPatterns = [
-    /bot/i,
-    /spider/i,
-    /crawler/i,
-    /scraper/i,
-    /googlebot/i,
-    /bingbot/i,
-    /facebookexternalhit/i,
-    /twitterbot/i,
-    /linkedinbot/i,
-    /whatsapp/i
-  ];
-
-  const isBot = botPatterns.some(pattern => pattern.test(navigator.userAgent));
-  window.isBot = isBot;
-
-  // For bots, show minimal loading and render content faster
-  if (isBot) {
-    document.documentElement.style.setProperty('--loading-delay', '0ms');
-  }
-}
-
+);
