@@ -394,6 +394,95 @@ function buildSharedFooterHtml() {
         </div>`;
 }
 
+function buildSportSpecsMeta(route, h1) {
+  const specs = {
+    '/custom-football-uniforms': { fabric: '240–260 GSM Pro-Interlock & Dazzle Cowl', print: '4K Sublimation or Tackle Twill', compliance: 'NFHS & NCAA Compliant' },
+    '/custom-soccer-uniforms': { fabric: '150–160 GSM High-Filament Micro-Mesh', print: '4K Full-Dye Sublimation', compliance: 'FIFA / Club Cut Standards' },
+    '/custom-basketball-uniforms': { fabric: '160–190 GSM Open-Cell Mesh & Reversible Interlock', print: '4K Sublimation or Tackle Twill', compliance: 'NFHS & NCAA Compliant' },
+    '/custom-wrestling-singlets': { fabric: '260–280 GSM 4-Way Stretch Lycra', print: 'Zero-Crack Dye Sublimation', compliance: 'NFHS & USA Wrestling Compliant' },
+    '/custom-rugby-uniforms': { fabric: '280–320 GSM Reinforced Poly-Elastane', print: 'Sublimation + Bar-Tacked Seams', compliance: 'Match-Grade Collision Cut' },
+    '/custom-baseball-uniforms': { fabric: '220–250 GSM Double-Knit & Pin-Mesh', print: 'Tackle Twill or Full Sublimation', compliance: 'NFHS & Travel Ball Ready' },
+    '/custom-softball-uniforms': { fabric: '160–220 GSM Moisture-Wicking Interlock', print: '4K Full-Dye Sublimation', compliance: 'Fastpitch & Racerback Cuts' },
+    '/custom-volleyball-uniforms': { fabric: '180–220 GSM 4-Way Stretch Poly-Spandex', print: '4K Sublimation', compliance: 'Contrasting Libero Kit Options' },
+    '/custom-lacrosse-uniforms': { fabric: '160–220 GSM Pinhole Mesh & Interlock', print: 'Sublimation & Reversible Pinnies', compliance: 'USA Lacrosse & NFHS Ready' },
+    '/custom-ice-hockey-uniforms': { fabric: '220–260 GSM Heavy Pro-Knit Sweater', print: 'Sublimation or Tackle Twill Crest', compliance: 'Double-Layer Elbows & Goalie Cuts' },
+    '/custom-flag-football-uniforms': { fabric: '180 GSM Zero-Snag Stretch Interlock', print: '4K Full-Dye Sublimation', compliance: 'Pocketless Shorts & 7v7 Fit' },
+    '/custom-esports-uniforms': { fabric: '160 GSM Cooling Anti-Snag Micro-Mesh', print: '4K Full-Dye Sublimation', compliance: 'Seated Fit & Gamertag Ready' },
+    '/custom-field-hockey-uniforms': { fabric: '180 GSM Polyester + 220 GSM Skort Short', print: '4K Full-Dye Sublimation', compliance: 'NFHS & NCAA Compliant' },
+  };
+  return specs[route] || {
+    fabric: '150–320 GSM Custom Athletic Textiles',
+    print: '4K Full-Dye Sublimation, Tackle Twill & Embroidery',
+    compliance: `${h1} — Direct Sialkot Cut & Sew`,
+  };
+}
+
+function buildRouteJsonLd(route, meta, categoryProductsMap) {
+  if (route === '/404') return '';
+  if (meta.parentRoute) {
+    return JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Product',
+          name: meta.h1,
+          image: meta.image || 'https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp',
+          description: meta.description,
+          brand: { '@type': 'Brand', name: 'Zarko Sportswear' },
+          manufacturer: { '@type': 'Organization', name: 'Zarko Sportswear', address: { '@type': 'PostalAddress', addressLocality: 'Sialkot', addressCountry: 'PK' } },
+          offers: meta.price ? {
+            '@type': 'Offer',
+            priceCurrency: 'USD',
+            price: String(meta.price),
+            availability: 'https://schema.org/InStock',
+            url: meta.canonical,
+          } : undefined,
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: meta.parentLabel || 'Category', item: `${BASE_URL}${meta.parentRoute}` },
+            { '@type': 'ListItem', position: 3, name: meta.h1, item: meta.canonical },
+          ],
+        },
+      ],
+    });
+  }
+  if (categoryProductsMap.has(route)) {
+    return JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'CollectionPage',
+          name: meta.h1,
+          description: meta.description,
+          url: meta.canonical,
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: meta.h1, item: meta.canonical },
+          ],
+        },
+      ],
+    });
+  }
+  if (route.startsWith('/blogs/')) {
+    return JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: meta.h1,
+      description: meta.description,
+      url: meta.canonical,
+      author: { '@type': 'Organization', name: 'Zarko Sportswear' },
+      publisher: { '@type': 'Organization', name: 'Zarko Sportswear', url: `${BASE_URL}/` },
+    });
+  }
+  return '';
+}
+
 function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) {
   if (route === '/') {
     const sportItems = Object.values(SPORT_CATEGORY_MAP)
@@ -406,9 +495,37 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
     const infoLinks = ['/products', '/custom', '/builder', '/builder/models', '/sportswear-fabrics', '/sublimation-sportswear', '/manufacturing', '/shipping', '/faq', '/register-club-store', '/about', '/contact', '/blogs', '/privacy-policy', '/terms']
       .map((r) => `<li><a href="${r}">${escapeHtml(routesData[r]?.h1 || r)}</a></li>`)
       .join('');
-    return `<section>
+    return `<section class="zarko-shell-kpis">
+          <div class="zarko-shell-kpi"><strong>15 SETS</strong><br/><span style="font-size:12px;color:#525252;">Low Factory Minimum Order</span></div>
+          <div class="zarko-shell-kpi"><strong>12 HOURS</strong><br/><span style="font-size:12px;color:#525252;">Free 3D Digital Mockup Proof</span></div>
+          <div class="zarko-shell-kpi"><strong>10–12 DAYS</strong><br/><span style="font-size:12px;color:#525252;">Cut, Sublimate &amp; Stitch Lead Time</span></div>
+          <div class="zarko-shell-kpi"><strong>DDP AIR</strong><br/><span style="font-size:12px;color:#525252;">Door-to-Door Duties Paid USA Delivery</span></div>
+        </section>
+        <section>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">How Custom Ordering Works</h2>
+          <ol style="margin:0;padding-left:18px;font-size:14px;color:#333;line-height:1.6;">
+            <li>Choose your sport uniform layout in our catalog or <a href="/builder"><strong>3D Custom Kit Builder</strong></a>.</li>
+            <li>Submit team colours, crests, and roster sizes for a free 12-hour digital proof.</li>
+            <li>Production in Motra, Sialkot using 150–320 GSM moisture-wicking textiles &amp; Japanese dye-sublimation inks.</li>
+            <li>Delivered Duty Paid (DDP) via DHL/FedEx air express directly to your school, club, or warehouse.</li>
+          </ol>
+        </section>
+        <section>
           <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Custom Sportswear by Sport</h2>
           <ul class="zarko-shell-links">${sportItems}</ul>
+        </section>
+        <section>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Athletic Fabric GSM Matrix</h2>
+          <table class="zarko-shell-table">
+            <thead><tr><th>Textile Grade</th><th>Weight</th><th>Best Used For</th></tr></thead>
+            <tbody>
+              <tr><td>Dri-FIT Air-Mesh</td><td>150–160 GSM</td><td>Soccer, Basketball, Cricket, Esports Jerseys</td></tr>
+              <tr><td>Performance Interlock</td><td>180–220 GSM</td><td>Flag Football, Volleyball, Lacrosse, Field Hockey</td></tr>
+              <tr><td>Pro-Interlock &amp; Dazzle</td><td>240–260 GSM</td><td>American Football, Ice Hockey Sweaters, Baseball Pants</td></tr>
+              <tr><td>4-Way Stretch Lycra</td><td>260–280 GSM</td><td>NFHS Wrestling Singlets &amp; Compression Gear</td></tr>
+              <tr><td>Collision Poly-Elastane</td><td>280–320 GSM</td><td>Match Rugby Jerseys &amp; Heavyweight Training Hoodies</td></tr>
+            </tbody>
+          </table>
         </section>
         <section>
           <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Factory Guides &amp; Tools</h2>
@@ -416,55 +533,103 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
         </section>`;
   }
 
+  if (route === '/404') {
+    return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <span>404 Page Not Found</span></nav>
+        <section style="border:1px solid #000;padding:24px;border-radius:6px;background:#fafafa;">
+          <h2 style="font-size:18px;text-transform:uppercase;margin:0 0 8px 0;">The Requested Page Was Not Found</h2>
+          <p style="font-size:14px;color:#333;margin:0 0 16px 0;">This URL may have moved or is unavailable. Explore our primary sport uniform catalogs below or request a direct quote.</p>
+          <p style="font-size:13px;"><a href="/"><strong>Back Home</strong></a> · <a href="/products">All Custom Uniforms</a> · <a href="/custom-wrestling-singlets">Custom Wrestling Singlets</a> · <a href="/custom-football-uniforms">Custom Football Uniforms</a> · <a href="/custom-soccer-uniforms">Custom Soccer Uniforms</a> · <a href="/custom">Start Custom Order</a></p>
+        </section>`;
+  }
+
   const categoryProducts = categoryProductsMap.get(route);
   if (categoryProducts && categoryProducts.length > 0) {
-    const productItems = categoryProducts
-      .map((p) => `<li><a href="${p.route}">${escapeHtml(p.name)}</a></li>`)
+    const specMeta = buildSportSpecsMeta(route, meta.h1);
+    const productCards = categoryProducts
+      .map((p) => `<article class="zarko-shell-card">
+          ${p.image ? `<a href="${p.route}"><img src="${escapeAttr(p.image)}" alt="${escapeAttr(p.name)}" width="240" height="180" loading="lazy" /></a>` : ''}
+          <div style="font-size:11px;text-transform:uppercase;color:#525252;">${escapeHtml(p.category || 'Teamwear')} · MOQ 15</div>
+          <h3 style="font-size:14px;font-weight:700;margin:0;text-transform:uppercase;"><a href="${p.route}">${escapeHtml(p.name)}</a></h3>
+          ${p.t4 ? `<div style="font-size:12px;font-weight:600;">From ${escapeHtml(p.t4)} <span style="color:#525252;font-weight:400;">(Wholesale)</span></div>` : ''}
+        </article>`)
       .join('');
     return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <a href="/products">All Products</a> / <span>${escapeHtml(meta.h1)}</span></nav>
+        <section class="zarko-shell-kpis">
+          <div class="zarko-shell-kpi"><strong>FABRIC SPEC</strong><br/><span style="font-size:12px;color:#525252;">${escapeHtml(specMeta.fabric)}</span></div>
+          <div class="zarko-shell-kpi"><strong>DECORATION</strong><br/><span style="font-size:12px;color:#525252;">${escapeHtml(specMeta.print)}</span></div>
+          <div class="zarko-shell-kpi"><strong>COMPLIANCE</strong><br/><span style="font-size:12px;color:#525252;">${escapeHtml(specMeta.compliance)}</span></div>
+          <div class="zarko-shell-kpi"><strong>MOQ &amp; DELIVERY</strong><br/><span style="font-size:12px;color:#525252;">15 Sets · 12h Mockup · DDP Air</span></div>
+        </section>
         <section>
-          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">${escapeHtml(meta.h1)} Catalog (${categoryProducts.length})</h2>
-          <ul class="zarko-shell-links">${productItems}</ul>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 14px 0;">${escapeHtml(meta.h1)} Catalog (${categoryProducts.length} Styles)</h2>
+          <div class="zarko-shell-grid">${productCards}</div>
         </section>`;
   }
 
   if (route === '/products') {
     const productItems = allProductsList
-      .map((p) => `<li><a href="${p.route}">${escapeHtml(p.name)}</a></li>`)
+      .map((p) => `<li><a href="${p.route}">${escapeHtml(p.name)}</a>${p.t4 ? ` <span style="color:#525252;">(${escapeHtml(p.t4)}+)</span>` : ''}</li>`)
       .join('');
-    return `<section>
-          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Complete Custom Uniform Catalog (${allProductsList.length})</h2>
+    return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <span>All Products</span></nav>
+        <section>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Complete Custom Uniform Catalog (${allProductsList.length} Styles)</h2>
           <ul class="zarko-shell-links">${productItems}</ul>
         </section>`;
   }
 
   if (route === '/blogs') {
-    const blogLinks = Object.entries(routesData)
+    const blogCards = Object.entries(routesData)
       .filter(([r]) => r.startsWith('/blogs/'))
-      .map(([r, m]) => `<li><a href="${r}">${escapeHtml(m.h1)}</a></li>`)
+      .map(([r, m]) => `<article class="zarko-shell-card"><h3 style="font-size:16px;margin:0;"><a href="${r}">${escapeHtml(m.h1)}</a></h3><p style="font-size:13px;color:#525252;margin:0;">${escapeHtml(m.description)}</p></article>`)
       .join('');
-    return `<section>
+    return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <span>Blogs &amp; Buying Guides</span></nav>
+        <section>
           <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">All Teamwear &amp; Manufacturing Guides</h2>
-          <ul class="zarko-shell-links">${blogLinks}</ul>
+          <div class="zarko-shell-grid">${blogCards}</div>
         </section>`;
   }
 
   if (meta.parentRoute) {
     const related = (categoryProductsMap.get(meta.parentRoute) || [])
       .filter((p) => p.route !== route)
-      .slice(0, 12)
+      .slice(0, 8)
       .map((p) => `<li><a href="${p.route}">${escapeHtml(p.name)}</a></li>`)
       .join('');
     return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <a href="${meta.parentRoute}">${escapeHtml(meta.parentLabel || 'Category')}</a> / <span>${escapeHtml(meta.h1)}</span></nav>
-        <p style="font-size:14px;color:#333;">${escapeHtml(meta.description)} <a href="/custom">Start Custom Order</a> · <a href="/builder">Open 3D Builder</a> · <a href="/contact">Request Free 12h Mockup</a></p>
+        <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:start;">
+          ${meta.image ? `<div style="border:1px solid #e5e5e5;border-radius:6px;background:#fafafa;padding:24px;text-align:center;"><img src="${escapeAttr(meta.image)}" alt="${escapeAttr(meta.h1)}" width="360" height="360" style="max-width:100%;height:auto;object-fit:contain;" /></div>` : ''}
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <p style="font-size:14px;color:#333;margin:0;">${escapeHtml(meta.description)}</p>
+            <table class="zarko-shell-table">
+              <thead><tr><th>Order Quantity</th><th>Factory Direct Price</th><th>Turnaround</th></tr></thead>
+              <tbody>
+                <tr><td>15–49 Sets (MOQ)</td><td>${escapeHtml(meta.t1 || 'Custom Quote')}</td><td>10–12 Business Days</td></tr>
+                <tr><td>50–99 Sets</td><td>${escapeHtml(meta.t2 || 'Custom Quote')}</td><td>10–12 Business Days</td></tr>
+                <tr><td>100–249 Sets</td><td>${escapeHtml(meta.t3 || 'Custom Quote')}</td><td>12–15 Business Days</td></tr>
+                <tr><td>250+ Sets (Club/School)</td><td>${escapeHtml(meta.t4 || 'Custom Quote')}</td><td>14–18 Business Days</td></tr>
+              </tbody>
+            </table>
+            <p style="font-size:13px;margin:0;"><a href="/custom"><strong>Start Custom Order</strong></a> · <a href="/builder">Open 3D Builder</a> · <a href="/contact">Request Free 12h Mockup</a></p>
+          </div>
+        </section>
         ${related ? `<section><h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">More in ${escapeHtml(meta.parentLabel || 'This Category')}</h2><ul class="zarko-shell-links">${related}</ul></section>` : ''}`;
   }
 
   return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <span>${escapeHtml(meta.h1)}</span></nav>
-      <p style="font-size:14px;color:#333;">${escapeHtml(meta.description)} <a href="/custom">Start Custom Order</a> · <a href="/products">Browse All Products</a> · <a href="/contact">Get a Quote</a></p>`;
+      <section style="border:1px solid #e5e5e5;padding:20px;border-radius:6px;">
+        <h2 style="font-size:16px;text-transform:uppercase;margin:0 0 10px 0;">Factory Direct Specifications &amp; Ordering</h2>
+        <p style="font-size:14px;color:#333;margin:0 0 14px 0;">${escapeHtml(meta.description)}</p>
+        <ul style="font-size:13px;color:#333;margin:0 0 14px 0;padding-left:18px;line-height:1.7;">
+          <li><strong>Minimum Order:</strong> 15 sets / pieces per design (Youth XS to Adult 4XL mixed sizing)</li>
+          <li><strong>Mockup Speed:</strong> Free 3D digital design proof delivered in 12 hours</li>
+          <li><strong>Manufacturing:</strong> In-house cut-and-sew, 4K sublimation, and tackle twill in Sialkot, Pakistan</li>
+          <li><strong>Logistics:</strong> Door-to-door Delivered Duty Paid (DDP) air shipping to USA, UK, Canada &amp; Australia</li>
+        </ul>
+        <p style="font-size:13px;margin:0;"><a href="/custom"><strong>Start Custom Order</strong></a> · <a href="/products">Browse All Products</a> · <a href="/contact">WhatsApp +92 303 9200750</a></p>
+      </section>`;
 }
 
-function buildRouteHtml(baseHtml, route, meta, shellLinksHtml, footerHtml) {
+function buildRouteHtml(baseHtml, route, meta, shellLinksHtml, footerHtml, jsonLd = '') {
   let html = baseHtml;
 
   html = html.replace(/<title>[^]*?<\/title>/i, `<title>${escapeHtml(meta.title)}</title>`);
@@ -472,6 +637,16 @@ function buildRouteHtml(baseHtml, route, meta, shellLinksHtml, footerHtml) {
     /<meta\s+name="description"\s+content="[^]*?"\s*\/?>/i,
     `<meta name="description"\n    content="${escapeAttr(meta.description)}" />`
   );
+  if (meta.robots) {
+    html = html.replace(
+      /<meta\s+name="robots"\s+content="[^]*?"\s*\/?>/i,
+      `<meta name="robots" content="${escapeAttr(meta.robots)}" />`
+    );
+    html = html.replace(
+      /<meta\s+name="googlebot"\s+content="[^]*?"\s*\/?>/i,
+      `<meta name="googlebot" content="${escapeAttr(meta.robots)}" />`
+    );
+  }
   html = html.replace(
     /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i,
     `<link rel="canonical" href="${meta.canonical}" />`
@@ -497,6 +672,12 @@ function buildRouteHtml(baseHtml, route, meta, shellLinksHtml, footerHtml) {
     /<meta\s+property="og:description"\s+content="[^]*?"\s*\/?>/i,
     `<meta property="og:description"\n    content="${escapeAttr(meta.description)}" />`
   );
+  if (meta.image) {
+    html = html.replace(
+      /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i,
+      `<meta property="og:image" content="${escapeAttr(meta.image)}" />`
+    );
+  }
 
   html = html.replace(
     /<meta\s+name="twitter:url"\s+content="[^"]*"\s*\/?>/i,
@@ -510,23 +691,31 @@ function buildRouteHtml(baseHtml, route, meta, shellLinksHtml, footerHtml) {
     /<meta\s+name="twitter:description"\s+content="[^]*?"\s*\/?>/i,
     `<meta name="twitter:description"\n    content="${escapeAttr(meta.description)}" />`
   );
+  if (meta.image) {
+    html = html.replace(
+      /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i,
+      `<meta name="twitter:image" content="${escapeAttr(meta.image)}" />`
+    );
+  }
+  if (jsonLd) {
+    html = html.replace(
+      '</head>',
+      `  <script type="application/ld+json" data-seo-head="prerender">${jsonLd}</script>\n</head>`
+    );
+  }
 
   html = html.replace(
     /<h1\s+class="zarko-shell-title">[^]*?<\/h1>/i,
     `<h1 class="zarko-shell-title">${escapeHtml(meta.h1)}</h1>`
   );
+  html = html.replace(
+    /<p\s+class="zarko-shell-lead"[^>]*>[^]*?<\/p>/i,
+    `<p class="zarko-shell-lead" style="color: #525252; font-size: 16px; max-width: 720px; margin: 0;">${escapeHtml(meta.description)}</p>`
+  );
   html = html.replace('<!-- PRERENDER_LINKS -->', shellLinksHtml || '');
   html = html.replace('<!-- PRERENDER_FOOTER -->', footerHtml || '');
+  html = html.replace('<!-- PRERENDER_NOSCRIPT -->', '');
 
-  const bodyNoscript = `  <noscript>
-      <div style="max-width: 900px; margin: 24px auto; padding: 20px; font-family: Inter, sans-serif; line-height: 1.7;">
-        <h2>${escapeHtml(meta.h1)}</h2>
-        <p>${escapeHtml(meta.description)}</p>
-        <p><a href="/custom-soccer-uniforms">Soccer Uniforms</a> | <a href="/custom-football-uniforms">Football Uniforms</a> | <a href="/custom-basketball-uniforms">Basketball Uniforms</a> | <a href="/custom-rugby-uniforms">Rugby Uniforms</a> | <a href="/custom-wrestling-singlets">Wrestling Singlets</a> | <a href="/sportswear-fabrics">Fabrics</a> | <a href="/sublimation-sportswear">Sublimation</a> | <a href="/custom">Start Custom Order</a></p>
-      </div>
-    </noscript>`;
-
-  html = html.replace('<!-- PRERENDER_NOSCRIPT -->', bodyNoscript);
   return html;
 }
 
@@ -598,6 +787,13 @@ function runPrerender() {
         parentRoute,
         parentLabel: routesData[parentRoute]?.h1 || mapEntry?.sportName || sportKey,
         name: product.name,
+        category: product.category || 'Teamwear',
+        image: product.image || '',
+        t1: product.t1 || '',
+        t2: product.t2 || '',
+        t3: product.t3 || '',
+        t4: product.t4 || '',
+        price: product.price || null,
         title: formatProductTitle(product.name),
         description: formatProductDescription(product.name),
         canonical: `${BASE_URL}${route}`,
@@ -611,7 +807,7 @@ function runPrerender() {
     });
   }
 
-  // Enrich root /index.html static shell with internal links so non-JS crawlers find 0 orphan pages
+  // Enrich root /index.html static shell with full content + internal links so non-JS crawlers see real content
   const rootLinksHtml = buildRouteShellHtml('/', {}, categoryProductsMap, allProductsList);
   const cleanRootHtml = baseHtml
     .replace('<!-- PRERENDER_LINKS -->', rootLinksHtml)
@@ -627,7 +823,8 @@ function runPrerender() {
   const coreEntries = Object.entries(routesData);
   coreEntries.forEach(([route, meta]) => {
     const shellHtml = buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList);
-    const html = buildRouteHtml(baseHtml, route, meta, shellHtml, footerHtml);
+    const jsonLd = buildRouteJsonLd(route, meta, categoryProductsMap);
+    const html = buildRouteHtml(baseHtml, route, meta, shellHtml, footerHtml, jsonLd);
     writeRouteFiles(route, html);
     sitemapEntries.push({
       loc: meta.canonical,
@@ -639,7 +836,8 @@ function runPrerender() {
   // 2. Prerender all catalog product detail routes & add to sitemap
   allProductsList.forEach((item) => {
     const shellHtml = buildRouteShellHtml(item.route, item, categoryProductsMap, allProductsList);
-    const html = buildRouteHtml(baseHtml, item.route, item, shellHtml, footerHtml);
+    const jsonLd = buildRouteJsonLd(item.route, item, categoryProductsMap);
+    const html = buildRouteHtml(baseHtml, item.route, item, shellHtml, footerHtml, jsonLd);
     writeRouteFiles(item.route, html);
     sitemapEntries.push({
       loc: item.canonical,
@@ -653,8 +851,17 @@ function runPrerender() {
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
   fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
 
-  // 4. Create 404.html SPA fallback
-  fs.copyFileSync(INDEX_HTML_PATH, path.join(DIST_DIR, '404.html'));
+  // 4. Create dedicated 404.html with proper 404 title & noindex meta (never flashes homepage title)
+  const meta404 = {
+    title: 'Page Not Found | ZARKO Sportswear',
+    description: 'The requested page could not be found on Zarko Sportswear. Browse our custom sport uniform collections or request a team quote.',
+    canonical: `${BASE_URL}/404`,
+    h1: 'Page Not Found (404)',
+    robots: 'noindex, nofollow',
+  };
+  const shell404Html = buildRouteShellHtml('/404', meta404, categoryProductsMap, allProductsList);
+  const html404 = buildRouteHtml(baseHtml, '/404', meta404, shell404Html, footerHtml);
+  fs.writeFileSync(path.join(DIST_DIR, '404.html'), html404, 'utf-8');
 
   console.log(
     `Pre-rendering complete: ${coreEntries.length} core/sport pages + ${allProductsList.length} product pages. Sitemap written with ${sitemapEntries.length} canonical URLs.`

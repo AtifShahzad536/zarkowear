@@ -709,7 +709,7 @@ export const categoryConfigs = {
     },
     featured: {
       name: 'Pro Lacrosse Championship Game Uniform',
-      image: '/uploads/products/lacrosse/jerseys/1.jpg',
+      image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389244/zarkowear/products/lacrosse/custom-lacrosse-women-uniforms.png',
       description: 'Engineered with lightweight pinhole mesh for maximum pad ventilation and 4-way stretch interlock body. Built to withstand stick checks and high-velocity gameplay.',
       details: [
         'Breathable 180 GSM eyelet mesh with reinforced pad clearance',
@@ -741,7 +741,7 @@ export const categoryConfigs = {
     },
     featured: {
       name: 'Heavyweight French Terry Streetwear Hoodie',
-      image: '/uploads/products/streetwear/hoodies/1.jpg',
+      image: '/images/hero/zarko-hero-gym-hoodie.webp',
       description: 'Constructed from luxurious 380 GSM combed cotton-rich fleece with a double-layered structured hood, front kangaroo pocket, and heavy 2x2 lycra ribbing.',
       details: [
         '380 GSM ultra-heavyweight combed cotton fleece',
@@ -837,7 +837,7 @@ export const categoryConfigs = {
     },
     featured: {
       name: 'Championship Field Hockey Match Kit & Skort',
-      image: '/products/lacrosse/custom-lacrosse-women-uniforms.png',
+      image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389244/zarkowear/products/lacrosse/custom-lacrosse-women-uniforms.png',
       description: 'Built for intense lateral agility and all-weather stick play. Lightweight moisture-wicking racerback top paired with an ergonomic 2-in-1 performance skort.',
       details: [
         '180 GSM breathable polyester mesh with anti-chafe flatlock seams',
@@ -850,14 +850,14 @@ export const categoryConfigs = {
       sizes: ['YS', 'YM', 'YL', 'S', 'M', 'L', 'XL', '2XL']
     },
     products: [
-      { id: 'custom-field-hockey-match-uniforms', name: 'Custom Field Hockey Match Uniform Set', category: 'Uniforms', image: '/products/lacrosse/custom-lacrosse-women-uniforms.png', t1: '$54.99', t2: '$49.99', t3: '$45.99', t4: '$41.99', price: 41.99 },
-      { id: 'custom-field-hockey-performance-skorts', name: 'Custom Field Hockey 2-in-1 Performance Skorts', category: 'Skorts & Kilts', image: '/products/lacrosse/custom-lacrosse-skorts.png', t1: '$34.99', t2: '$31.99', t3: '$28.99', t4: '$25.99', price: 25.99 },
-      { id: 'custom-field-hockey-kilt-skirts', name: 'Custom Field Hockey Kilt Skirts', category: 'Skorts & Kilts', image: '/products/lacrosse/custom-lacrosse-kilt-skirts.png', t1: '$36.99', t2: '$33.99', t3: '$30.99', t4: '$27.99', price: 27.99 },
-      { id: 'custom-field-hockey-racerback-jerseys', name: 'Custom Field Hockey Racerback Tank Jerseys', category: 'Racerbacks', image: '/products/lacrosse/custom-lacrosse-raceback-tank-tops.png', t1: '$32.99', t2: '$29.99', t3: '$26.99', t4: '$23.99', price: 23.99 },
-      { id: 'custom-field-hockey-sleeveless-jerseys', name: 'Custom Field Hockey Sleeveless Match Jerseys', category: 'Racerbacks', image: '/products/lacrosse/custom-lacrosse-sleeveless-jerseys.png', t1: '$33.99', t2: '$30.99', t3: '$27.99', t4: '$24.99', price: 24.99 },
-      { id: 'custom-field-hockey-reversible-pinnies', name: 'Custom Field Hockey Reversible Practice Pinnies', category: 'Pinnies', image: '/products/lacrosse/custom-lacrosse-reversible-pinnies.png', t1: '$29.99', t2: '$26.99', t3: '$24.99', t4: '$21.99', price: 21.99 },
-      { id: 'custom-field-hockey-sideline-shorts', name: 'Custom Field Hockey Sideline Shorts', category: 'Shorts', image: '/products/lacrosse/custom-lacrosse-shorts.png', t1: '$31.99', t2: '$28.99', t3: '$25.99', t4: '$22.99', price: 22.99 },
-      { id: 'custom-field-hockey-track-jackets', name: 'Custom Field Hockey Sideline Track Jackets', category: 'Outerwear', image: '/products/lacrosse/custom-lacrosse-track-jackets.png', t1: '$58.99', t2: '$54.99', t3: '$49.99', t4: '$45.99', price: 45.99 }
+      { id: 'custom-field-hockey-match-uniforms', name: 'Custom Field Hockey Match Uniform Set', category: 'Uniforms', image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389244/zarkowear/products/lacrosse/custom-lacrosse-women-uniforms.png', t1: '$54.99', t2: '$49.99', t3: '$45.99', t4: '$41.99', price: 41.99 },
+      { id: 'custom-field-hockey-performance-skorts', name: 'Custom Field Hockey 2-in-1 Performance Skorts', category: 'Skorts & Kilts', image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389243/zarkowear/products/lacrosse/custom-lacrosse-skorts.png', t1: '$34.99', t2: '$31.99', t3: '$28.99', t4: '$25.99', price: 25.99 },
+      { id: 'custom-field-hockey-kilt-skirts', name: 'Custom Field Hockey Kilt Skirts', category: 'Skorts & Kilts', image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389240/zarkowear/products/lacrosse/custom-lacrosse-kilt-skirts.png', t1: '$36.99', t2: '$33.99', t3: '$30.99', t4: '$27.99', price: 27.99 },
+      { id: 'custom-field-hockey-racerback-jerseys', name: 'Custom Field Hockey Racerback Tank Jerseys', category: 'Racerbacks', image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389241/zarkowear/products/lacrosse/custom-lacrosse-raceback-tank-tops.png', t1: '$32.99', t2: '$29.99', t3: '$26.99', t4: '$23.99', price: 23.99 },
+      { id: 'custom-field-hockey-sleeveless-jerseys', name: 'Custom Field Hockey Sleeveless Match Jerseys', category: 'Racerbacks', image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389242/zarkowear/products/lacrosse/custom-lacrosse-sleeveless-jerseys.png', t1: '$33.99', t2: '$30.99', t3: '$27.99', t4: '$24.99', price: 24.99 },
+      { id: 'custom-field-hockey-reversible-pinnies', name: 'Custom Field Hockey Reversible Practice Pinnies', category: 'Pinnies', image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389241/zarkowear/products/lacrosse/custom-lacrosse-reversible-pinnies.png', t1: '$29.99', t2: '$26.99', t3: '$24.99', t4: '$21.99', price: 21.99 },
+      { id: 'custom-field-hockey-sideline-shorts', name: 'Custom Field Hockey Sideline Shorts', category: 'Shorts', image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389241/zarkowear/products/lacrosse/custom-lacrosse-shorts.png', t1: '$31.99', t2: '$28.99', t3: '$25.99', t4: '$22.99', price: 22.99 },
+      { id: 'custom-field-hockey-track-jackets', name: 'Custom Field Hockey Sideline Track Jackets', category: 'Outerwear', image: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389243/zarkowear/products/lacrosse/custom-lacrosse-track-jackets.png', t1: '$58.99', t2: '$54.99', t3: '$49.99', t4: '$45.99', price: 45.99 }
     ]
   }
 };

@@ -4,6 +4,7 @@ import SeoHead from '../components/ui/SeoHead';
 import ResponsiveMedia from '../components/ui/ResponsiveMedia';
 import { fetchPublicProducts } from '../services/cmsApi';
 import { useSiteConfig } from '../context/SiteConfigContext';
+import { getProductUrl } from '../utils/seo-urls';
 
 export default function AllProductsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -96,7 +97,7 @@ export default function AllProductsPage() {
             {products.map((p) => (
               <Link
                 key={p._id}
-                to={`/custom-${p.categorySlug}-uniforms`}
+                to={getProductUrl({ id: p.legacyId || p.slug, name: p.name, categorySlug: p.categorySlug }, p.categorySlug)}
                 className="group border border-[#E5E5E5] hover:border-black rounded-[6px] overflow-hidden bg-white flex flex-col justify-between transition-colors"
               >
                 <div>

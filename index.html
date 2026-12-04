@@ -47,153 +47,6 @@
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow" />
   <meta name="theme-color" content="#000000" />
-  <script>
-    (function () {
-      var docEl = document.documentElement;
-      docEl.classList.add('zarko-preload-active', 'zarko-preload-lock');
-      window.__zarkoPreloadStart = Date.now();
-    })();
-  </script>
-  <style id="zarko-preloader-styles">
-    html.zarko-preload-lock,
-    html.zarko-preload-lock body {
-      overflow: hidden !important;
-      height: 100%;
-    }
-    #zarko-preloader {
-      display: none;
-    }
-    html.zarko-preload-active #zarko-preloader {
-      position: fixed;
-      inset: 0;
-      z-index: 999999;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      background: #000000;
-      color: #ffffff;
-      padding: 24px;
-      user-select: none;
-      -webkit-font-smoothing: antialiased;
-      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      opacity: 1;
-      transform: translate3d(0, 0, 0);
-      transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1), transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: opacity, transform;
-    }
-    html.zarko-preload-active #zarko-preloader.is-done {
-      opacity: 0;
-      transform: translate3d(0, -10px, 0);
-      pointer-events: none;
-    }
-    .zp-inner {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      width: 100%;
-      max-width: 560px;
-    }
-    .zp-brand {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.62);
-      margin-bottom: 14px;
-      opacity: 0;
-      animation: zpFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-    }
-    .zp-stage {
-      position: relative;
-      width: 100%;
-      height: clamp(44px, 8vw, 72px);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .zp-word {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: clamp(32px, 6.5vw, 58px);
-      font-weight: 800;
-      line-height: 1;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      color: #ffffff;
-      white-space: nowrap;
-      opacity: 0;
-      transform: translate3d(0, 100%, 0);
-      will-change: transform, opacity;
-    }
-    .zp-word-1 {
-      animation: zpWordCycle 0.34s cubic-bezier(0.16, 1, 0.3, 1) 0.00s forwards;
-    }
-    .zp-word-2 {
-      animation: zpWordCycle 0.35s cubic-bezier(0.16, 1, 0.3, 1) 0.31s forwards;
-    }
-    .zp-word-3 {
-      animation: zpWordHold 0.37s cubic-bezier(0.16, 1, 0.3, 1) 0.63s forwards;
-    }
-    .zp-bar {
-      width: 168px;
-      height: 2px;
-      background: rgba(255, 255, 255, 0.16);
-      margin-top: 22px;
-      overflow: hidden;
-      border-radius: 9999px;
-    }
-    .zp-bar-fill {
-      width: 100%;
-      height: 100%;
-      background: #ffffff;
-      transform-origin: left center;
-      transform: scaleX(0);
-      animation: zpProgress 0.96s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-      will-change: transform;
-    }
-    @keyframes zpFadeIn {
-      from { opacity: 0; transform: translate3d(0, 6px, 0); }
-      to { opacity: 1; transform: translate3d(0, 0, 0); }
-    }
-    @keyframes zpWordCycle {
-      0% { opacity: 0; transform: translate3d(0, 100%, 0); }
-      24% { opacity: 1; transform: translate3d(0, 0, 0); }
-      76% { opacity: 1; transform: translate3d(0, 0, 0); }
-      100% { opacity: 0; transform: translate3d(0, -100%, 0); }
-    }
-    @keyframes zpWordHold {
-      0% { opacity: 0; transform: translate3d(0, 100%, 0); }
-      35% { opacity: 1; transform: translate3d(0, 0, 0); }
-      100% { opacity: 1; transform: translate3d(0, 0, 0); }
-    }
-    @keyframes zpProgress {
-      from { transform: scaleX(0); }
-      to { transform: scaleX(1); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .zp-brand,
-      .zp-word,
-      .zp-bar-fill {
-        animation: none !important;
-      }
-      .zp-brand {
-        opacity: 1;
-      }
-      .zp-word-3 {
-        opacity: 1;
-        transform: translate3d(0, 0, 0);
-      }
-      .zp-bar-fill {
-        transform: scaleX(1);
-      }
-    }
-  </style>
 
   <!-- Canonical & Hreflang -->
   <link rel="canonical" href="https://www.zarkosportswear.com/" />
@@ -311,93 +164,6 @@
 </head>
 
 <body class="bg-white text-black antialiased">
-  <div id="zarko-preloader" role="status" aria-label="Loading Zarko Sportswear">
-    <div class="zp-inner">
-      <span class="zp-brand">ZARKO SPORTSWEAR</span>
-      <div class="zp-stage" aria-hidden="true">
-        <span class="zp-word zp-word-1">YOUR TEAM.</span>
-        <span class="zp-word zp-word-2">YOUR COLOURS.</span>
-        <span class="zp-word zp-word-3">OUR FACTORY.</span>
-      </div>
-      <div class="zp-bar" aria-hidden="true">
-        <div class="zp-bar-fill"></div>
-      </div>
-    </div>
-  </div>
-  <script>
-    (function () {
-      var preloader = document.getElementById('zarko-preloader');
-      var docEl = document.documentElement;
-      if (!preloader) return;
-
-      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var minDuration = reducedMotion ? 200 : 1000;
-      var maxDuration = 2500;
-      var startTime = window.__zarkoPreloadStart || Date.now();
-      var dismissed = false;
-
-      function areStylesReady() {
-        var links = document.querySelectorAll('head link[rel="stylesheet"]');
-        for (var i = 0; i < links.length; i++) {
-          var link = links[i];
-          if (link.media === 'print') continue;
-          if (link.href && link.href.indexOf('fonts.googleapis.com') !== -1) continue;
-          try {
-            if (!link.sheet) return false;
-          } catch (e) {}
-        }
-        return true;
-      }
-
-      function cleanup() {
-        docEl.classList.remove('zarko-preload-active', 'zarko-preload-lock');
-        if (preloader && preloader.parentNode) {
-          preloader.parentNode.removeChild(preloader);
-        }
-        var styleEl = document.getElementById('zarko-preloader-styles');
-        if (styleEl && styleEl.parentNode) {
-          styleEl.parentNode.removeChild(styleEl);
-        }
-      }
-
-      function dismiss() {
-        if (dismissed) return;
-        dismissed = true;
-        docEl.classList.remove('zarko-preload-lock');
-        preloader.classList.add('is-done');
-        setTimeout(cleanup, reducedMotion ? 80 : 300);
-      }
-
-      function checkReady() {
-        if (dismissed) return;
-        var elapsed = Date.now() - startTime;
-        if (elapsed >= maxDuration) {
-          dismiss();
-          return;
-        }
-        if (elapsed >= minDuration && window.__zarkoAppMounted && areStylesReady()) {
-          requestAnimationFrame(dismiss);
-          return;
-        }
-        setTimeout(checkReady, 50);
-      }
-
-      window.addEventListener('zarko:ready', function () {
-        window.__zarkoAppMounted = true;
-        var remaining = minDuration - (Date.now() - startTime);
-        if (remaining <= 0 && areStylesReady()) {
-          requestAnimationFrame(dismiss);
-        }
-      }, { once: true });
-
-      window.addEventListener('pageshow', function (event) {
-        if (event.persisted) cleanup();
-      });
-
-      setTimeout(checkReady, minDuration);
-      setTimeout(dismiss, maxDuration);
-    })();
-  </script>
   <div id="root">
     <!-- Pure Monochrome Static Shell (Zero CLS, Zero Colors) -->
     <style>
@@ -411,6 +177,14 @@
       .zarko-shell-title { font-family: "Barlow Condensed", sans-serif; font-size: clamp(40px, 6vw, 72px); font-weight: 800; line-height: 0.95; text-transform: uppercase; letter-spacing: -0.02em; margin: 0 0 16px 0; }
       .zarko-shell-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px 18px; margin: 0; padding: 0; list-style: none; font-size: 13px; }
       .zarko-shell-links a { display: inline-block; padding: 4px 0; border-bottom: 1px solid #e5e5e5; }
+      .zarko-shell-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin: 0; padding: 0; }
+      .zarko-shell-card { border: 1px solid #e5e5e5; border-radius: 6px; padding: 14px; background: #fff; display: flex; flex-direction: column; gap: 8px; }
+      .zarko-shell-card img { width: 100%; height: 180px; object-fit: contain; background: #fafafa; padding: 8px; box-sizing: border-box; }
+      .zarko-shell-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+      .zarko-shell-kpi { border: 1px solid #000; padding: 14px; border-radius: 6px; background: #fafafa; }
+      .zarko-shell-table { width: 100%; border-collapse: collapse; font-size: 13px; border: 1px solid #e5e5e5; }
+      .zarko-shell-table th, .zarko-shell-table td { border: 1px solid #e5e5e5; padding: 8px 10px; text-align: left; }
+      .zarko-shell-table th { background: #000; color: #fff; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
       .zarko-shell-footer { border-top: 1px solid #000000; padding: 32px; max-width: 1280px; margin: 0 auto; width: 100%; box-sizing: border-box; font-size: 12px; }
     </style>
     <div class="zarko-shell">
@@ -434,7 +208,7 @@
       <main class="zarko-shell-main">
         <div>
           <h1 class="zarko-shell-title">CUSTOM SPORTSWEAR MANUFACTURER FOR TEAMS &amp; CLUBS</h1>
-          <p style="color: #525252; font-size: 16px; max-width: 640px; margin: 0;">Custom uniforms for schools, clubs and brands, ordered direct from our Sialkot factory with DDP air delivery.</p>
+          <p class="zarko-shell-lead" style="color: #525252; font-size: 16px; max-width: 720px; margin: 0;">Custom uniforms for schools, clubs and brands, ordered direct from our Sialkot factory with DDP air delivery.</p>
         </div>
         <!-- PRERENDER_LINKS -->
       </main>

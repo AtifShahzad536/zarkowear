@@ -159,6 +159,36 @@
       "permanent": true
     },
     {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/fabric",
+      "destination": "/sportswear-fabrics",
+      "permanent": true
+    },
+    {
+      "source": "/how-it-works",
+      "destination": "/manufacturing",
+      "permanent": true
+    },
+    {
+      "source": "/register",
+      "destination": "/register-club-store",
+      "permanent": true
+    },
+    {
+      "source": "/varsity-jackets",
+      "destination": "/custom",
+      "permanent": true
+    },
+    {
+      "source": "/workwear",
+      "destination": "/custom",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "destination": "https://www.zarkosportswear.com/$1",
       "permanent": true,
@@ -248,18 +278,38 @@
     },
     {
       "source": "/builder/models",
-      "destination": "/builder/models/index.html"
+      "destination": "/builder/models.html"
     },
     {
-      "source": "/builder/:id*",
+      "source": "/builder/:id+",
       "destination": "/index.html"
     },
     {
-      "source": "/blogs/:slug*",
+      "source": "/blogs/why-custom-sportswear-is-essential-for-modern-teams-1",
+      "destination": "/blogs/why-custom-sportswear-is-essential-for-modern-teams-1.html"
+    },
+    {
+      "source": "/blogs/how-to-choose-the-best-custom-wrestling-gear-for-your-team",
+      "destination": "/blogs/how-to-choose-the-best-custom-wrestling-gear-for-your-team.html"
+    },
+    {
+      "source": "/blogs/custom-team-uniform-cost-guide-2026",
+      "destination": "/blogs/custom-team-uniform-cost-guide-2026.html"
+    },
+    {
+      "source": "/blogs/how-zarko-sportswear-delivers-factory",
+      "destination": "/blogs/how-zarko-sportswear-delivers-factory.html"
+    },
+    {
+      "source": "/blogs/:slug+",
       "destination": "/index.html"
     },
     {
-      "source": "/custom-sportswear-:state*",
+      "source": "/p/:slug*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin",
       "destination": "/index.html"
     },
     {
@@ -267,7 +317,11 @@
       "destination": "/index.html"
     },
     {
-      "source": "/((?!assets/|images/|videos/|favicon|robots|sitemap|llms).*)",
+      "source": "/detail",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/search",
       "destination": "/index.html"
     }
   ]

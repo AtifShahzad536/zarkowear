@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import SeoHead from '../components/ui/SeoHead';
 import { searchPublicCatalog } from '../services/cmsApi';
+import { getCategoryUrl, getProductUrl } from '../utils/seo-urls';
 
 export default function SearchPage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -48,7 +49,7 @@ export default function SearchPage() {
                 <h2 className="text-xs uppercase tracking-widest font-semibold text-[#525252]">Sports Categories ({results.categories.length})</h2>
                 <div className="flex flex-wrap gap-2">
                   {results.categories.map((c) => (
-                    <Link key={c.slug} to={`/custom-${c.slug}-uniforms`} className="px-4 py-2 border border-black text-xs font-semibold uppercase rounded-[6px] hover:bg-black hover:text-white">
+                    <Link key={c.slug} to={getCategoryUrl(c.slug)} className="px-4 py-2 border border-black text-xs font-semibold uppercase rounded-[6px] hover:bg-black hover:text-white">
                       {c.name}
                     </Link>
                   ))}
@@ -61,7 +62,7 @@ export default function SearchPage() {
                 <h2 className="text-xs uppercase tracking-widest font-semibold text-[#525252]">Products ({results.products.length})</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                   {results.products.map((p) => (
-                    <Link key={p._id} to={`/custom-${p.categorySlug}-uniforms`} className="border border-[#E5E5E5] hover:border-black p-4 rounded-[6px] space-y-1">
+                    <Link key={p._id} to={getProductUrl({ id: p.legacyId || p.slug, name: p.name, categorySlug: p.categorySlug }, p.categorySlug)} className="border border-[#E5E5E5] hover:border-black p-4 rounded-[6px] space-y-1">
                       <p className="text-[11px] uppercase text-[#525252]">{p.categorySlug}</p>
                       <h3 className="font-bold uppercase">{p.name}</h3>
                       <p className="text-xs text-[#525252] line-clamp-2">{p.shortDescription || p.description}</p>

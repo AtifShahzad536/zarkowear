@@ -2,7 +2,7 @@ import React from 'react';
 
 const GALLERY_TILES = [
   {
-    src: '/products/football/custom-football-uniform-sets.png',
+    src: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389230/zarkowear/products/football/custom-football-uniform-sets.png',
     alt: 'Custom football uniform set manufactured by Zarko Sportswear',
     isCutout: true,
   },
@@ -12,7 +12,7 @@ const GALLERY_TILES = [
     isCutout: false,
   },
   {
-    src: '/products/baseball/custom-baseball-dugout-jackets.png',
+    src: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389204/zarkowear/products/baseball/custom-baseball-dugout-jackets.png',
     alt: 'Custom dugout baseball jacket',
     isCutout: true,
   },
@@ -22,7 +22,7 @@ const GALLERY_TILES = [
     isCutout: false,
   },
   {
-    src: '/products/volleyball/custom-volleyball-uniform-sets.png',
+    src: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389260/zarkowear/products/volleyball/custom-volleyball-uniform-sets.png',
     alt: 'Custom sublimated volleyball uniform set',
     isCutout: true,
   },
@@ -37,17 +37,17 @@ const GALLERY_TILES = [
     isCutout: false,
   },
   {
-    src: '/products/basketball/custom-basketball-reversible-uniforms.png',
+    src: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389213/zarkowear/products/basketball/custom-basketball-reversible-uniforms.png',
     alt: 'Dual-layer reversible basketball jersey and shorts',
     isCutout: true,
   },
   {
-    src: '/products/wrestling/custom-wrestling-team-singlets.png',
+    src: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389263/zarkowear/products/wrestling/custom-wrestling-team-singlets.png',
     alt: 'Custom sublimated team wrestling singlet by Zarko Sportswear',
     isCutout: true,
   },
   {
-    src: '/products/soccer/custom-soccer-polo-style-jerseys.png',
+    src: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389251/zarkowear/products/soccer/custom-soccer-polo-style-jerseys.png',
     alt: 'Custom sublimated soccer match jersey',
     isCutout: true,
   },
@@ -57,7 +57,7 @@ const GALLERY_TILES = [
     isCutout: false,
   },
   {
-    src: '/products/rugby/custom-rugby-standard-uniforms.png',
+    src: 'https://res.cloudinary.com/dwo0pt9cq/image/upload/v1796389248/zarkowear/products/rugby/custom-rugby-standard-uniforms.png',
     alt: 'Reinforced custom rugby kit by Zarko Sportswear',
     isCutout: true,
   },

@@ -20,15 +20,15 @@ if (typeof window !== 'undefined') {
 }
 
 import HomePage from './pages/HomePage.jsx';
-const ProductDetailView = lazyWithRetry(() => import('./components/detail/ProductDetailView.jsx'), 'ProductDetailView');
+import CategoryRoutePage from './pages/CategoryRoutePage.jsx';
+import ProductDetailView from './components/detail/ProductDetailView.jsx';
+import NotFoundPage from './pages/NotFoundPage.jsx';
 const CustomOrderPage = lazyWithRetry(() => import('./pages/CustomOrderPage.jsx'), 'CustomOrderPage');
 const ContactPage = lazyWithRetry(() => import('./pages/ContactPage.jsx'), 'ContactPage');
 const AboutPage = lazyWithRetry(() => import('./pages/AboutPage.jsx'), 'AboutPage');
 const RegisterClubStorePage = lazyWithRetry(() => import('./pages/RegisterClubStorePage.jsx'), 'RegisterClubStorePage');
-const CategoryRoutePage = lazyWithRetry(() => import('./pages/CategoryRoutePage.jsx'), 'CategoryRoutePage');
 const AdminLayout = lazyWithRetry(() => import('./components/admin/AdminLayout.jsx'), 'AdminLayout');
 const AdminLogin = lazyWithRetry(() => import('./pages/AdminLogin.jsx'), 'AdminLogin');
-const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage.jsx'), 'NotFoundPage');
 const BuilderPage = lazyWithRetry(() => import('./pages/BuilderPage.jsx'), 'BuilderPage');
 const ModelSelectionPage = lazyWithRetry(() => import('./pages/ModelSelectionPage.jsx'), 'ModelSelectionPage');
 const BlogsPage = lazyWithRetry(() => import('./pages/BlogsPage.jsx'), 'BlogsPage');

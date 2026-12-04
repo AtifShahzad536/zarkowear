@@ -46,8 +46,6 @@ export default function HomePage() {
     <main className="bg-white min-h-screen text-black">
       <SeoHead
         {...homeSeo}
-        title={siteSettings?.seoDefaults?.defaultTitle || homeSeo.title}
-        description={siteSettings?.seoDefaults?.defaultDescription || homeSeo.description}
       />
 
       {isSectionVisible('hero') && (

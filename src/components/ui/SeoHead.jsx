@@ -52,7 +52,6 @@ export default function SeoHead({
   useEffect(() => {
     if (typeof document === 'undefined') return undefined;
 
-    const previousTitle = document.title;
     if (title) document.title = title;
 
     const metaRecords = [];
@@ -89,9 +88,8 @@ export default function SeoHead({
       if (content) metaRecords.push(ensureMeta('name', name, content));
     });
 
-    let linkRecord;
     if (canonical) {
-      linkRecord = ensureLink('canonical', canonical);
+      ensureLink('canonical', canonical);
     }
     const existingDynamicAlternates = document.head.querySelectorAll('link[data-dynamic-hreflang="true"]');
     existingDynamicAlternates.forEach((el) => el.remove());
@@ -104,6 +102,7 @@ export default function SeoHead({
 
     let jsonLdElement;
     if (jsonLdString) {
+      document.head.querySelectorAll('script[data-seo-head="prerender"]').forEach((el) => el.remove());
       jsonLdElement = document.createElement('script');
       jsonLdElement.type = 'application/ld+json';
       jsonLdElement.setAttribute('data-seo-head', 'true');
@@ -115,18 +114,6 @@ export default function SeoHead({
     metaRecords.push(ensureMeta('name', 'format-detection', 'telephone=no'));
 
     return () => {
-      if (title) document.title = previousTitle;
-      metaRecords.forEach(({ element, created, previous }) => {
-        if (created) element.remove();
-        else if (previous !== null) element.setAttribute('content', previous);
-        else element.removeAttribute('content');
-      });
-      if (linkRecord) {
-        const { element, created, previous } = linkRecord;
-        if (created) element.remove();
-        else if (previous !== null) element.setAttribute('href', previous);
-        else element.removeAttribute('href');
-      }
       if (jsonLdElement) jsonLdElement.remove();
     };
   }, [title, description, canonical, keywords, author, robots, viewport, themeColor, image, siteName, locale, stringify(openGraph), stringify(twitter), jsonLdString, alternateLangs]);
