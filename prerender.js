@@ -157,6 +157,38 @@ const routesData = {
     priority: '0.30',
     changefreq: 'monthly',
   },
+  '/products': {
+    title: 'All Custom Sports Uniforms & Catalog | ZARKO',
+    description: 'Browse factory-direct custom team uniforms, jerseys, singlets, outerwear, and accessories across 20+ sports with 15-set MOQ and DDP delivery.',
+    canonical: `${BASE_URL}/products`,
+    h1: 'All Custom Sports Uniforms & Apparel',
+    priority: '0.90',
+    changefreq: 'weekly',
+  },
+  '/manufacturing': {
+    title: 'Sialkot Sportswear Manufacturing Facility | ZARKO',
+    description: 'Inside Zarko Sportswear in Sialkot: rotary dye sublimation, laser cutting tables, flatlock stitching, tackle twill applique, and DDP air logistics.',
+    canonical: `${BASE_URL}/manufacturing`,
+    h1: 'Vertical Cut-and-Sew Sportswear Manufacturing',
+    priority: '0.80',
+    changefreq: 'weekly',
+  },
+  '/shipping': {
+    title: 'DDP Air Shipping & US Customs Clearance | ZARKO',
+    description: 'Door-to-door Delivered Duty Paid (DDP) shipping from Sialkot to US schools and clubs with zero surprise customs invoices.',
+    canonical: `${BASE_URL}/shipping`,
+    h1: 'Delivered Duty Paid (DDP) Teamwear Shipping',
+    priority: '0.75',
+    changefreq: 'monthly',
+  },
+  '/faq': {
+    title: 'Frequently Asked Questions | MOQ, Sizing & Delivery | ZARKO',
+    description: 'Answers on 15-unit minimums, Youth to 4XL sizing, Pantone color matching, DDP shipping timelines, and mid-season teamwear reorders.',
+    canonical: `${BASE_URL}/faq`,
+    h1: 'Teamwear Procurement & Ordering FAQ',
+    priority: '0.75',
+    changefreq: 'monthly',
+  },
 
   // Canonical Sport Category Pages
   '/custom-soccer-uniforms': {
@@ -352,7 +384,87 @@ function optimizeHtmlAssets(htmlContent) {
   );
 }
 
-function buildRouteHtml(baseHtml, route, meta) {
+function buildSharedFooterHtml() {
+  const categoryLinks = Object.values(SPORT_CATEGORY_MAP)
+    .map((entry) => `<a href="/${entry.parentSlug}">${escapeHtml(entry.sportName)}</a>`)
+    .join(' · ');
+  return `<div style="display:flex;flex-direction:column;gap:12px;">
+          <div><strong>Sports &amp; Categories:</strong> ${categoryLinks}</div>
+          <div><strong>Factory &amp; Ordering:</strong> <a href="/">Home</a> · <a href="/products">All Products</a> · <a href="/custom">Start Custom Order</a> · <a href="/builder">3D Builder</a> · <a href="/builder/models">3D Templates</a> · <a href="/sportswear-fabrics">Fabrics</a> · <a href="/sublimation-sportswear">Sublimation</a> · <a href="/manufacturing">Manufacturing</a> · <a href="/shipping">DDP Shipping</a> · <a href="/faq">FAQ</a> · <a href="/register-club-store">Club &amp; Store</a> · <a href="/blogs">Blogs</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
+        </div>`;
+}
+
+function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) {
+  if (route === '/') {
+    const sportItems = Object.values(SPORT_CATEGORY_MAP)
+      .map((entry) => `<li><a href="/${entry.parentSlug}">Custom ${escapeHtml(entry.sportName)} Uniforms</a></li>`)
+      .join('');
+    const blogLinks = Object.entries(routesData)
+      .filter(([r]) => r.startsWith('/blogs/'))
+      .map(([r, m]) => `<li><a href="${r}">${escapeHtml(m.h1)}</a></li>`)
+      .join('');
+    const infoLinks = ['/products', '/custom', '/builder', '/builder/models', '/sportswear-fabrics', '/sublimation-sportswear', '/manufacturing', '/shipping', '/faq', '/register-club-store', '/about', '/contact', '/blogs', '/privacy-policy', '/terms']
+      .map((r) => `<li><a href="${r}">${escapeHtml(routesData[r]?.h1 || r)}</a></li>`)
+      .join('');
+    return `<section>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Custom Sportswear by Sport</h2>
+          <ul class="zarko-shell-links">${sportItems}</ul>
+        </section>
+        <section>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Factory Guides &amp; Tools</h2>
+          <ul class="zarko-shell-links">${infoLinks}${blogLinks}</ul>
+        </section>`;
+  }
+
+  const categoryProducts = categoryProductsMap.get(route);
+  if (categoryProducts && categoryProducts.length > 0) {
+    const productItems = categoryProducts
+      .map((p) => `<li><a href="${p.route}">${escapeHtml(p.name)}</a></li>`)
+      .join('');
+    return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <a href="/products">All Products</a> / <span>${escapeHtml(meta.h1)}</span></nav>
+        <section>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">${escapeHtml(meta.h1)} Catalog (${categoryProducts.length})</h2>
+          <ul class="zarko-shell-links">${productItems}</ul>
+        </section>`;
+  }
+
+  if (route === '/products') {
+    const productItems = allProductsList
+      .map((p) => `<li><a href="${p.route}">${escapeHtml(p.name)}</a></li>`)
+      .join('');
+    return `<section>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Complete Custom Uniform Catalog (${allProductsList.length})</h2>
+          <ul class="zarko-shell-links">${productItems}</ul>
+        </section>`;
+  }
+
+  if (route === '/blogs') {
+    const blogLinks = Object.entries(routesData)
+      .filter(([r]) => r.startsWith('/blogs/'))
+      .map(([r, m]) => `<li><a href="${r}">${escapeHtml(m.h1)}</a></li>`)
+      .join('');
+    return `<section>
+          <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">All Teamwear &amp; Manufacturing Guides</h2>
+          <ul class="zarko-shell-links">${blogLinks}</ul>
+        </section>`;
+  }
+
+  if (meta.parentRoute) {
+    const related = (categoryProductsMap.get(meta.parentRoute) || [])
+      .filter((p) => p.route !== route)
+      .slice(0, 12)
+      .map((p) => `<li><a href="${p.route}">${escapeHtml(p.name)}</a></li>`)
+      .join('');
+    return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <a href="${meta.parentRoute}">${escapeHtml(meta.parentLabel || 'Category')}</a> / <span>${escapeHtml(meta.h1)}</span></nav>
+        <p style="font-size:14px;color:#333;">${escapeHtml(meta.description)} <a href="/custom">Start Custom Order</a> · <a href="/builder">Open 3D Builder</a> · <a href="/contact">Request Free 12h Mockup</a></p>
+        ${related ? `<section><h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">More in ${escapeHtml(meta.parentLabel || 'This Category')}</h2><ul class="zarko-shell-links">${related}</ul></section>` : ''}`;
+  }
+
+  return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <span>${escapeHtml(meta.h1)}</span></nav>
+      <p style="font-size:14px;color:#333;">${escapeHtml(meta.description)} <a href="/custom">Start Custom Order</a> · <a href="/products">Browse All Products</a> · <a href="/contact">Get a Quote</a></p>`;
+}
+
+function buildRouteHtml(baseHtml, route, meta, shellLinksHtml, footerHtml) {
   let html = baseHtml;
 
   html = html.replace(/<title>[^]*?<\/title>/i, `<title>${escapeHtml(meta.title)}</title>`);
@@ -403,6 +515,8 @@ function buildRouteHtml(baseHtml, route, meta) {
     /<h1\s+class="zarko-shell-title">[^]*?<\/h1>/i,
     `<h1 class="zarko-shell-title">${escapeHtml(meta.h1)}</h1>`
   );
+  html = html.replace('<!-- PRERENDER_LINKS -->', shellLinksHtml || '');
+  html = html.replace('<!-- PRERENDER_FOOTER -->', footerHtml || '');
 
   const bodyNoscript = `  <noscript>
       <div style="max-width: 900px; margin: 24px auto; padding: 20px; font-family: Inter, sans-serif; line-height: 1.7;">
@@ -460,7 +574,49 @@ function runPrerender() {
 
   let baseHtml = fs.readFileSync(INDEX_HTML_PATH, 'utf-8');
   baseHtml = optimizeHtmlAssets(baseHtml);
-  const cleanRootHtml = baseHtml.replace('<!-- PRERENDER_NOSCRIPT -->', '');
+  const footerHtml = buildSharedFooterHtml();
+
+  // Pre-compute catalog products grouped by canonical category route so category pages & home shell link cleanly
+  const categoryProductsMap = new Map();
+  const allProductsList = [];
+  if (fs.existsSync(CATALOG_PRODUCTS_PATH)) {
+    const catalogProducts = JSON.parse(fs.readFileSync(CATALOG_PRODUCTS_PATH, 'utf-8'));
+    const seenProductUrls = new Set();
+
+    catalogProducts.forEach((product) => {
+      const sportKey = (product.sport || product.categorySlug || '').toLowerCase();
+      const mapEntry = SPORT_CATEGORY_MAP[sportKey];
+      const parentSlug = mapEntry?.parentSlug || `custom-${sportKey}-uniforms`;
+      const parentRoute = `/${parentSlug}`;
+      const productSlug = buildProductSlug(product.name, product.id, mapEntry?.sportName || sportKey);
+      const route = `${parentRoute}/${productSlug}`;
+      if (seenProductUrls.has(route)) return;
+      seenProductUrls.add(route);
+
+      const item = {
+        route,
+        parentRoute,
+        parentLabel: routesData[parentRoute]?.h1 || mapEntry?.sportName || sportKey,
+        name: product.name,
+        title: formatProductTitle(product.name),
+        description: formatProductDescription(product.name),
+        canonical: `${BASE_URL}${route}`,
+        h1: product.name,
+      };
+      allProductsList.push(item);
+      if (!categoryProductsMap.has(parentRoute)) {
+        categoryProductsMap.set(parentRoute, []);
+      }
+      categoryProductsMap.get(parentRoute).push(item);
+    });
+  }
+
+  // Enrich root /index.html static shell with internal links so non-JS crawlers find 0 orphan pages
+  const rootLinksHtml = buildRouteShellHtml('/', {}, categoryProductsMap, allProductsList);
+  const cleanRootHtml = baseHtml
+    .replace('<!-- PRERENDER_LINKS -->', rootLinksHtml)
+    .replace('<!-- PRERENDER_FOOTER -->', footerHtml)
+    .replace('<!-- PRERENDER_NOSCRIPT -->', '');
   fs.writeFileSync(INDEX_HTML_PATH, cleanRootHtml, 'utf-8');
 
   const sitemapEntries = [
@@ -470,7 +626,8 @@ function runPrerender() {
   // 1. Prerender core, info & canonical sport routes
   const coreEntries = Object.entries(routesData);
   coreEntries.forEach(([route, meta]) => {
-    const html = buildRouteHtml(baseHtml, route, meta);
+    const shellHtml = buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList);
+    const html = buildRouteHtml(baseHtml, route, meta, shellHtml, footerHtml);
     writeRouteFiles(route, html);
     sitemapEntries.push({
       loc: meta.canonical,
@@ -480,36 +637,16 @@ function runPrerender() {
   });
 
   // 2. Prerender all catalog product detail routes & add to sitemap
-  let productCount = 0;
-  if (fs.existsSync(CATALOG_PRODUCTS_PATH)) {
-    const catalogProducts = JSON.parse(fs.readFileSync(CATALOG_PRODUCTS_PATH, 'utf-8'));
-    const seenProductUrls = new Set();
-
-    catalogProducts.forEach((product) => {
-      const sportKey = (product.sport || product.categorySlug || '').toLowerCase();
-      const mapEntry = SPORT_CATEGORY_MAP[sportKey];
-      const parentSlug = mapEntry?.parentSlug || `custom-${sportKey}-uniforms`;
-      const productSlug = buildProductSlug(product.name, product.id, mapEntry?.sportName || sportKey);
-      const route = `/${parentSlug}/${productSlug}`;
-      if (seenProductUrls.has(route)) return;
-      seenProductUrls.add(route);
-
-      const meta = {
-        title: formatProductTitle(product.name),
-        description: formatProductDescription(product.name),
-        canonical: `${BASE_URL}${route}`,
-        h1: product.name,
-      };
-      const html = buildRouteHtml(baseHtml, route, meta);
-      writeRouteFiles(route, html);
-      sitemapEntries.push({
-        loc: meta.canonical,
-        changefreq: 'monthly',
-        priority: '0.70',
-      });
-      productCount++;
+  allProductsList.forEach((item) => {
+    const shellHtml = buildRouteShellHtml(item.route, item, categoryProductsMap, allProductsList);
+    const html = buildRouteHtml(baseHtml, item.route, item, shellHtml, footerHtml);
+    writeRouteFiles(item.route, html);
+    sitemapEntries.push({
+      loc: item.canonical,
+      changefreq: 'monthly',
+      priority: '0.70',
     });
-  }
+  });
 
   // 3. Write complete XML sitemap to dist/sitemap.xml & public/sitemap.xml
   const sitemapXml = generateSitemapXml(sitemapEntries);
@@ -520,7 +657,7 @@ function runPrerender() {
   fs.copyFileSync(INDEX_HTML_PATH, path.join(DIST_DIR, '404.html'));
 
   console.log(
-    `Pre-rendering complete: ${coreEntries.length} core/sport pages + ${productCount} product pages. Sitemap written with ${sitemapEntries.length} canonical URLs.`
+    `Pre-rendering complete: ${coreEntries.length} core/sport pages + ${allProductsList.length} product pages. Sitemap written with ${sitemapEntries.length} canonical URLs.`
   );
 }
 
