@@ -3766,20 +3766,6 @@
     "price": 34.99
   },
   {
-    "id": "custom-volleyball-uniform-sets",
-    "slug": "custom-volleyball-uniform-sets",
-    "name": "Custom Volleyball Uniform Sets",
-    "sport": "volleyball",
-    "category": "Full Uniform Set",
-    "image": "/products/volleyball/custom-volleyball-uniform-sets.png",
-    "localSource": "C:\\Users\\ABC\\Downloads\\Hamco-Style-Products-Transparent\\volleyball\\custom-volleyball-uniform-sets.png",
-    "t1": ".99",
-    "t2": ".99",
-    "t3": ".99",
-    "t4": ".99",
-    "price": 0.99
-  },
-  {
     "id": "custom-volleyball-warmup-jackets",
     "slug": "custom-volleyball-warmup-jackets",
     "name": "Custom Volleyball Warmup Jackets",
