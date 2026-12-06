@@ -6,7 +6,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Rec League Soccer Uniforms (Ages U6 to U18)',
       desc: '150 GSM micro-interlock fabric paired with flatlock interior seams and heavy drawstring shorts built to wash clean every weekend.',
-      bullets: ['Machine-washable stain-resistant knit', 'Youth YXS through YXL sizing', 'Pre-numbered player sets', '15-kit low minimum order'],
+      bullets: ['Machine-washable stain-resistant knit', 'Youth YXS through YXL sizing', 'Pre-numbered player sets', '10-kit low minimum order'],
     },
     highSchool: {
       title: 'High School Varsity & JV Soccer Kits (NFHS Compliant)',
@@ -34,7 +34,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Rec Basketball Uniforms (YXS to YXL)',
       desc: 'Breathable 160 GSM open-cell mesh with smooth inner finish that stays cool on court floors.',
-      bullets: ['Lightweight breathable poly-mesh', 'Triple-stitched drawstring shorts', 'Youth YXS through YXL sizing', '15-set minimum order'],
+      bullets: ['Lightweight breathable poly-mesh', 'Triple-stitched drawstring shorts', 'Youth YXS through YXL sizing', '10-set minimum order'],
     },
     highSchool: {
       title: 'High School Varsity & JV Basketball (NFHS Compliant)',
@@ -62,7 +62,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth Tackle Football Uniforms (Pad-Ready Cuts)',
       desc: '240 GSM interlock jerseys graded over youth shoulder pads paired with slotted elastic waist pants.',
-      bullets: ['Generous sleeve cuff over pads', 'Bar-tacked V-neck gussets', 'Integrated or slotted pad pants', '15-set minimum order'],
+      bullets: ['Generous sleeve cuff over pads', 'Bar-tacked V-neck gussets', 'Integrated or slotted pad pants', '10-set minimum order'],
     },
     highSchool: {
       title: 'Varsity & JV Football Jerseys (NFHS Rule 1-5)',
@@ -90,7 +90,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Junior Rugby Kits',
       desc: '260 GSM interlock jerseys that protect young players in tackles without weighing down open-field runs.',
-      bullets: ['Reinforced collar loops', 'Elasticated ripstop rugby shorts', 'Youth YXS to YXL sizing', '15-kit minimum order'],
+      bullets: ['Reinforced collar loops', 'Elasticated ripstop rugby shorts', 'Youth YXS to YXL sizing', '10-kit minimum order'],
     },
     highSchool: {
       title: 'High School & Collegiate Rugby Uniforms',
@@ -118,7 +118,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Club Wrestling Singlets',
       desc: '260–280 GSM 4-way stretch poly-lycra with soft flatlock interior seams and non-pinch leg bands.',
-      bullets: ['Zero-chafe 6-thread flatlock seams', 'Non-slip silicone leg grippers', 'Sublimated ink never cracks', '15-piece minimum order'],
+      bullets: ['Zero-chafe 6-thread flatlock seams', 'Non-slip silicone leg grippers', 'Sublimated ink never cracks', '10-piece minimum order'],
     },
     highSchool: {
       title: 'High School & College Singlets (NFHS Compliant)',
@@ -146,7 +146,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Junior & Academy Cricket Kits',
       desc: 'Lightweight 150 GSM UPF-shielded shirts and track trousers built for weekend outdoor innings.',
-      bullets: ['Breathable 150 GSM dry-fit knit', 'UPF sun-shielded outdoor weave', 'Youth sizing YXS–YXL', '15-kit minimum order'],
+      bullets: ['Breathable 150 GSM dry-fit knit', 'UPF sun-shielded outdoor weave', 'Youth sizing YXS–YXL', '10-kit minimum order'],
     },
     highSchool: {
       title: 'Club T20 Coloured Kits & ODI Sets',
@@ -174,7 +174,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Little League & Youth Travel Baseball Sets',
       desc: 'Easy-wash 200 GSM double-knit jerseys and piped pants engineered for dirt slides and weekend tournaments.',
-      bullets: ['2-button or full-button plackets', 'Stain-release double-knit poly', 'Youth YXS to YXL sizing', '15-set minimum order'],
+      bullets: ['2-button or full-button plackets', 'Stain-release double-knit poly', 'Youth YXS to YXL sizing', '10-set minimum order'],
     },
     highSchool: {
       title: 'High School Varsity Full-Button & Tackle Twill',
@@ -202,7 +202,7 @@ const BUYER_CONTENT = {
     youth: {
       title: '8U–14U Youth Fastpitch Softball Uniforms',
       desc: 'Lightweight 180 GSM quick-dry racerbacks and two-button jerseys paired with durable sliding shorts.',
-      bullets: ['8U, 10U, 12U, 14U graded fits', 'Two-button & V-neck options', 'Dirt-resistant polyester knit', '15-set minimum order'],
+      bullets: ['8U, 10U, 12U, 14U graded fits', 'Two-button & V-neck options', 'Dirt-resistant polyester knit', '10-set minimum order'],
     },
     highSchool: {
       title: 'High School Varsity Fastpitch Uniforms',
@@ -230,7 +230,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Club Volleyball Uniforms',
       desc: '180 GSM 4-way stretch interlock tops with breathable underarm zones and matching spandex shorts.',
-      bullets: ['Sleeveless & cap-sleeve cuts', 'Flatlock seams prevent floor chafe', 'Youth sizing YXS–YXL', '15-set minimum order'],
+      bullets: ['Sleeveless & cap-sleeve cuts', 'Flatlock seams prevent floor chafe', 'Youth sizing YXS–YXL', '10-set minimum order'],
     },
     highSchool: {
       title: 'Varsity & USAV Libero Jersey Sets',
@@ -258,7 +258,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth Ice Hockey Sweaters & Socks',
       desc: '220–250 GSM heavyweight pro-knit jerseys sized cleanly over youth chest protectors and elbow pads.',
-      bullets: ['Pad-ready oversized shoulder cut', 'Double-layer elbow reinforcement', 'Matched sublimated knit socks', '15-piece minimum order'],
+      bullets: ['Pad-ready oversized shoulder cut', 'Double-layer elbow reinforcement', 'Matched sublimated knit socks', '10-piece minimum order'],
     },
     highSchool: {
       title: 'Varsity & Travel Club Hockey Jerseys',
@@ -286,7 +286,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth Lacrosse Jerseys & Reversible Pinnies',
       desc: '160–180 GSM breathable pinhole mesh pinnies and practice sets designed to clear shoulder pads easily.',
-      bullets: ['Dual-layer reversible pinnies', 'Wide shoulder pad armholes', 'Youth YXS to YXL sizing', '15-set minimum order'],
+      bullets: ['Dual-layer reversible pinnies', 'Wide shoulder pad armholes', 'Youth YXS to YXL sizing', '10-set minimum order'],
     },
     highSchool: {
       title: 'High School Men’s & Women’s Lacrosse Kits',
@@ -314,7 +314,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth NFL Flag & Rec League Sets',
       desc: '180 GSM smooth interlock jerseys with tucked or fitted hems that stay clear of flag belts.',
-      bullets: ['Zero-snag fitted jersey cut', 'Pocketless game shorts included', 'Youth YXS to YXL sizing', '15-set minimum order'],
+      bullets: ['Zero-snag fitted jersey cut', 'Pocketless game shorts included', 'Youth YXS to YXL sizing', '10-set minimum order'],
     },
     highSchool: {
       title: 'Girls High School Flag Football Uniforms',
@@ -342,7 +342,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'High School & Collegiate Esports Jerseys',
       desc: '160 GSM cool-touch anti-snag interlock jerseys with school crests, gamertags, and sponsor zones.',
-      bullets: ['Individual gamertags included', 'Anti-snag cooling micro-mesh', 'Youth & adult XS–5XL sizing', '15-piece minimum order'],
+      bullets: ['Individual gamertags included', 'Anti-snag cooling micro-mesh', 'Youth & adult XS–5XL sizing', '10-piece minimum order'],
     },
     highSchool: {
       title: 'Pro Tournament & LAN Event Teamwear',
@@ -372,7 +372,7 @@ const DEFAULT_BUYER_CONTENT = {
   youth: {
     title: 'Youth & Rec League Uniforms',
     desc: 'Lightweight 160 GSM knit with reinforced collar seams built to survive grass stains and weekly washes.',
-    bullets: ['Youth YXS to YXL sizing', 'Stain-resistant interlock polyester', 'Pre-numbered player sets', '15-set minimum order'],
+    bullets: ['Youth YXS to YXL sizing', 'Stain-resistant interlock polyester', 'Pre-numbered player sets', '10-set minimum order'],
   },
   highSchool: {
     title: 'High School Varsity & JV Teamwear (NFHS Compliant)',

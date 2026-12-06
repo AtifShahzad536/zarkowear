@@ -330,10 +330,10 @@ export default function HeroShowcaseSlider({ onStartOrder, sectionConfig = null 
             {sectionConfig?.badge || 'YOUR TEAM. YOUR COLOURS. OUR FACTORY.'}
           </p>
           <h1 className="font-display text-3xl sm:text-4xl lg:text-[44px] font-extrabold uppercase tracking-tight leading-none text-black">
-            {sectionConfig?.title || 'CUSTOM SPORTSWEAR MANUFACTURER FOR TEAMS & CLUBS'}
+            {sectionConfig?.title || 'CUSTOM SPORTSWEAR & TEAM UNIFORM MANUFACTURER'}
           </h1>
           <p className="text-xs sm:text-sm text-[#525252] max-w-lg mx-auto font-normal leading-relaxed">
-            {sectionConfig?.subtitle || 'Custom uniforms for schools, clubs and brands, ordered direct from our Sialkot factory with DDP air delivery.'}
+            {sectionConfig?.subtitle || 'Custom uniforms, sports apparel, and team clothing for schools, clubs, and brands — ordered direct from our Sialkot factory with 10-set MOQ and DDP air delivery.'}
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">

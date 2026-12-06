@@ -19,14 +19,14 @@ const SPORTS_LINES = [
 ];
 
 const VOLUME_TIERS = [
-  '15–49 sets / year (Club Starter)',
+  '10–49 sets / year (Club Starter)',
   '50–149 sets / year (Multi-Team Club)',
   '150–499 sets / year (League / Regional Store)',
   '500+ sets / year (Wholesale Store Account)',
 ];
 
 const DISCOUNT_TABLE = [
-  { volume: '15 – 49 Sets', rate: 'Direct Club Pricing', notes: 'Custom rate discussed with your quote • Full Youth YXS–4XL mix' },
+  { volume: '10 – 49 Sets', rate: 'Direct Club Pricing', notes: 'Custom rate discussed with your quote • Full Youth YXS–4XL mix' },
   { volume: '50 – 149 Sets', rate: 'Multi-Team Partner Rate', notes: 'Priority cutting queue + locked Pantone dye profile' },
   { volume: '150 – 499 Sets', rate: 'League & Store Account', notes: 'Dedicated account lead + free fabric swatch book' },
   { volume: '500+ Sets / Year', rate: 'Wholesale Dealer Contract', notes: 'Custom neck labels, blind drop-ship & PO billing' },
@@ -94,7 +94,7 @@ export default function RegisterClubStorePage() {
     const typeLabel = accountType === 'club' ? 'Sports Club / School / League' : 'Sporting Goods Store / Retail Dealer';
     const sportsSummary = selectedSports.length > 0 ? selectedSports.join(', ') : 'General Teamwear';
 
-    const numericVol = parseInt(String(formData.annualVolume || ''), 10) || 15;
+    const numericVol = parseInt(String(formData.annualVolume || ''), 10) || 10;
     setSubmitting(true);
     try {
       await submitContactInquiry({
@@ -188,7 +188,7 @@ export default function RegisterClubStorePage() {
               <div className="text-xs text-[#525252]">Tailored direct per club &amp; store agreement</div>
             </div>
             <div className="p-5 space-y-1">
-              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">15 Sets</div>
+              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">10 Sets</div>
               <div className="text-xs text-[#525252]">Minimum order across any youth or adult sizes</div>
             </div>
             <div className="p-5 space-y-1">

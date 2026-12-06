@@ -32,7 +32,7 @@ function formatProductTitle(name) {
 
 function formatProductDescription(name) {
   const clean = (name || 'custom team uniform').trim().toLowerCase();
-  const base = `Order ${clean} direct from our Sialkot factory. Custom colours, player names, 15-set MOQ, 12-hour mockup, and DDP air delivery.`;
+  const base = `Order ${clean} direct from our Sialkot factory. Custom colours, player names, 10-set MOQ, 12-hour mockup, and DDP air delivery.`;
   return base.length > 160 ? `${base.slice(0, 157).trim()}...` : base;
 }
 
@@ -63,7 +63,7 @@ const routesData = {
   },
   '/custom': {
     title: 'Order Custom Team Uniforms & Mockups | ZARKO',
-    description: 'Submit your sport, colours, logo, and roster size (15-set MOQ) for a free 12-hour uniform mockup and direct factory pricing with DDP shipping.',
+    description: 'Submit your sport, colours, logo, and roster size (10-set MOQ) for a free 12-hour uniform mockup and direct factory pricing with DDP shipping.',
     canonical: `${BASE_URL}/custom`,
     h1: 'Start Your Custom Team Uniform Order',
     priority: '0.90',
@@ -86,10 +86,10 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/builder': {
-    title: '3D Custom Jersey & Uniform Builder | ZARKO',
-    description: 'Design custom sports jerseys and team uniforms online in real-time 3D. Pick colours, upload crests, preview 360°, and request a factory quote.',
+    title: '3D Uniform Builder & Custom Jersey Creator | ZARKO',
+    description: "Customize a jersey online with ZARKO's 3D sports uniform customizer & uniform designer. Choose Pantone colours, upload team crests & order from 10 sets.",
     canonical: `${BASE_URL}/builder`,
-    h1: '3D Custom Sports Jersey & Uniform Builder',
+    h1: '3D Sports Uniform Builder & Jersey Creator',
     priority: '0.90',
     changefreq: 'weekly',
   },
@@ -125,6 +125,14 @@ const routesData = {
     priority: '0.75',
     changefreq: 'monthly',
   },
+  '/blogs/basketball-uniform-cost-for-local-teams': {
+    title: 'Basketball Uniform Cost for Local Teams | ZARKO',
+    description: 'Transparent factory pricing for local basketball teams: custom jerseys from $36.99 & full game uniform sets from $59.99 with 10-set MOQ & DDP USA shipping.',
+    canonical: `${BASE_URL}/blogs/basketball-uniform-cost-for-local-teams`,
+    h1: 'Basketball Uniform Cost for Local Teams',
+    priority: '0.80',
+    changefreq: 'weekly',
+  },
   '/blogs/custom-team-uniform-cost-guide-2026': {
     title: 'Custom Team Uniform Cost Guide 2026 | ZARKO',
     description: 'Transparent breakdown of custom team uniform pricing from Sialkot direct to the USA, covering sublimation, tackle twill, MOQs, and DDP shipping.',
@@ -135,7 +143,7 @@ const routesData = {
   },
   '/blogs/how-zarko-sportswear-delivers-factory': {
     title: 'How Zarko Delivers Factory Direct | ZARKO',
-    description: 'Inside Zarko Sportswear manufacturing in Sialkot: 12-hour mockups, 4K sublimation, seam QC, 15-set minimums, and DDP air shipping to the USA.',
+    description: 'Inside Zarko Sportswear manufacturing in Sialkot: 12-hour mockups, 4K sublimation, seam QC, 10-set minimums, and DDP air shipping to the USA.',
     canonical: `${BASE_URL}/blogs/how-zarko-sportswear-delivers-factory`,
     h1: 'How Zarko Sportswear Delivers Factory Direct',
     priority: '0.75',
@@ -151,7 +159,7 @@ const routesData = {
   },
   '/terms': {
     title: 'Terms of Service | ZARKO Sportswear',
-    description: 'Review Zarko Sportswear order terms covering 15-set minimums, digital proof approval, production timelines, DDP delivery, and remake policies.',
+    description: 'Review Zarko Sportswear order terms covering 10-set minimums, digital proof approval, production timelines, DDP delivery, and remake policies.',
     canonical: `${BASE_URL}/terms`,
     h1: 'Terms of Service',
     priority: '0.30',
@@ -159,17 +167,17 @@ const routesData = {
   },
   '/products': {
     title: 'All Custom Sports Uniforms & Catalog | ZARKO',
-    description: 'Browse factory-direct custom team uniforms, jerseys, singlets, outerwear, and accessories across 20+ sports with 15-set MOQ and DDP delivery.',
+    description: 'Browse factory-direct custom team uniforms, jerseys, singlets, outerwear, and accessories across 20+ sports with 10-set MOQ and DDP delivery.',
     canonical: `${BASE_URL}/products`,
     h1: 'All Custom Sports Uniforms & Apparel',
     priority: '0.90',
     changefreq: 'weekly',
   },
   '/manufacturing': {
-    title: 'Sialkot Sportswear Manufacturing Facility | ZARKO',
-    description: 'Inside Zarko Sportswear in Sialkot: rotary dye sublimation, laser cutting tables, flatlock stitching, tackle twill applique, and DDP air logistics.',
+    title: 'Sportswear Manufacturer in Sialkot | Direct Factory | ZARKO',
+    description: 'ZARKO Sportswear is a direct sports garments & sportswear manufacturer in Sialkot producing custom team clothing with 10-set MOQ & DDP USA air delivery.',
     canonical: `${BASE_URL}/manufacturing`,
-    h1: 'Vertical Cut-and-Sew Sportswear Manufacturing',
+    h1: 'Direct Sportswear Manufacturer in Sialkot',
     priority: '0.80',
     changefreq: 'weekly',
   },
@@ -183,7 +191,7 @@ const routesData = {
   },
   '/faq': {
     title: 'Frequently Asked Questions | MOQ, Sizing & Delivery | ZARKO',
-    description: 'Answers on 15-unit minimums, Youth to 4XL sizing, Pantone color matching, DDP shipping timelines, and mid-season teamwear reorders.',
+    description: 'Answers on 10-unit minimums, Youth to 4XL sizing, Pantone color matching, DDP shipping timelines, and mid-season teamwear reorders.',
     canonical: `${BASE_URL}/faq`,
     h1: 'Teamwear Procurement & Ordering FAQ',
     priority: '0.75',
@@ -193,7 +201,7 @@ const routesData = {
   // Canonical Sport Category Pages
   '/custom-soccer-uniforms': {
     title: 'Custom Soccer Uniforms & Jerseys | ZARKO',
-    description: "Design custom soccer uniforms and jerseys tailored to your club's colours and roster. 15-set MOQ, 12-hour mockups, and direct factory delivery.",
+    description: "Design custom soccer uniforms and jerseys tailored to your club's colours and roster. 10-set MOQ, 12-hour mockups, and direct factory delivery.",
     canonical: `${BASE_URL}/custom-soccer-uniforms`,
     h1: 'Custom Soccer Uniforms',
     priority: '0.95',
@@ -201,31 +209,31 @@ const routesData = {
   },
   '/custom-football-uniforms': {
     title: 'Custom Football Uniforms & Jerseys | ZARKO',
-    description: 'Heavy-duty custom American football uniforms with double-ply yokes, 7-pad pants, and tackle twill or sublimated numbers. 15-set MOQ, DDP USA.',
+    description: 'Heavy-duty custom American football uniforms with double-ply yokes, 7-pad pants, and tackle twill or sublimated numbers. 10-set MOQ, DDP USA.',
     canonical: `${BASE_URL}/custom-football-uniforms`,
     h1: 'Custom American Football Uniforms',
     priority: '0.95',
     changefreq: 'weekly',
   },
   '/custom-basketball-uniforms': {
-    title: 'Custom Basketball Uniforms & Kits | ZARKO',
-    description: 'Order custom basketball uniforms, AAU game sets, and dual-layer reversible jerseys with wide shooter armholes and custom youth-to-adult sizing.',
+    title: "Custom Basketball Uniforms & Men's Team Kits | ZARKO",
+    description: "Custom men's & youth basketball team apparel from $36.99/jersey & $59.99 full kits at 10-set MOQ. Breathable AAU mesh sets, 12h mockup & DDP USA delivery.",
     canonical: `${BASE_URL}/custom-basketball-uniforms`,
     h1: 'Custom Basketball Uniforms',
     priority: '0.95',
     changefreq: 'weekly',
   },
   '/custom-rugby-uniforms': {
-    title: 'Custom Rugby Uniforms & Jerseys | ZARKO',
-    description: 'Reinforced custom rugby uniforms in 280-320 GSM poly-elastane with bar-tacked stress seams and reinforced neck loops. Built for match play.',
+    title: 'Custom Rugby Uniforms, Jerseys & Sweatshirts | ZARKO',
+    description: 'Custom rugby uniforms, reinforced shoulder jerseys & custom rugby sweatshirts/hoodies in 280-320 GSM poly-elastane. 10-set MOQ & DDP USA air delivery.',
     canonical: `${BASE_URL}/custom-rugby-uniforms`,
     h1: 'Custom Rugby Uniforms',
     priority: '0.95',
     changefreq: 'weekly',
   },
   '/custom-wrestling-singlets': {
-    title: 'Custom Wrestling Singlets & Gear | ZARKO',
-    description: 'NFHS-compliant custom wrestling singlets and 2-piece compression gear in 280 GSM 4-way stretch lycra with flatlock seams and leg grippers.',
+    title: 'Custom Wrestling Singlets & Factory Pricing | ZARKO',
+    description: 'NFHS-compliant custom wrestling singlets from $46.99/singlet at 10-set MOQ. 280 GSM stretch lycra, 4K sublimation, 12h mockup & DDP air delivery to USA.',
     canonical: `${BASE_URL}/custom-wrestling-singlets`,
     h1: 'Custom Wrestling Singlets',
     priority: '0.95',
@@ -249,7 +257,7 @@ const routesData = {
   },
   '/custom-softball-uniforms': {
     title: 'Custom Softball Uniforms & Fastpitch Kits | ZARKO',
-    description: 'Fastpitch softball uniforms including racerbacks, two-button jerseys, and sliding pants tailored for high school, travel ball, and club rosters.',
+    description: 'Custom fastpitch & slowpitch softball uniforms for schools, travel ball & Manhattan NY / US leagues. 10-set MOQ, 12h digital mockup & DDP air delivery.',
     canonical: `${BASE_URL}/custom-softball-uniforms`,
     h1: 'Custom Softball Uniforms',
     priority: '0.90',
@@ -313,7 +321,7 @@ const routesData = {
   },
   '/custom-gym-fitness-wear': {
     title: 'Custom Gym & Private Label Activewear | ZARKO',
-    description: 'Direct factory OEM gym wear and private label activewear with custom woven neck tags, 4-way stretch fabrics, and low 15-piece minimums.',
+    description: 'Direct factory OEM gym wear and private label activewear with custom woven neck tags, 4-way stretch fabrics, and low 10-piece minimums.',
     canonical: `${BASE_URL}/custom-gym-fitness-wear`,
     h1: 'Custom Gym & Fitness Uniforms',
     priority: '0.80',
@@ -496,7 +504,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
       .map((r) => `<li><a href="${r}">${escapeHtml(routesData[r]?.h1 || r)}</a></li>`)
       .join('');
     return `<section class="zarko-shell-kpis">
-          <div class="zarko-shell-kpi"><strong>15 SETS</strong><br/><span style="font-size:12px;color:#525252;">Low Factory Minimum Order</span></div>
+          <div class="zarko-shell-kpi"><strong>10 SETS</strong><br/><span style="font-size:12px;color:#525252;">Low Factory Minimum Order</span></div>
           <div class="zarko-shell-kpi"><strong>12 HOURS</strong><br/><span style="font-size:12px;color:#525252;">Free 3D Digital Mockup Proof</span></div>
           <div class="zarko-shell-kpi"><strong>10–12 DAYS</strong><br/><span style="font-size:12px;color:#525252;">Cut, Sublimate &amp; Stitch Lead Time</span></div>
           <div class="zarko-shell-kpi"><strong>DDP AIR</strong><br/><span style="font-size:12px;color:#525252;">Door-to-Door Duties Paid USA Delivery</span></div>
@@ -548,7 +556,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
     const productCards = categoryProducts
       .map((p) => `<article class="zarko-shell-card">
           ${p.image ? `<a href="${p.route}"><img src="${escapeAttr(p.image)}" alt="${escapeAttr(p.name)}" width="240" height="180" loading="lazy" /></a>` : ''}
-          <div style="font-size:11px;text-transform:uppercase;color:#525252;">${escapeHtml(p.category || 'Teamwear')} · MOQ 15</div>
+          <div style="font-size:11px;text-transform:uppercase;color:#525252;">${escapeHtml(p.category || 'Teamwear')} · MOQ 10</div>
           <h3 style="font-size:14px;font-weight:700;margin:0;text-transform:uppercase;"><a href="${p.route}">${escapeHtml(p.name)}</a></h3>
           ${p.t4 ? `<div style="font-size:12px;font-weight:600;">From ${escapeHtml(p.t4)} <span style="color:#525252;font-weight:400;">(Wholesale)</span></div>` : ''}
         </article>`)
@@ -558,7 +566,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
           <div class="zarko-shell-kpi"><strong>FABRIC SPEC</strong><br/><span style="font-size:12px;color:#525252;">${escapeHtml(specMeta.fabric)}</span></div>
           <div class="zarko-shell-kpi"><strong>DECORATION</strong><br/><span style="font-size:12px;color:#525252;">${escapeHtml(specMeta.print)}</span></div>
           <div class="zarko-shell-kpi"><strong>COMPLIANCE</strong><br/><span style="font-size:12px;color:#525252;">${escapeHtml(specMeta.compliance)}</span></div>
-          <div class="zarko-shell-kpi"><strong>MOQ &amp; DELIVERY</strong><br/><span style="font-size:12px;color:#525252;">15 Sets · 12h Mockup · DDP Air</span></div>
+          <div class="zarko-shell-kpi"><strong>MOQ &amp; DELIVERY</strong><br/><span style="font-size:12px;color:#525252;">10 Sets · 12h Mockup · DDP Air</span></div>
         </section>
         <section>
           <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 14px 0;">${escapeHtml(meta.h1)} Catalog (${categoryProducts.length} Styles)</h2>
@@ -603,7 +611,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
             <table class="zarko-shell-table">
               <thead><tr><th>Order Quantity</th><th>Factory Direct Price</th><th>Turnaround</th></tr></thead>
               <tbody>
-                <tr><td>15–49 Sets (MOQ)</td><td>${escapeHtml(meta.t1 || 'Custom Quote')}</td><td>10–12 Business Days</td></tr>
+                <tr><td>10–49 Sets (MOQ)</td><td>${escapeHtml(meta.t1 || 'Custom Quote')}</td><td>10–12 Business Days</td></tr>
                 <tr><td>50–99 Sets</td><td>${escapeHtml(meta.t2 || 'Custom Quote')}</td><td>10–12 Business Days</td></tr>
                 <tr><td>100–249 Sets</td><td>${escapeHtml(meta.t3 || 'Custom Quote')}</td><td>12–15 Business Days</td></tr>
                 <tr><td>250+ Sets (Club/School)</td><td>${escapeHtml(meta.t4 || 'Custom Quote')}</td><td>14–18 Business Days</td></tr>
@@ -620,7 +628,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
         <h2 style="font-size:16px;text-transform:uppercase;margin:0 0 10px 0;">Factory Direct Specifications &amp; Ordering</h2>
         <p style="font-size:14px;color:#333;margin:0 0 14px 0;">${escapeHtml(meta.description)}</p>
         <ul style="font-size:13px;color:#333;margin:0 0 14px 0;padding-left:18px;line-height:1.7;">
-          <li><strong>Minimum Order:</strong> 15 sets / pieces per design (Youth XS to Adult 4XL mixed sizing)</li>
+          <li><strong>Minimum Order:</strong> 10 sets / pieces per design (Youth XS to Adult 4XL mixed sizing)</li>
           <li><strong>Mockup Speed:</strong> Free 3D digital design proof delivered in 12 hours</li>
           <li><strong>Manufacturing:</strong> In-house cut-and-sew, 4K sublimation, and tackle twill in Sialkot, Pakistan</li>
           <li><strong>Logistics:</strong> Door-to-door Delivered Duty Paid (DDP) air shipping to USA, UK, Canada &amp; Australia</li>

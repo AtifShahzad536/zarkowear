@@ -98,7 +98,7 @@ export default function CategoryCatalogView({ slug }) {
 
   const [quickViewProduct, setQuickViewProduct] = useState(null);
   const [quickViewSize, setQuickViewSize] = useState('L');
-  const [quickViewVolume, setQuickViewVolume] = useState('15 Sets (MOQ)');
+  const [quickViewVolume, setQuickViewVolume] = useState('10 Sets (MOQ)');
   const [activeFaq, setActiveFaq] = useState(0);
 
   useEffect(() => {
@@ -235,7 +235,7 @@ export default function CategoryCatalogView({ slug }) {
   const pageTitle = fallbackConfig?.seoTitle || `Custom ${cleanSport} Uniforms | ZARKO`;
   const pageDescription =
     fallbackConfig?.seoDescription ||
-    `Order custom ${cleanSport.toLowerCase()} uniforms direct from our Sialkot factory. 15-set MOQ, 12-hour digital mockup, and DDP air delivery.`;
+    `Order custom ${cleanSport.toLowerCase()} uniforms direct from our Sialkot factory. 10-set MOQ, 12-hour digital mockup, and DDP air delivery.`;
   const canonicalCategoryUrl = `https://www.zarkosportswear.com${getCategoryUrl(slug)}`;
 
   const SPORT_SPECIFIC_FAQS = {
@@ -250,7 +250,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Do you manufacture 7-pad slotted and integrated football pants?',
-        a: 'Yes. Both slotted belt-tunnel pants and integrated 7-pad game pants are made in matching Pantone shades starting at 15 sets.',
+        a: 'Yes. Both slotted belt-tunnel pants and integrated 7-pad game pants are made in matching Pantone shades starting at 10 sets.',
       },
       {
         q: 'How long do custom football uniform orders take?',
@@ -286,7 +286,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'What is the minimum order for AAU or school basketball sets?',
-        a: 'Minimum order is 15 sets per design layout, with full mixing across Youth YXS–YXL and Adult XS–4XL.',
+        a: 'Minimum order is 10 sets per design layout, with full mixing across Youth YXS–YXL and Adult XS–4XL.',
       },
       {
         q: 'Can we choose V-neck or round-neck basketball collars?',
@@ -304,7 +304,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Can we mix tight forward-pack cuts and semi-fit back cuts?',
-        a: 'Yes. You can specify snug pro-fit or semi-fit sizing across your roster within the 15-kit minimum.',
+        a: 'Yes. You can specify snug pro-fit or semi-fit sizing across your roster within the 10-kit minimum.',
       },
       {
         q: 'Are sponsor logos and club crests sublimated into the shirt?',
@@ -322,7 +322,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Can teams order 2-piece compression shirts and fight shorts?',
-        a: 'Yes. Both traditional one-piece singlets and sanctioned 2-piece compression gear are available starting at 15 pieces.',
+        a: 'Yes. Both traditional one-piece singlets and sanctioned 2-piece compression gear are available starting at 10 pieces.',
       },
       {
         q: 'How are seams finished to prevent mat burn?',
@@ -334,7 +334,7 @@ export default function CategoryCatalogView({ slug }) {
   const faqs = SPORT_SPECIFIC_FAQS[(slug || '').toLowerCase()] || [
     {
       q: `What is the minimum order for custom ${cleanSport.toLowerCase()} uniforms?`,
-      a: `Factory minimum is 15 sets per custom ${cleanSport.toLowerCase()} layout, mixing youth and adult sizes freely.`,
+      a: `Factory minimum is 10 sets per custom ${cleanSport.toLowerCase()} layout, mixing youth and adult sizes freely.`,
     },
     {
       q: `How do I customize ${cleanSport.toLowerCase()} colours, logos, and player numbers?`,
@@ -422,7 +422,7 @@ export default function CategoryCatalogView({ slug }) {
 
             <p className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed">
               {data?.description ||
-                `Factory-direct custom ${cleanSport.toLowerCase()} jerseys, pants, and team kits manufactured in Sialkot with 15-set MOQ and DDP air delivery to the USA.`}
+                `Factory-direct custom ${cleanSport.toLowerCase()} jerseys, pants, and team kits manufactured in Sialkot with 10-set MOQ and DDP air delivery to the USA.`}
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -718,7 +718,7 @@ export default function CategoryCatalogView({ slug }) {
                     Volume
                   </span>
                   <div className="grid grid-cols-2 gap-1">
-                    {['15 Sets (MOQ)', '25 Sets', '50 Sets', '100+ Sets'].map((vol) => (
+                    {['10 Sets (MOQ)', '25 Sets', '50 Sets', '100+ Sets'].map((vol) => (
                       <button
                         key={vol}
                         type="button"

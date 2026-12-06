@@ -1,7 +1,7 @@
 import React from 'react';
 
 const METRICS = [
-  { value: '15 sets', label: 'Minimum order' },
+  { value: '10 sets', label: 'Minimum order' },
   { value: '12 hours', label: 'Free digital mockup' },
   { value: '10-12 days', label: 'Production time' },
   { value: 'DDP air', label: 'No duty bill on arrival' },

@@ -144,8 +144,8 @@ export default function ContactPage() {
                   </select>
                 </div>
                 <div>
-                  <label htmlFor="contact-qty" className="block font-sans text-[11px] uppercase mb-1.5">Quantity (Min. 15)</label>
-                  <input id="contact-qty" name="quantity" type="number" min={15} value={formData.quantity} onChange={handleChange} className="w-full h-11 px-3 bg-white border border-black font-sans text-sm focus:outline-none rounded-[6px]" />
+                  <label htmlFor="contact-qty" className="block font-sans text-[11px] uppercase mb-1.5">Quantity (Min. 10)</label>
+                  <input id="contact-qty" name="quantity" type="number" min={10} value={formData.quantity} onChange={handleChange} className="w-full h-11 px-3 bg-white border border-black font-sans text-sm focus:outline-none rounded-[6px]" />
                 </div>
               </div>
 

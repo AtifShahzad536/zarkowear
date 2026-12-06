@@ -50,7 +50,7 @@ export const BuilderPage = () => {
       const designName = rawDesign.toUpperCase();
       return {
         title: pageTitle,
-        description: `Customize your ${rawDesign.toLowerCase()} in real-time 3D with Pantone colours, vector team logos, and player numbers. Direct factory 15-set MOQ.`,
+        description: `Customize your ${rawDesign.toLowerCase()} in real-time 3D with Pantone colours, vector team logos, and player numbers. Direct factory 10-set MOQ.`,
         keywords: `design custom ${designName.toLowerCase()}, custom ${designName.toLowerCase()} 3d, 3d jersey builder, sublimation jersey customizer`,
         canonical: `https://www.zarkosportswear.com/builder/${id}`,
         openGraph: {
@@ -90,13 +90,13 @@ export const BuilderPage = () => {
       };
     } else {
       return {
-        title: '3D Custom Jersey & Uniform Builder | ZARKO',
-        description: 'Design custom sports jerseys and team uniforms online in real-time 3D. Pick colours, upload crests, preview 360°, and request a factory quote.',
-        keywords: '3d jersey builder, custom sports jerseys, 3d uniform builder, design sports jersey online 3d, custom team jersey maker',
+        title: '3D Uniform Builder & Custom Jersey Creator | ZARKO',
+        description: "Customize a jersey online with ZARKO's 3D sports uniform customizer & uniform designer. Choose Pantone colours, upload team crests & order from 10 sets.",
+        keywords: 'uniform builder, custom uniform builder, sports uniform customizer, customize a jersey, jersey creator, custom uniform designer, 3d jersey builder',
         canonical: 'https://www.zarkosportswear.com/builder',
         openGraph: {
-          'og:title': '3D Custom Jersey & Uniform Builder | ZARKO',
-          'og:description': 'Design custom sports jerseys and team uniforms in real-time with our 3D customizer. Full sublimation printing and express USA delivery.',
+          'og:title': '3D Uniform Builder & Custom Jersey Creator | ZARKO',
+          'og:description': "Customize a jersey online with ZARKO's interactive 3D sports uniform customizer and designer. Full sublimation printing and express USA delivery.",
           'og:type': 'website',
           'og:url': 'https://www.zarkosportswear.com/builder'
         },
@@ -143,7 +143,15 @@ export const BuilderPage = () => {
                   "name": "What is the MOQ for custom team uniforms in 3D?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "We offer low minimum order quantities starting at just 15 units per custom design with full sublimation printing and express USA shipping."
+                    "text": "We offer low minimum order quantities starting at just 10 units per custom design with full sublimation printing and express USA shipping."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I customize a jersey online without a graphic designer?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Use our online uniform builder and jersey creator to pick panel colors, apply custom fonts, and upload your crest. Our Sialkot art desk verifies your proof before production."
                   }
                 },
                 {

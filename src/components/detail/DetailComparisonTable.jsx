@@ -6,7 +6,7 @@ export default function DetailComparisonTable() {
     { feature: 'Competitive Level', standard: 'Youth & Rec Leagues', vNeck: 'Club & Travel Teams', reversible: 'AAU & Scrimmages', tackleTwill: 'High School Varsity & NCAA' },
     { feature: 'Decoration', standard: '4K Sublimation', vNeck: '4K Sublimation', reversible: 'Dual-Side Sublimation', tackleTwill: 'Stitched Tackle Twill' },
     { feature: 'Seams', standard: '4-Thread Overlock', vNeck: 'Bar-Tacked Stress Zones', reversible: 'Reversible Flatlock', tackleTwill: 'Triple-Needle Bar-Tacked' },
-    { feature: 'Minimum Order', standard: '15 Sets', vNeck: '15 Sets', reversible: '15 Sets', tackleTwill: '15 Sets' },
+    { feature: 'Minimum Order', standard: '10 Sets', vNeck: '10 Sets', reversible: '10 Sets', tackleTwill: '10 Sets' },
   ];
 
   return (

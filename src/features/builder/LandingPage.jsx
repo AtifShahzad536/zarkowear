@@ -432,13 +432,13 @@ const LandingPage = ({
           <div className="flex flex-col lg:flex-row lg:items-end justify-between border-b border-black pb-6 gap-5">
             <div className="space-y-1.5">
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#525252]">
-                Direct Sialkot Factory &bull; 15-Set Minimum
+                Direct Sialkot Factory &bull; 10-Set Minimum
               </span>
               <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-black uppercase tracking-tight leading-none">
-                3D Custom Sports Uniform Studio
+                3D Sports Uniform Builder &amp; Jersey Creator
               </h1>
               <p className="text-xs sm:text-sm text-[#525252] max-w-2xl">
-                All base 3D uniform models in one workspace. Pick any garment below to launch the interactive 360&deg; editor directly.
+                Use our interactive sports uniform customizer and designer to customize a jersey in real-time 360&deg; 3D. Pick any model below to launch the editor directly.
               </p>
             </div>
 
@@ -554,7 +554,7 @@ const LandingPage = ({
               {[
                 { step: '01', title: 'Select Any Model', desc: 'Click any jersey or singlet above to launch the full 360° 3D studio directly.' },
                 { step: '02', title: 'Customize Panels & Logos', desc: 'Apply Pantone solid or gradient fills, vector crests, names, and numbers.' },
-                { step: '03', title: 'Enter Roster Quantities', desc: 'Mix Youth YXS to Adult 4XL sizes starting at just 15 sets per design.' },
+                { step: '03', title: 'Enter Roster Quantities', desc: 'Mix Youth YXS to Adult 4XL sizes starting at just 10 sets per design.' },
                 { step: '04', title: '12h Proof & DDP Air', desc: 'Our Sialkot factory sends your pre-press proof within 12 hours and ships duty-paid.' },
               ].map((s) => (
                 <div key={s.step} className="p-5 bg-[#FAFAFA] border border-[#E5E5E5] rounded-[6px] space-y-2">
@@ -574,7 +574,11 @@ const LandingPage = ({
             <div className="space-y-2.5">
               <FAQItem
                 question="What is the minimum order quantity for 3D customized uniforms?"
-                answer="Custom orders start at 15 sets per design. Schools and clubs can freely mix Youth and Adult sizes within those 15 sets."
+                answer="Custom orders start at 10 sets per design. Schools and clubs can freely mix Youth and Adult sizes within those 10 sets."
+              />
+              <FAQItem
+                question="Can I customize a jersey online without a graphic designer?"
+                answer="Yes. Our interactive 3D uniform builder and jersey creator lets coaches apply colours, patterns, player names, and logos live in the browser — then our Sialkot art team delivers a print-ready proof within 12 hours."
               />
               <FAQItem
                 question="Do colors and logos from the 3D customizer match final production?"

@@ -152,9 +152,9 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
   );
 
   const { unitPrice, tierLabel, savingsPercent } = useMemo(() => {
-    const q = Math.max(15, Number(quantity) || 15);
+    const q = Math.max(10, Number(quantity) || 10);
     let price = activeItem.t1;
-    let label = 'Tier 1 (15-24 Sets)';
+    let label = 'Tier 1 (10-24 Sets)';
     let savings = 0;
 
     if (q >= 101) {
@@ -173,7 +173,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
     return { unitPrice: price, tierLabel: label, savingsPercent: savings };
   }, [quantity, activeItem]);
 
-  const totalEstimatedCost = useMemo(() => (Math.max(15, Number(quantity) || 15) * unitPrice).toFixed(2), [quantity, unitPrice]);
+  const totalEstimatedCost = useMemo(() => (Math.max(10, Number(quantity) || 10) * unitPrice).toFixed(2), [quantity, unitPrice]);
 
   const deadlineAnalysis = useMemo(() => {
     if (!firstMatchDate) return null;
@@ -205,7 +205,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
           {cleanSport} Team Uniform Pricing &amp; Timeline
         </h2>
         <p className="mt-2 text-sm text-[#525252] max-w-3xl">
-          <strong className="text-black">{sportData.leadTitle}</strong> Low 15-set minimums, free 12-hour digital mockups, and transparent tiered wholesale rates for US schools and clubs.
+          <strong className="text-black">{sportData.leadTitle}</strong> Low 10-set minimums, free 12-hour digital mockups, and transparent tiered wholesale rates for US schools and clubs.
         </p>
       </div>
 
@@ -215,7 +215,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
           <thead>
             <tr className="bg-black text-white font-sans text-[11px] uppercase tracking-wider">
               <th className="py-3 px-4">Uniform Component</th>
-              <th className="py-3 px-4 text-center">15-24 Sets</th>
+              <th className="py-3 px-4 text-center">10-24 Sets</th>
               <th className="py-3 px-4 text-center">25-50 Sets</th>
               <th className="py-3 px-4 text-center">51-100 Sets</th>
               <th className="py-3 px-4 text-center">101+ Bulk</th>
@@ -270,13 +270,13 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
 
           <div>
             <div className="flex justify-between items-center mb-2 font-sans text-xs">
-              <label htmlFor="cat-calc-qty" className="uppercase text-black">Quantity (MOQ: 15)</label>
+              <label htmlFor="cat-calc-qty" className="uppercase text-black">Quantity (MOQ: 10)</label>
               <span className="border border-black bg-white px-2 py-0.5 font-bold text-black rounded-[6px]">{quantity} Sets</span>
             </div>
             <input
               id="cat-calc-qty"
               type="range"
-              min="15"
+              min="10"
               max="200"
               step="1"
               value={quantity}

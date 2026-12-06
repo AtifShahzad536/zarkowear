@@ -12,7 +12,7 @@ const SPORT_SPECS = {
       { label: 'Accent / Cowl', val: '220 GSM High-Shine Dazzle' },
       { label: 'Pants Fabric', val: '280 GSM Heavy Stretch Lycra with 7-pad slotting' },
       { label: 'Stitching', val: 'Triple-needle bar-tacked collar & yoke' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
   soccer: {
@@ -25,7 +25,7 @@ const SPORT_SPECS = {
       { label: 'Ventilation', val: 'Underarm & side laser-perforated air-mesh panels' },
       { label: 'Shorts Fabric', val: '160 GSM Double-Knit Matte Polyester (Non-Sheer)' },
       { label: 'Decoration', val: 'Full dye-sublimation with zero setup charges' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
   basketball: {
@@ -38,7 +38,7 @@ const SPORT_SPECS = {
       { label: 'Reversible Kit', val: 'Dual-Layer 150 GSM Breathable Air Mesh' },
       { label: 'Waistband', val: '2-inch heavy elastic with internal drawstring' },
       { label: 'Armhole Cut', val: 'Wide shooter cut or contoured women’s cut' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
   rugby: {
@@ -51,7 +51,7 @@ const SPORT_SPECS = {
       { label: 'Seams', val: 'Triple-needle bar-tacked stress zones' },
       { label: 'Neck', val: 'Reinforced collar & rugby neck loop' },
       { label: 'Rugby Shorts', val: 'Heavy cotton-twill or reinforced ripstop' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
   wrestling: {
@@ -64,7 +64,7 @@ const SPORT_SPECS = {
       { label: 'Seams', val: 'Flush 6-thread flatlock stitching (zero mat burn)' },
       { label: 'Leg Grip', val: 'Non-slip inner silicone leg bands' },
       { label: '2-Piece Option', val: 'Compression rash guard + drawstring fight shorts' },
-      { label: 'MOQ / Turnaround', val: '15 Pieces MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Pieces MOQ • 10–12 Days Production' },
     ],
   },
   cricket: {
@@ -77,7 +77,7 @@ const SPORT_SPECS = {
       { label: 'Sun Protection', val: 'UPF outdoor-ready UV fabric finish' },
       { label: 'Trousers', val: '200 GSM articulated knee match trousers' },
       { label: 'Colour Matching', val: 'Same-batch whites and vibrant T20 palettes' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
   baseball: {
@@ -90,7 +90,7 @@ const SPORT_SPECS = {
       { label: 'Pants Fabric', val: '260 GSM abrasion-resistant double-knit poly' },
       { label: 'Piping', val: 'Custom braided seam and collar piping' },
       { label: 'Lettering', val: 'Multi-layer tackle twill or 4K sublimation' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
   softball: {
@@ -103,7 +103,7 @@ const SPORT_SPECS = {
       { label: 'Back Panel', val: 'Pinhole breathable mesh for summer heat' },
       { label: 'Pants / Shorts', val: 'Reinforced knee & hip dirt-sliding panels' },
       { label: 'Sizing Range', val: 'Youth 8U–14U & Women’s XS–4XL' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
   volleyball: {
@@ -116,7 +116,7 @@ const SPORT_SPECS = {
       { label: 'Libero Kits', val: 'Contrasting jersey patterns included in team lot' },
       { label: 'Court Shorts', val: '240 GSM opaque spandex (3", 5", or 7" inseams)' },
       { label: 'Mobility', val: 'Ergonomic overhead spike shoulder cut' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
   'ice-hockey': {
@@ -129,7 +129,7 @@ const SPORT_SPECS = {
       { label: 'Reinforcement', val: 'Double-layered elbows & shoulders for rink wear' },
       { label: 'Collars / Extras', val: 'Lace-up pro collars & optional fight straps' },
       { label: 'Cut Options', val: 'Skater S–3XL plus dedicated Goalie Cuts' },
-      { label: 'MOQ / Turnaround', val: '15 Jerseys MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Jerseys MOQ • 10–12 Days Production' },
     ],
   },
   lacrosse: {
@@ -142,7 +142,7 @@ const SPORT_SPECS = {
       { label: 'Game Jerseys', val: '200 GSM stick-check resistant interlock' },
       { label: 'Bottoms', val: 'Men’s pocketed/motion shorts & women’s 2-in-1 skorts' },
       { label: 'Pad Clearance', val: 'Wide shoulder opening over arm/chest pads' },
-      { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+      { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
     ],
   },
 };
@@ -157,7 +157,7 @@ const DEFAULT_SPECS = {
     { label: 'Dye Technology', val: 'High-density sublimation or embroidery / tackle twill' },
     { label: 'Reinforcement', val: 'Bar-tacked seams & reinforced neck loop' },
     { label: 'Delivery Terms', val: 'DDP air express (import duties pre-paid)' },
-    { label: 'MOQ / Turnaround', val: '15 Sets MOQ • 10–12 Days Production' },
+    { label: 'MOQ / Turnaround', val: '10 Sets MOQ • 10–12 Days Production' },
   ],
 };
 

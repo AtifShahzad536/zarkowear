@@ -4,6 +4,32 @@ import { getBlogBySlug, imageUrl } from '../services/api';
 import SeoHead from '../components/ui/SeoHead';
 
 const FALLBACK_ARTICLES = {
+  'basketball-uniform-cost-for-local-teams': {
+    title: 'Basketball Uniform Cost for Local Teams: Per-Player Pricing Breakdown',
+    seoTitle: 'Basketball Uniform Cost for Local Teams | ZARKO',
+    metaDescription:
+      'Transparent factory pricing for local basketball teams: custom jerseys from $36.99 & full game uniform sets from $59.99 with 10-set MOQ & DDP USA shipping.',
+    slug: 'basketball-uniform-cost-for-local-teams',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/hero/zarko-hero-basketball-jersey.webp',
+    coverImageAlt: 'Pro reversible basketball jersey manufactured by Zarko Sportswear',
+    datePublished: '2026-12-06',
+    dateModified: '2026-12-06',
+    excerpt:
+      'Detailed factory-direct pricing breakdown for local recreation leagues, AAU squads, and men’s basketball teams.',
+    content: `
+      <h2>How Much Do Custom Basketball Uniforms Cost for a Local Team?</h2>
+      <p>For local men’s leagues, rec clubs, AAU programs, and school squads ordering directly from our Sialkot factory, custom basketball uniform pricing depends on three practical choices: single-layer vs. reversible construction, 4K dye-sublimation vs. stitched tackle twill, and total roster quantity.</p>
+      <h2>Direct Factory Tiered Rates (DDP USA Shipping Included)</h2>
+      <ul>
+        <li><strong>Pro Game Jersey (Single / Top Only):</strong> $44.99 per jersey at 10–24 units, scaling down to $36.99 at 101+ units.</li>
+        <li><strong>Complete Game Uniform Set (Jersey + Pro Shorts):</strong> $69.99 per set at 10–24 sets, $64.99 at 25–50 sets, and $59.99 at 101+ bulk orders.</li>
+        <li><strong>Dual-Layer Reversible Home &amp; Away Set:</strong> $99.99 per set at 10–24 sets, scaling down to $89.99 at bulk club volumes.</li>
+      </ul>
+      <h2>What Is Included Without Hidden Art or Setup Fees</h2>
+      <p>Every 10-set custom basketball kit order includes unlimited Pantone team colours, crest placement, individual player names and front/back numbers, Youth YXS–YXL and Men’s XS–4XL size mixing, and a 12-hour digital proof before laser cutting begins. Explore full specs on our <a href="/custom-basketball-uniforms">Custom Basketball Uniforms</a> page or customize a kit live in our <a href="/builder">3D Uniform Builder</a>.</p>
+    `,
+  },
   'custom-team-uniform-cost-guide-2026': {
     title: 'Custom Team Uniform Cost Guide 2026',
     seoTitle: 'Custom Team Uniform Cost Guide 2026 | ZARKO',
@@ -20,7 +46,7 @@ const FALLBACK_ARTICLES = {
       <h2>How Much Do Custom Team Uniforms Cost?</h2>
       <p>When teams order directly from our factory in Sialkot with Delivered Duty Paid (DDP) terms, distributor markups and surprise import brokerage fees are removed. Dye-sublimation quotes include full colour artwork, player numbers, and roster names with zero screen setup charges.</p>
       <h2>Standard Minimums &amp; Lead Times</h2>
-      <p>Factory minimum is 15 sets per custom design, digital mockups are completed within 12 hours, and bulk production finishes in 10–12 business days before air courier dispatch.</p>
+      <p>Factory minimum is 10 sets per custom design, digital mockups are completed within 12 hours, and bulk production finishes in 10–12 business days before air courier dispatch.</p>
     `,
   },
 };

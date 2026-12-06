@@ -62,7 +62,7 @@ export default function ProductDetailView() {
   const [relatedProductsState, setRelatedProductsState] = useState([]);
   const [selectedSize, setSelectedSize] = useState('L');
   const [selectedColorScheme, setSelectedColorScheme] = useState('Custom Team Pantone Matching');
-  const [selectedQty] = useState('15 Sets (MOQ)');
+  const [selectedQty] = useState('10 Sets (MOQ)');
 
   useEffect(() => {
     getCategories()
@@ -290,7 +290,7 @@ export default function ProductDetailView() {
   const maxBaseLen = 58;
   const trimmedName = rawName.length > maxBaseLen ? `${rawName.slice(0, maxBaseLen).trim()}` : rawName;
   const pageTitle = `${trimmedName} | ZARKO`;
-  const baseDesc = `Order ${rawName.toLowerCase()} direct from our Sialkot factory. Custom colours, player names, 15-set MOQ, 12-hour mockup, and DDP air delivery.`;
+  const baseDesc = `Order ${rawName.toLowerCase()} direct from our Sialkot factory. Custom colours, player names, 10-set MOQ, 12-hour mockup, and DDP air delivery.`;
   const pageDescription = baseDesc.length > 160 ? `${baseDesc.slice(0, 157).trim()}...` : baseDesc;
 
   const productJsonLd = {
@@ -368,7 +368,7 @@ export default function ProductDetailView() {
 
             <div className="grid grid-cols-2 gap-4 font-sans text-xs">
               <div className="border border-black bg-[#F5F5F5] p-4 rounded-[6px]">
-                <div className="font-bold text-black uppercase">15 Sets MOQ</div>
+                <div className="font-bold text-black uppercase">10 Sets MOQ</div>
                 <div className="text-[#525252] mt-0.5">Youth &amp; adult size mixing</div>
               </div>
               <div className="border border-black bg-[#F5F5F5] p-4 rounded-[6px]">
@@ -406,7 +406,7 @@ export default function ProductDetailView() {
             <div className="border border-black bg-[#FAFAFA] p-5 grid grid-cols-2 gap-4 font-sans text-xs rounded-[6px]">
               <div>
                 <span className="text-[#525252] uppercase text-[10px] block">Minimum Order</span>
-                <span className="font-bold text-black">15 Sets / Design</span>
+                <span className="font-bold text-black">10 Sets / Design</span>
               </div>
               <div>
                 <span className="text-[#525252] uppercase text-[10px] block">Mockup Proof</span>

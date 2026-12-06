@@ -15,13 +15,13 @@ export const categoryConfigs = {
     gradient: defaultGradient,
     accent: { ...defaultAccent },
     seoTitle: "Custom Football Uniforms & Jerseys | ZARKO",
-    seoDescription: "Heavy-duty custom American football uniforms with double-ply yokes, 7-pad pants, and tackle twill or sublimated numbers. 15-set MOQ, DDP USA.",
+    seoDescription: "Heavy-duty custom American football uniforms with double-ply yokes, 7-pad pants, and tackle twill or sublimated numbers. 10-set MOQ, DDP USA.",
     seoKeywords: "which companies specialize in football uniforms for teams, football uniform manufacturer, football clothing manufacturer, custom american football uniforms, wholesale football jerseys, tackle twill football jerseys USA, integrated football pants, sublimated football uniforms Sialkot, direct manufacturer football apparel",
     technicalSpecs: {
       fabric: "220-260 GSM Heavyweight Pro-Interlock with Spandex Flex Panels & Dazzle Cowl",
       printing: "4K Full dye-sublimation or premium stitched tackle-twill numbers",
       compliance: "NFHS & NCAA gridiron uniform regulations compliant",
-      moq: "15 sets per design",
+      moq: "10 sets per design",
       shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
       sizing: "Youth XS to Adult 4XL (Pad-compatible sizing charts available)"
     },
@@ -64,7 +64,7 @@ export const categoryConfigs = {
       fabric: "150-170 GSM Dry-Fit Polyester with UV protection",
       printing: "Full digital dye-sublimation with Japanese inks",
       compliance: "ICC standards compliant layout and branding areas",
-      moq: "15 sets per design",
+      moq: "10 sets per design",
       shipping: "Worldwide express shipping (DHL/FedEx)",
       sizing: "Standard sizing charts (Youth & Adult)"
     },
@@ -97,18 +97,18 @@ export const categoryConfigs = {
     ],
   },
   basketball: {
-    name: 'Basketball Uniforms & Apparel',
-    heroDescription: 'Lightweight, breathable wide-armhole mesh basketball jerseys and pro-length shorts designed for dynamic court agility, rapid moisture evaporation, and high school or AAU championship play.',
+    name: 'Basketball Uniforms & Men’s Team Kits',
+    heroDescription: 'Custom men’s and youth basketball team apparel in breathable pinhole mesh with wide shooter armholes and pro-length shorts. Factory-direct kits from $36.99/jersey and $59.99 full uniform sets with 10-set MOQ.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Basketball Uniforms & Kits | ZARKO",
-    seoDescription: "Order custom basketball uniforms, AAU game sets, and dual-layer reversible jerseys with wide shooter armholes and custom youth-to-adult sizing.",
-    seoKeywords: "basketball clothing manufacturers, basketball apparel manufacturers, basketball wear manufacturers, wholesale basketball uniforms, basketball uniform manufacturers usa, lightweight breathable basketball uniform, buy wholesale basketball uniform, custom basketball clothing, oem basketball jerseys",
+    seoTitle: "Custom Basketball Uniforms & Men's Team Kits | ZARKO",
+    seoDescription: "Custom men's & youth basketball team apparel from $36.99/jersey & $59.99 full kits at 10-set MOQ. Breathable AAU mesh sets, 12h mockup & DDP USA delivery.",
+    seoKeywords: "basketball uniforms, custom men basketball team apparel, custom basketball kits, basketball uniform cost for local teams, wholesale basketball uniforms, aau basketball kits",
     technicalSpecs: {
       fabric: "160-190 GSM Lightweight Breathable Poly Mesh & Dri-FIT Interlock Polyester",
       printing: "4K full dye-sublimation (non-fading) or stitched tackle-twill lettering",
       compliance: "NFHS & NCAA compliant jersey regulations and numbering standards",
-      moq: "15 sets per design (complete roster packages with player names & numbers)",
+      moq: "10 sets per design (complete roster packages with player names & numbers)",
       shipping: "Direct factory wholesale shipping to USA & worldwide (DDP duty-paid)",
       sizing: "Youth XS to Adult 4XL (Modern athletic fit or classic loose court fit)"
     },
@@ -142,18 +142,18 @@ export const categoryConfigs = {
     ],
   },
   wrestling: {
-    name: 'Wrestling Singlets & Gear',
-    heroDescription: 'High-compression spandex wrestling singlets with 4-way stretch zones and flatlock stitching for maximum comfort and durability on the mat.',
+    name: 'Wrestling Singlets & Factory Pricing',
+    heroDescription: 'NFHS-compliant high-compression spandex wrestling singlets with 4-way stretch zones, flatlock stitching, and non-slip silicone leg grippers. Factory direct pricing starting at $46.99–$54.99 per singlet with 10-set MOQ.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Wrestling Singlets & Gear | ZARKO",
-    seoDescription: "NFHS-compliant custom wrestling singlets and 2-piece compression gear in 280 GSM 4-way stretch lycra with flatlock seams and leg grippers.",
-    seoKeywords: "custom wrestling singlets, wrestling gear manufacturer, USA wrestling uniforms, custom wrestling singlets direct factory, sublimated wrestling gear, NFHS compliant singlets",
+    seoTitle: "Custom Wrestling Singlets & Factory Pricing | ZARKO",
+    seoDescription: "NFHS-compliant custom wrestling singlets from $46.99/singlet at 10-set MOQ. 280 GSM stretch lycra, 4K sublimation, 12h mockup & DDP air delivery to USA.",
+    seoKeywords: "wrestling custom price, custom wrestling singlets, wrestling singlet pricing, usa wrestling uniforms, sublimated wrestling gear, nfhs compliant singlets",
     technicalSpecs: {
       fabric: "280 GSM Premium 4-Way Stretch Lycra/Spandex",
       printing: "Full-color 4K sublimation (fade-resistant)",
       compliance: "NFHS Uniform Rule Compliant & USA Wrestling Approved",
-      moq: "15 pieces per design",
+      moq: "10 pieces per design",
       shipping: "3-5 business days express delivery to USA",
       sizing: "Youth XS to Adult 4XL (detailed size guides available)"
     },
@@ -218,18 +218,18 @@ export const categoryConfigs = {
     ],
   },
   rugby: {
-    name: 'Rugby Kits & Apparel',
-    heroDescription: 'Tough, breathable jerseys built for the hardest hits, rucks, and scrums with reinforced shoulders.',
+    name: 'Rugby Kits, Jerseys & Sweatshirts',
+    heroDescription: 'Tough, breathable jerseys built for rucks and scrums with reinforced double shoulder yokes, matched with custom rugby sweatshirts, pullover hoodies, and drill shorts.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
-    seoTitle: "Custom Rugby Uniforms & Jerseys | ZARKO",
-    seoDescription: "Reinforced custom rugby uniforms in 280-320 GSM poly-elastane with bar-tacked stress seams and reinforced neck loops. Built for match play.",
-    seoKeywords: "rugby clothing manufacturer, who makes rugby jerseys with reinforced shoulders, oem rugby jerseys manufacturer, rugby jersey manufacturer, rugby clothing manufacturers, rugby apparel manufacturers",
+    seoTitle: "Custom Rugby Uniforms, Jerseys & Sweatshirts | ZARKO",
+    seoDescription: "Custom rugby uniforms, reinforced shoulder jerseys & custom rugby sweatshirts/hoodies in 280-320 GSM poly-elastane. 10-set MOQ & DDP USA air delivery.",
+    seoKeywords: "custom rugby sweatshirts, custom rugby uniforms, rugby jersey manufacturer, custom rugby hoodies, reinforced shoulder rugby kits, oem rugby apparel manufacturer",
     technicalSpecs: {
       fabric: "280-320 GSM Heavy-Duty Poly-Elastane with Reinforced Double Shoulder Yokes",
       printing: "Full 4K digital dye-sublimation (non-peeling, tackle-proof)",
       compliance: "World Rugby Regulation 12 specifications compliant",
-      moq: "15 kits per design",
+      moq: "10 kits per design",
       shipping: "Direct door-to-door express air delivery to USA (4-6 business days)",
       sizing: "Youth XS to Adult 4XL (Scrum-fit and modern athletic semi-fit)"
     },
@@ -251,6 +251,7 @@ export const categoryConfigs = {
       sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'],
     },
     products: [
+      { name: 'Rugby Pullover Sweatshirt / Hoodie', image: '/images/zarko-slide-matchday-kit.jpg' },
       { name: 'Rugby Kit A', image: '/images/zarko-slide-matchday-kit.jpg' },
       { name: 'Rugby Kit B', image: '/images/zarko-slide-training-kit.jpg' },
       { name: 'Training Jersey', image: '/images/zarko-slide-matchday-kit.jpg' },
@@ -325,7 +326,7 @@ export const categoryConfigs = {
     gradient: defaultGradient,
     accent: { ...defaultAccent },
     seoTitle: "Custom Gym & Private Label Activewear | ZARKO",
-    seoDescription: "Direct factory OEM gym wear and private label activewear with custom woven neck tags, 4-way stretch fabrics, and low 15-piece minimums.",
+    seoDescription: "Direct factory OEM gym wear and private label activewear with custom woven neck tags, 4-way stretch fabrics, and low 10-piece minimums.",
     seoKeywords: "private label activewear manufacturer, oem gym wear supplier, custom activewear manufacturer low MOQ, sportswear direct factory, custom gym clothing wholesale, activewear direct manufacturer",
     technicalSpecs: {
       fabric: "Nylon-Spandex blends, premium French Terry, Flex Fleece",
@@ -480,13 +481,13 @@ export const categoryConfigs = {
     gradient: defaultGradient,
     accent: { ...defaultAccent },
     seoTitle: "Custom Soccer Uniforms & Jerseys | ZARKO",
-    seoDescription: "Design custom soccer uniforms and jerseys tailored to your club's colours and roster. 15-set MOQ, 12-hour mockups, and direct factory delivery.",
+    seoDescription: "Design custom soccer uniforms and jerseys tailored to your club's colours and roster. 10-set MOQ, 12-hour mockups, and direct factory delivery.",
     seoKeywords: "custom soccer jerseys USA, sublimated soccer uniforms wholesale, soccer jerseys Sialkot direct factory, custom team soccer kits wholesale supplier, sublimated soccer uniforms Sialkot",
     technicalSpecs: {
       fabric: "160-180 GSM Moisture-Wicking Dri-FIT Interlock Polyester",
       printing: "Eco-friendly Italian ink 4K dye sublimation",
       compliance: "USSF and high school soccer uniform standards compliant",
-      moq: "15 sets per design",
+      moq: "10 sets per design",
       shipping: "Express door-to-door delivery within 3-5 business days to US/Canada",
       sizing: "Comprehensive youth to adult custom fit charts"
     },
@@ -523,7 +524,7 @@ export const categoryConfigs = {
       fabric: "180-220 GSM High-Tensile Interlock with Ergonomic High-Density EVA Foam Padding",
       printing: "4K Full digital dye-sublimation with neon and high-vis Pantone options",
       compliance: "IFAB Law 4 & NFHS soccer uniform rules compliant",
-      moq: "15 sets per design (or bundled with field player orders)",
+      moq: "10 sets per design (or bundled with field player orders)",
       shipping: "Express door-to-door delivery within 3-5 business days to US/Canada",
       sizing: "Youth XS to Adult 3XL custom fit charts"
     },
@@ -559,7 +560,7 @@ export const categoryConfigs = {
       fabric: "190-220 GSM Premium Elastane-Polyester Blend with 4-Way Multi-Directional Stretch",
       printing: "4K fade-resistant dye sublimation",
       compliance: "USAV and NFHS volleyball uniform compliant",
-      moq: "15 sets per design",
+      moq: "10 sets per design",
       shipping: "Direct factory express shipping worldwide (3-5 days to USA)",
       sizing: "Tailored athletic compression sizes (Youth to Adult)"
     },
@@ -595,7 +596,7 @@ export const categoryConfigs = {
       fabric: "250-280 GSM Heavy-Duty Double-Knit Polyester",
       printing: "Tackle twill, custom embroidery, or dye-sublimation",
       compliance: "USSSA and high school baseball compliance guidelines",
-      moq: "15 pieces per style",
+      moq: "10 pieces per style",
       shipping: "3-5 business days express delivery to US/Canada",
       sizing: "Traditional baseball fit sizes (Youth & Adult)"
     },
@@ -621,17 +622,17 @@ export const categoryConfigs = {
   },
   softball: {
     name: 'Softball Uniforms & Fastpitch Jerseys',
-    heroDescription: 'Ergonomic, lightweight fastpitch softball uniforms and sublimated team jerseys tailored for pitching mobility, dirt slide protection, and high school tournament competition.',
+    heroDescription: 'Ergonomic, lightweight fastpitch softball uniforms and sublimated team jerseys tailored for pitching mobility, dirt slide protection, and rapid DDP air delivery to Manhattan NY, Tri-State schools, and US leagues.',
     gradient: defaultGradient,
     accent: { ...defaultAccent },
     seoTitle: "Custom Softball Uniforms & Fastpitch Kits | ZARKO",
-    seoDescription: "Fastpitch softball uniforms including racerbacks, two-button jerseys, and sliding pants tailored for high school, travel ball, and club rosters.",
-    seoKeywords: "fastpitch uniforms, softball uniforms manhattan ny, wholesale softball jerseys, fastpitch softball team uniforms, high school softball uniforms, 8u softball uniforms, softball sportswear manufacturer, bulk softball jerseys, 25 softball uniforms, fastpitch softball jersey, custom design softball uniforms",
+    seoDescription: "Custom fastpitch & slowpitch softball uniforms for schools, travel ball & Manhattan NY / US leagues. 10-set MOQ, 12h digital mockup & DDP air delivery.",
+    seoKeywords: "softball uniforms, softball uniforms manhattan ny, fastpitch uniforms, wholesale softball jerseys, fastpitch softball team uniforms, high school softball uniforms",
     technicalSpecs: {
       fabric: "180-220 GSM High-Flex Moisture-Wicking Dry-Fit Polyester & Reinforced Sliding Mesh",
       printing: "4K full digital dye-sublimation (fade/crack-proof) or multi-layer tackle-twill embroidery",
       compliance: "USA Softball, NFHS & NCAA fastpitch regulations compliant",
-      moq: "15-25 sets per design (custom roster packages with player names & numbers)",
+      moq: "10-25 sets per design (custom roster packages with player names & numbers)",
       shipping: "Direct door-to-door express air delivery to USA (New York, California, Texas & all 50 states)",
       sizing: "Youth 8U, 10U, 12U, 14U & Women's Adult XS-4XL (Female-specific athletic tailored cut)"
     },
@@ -642,7 +643,7 @@ export const categoryConfigs = {
       details: [
         'Lightweight, high-flex dry-fit performance fabric (200 GSM)',
         'Tailored specifically for High School varsity & youth 8U / 10U / 12U fastpitch teams',
-        'Complete 15-25 set team uniform packages with matching sliding pants & caps',
+        'Complete 10-25 set team uniform packages with matching sliding pants & caps',
         'Moisture-wicking pinhole mesh back paneling for maximum heat exhaust',
         'Full button-down, two-button, and racerback sleeveless options available',
         'Reinforced double-layer knee & hip construction built for dirt sliding action',
@@ -668,7 +669,7 @@ export const categoryConfigs = {
       fabric: "220-250 GSM Heavyweight Pro-Knit Polyester",
       printing: "Full 4K sublimation or tackle-twill embroidery",
       compliance: "USA Hockey uniform dimensions and padding specifications",
-      moq: "15 pieces per style",
+      moq: "10 pieces per style",
       shipping: "Express shipping within 3-5 business days to US/Canada",
       sizing: "Oversized pad-compliant sizing (S to 3XL, Goalie styles)"
     },
@@ -703,7 +704,7 @@ export const categoryConfigs = {
       fabric: "160-220 GSM Breathable Pinhole Mesh & 4-Way Stretch Interlock",
       printing: "High-definition full digital dye-sublimation with Japanese inks",
       compliance: "USA Lacrosse & NFHS equipment clearance compliant",
-      moq: "15 sets per design",
+      moq: "10 sets per design",
       shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
       sizing: "Youth S-XL and Adult XS-4XL (Athletic pad-compatible cuts)"
     },
@@ -735,7 +736,7 @@ export const categoryConfigs = {
       fabric: "300-380 GSM Heavyweight Cotton/Poly Fleece, French Terry & Pique Poly",
       printing: "Screen printing, 3D puff embroidery, high-density silicone & sublimation",
       compliance: "Eco-friendly dye-sublimation & heavy cotton-poly fleece standards",
-      moq: "15 pieces per style",
+      moq: "10 pieces per style",
       shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
       sizing: "Unisex XS to 4XL (Oversized, regular, and slim athletic fits available)"
     },
@@ -749,7 +750,7 @@ export const categoryConfigs = {
         'Drop-shoulder modern athletic streetwear silhouette',
         'Pre-shrunk premium yarn to prevent post-wash shrinkage',
         'Available with 3D high-density embroidery, screen print, or silicone patch',
-        'Low 15-piece factory direct MOQ with rapid international dispatch'
+        'Low 10-piece factory direct MOQ with rapid international dispatch'
       ],
       sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL']
     },
@@ -767,7 +768,7 @@ export const categoryConfigs = {
       fabric: "160 GSM Ultra-Lightweight Breathable Micro-Mesh with Anti-Snag Weave",
       printing: "4K Full Italian dye-sublimation with ultra-vibrant Pantone color infusion",
       compliance: "Global tournament and streaming standard ergonomics (seated cut)",
-      moq: "15 sets per design",
+      moq: "10 sets per design",
       shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
       sizing: "Youth S to Adult 5XL"
     },
@@ -799,7 +800,7 @@ export const categoryConfigs = {
       fabric: "180-220 GSM High-Stretch Micro-Poly Interlock with Spandex Flex Panels",
       printing: "Edge-to-edge 4K dye-sublimation with permanent color infusion",
       compliance: "US Flag & Touch Football League regulations compliant",
-      moq: "15 sets per design",
+      moq: "10 sets per design",
       shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
       sizing: "Youth XS to Adult 4XL (Girls, Women's & Men's cuts available)"
     },
@@ -813,7 +814,7 @@ export const categoryConfigs = {
         'Pocketless game shorts compliant with official tournament flag rules',
         'Anti-microbial and rapid moisture-expelling yarn treatment',
         'Full custom team roster names and contrasting numbers included',
-        'Low 15-set factory MOQ direct from Sialkot manufacturing hub'
+        'Low 10-set factory MOQ direct from Sialkot manufacturing hub'
       ],
       sizes: ['YXS', 'YS', 'YM', 'YL', 'YXL', 'S', 'M', 'L', 'XL', '2XL', '3XL']
     },
@@ -831,7 +832,7 @@ export const categoryConfigs = {
       fabric: "180 GSM High-Filament Performance Polyester with 220 GSM Spandex Inner Short",
       printing: "Full dye-sublimation with eco-friendly Italian certified inks",
       compliance: "NFHS and NCAA field hockey uniform rule compliant",
-      moq: "15 sets per design",
+      moq: "10 sets per design",
       shipping: "Door-to-Door DDP Air Express (4-6 business days to USA/Canada)",
       sizing: "Youth S to Adult 3XL (Fitted women's and girls' sizing)"
     },

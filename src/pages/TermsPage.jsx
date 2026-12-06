@@ -10,7 +10,7 @@ export default function TermsPage() {
     <main className="bg-white min-h-screen text-black py-14 sm:py-20 border-b border-black">
       <SeoHead
         title="Terms of Service | ZARKO Sportswear"
-        description="Review Zarko Sportswear order terms covering 15-set minimums, digital proof approval, production timelines, DDP delivery, and remake policies."
+        description="Review Zarko Sportswear order terms covering 10-set minimums, digital proof approval, production timelines, DDP delivery, and remake policies."
         canonical="https://www.zarkosportswear.com/terms"
       />
 
@@ -25,7 +25,7 @@ export default function TermsPage() {
         <section className="space-y-3 text-sm text-[#525252] leading-relaxed">
           <h2 className="font-display text-2xl font-bold uppercase text-black">1. Custom Orders &amp; MOQ</h2>
           <p>
-            Standard minimum order quantity is 15 sets per design. Manufacturing begins only after written sign-off on your digital 12-hour mockup, names, numbers, and roster sizes.
+            Standard minimum order quantity is 10 sets per design. Manufacturing begins only after written sign-off on your digital 12-hour mockup, names, numbers, and roster sizes.
           </p>
         </section>
 

@@ -6,7 +6,7 @@ const TIMELINE = [
   { step: '01', title: 'Sialkot Cut & Sew Roots', desc: 'Built in Sialkot, Pakistan to manufacture custom match uniforms and teamwear directly for clubs and schools.' },
   { step: '02', title: 'In-House Sublimation', desc: 'Integrated 4K dye-sublimation printers, pattern cutting, tackle twill, and embroidery under one roof.' },
   { step: '03', title: 'Direct DDP Air Logistics', desc: 'Door-to-door Delivered Duty Paid (DDP) air freight across the USA, UK, Canada, and Australia.' },
-  { step: '04', title: 'Flexible 15-Set Production', desc: 'Consistent dye-lot archiving and 15-set minimums so teams reorder exact replacement kits any season.' },
+  { step: '04', title: 'Flexible 10-Set Production', desc: 'Consistent dye-lot archiving and 10-set minimums so teams reorder exact replacement kits any season.' },
 ];
 
 const CAPABILITIES = [

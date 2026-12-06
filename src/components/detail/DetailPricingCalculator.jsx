@@ -166,7 +166,7 @@ export default function DetailPricingCalculator({
     if (quantity >= 101) return { baseUnitRate: tiers.t4, tierLabel: '101+ Sets (Bulk Wholesale)' };
     if (quantity >= 51) return { baseUnitRate: tiers.t3, tierLabel: '51–100 Sets (Club Volume)' };
     if (quantity >= 25) return { baseUnitRate: tiers.t2, tierLabel: '25–50 Sets (Standard Team)' };
-    return { baseUnitRate: tiers.t1, tierLabel: '15–24 Sets (Low MOQ)' };
+    return { baseUnitRate: tiers.t1, tierLabel: '10–24 Sets (Low MOQ)' };
   }, [quantity, tiers]);
 
   const unitPrice = Number((baseUnitRate + decoAddon).toFixed(2));
@@ -223,7 +223,7 @@ export default function DetailPricingCalculator({
           <div>
             <div className="flex items-center justify-between mb-2 font-sans text-xs">
               <label htmlFor="detail-calc-qty" className="uppercase tracking-wider text-black font-semibold">
-                2. Order Quantity (Min. 15)
+                2. Order Quantity (Min. 10)
               </label>
               <span className="border border-black bg-[#F5F5F5] px-2.5 py-0.5 font-bold text-black rounded-[6px]">
                 {quantity} Units
@@ -232,7 +232,7 @@ export default function DetailPricingCalculator({
             <input
               id="detail-calc-qty"
               type="range"
-              min={15}
+              min={10}
               max={250}
               step={1}
               value={quantity}
@@ -240,7 +240,7 @@ export default function DetailPricingCalculator({
               className="w-full mono-slider"
             />
             <div className="flex justify-between font-sans text-[10px] text-[#525252] uppercase mt-2">
-              <span>15 (MOQ)</span>
+              <span>10 (MOQ)</span>
               <span>25 (Team)</span>
               <span>50 (Club)</span>
               <span>100+ (Bulk)</span>

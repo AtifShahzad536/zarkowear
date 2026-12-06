@@ -8,28 +8,28 @@ const METHODS = [
     bestFor: 'All-over patterns, gradients, unlimited team logos, names & numbers',
     feel: 'Zero hand-feel — ink fuses directly into polyester yarn',
     durability: 'Will not peel, crack, or flake across season washes',
-    moq: '15 sets per design (zero per-colour screen setup fees)',
+    moq: '10 sets per design (zero per-colour screen setup fees)',
   },
   {
     name: 'Stitched Tackle Twill',
     bestFor: 'Classic varsity football, baseball, and ice hockey lettering',
     feel: 'Raised stitched twill layers on heavy 240–280 GSM shells',
     durability: 'Zig-zag stitched borders engineered for tackle abrasion',
-    moq: '15 sets per design',
+    moq: '10 sets per design',
   },
   {
     name: '3D Embroidery & Patches',
     bestFor: 'Team crests, caps, coach polos, fleece hoodies, and tracksuits',
     feel: 'Textured raised thread or woven crest patch',
     durability: 'High-density backing prevents puckering on cotton or poly blends',
-    moq: '15 pieces per style',
+    moq: '10 pieces per style',
   },
   {
     name: 'Screen Printing',
     bestFor: 'Cotton/poly practice tees, event shirts, and simple 1–2 colour prints',
     feel: 'Soft-hand or plastisol surface print',
     durability: 'Cured for athletic wash cycles',
-    moq: '15 pieces per design',
+    moq: '10 pieces per design',
   },
 ];
 

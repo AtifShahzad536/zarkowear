@@ -55,8 +55,8 @@ export default function MockupQuoteForm({ preselectedSport = '' }) {
       setError('Please provide a valid email address.');
       return;
     }
-    if (!Number.isFinite(qtyNum) || qtyNum < 15) {
-      setError('Minimum factory order quantity is 15 sets.');
+    if (!Number.isFinite(qtyNum) || qtyNum < 10) {
+      setError('Minimum factory order quantity is 10 sets.');
       return;
     }
 
@@ -256,7 +256,7 @@ export default function MockupQuoteForm({ preselectedSport = '' }) {
                       id="mockup-quantity"
                       name="quantity"
                       type="number"
-                      min={15}
+                      min={10}
                       required
                       value={formData.quantity}
                       onChange={handleChange}

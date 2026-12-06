@@ -4,7 +4,7 @@ import SeoHead from '../components/ui/SeoHead';
 import { fetchPageBySlug } from '../services/cmsApi';
 
 const FALLBACK_FAQS = [
-  { question: 'What is your minimum order quantity?', answer: 'First-time team runs start at 15 units. Mid-season add-on reorders carry no minimum and match your original Pantone batch.' },
+  { question: 'What is your minimum order quantity?', answer: 'First-time team runs start at 10 units. Mid-season add-on reorders carry no minimum and match your original Pantone batch.' },
   { question: 'How fast do I get a digital mockup?', answer: 'Within 12 hours of submitting your team logo, colors, or rough sketch — completely free with unlimited edits.' },
   { question: 'Are US import duties included in the quote?', answer: 'Yes. All US deliveries run Delivered Duty Paid (DDP) via DHL Express or FedEx Priority directly to your door.' },
   { question: 'What sizing options do you support?', answer: "Youth YXS–YXL, Adult XS–4XL, and Women's athletic cuts across all 12+ sports." },

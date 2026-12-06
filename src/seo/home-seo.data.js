@@ -1,10 +1,10 @@
 const homeSeo = {
-  title: 'Custom Sportswear Manufacturer | ZARKO Sportswear',
+  title: 'Custom Sportswear Manufacturer & Supplier | ZARKO',
   description:
-    'Direct Sialkot sportswear manufacturer for schools, clubs, and brands. Custom team uniforms with 15-set MOQ, 12h mockups, and DDP air shipping.',
+    'Custom sportswear manufacturer & team clothing supplier in Sialkot. Bulk & 10-set custom uniforms, 4K sublimation, 12h mockups & DDP USA shipping.',
   canonical: 'https://www.zarkosportswear.com/',
   keywords:
-    'custom sportswear manufacturer, custom team uniforms, sportswear manufacturer Sialkot, custom sports uniforms, DDP air delivery uniforms',
+    'custom sportswear, custom sportswear manufacturer, custom team clothing, custom teamwear manufacturer, custom uniforms, custom sportswear suppliers, sportswear manufacturer sialkot',
   author: 'Zarko Sportswear',
   robots: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
   themeColor: '#000000',
@@ -12,9 +12,9 @@ const homeSeo = {
   siteName: 'Zarko Sportswear',
   locale: 'en_US',
   openGraph: {
-    'og:title': 'Custom Sportswear Manufacturer | ZARKO Sportswear',
+    'og:title': 'Custom Sportswear Manufacturer & Supplier | ZARKO',
     'og:description':
-      'Direct Sialkot sportswear manufacturer for schools, clubs, and brands. Custom team uniforms with 15-set MOQ, 12h mockups, and DDP air shipping.',
+      'Custom sportswear manufacturer & team clothing supplier in Sialkot. Bulk & 10-set custom uniforms, 4K sublimation, 12h mockups & DDP USA shipping.',
     'og:url': 'https://www.zarkosportswear.com/',
     'og:image': 'https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp',
     'og:image:width': '1200',
@@ -24,9 +24,9 @@ const homeSeo = {
     'og:locale': 'en_US',
   },
   twitter: {
-    'twitter:title': 'Custom Sportswear Manufacturer | ZARKO Sportswear',
+    'twitter:title': 'Custom Sportswear Manufacturer & Supplier | ZARKO',
     'twitter:description':
-      'Direct Sialkot sportswear manufacturer for schools, clubs, and brands. Custom team uniforms with 15-set MOQ, 12h mockups, and DDP air shipping.',
+      'Custom sportswear manufacturer & team clothing supplier in Sialkot. Bulk & 10-set custom uniforms, 4K sublimation, 12h mockups & DDP USA shipping.',
     'twitter:card': 'summary_large_image',
     'twitter:image': 'https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp',
     'twitter:site': '@zarkosportswear',

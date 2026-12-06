@@ -7,7 +7,7 @@ import { askAiAssistant } from './cmsApi';
 export async function askChatbot(messages = []) {
   const lastUserMsg = [...messages].reverse().find((m) => m.from === 'user')?.body || '';
   if (!lastUserMsg) {
-    return 'Ask about custom team uniforms, fabric GSM weights, 15-unit minimums, or 12-hour digital mockups.';
+    return 'Ask about custom team uniforms, fabric GSM weights, 10-unit minimums, or 12-hour digital mockups.';
   }
 
   try {
@@ -19,7 +19,7 @@ export async function askChatbot(messages = []) {
     // Graceful local manufacturing fallback if backend is offline
   }
 
-  return 'Minimum orders start at 15 units with complimentary 12-hour digital mockups and DDP air shipping to your door. Message WhatsApp +92 303 9200750 or request a mockup via /contact.';
+  return 'Minimum orders start at 10 units with complimentary 12-hour digital mockups and DDP air shipping to your door. Message WhatsApp +92 303 9200750 or request a mockup via /contact.';
 }
 
 export const askAI = askChatbot;

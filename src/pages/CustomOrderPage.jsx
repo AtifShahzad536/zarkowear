@@ -112,13 +112,13 @@ export default function CustomOrderPage({ isEmbedded = false }) {
 
           <div>
             <label htmlFor="custom-qty" className="block font-sans text-[11px] uppercase tracking-wider text-black mb-1.5">
-              Quantity (Min. 15) *
+              Quantity (Min. 10) *
             </label>
             <input
               id="custom-qty"
               name="quantity"
               type="number"
-              min={15}
+              min={10}
               defaultValue={35}
               required
               className="w-full h-11 px-3 bg-white border border-black font-sans text-sm text-black focus:outline-none rounded-[6px]"
@@ -190,7 +190,7 @@ export default function CustomOrderPage({ isEmbedded = false }) {
     <main className="bg-white min-h-screen text-black border-b border-black">
       <SeoHead
         title="Order Custom Team Uniforms & Mockups | ZARKO"
-        description="Submit your sport, colours, logo, and roster size (15-set MOQ) for a free 12-hour uniform mockup and direct factory pricing with DDP shipping."
+        description="Submit your sport, colours, logo, and roster size (10-set MOQ) for a free 12-hour uniform mockup and direct factory pricing with DDP shipping."
         canonical="https://www.zarkosportswear.com/custom"
       />
 
@@ -200,7 +200,7 @@ export default function CustomOrderPage({ isEmbedded = false }) {
             Start Your Custom Team Uniform Order
           </h1>
           <p className="text-sm sm:text-base text-[#525252] mt-3 max-w-2xl">
-            Send your sport, colours, logo and quantity. Minimum order is 15 sets. We return a digital mockup within 12 hours and ship DDP air to the USA with all duties paid.
+            Send your sport, colours, logo and quantity. Minimum order is 10 sets. We return a digital mockup within 12 hours and ship DDP air to the USA with all duties paid.
           </p>
         </div>
       </section>
@@ -214,7 +214,7 @@ export default function CustomOrderPage({ isEmbedded = false }) {
             <div className="border-t border-black divide-y divide-[#E5E5E5] font-sans text-xs">
               <div className="py-3.5 flex justify-between">
                 <span className="text-[#525252] uppercase">Minimum Order</span>
-                <span className="font-bold text-black">15 sets per design</span>
+                <span className="font-bold text-black">10 sets per design</span>
               </div>
               <div className="py-3.5 flex justify-between">
                 <span className="text-[#525252] uppercase">Mockup Proof</span>

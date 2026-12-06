@@ -23,7 +23,7 @@ export default function DetailFaqAccordion({ productName = 'Custom Team Uniform'
     },
     {
       q: `What is the minimum order quantity (MOQ) for ${productName}?`,
-      a: 'Factory minimum is 15 pieces per custom design layout, with full mixing across youth and adult sizes.',
+      a: 'Factory minimum is 10 pieces per custom design layout, with full mixing across youth and adult sizes.',
     },
     {
       q: 'How fast is manufacturing and DDP air shipping?',

@@ -30,7 +30,7 @@ const US_STATES = {
 };
 
 const REGIONAL_SPECS = [
-  { label: 'Minimum Order', val: '15 sets per kit', note: 'Mix Youth YXS–YXL and Adult XS–4XL freely.' },
+  { label: 'Minimum Order', val: '10 sets per kit', note: 'Mix Youth YXS–YXL and Adult XS–4XL freely.' },
   { label: 'Digital Proof', val: '12 hours free', note: 'Unlimited colour and number edits before cutting.' },
   { label: 'Factory Output', val: '10–12 business days', note: 'Sublimation, tackle twill, embroidery stitched in Sialkot.' },
   { label: 'Customs Terms', val: 'DDP Air Express', note: 'All US import duties pre-paid prior to dispatch.' },
@@ -51,7 +51,7 @@ export default function LocalLandingPage() {
   }, [slug]);
 
   const pageTitle = `Custom Team Sports Uniforms in ${stateData.name} | Zarko Sportswear`;
-  const pageDesc = `Order custom team uniforms directly from our factory in Sialkot to ${stateData.name}. 15-set minimum order, 12-hour free digital mockup, and DDP air delivery.`;
+  const pageDesc = `Order custom team uniforms directly from our factory in Sialkot to ${stateData.name}. 10-set minimum order, 12-hour free digital mockup, and DDP air delivery.`;
   const canonicalUrl = `https://www.zarkosportswear.com/custom-sportswear-${slug}`;
 
   const jsonLd = {

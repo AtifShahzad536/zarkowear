@@ -1,6 +1,6 @@
 # Zarko Sportswear
 
-> Custom team sports uniforms and activewear manufacturer based in Sialkot, Pakistan, serving schools, athletic clubs, leagues, and sports brands across the USA, UK, Canada, and Australia with 15-set minimum orders, 12-hour digital mockups, 10–12 business day production, and Delivered Duty Paid (DDP) air shipping.
+> Custom team sports uniforms and activewear manufacturer based in Sialkot, Pakistan, serving schools, athletic clubs, leagues, and sports brands across the USA, UK, Canada, and Australia with 10-set minimum orders, 12-hour digital mockups, 10–12 business day production, and Delivered Duty Paid (DDP) air shipping.
 
 ## Manufacturing & Ordering Overview
 
@@ -10,7 +10,7 @@
 - [About Zarko Sportswear](https://www.zarkosportswear.com/about): Sialkot cut-and-sew production atelier, quality checkpoints, and DDP export workflow.
 - [3D Custom Jersey Builder](https://www.zarkosportswear.com/builder): Interactive 3D uniform customizer for colours, patterns, and team layouts.
 - [3D Uniform Templates Catalog](https://www.zarkosportswear.com/builder/models): Base 3D uniform templates across major team sports.
-- [Start Custom Order](https://www.zarkosportswear.com/custom): Submit sport, colours, logo, and roster quantities (15-set MOQ).
+- [Start Custom Order](https://www.zarkosportswear.com/custom): Submit sport, colours, logo, and roster quantities (10-set MOQ).
 - [Club & Store Wholesale Accounts](https://www.zarkosportswear.com/register-club-store): Volume partner registration for schools, clubs, and sporting goods dealers.
 - [Contact Factory Desk](https://www.zarkosportswear.com/contact): Direct WhatsApp (+92 303 9200750) and email (zarkosportswear@gmail.com) sales support.
 

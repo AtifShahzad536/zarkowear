@@ -7,7 +7,7 @@ const PROCESS_STEPS = [
     title: '1. Send your idea',
     summary: 'Sport, colours, logo and quantity',
     detail:
-      'Share your sport, Pantone team colours, rough sketch or existing kit photo, and estimated count (starting at 15 sets). Our art desk cleans vector logos, sets up collar trims, and matches player fonts at zero setup charge.',
+      'Share your sport, Pantone team colours, rough sketch or existing kit photo, and estimated count (starting at 10 sets). Our art desk cleans vector logos, sets up collar trims, and matches player fonts at zero setup charge.',
     timeline: 'Free digital brief review • Same day',
   },
   {

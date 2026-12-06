@@ -25,7 +25,7 @@ export default function ManufacturingPage() {
 
   const hero = sections.find((s) => s.sectionKey === 'hero') || {};
   const stats = sections.find((s) => s.sectionKey === 'stats_bar')?.items || [
-    { label: 'Minimum Order', value: '15 Units' },
+    { label: 'Minimum Order', value: '10 Units' },
     { label: 'Digital Mockup', value: '12 Hours' },
     { label: 'Bulk Turnaround', value: '14–21 Days' },
     { label: 'US Delivery Mode', value: 'DDP Air Door-to-Door' },
@@ -34,17 +34,18 @@ export default function ManufacturingPage() {
   return (
     <main className="bg-white min-h-screen text-black">
       <SeoHead
-        title={cmsPage?.seo?.metaTitle || 'Sialkot Sportswear Manufacturing Facility | ZARKO'}
-        description={cmsPage?.seo?.metaDescription || 'Inside ZARKO Sportswear manufacturing in Sialkot: rotary sublimation, CAD cutting, tackle twill stitching, and DDP air logistics.'}
+        title={cmsPage?.seo?.metaTitle || 'Sportswear Manufacturer in Sialkot | Direct Factory | ZARKO'}
+        description={cmsPage?.seo?.metaDescription || 'ZARKO Sportswear is a direct sports garments & sportswear manufacturer in Sialkot producing custom team clothing with 10-set MOQ & DDP USA air delivery.'}
+        keywords="sportswear manufacturer in sialkot, sportswear manufacturer sialkot, sports wear sialkot, sports garments sialkot, custom teamwear manufacturer, custom sports clothing manufacturers"
       />
       <section className="bg-black text-white py-16 px-4 sm:px-8 border-b border-black">
         <div className="max-w-[1280px] mx-auto space-y-5">
           <p className="text-xs uppercase tracking-widest text-neutral-400">{hero.badge || 'SIALKOT EXPORT INDUSTRIAL ZONE'}</p>
           <h1 className="text-4xl sm:text-6xl font-bold uppercase tracking-tight max-w-4xl">
-            {hero.title || 'VERTICAL CUT-AND-SEW SPORTSWEAR MANUFACTURING'}
+            {hero.title || 'DIRECT SPORTSWEAR MANUFACTURER IN SIALKOT'}
           </h1>
           <p className="text-base text-neutral-300 max-w-2xl">
-            {hero.subtitle || 'From mill knitting and Mimaki sublimation transfer to flatlock assembly and AQL packing, every step operates under one roof in Sialkot.'}
+            {hero.subtitle || 'From mill knitting and Mimaki sublimation transfer to flatlock assembly and AQL packing, our sports garments Sialkot facility operates under one roof producing custom team clothing and sports wear with 10-set MOQ and DDP air delivery.'}
           </p>
           <div className="pt-2 flex flex-wrap gap-3">
             <Link to={hero.ctaUrl || '/contact'} className="px-6 py-3 bg-white text-black font-semibold text-xs uppercase tracking-widest rounded-[6px] hover:bg-neutral-200">

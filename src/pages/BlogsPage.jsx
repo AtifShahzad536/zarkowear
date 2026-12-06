@@ -5,6 +5,14 @@ import SeoHead from '../components/ui/SeoHead';
 
 const FALLBACK_POSTS = [
   {
+    slug: 'basketball-uniform-cost-for-local-teams',
+    title: 'Basketball Uniform Cost for Local Teams: 2026 Per-Player Factory Breakdown',
+    excerpt: 'Real wholesale pricing for men’s, AAU, and local league basketball uniforms ($36.99 jerseys, $59.99 full sets) with 10-set MOQ and DDP air delivery.',
+    category: 'Basketball Pricing Guide',
+    date: '2026-12-06',
+    image: '/images/hero/zarko-hero-basketball-jersey.webp',
+  },
+  {
     slug: 'custom-team-uniform-cost-guide-2026',
     title: 'Custom Team Uniform Cost Guide 2026: Factory-Direct Pricing per Player',
     excerpt: 'Transparent breakdown of custom team uniform pricing from Sialkot direct to the USA with DDP air delivery.',

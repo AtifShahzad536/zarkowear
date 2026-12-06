@@ -51,7 +51,7 @@ export default function AllProductsPage() {
     <main className="bg-white min-h-screen text-black py-12 px-4 sm:px-8">
       <SeoHead
         title="All Custom Sportswear Products | ZARKO Catalog"
-        description="Browse factory-direct custom uniforms, jerseys, singlets, and teamwear manufactured in Sialkot with 15-unit MOQs."
+        description="Browse factory-direct custom uniforms, jerseys, singlets, and teamwear manufactured in Sialkot with 10-unit MOQs."
       />
       <div className="max-w-[1280px] mx-auto space-y-8">
         <div className="border-b border-black pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
@@ -115,7 +115,7 @@ export default function AllProductsPage() {
                   </div>
                 </div>
                 <div className="px-4 py-3 border-t border-[#E5E5E5] flex items-center justify-between text-xs font-semibold uppercase tracking-wider">
-                  <span>MOQ {p.moq || 15}</span>
+                  <span>MOQ {p.moq || 10}</span>
                   <span>View Specs &rarr;</span>
                 </div>
               </Link>
