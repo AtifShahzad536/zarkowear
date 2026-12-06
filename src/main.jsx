@@ -52,6 +52,8 @@ const AdminNavigationPage = lazyWithRetry(() => import('./modules/admin/AdminNav
 const AdminProductsPage = lazyWithRetry(() => import('./modules/admin/AdminProductsPage.jsx'), 'AdminProductsPage');
 const AdminCategoriesPage = lazyWithRetry(() => import('./modules/admin/AdminCategoriesPage.jsx'), 'AdminCategoriesPage');
 const AdminInquiriesPage = lazyWithRetry(() => import('./modules/admin/AdminInquiriesPage.jsx'), 'AdminInquiriesPage');
+const AdminThreeDQueriesPage = lazyWithRetry(() => import('./modules/admin/AdminThreeDQueriesPage.jsx'), 'AdminThreeDQueriesPage');
+const AdminClubQueriesPage = lazyWithRetry(() => import('./modules/admin/AdminClubQueriesPage.jsx'), 'AdminClubQueriesPage');
 const AdminMediaPage = lazyWithRetry(() => import('./modules/admin/AdminMediaPage.jsx'), 'AdminMediaPage');
 const AdminSocialPage = lazyWithRetry(() => import('./modules/admin/AdminSocialPage.jsx'), 'AdminSocialPage');
 const AdminSeoPage = lazyWithRetry(() => import('./modules/admin/AdminSeoPage.jsx'), 'AdminSeoPage');
@@ -182,6 +184,8 @@ const router = createBrowserRouter([
               { path: 'products', element: <AdminProductsPage /> },
               { path: 'categories', element: <AdminCategoriesPage /> },
               { path: 'inquiries', element: <AdminInquiriesPage /> },
+              { path: '3d-queries', element: <AdminThreeDQueriesPage /> },
+              { path: 'club-queries', element: <AdminClubQueriesPage /> },
               { path: 'media', element: <AdminMediaPage /> },
               { path: 'social', element: <AdminSocialPage /> },
               { path: 'seo', element: <AdminSeoPage /> },

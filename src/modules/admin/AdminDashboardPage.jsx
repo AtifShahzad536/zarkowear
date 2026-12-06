@@ -9,6 +9,8 @@ import {
   FaUsers,
   FaArrowRight,
   FaClock,
+  FaCube,
+  FaBuilding,
 } from 'react-icons/fa';
 import { adminGetDashboardSummary } from '../../services/cmsApi';
 import toast from 'react-hot-toast';
@@ -54,10 +56,10 @@ export default function AdminDashboardPage() {
   const maxCat = Math.max(1, ...catBars.map((c) => c.count));
 
   const cards = [
-    { label: 'Total Products', value: kpis.totalProducts ?? 0, sub: `${kpis.publishedProducts ?? 0} published across ${kpis.totalCategories ?? 0} categories`, icon: FaBoxOpen, to: '/admin/products' },
-    { label: 'Customer Inquiries', value: kpis.totalInquiries ?? 0, sub: `${kpis.pendingInquiries ?? 0} pending action`, icon: FaInbox, to: '/admin/inquiries' },
-    { label: 'CMS Pages', value: kpis.totalPages ?? 0, sub: `${kpis.totalBlogs ?? 0} published articles`, icon: FaLayerGroup, to: '/admin/pages' },
-    { label: 'Media & Team', value: kpis.totalMedia ?? 0, sub: `${kpis.totalUsers ?? 0} active admins`, icon: FaPhotoVideo, to: '/admin/media' },
+    { label: '3D Design Queries', value: kpis.threeDQueriesCount ?? 0, sub: `${kpis.pendingThreeDQueries ?? 0} pending mockup orders`, icon: FaCube, to: '/admin/3d-queries' },
+    { label: 'Club & Store Queries', value: kpis.clubQueriesCount ?? 0, sub: `${kpis.pendingClubQueries ?? 0} pending wholesale leads`, icon: FaBuilding, to: '/admin/club-queries' },
+    { label: 'General Inquiries', value: kpis.generalQueriesCount ?? 0, sub: `${kpis.pendingGeneralQueries ?? 0} pending quotes`, icon: FaInbox, to: '/admin/inquiries' },
+    { label: 'Catalog & Media', value: kpis.totalProducts ?? 0, sub: `${kpis.publishedProducts ?? 0} products • ${kpis.totalMedia ?? 0} media`, icon: FaBoxOpen, to: '/admin/products' },
   ];
 
   // Compute SVG polyline points for 14-day trend
@@ -224,10 +226,17 @@ export default function AdminDashboardPage() {
             </Link>
           </div>
           <div className="divide-y divide-slate-100">
-            {(data?.recentInquiries || []).slice(0, 6).map((inq) => (
+            {(data?.recentInquiries || []).slice(0, 6).map((inq) => {
+              const targetRoute =
+                inq.type === '3d_design' || inq.modelUrl || inq.designConfig?.snapshots?.front
+                  ? `/admin/3d-queries?id=${inq._id}`
+                  : inq.type === 'club_store_registration'
+                    ? `/admin/club-queries?id=${inq._id}`
+                    : `/admin/inquiries?id=${inq._id}`;
+              return (
               <Link
                 key={inq._id}
-                to="/admin/inquiries"
+                to={targetRoute}
                 className="py-2.5 flex items-center justify-between gap-4 hover:bg-slate-50 px-2 rounded-lg transition-colors"
               >
                 <div className="min-w-0">
@@ -246,7 +255,8 @@ export default function AdminDashboardPage() {
                   </span>
                 </div>
               </Link>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

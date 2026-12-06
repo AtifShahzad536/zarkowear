@@ -94,15 +94,30 @@ export default function RegisterClubStorePage() {
     const typeLabel = accountType === 'club' ? 'Sports Club / School / League' : 'Sporting Goods Store / Retail Dealer';
     const sportsSummary = selectedSports.length > 0 ? selectedSports.join(', ') : 'General Teamwear';
 
+    const numericVol = parseInt(String(formData.annualVolume || ''), 10) || 15;
     setSubmitting(true);
     try {
       await submitContactInquiry({
         name: `${formData.contactName.trim()} (${formData.orgName.trim()})`,
         email: formData.email.trim(),
         phone: formData.phone.trim(),
+        company: formData.orgName.trim(),
+        country: formData.location.trim(),
         sport: sportsSummary,
-        quantity: formData.annualVolume,
+        quantity: numericVol,
+        sourcePage: '/register-club-store',
         type: 'club_store_registration',
+        metadata: {
+          accountType: typeLabel,
+          orgName: formData.orgName.trim(),
+          contactName: formData.contactName.trim(),
+          roleTitle: formData.roleTitle.trim() || 'Partner Buyer',
+          location: formData.location.trim(),
+          annualVolume: formData.annualVolume,
+          sportsLines: selectedSports,
+          website: formData.website.trim() || '',
+          notes: formData.notes.trim() || '',
+        },
         message: [
           '[Club & Store Discount Registration]',
           `Account Type: ${typeLabel}`,

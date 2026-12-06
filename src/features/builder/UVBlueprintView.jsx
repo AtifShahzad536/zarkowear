@@ -238,11 +238,11 @@ const UVBlueprintView = ({
     ctx.clearRect(0, 0, width, height);
 
     // 1. Dark Technical Blueprint Background
-    ctx.fillStyle = '#060814';
+    ctx.fillStyle = '#FFFFFF';
     ctx.fillRect(0, 0, width, height);
 
     // Draw Subtle Blueprint Grid (10x10 divisions)
-    ctx.strokeStyle = 'rgba(99, 102, 241, 0.15)';
+    ctx.strokeStyle = 'rgba(23, 23, 23, 0.08)';
     ctx.lineWidth = 1;
 
     const gridDivisions = 10;
@@ -261,7 +261,7 @@ const UVBlueprintView = ({
     }
 
     // Sub-grid dots
-    ctx.fillStyle = 'rgba(99, 102, 241, 0.25)';
+    ctx.fillStyle = 'rgba(23, 23, 23, 0.18)';
     for (let i = 0; i <= gridDivisions; i++) {
       for (let j = 0; j <= gridDivisions; j++) {
         const px = (i / gridDivisions) * width;
@@ -323,7 +323,7 @@ const UVBlueprintView = ({
 
       // Technical Wireframe Overlay
       if (showWireframe) {
-        ctx.strokeStyle = 'rgba(99, 102, 241, 0.45)';
+        ctx.strokeStyle = 'rgba(23, 23, 23, 0.35)';
         ctx.lineWidth = 0.6;
         ctx.stroke();
       }
@@ -356,7 +356,7 @@ const UVBlueprintView = ({
             ctx.drawImage(img, -dSize / 2, -dSize / 2, dSize, dSize);
           }
         } else if (decal.text) {
-          ctx.fillStyle = decal.fillColor || '#ffffff';
+          ctx.fillStyle = decal.fillColor || '#171717';
           ctx.font = `bold ${Math.max(14, dSize * 0.35)}px ${decal.fontFamily || 'Outfit'}`;
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
@@ -364,7 +364,7 @@ const UVBlueprintView = ({
         }
 
         // Decal Bounding Box Frame
-        ctx.strokeStyle = '#6366f1';
+        ctx.strokeStyle = '#171717';
         ctx.lineWidth = 1.5;
         ctx.setLineDash([4, 4]);
         ctx.strokeRect(-dSize / 2, -dSize / 2, dSize, dSize);
@@ -374,7 +374,7 @@ const UVBlueprintView = ({
 
     // 4. Outer Blueprint Coordinate Frame
     ctx.setLineDash([]);
-    ctx.strokeStyle = '#6366f1';
+    ctx.strokeStyle = '#171717';
     ctx.lineWidth = 2;
     ctx.strokeRect(padding, padding, drawWidth, drawHeight);
 
@@ -392,16 +392,16 @@ const UVBlueprintView = ({
   };
 
   return (
-    <div ref={containerRef} className="absolute inset-0 bg-[#060814] flex flex-col select-none z-10 overflow-hidden font-['Outfit']">
+    <div ref={containerRef} className="absolute inset-0 bg-[#FAFAFA] flex flex-col select-none z-10 overflow-hidden ">
       
       {/* Top Controls Toolbar */}
-      <div className="h-10 border-b border-white/5 bg-[#090b17] px-4 flex items-center justify-between z-20 flex-shrink-0">
+      <div className="h-10 border-b border-[#E5E5E5] bg-white px-4 flex items-center justify-between z-20 flex-shrink-0">
         <div className="flex items-center gap-3">
-          <div className="flex items-center gap-1.5 px-2.5 py-1 bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-[9px] font-black uppercase tracking-wider">
+          <div className="flex items-center gap-1.5 px-2.5 py-1 bg-black/5 border border-black/20 text-black text-[9px] font-black uppercase tracking-wider">
             <span>REALISTIC UV BLUEPRINT</span>
           </div>
           {uvData && (
-            <span className="text-[8.5px] font-bold text-slate-400 font-sans hidden sm:inline">
+            <span className="text-[8.5px] font-bold text-[#525252] font-sans hidden sm:inline">
               {uvData.meshUVs.length} UV Islands • {uvData.totalVertices.toLocaleString()} Vertices • {uvData.totalTriangles.toLocaleString()} Polys
             </span>
           )}
@@ -414,7 +414,7 @@ const UVBlueprintView = ({
             <select
               value={activeLayerFilter}
               onChange={(e) => setActiveLayerFilter(e.target.value)}
-              className="bg-[#0c0e1a] border border-white/10 text-[8.5px] font-bold text-slate-300 px-2 py-1 outline-none cursor-pointer hidden md:block"
+              className="bg-white border border-[#E5E5E5] text-[8.5px] font-bold text-[#262626] px-2 py-1 outline-none cursor-pointer hidden md:block"
             >
               <option value="ALL">ALL UV ISLANDS ({uvData.meshUVs.length})</option>
               {uvData.meshUVs.map((m) => (
@@ -428,7 +428,7 @@ const UVBlueprintView = ({
           <button
             onClick={() => setShowWireframe(!showWireframe)}
             className={`px-2.5 py-1 border text-[8.5px] font-bold uppercase tracking-wider flex items-center gap-1.5 transition-colors cursor-pointer ${
-              showWireframe ? 'bg-indigo-600 border-indigo-500 text-white' : 'bg-white/5 border-white/10 text-slate-400 hover:text-white'
+              showWireframe ? 'bg-black border-black text-white' : 'bg-[#FAFAFA] border-[#E5E5E5] text-[#525252] hover:text-black'
             }`}
             title="Toggle UV Wireframe Polygons"
           >
@@ -436,20 +436,20 @@ const UVBlueprintView = ({
             <span>Wireframe</span>
           </button>
 
-          <div className="flex items-center border border-white/10 bg-white/5">
+          <div className="flex items-center border border-[#E5E5E5] bg-[#FAFAFA]">
             <button
               onClick={() => setZoom((z) => Math.max(0.6, z - 0.2))}
-              className="px-2 py-1 text-slate-400 hover:text-white border-r border-white/10 transition cursor-pointer"
+              className="px-2 py-1 text-[#525252] hover:text-black border-r border-[#E5E5E5] transition cursor-pointer"
               title="Zoom Out"
             >
               <HiOutlineZoomOut size={13} />
             </button>
-            <span className="px-2 py-1 text-[8.5px] font-sans text-indigo-400 font-bold">
+            <span className="px-2 py-1 text-[8.5px] font-sans text-black font-bold">
               {Math.round(zoom * 100)}%
             </span>
             <button
               onClick={() => setZoom((z) => Math.min(3.0, z + 0.2))}
-              className="px-2 py-1 text-slate-400 hover:text-white transition cursor-pointer"
+              className="px-2 py-1 text-[#525252] hover:text-black transition cursor-pointer"
               title="Zoom In"
             >
               <HiOutlineZoomIn size={13} />
@@ -458,7 +458,7 @@ const UVBlueprintView = ({
 
           <button
             onClick={() => setZoom(1)}
-            className="p-1.5 bg-white/5 hover:bg-white/10 border border-white/10 text-slate-400 hover:text-white transition cursor-pointer"
+            className="p-1.5 bg-[#FAFAFA] hover:bg-[#E5E5E5] border border-[#E5E5E5] text-[#525252] hover:text-black transition cursor-pointer"
             title="Reset Zoom"
           >
             <HiOutlineRefresh size={13} />
@@ -466,7 +466,7 @@ const UVBlueprintView = ({
 
           <button
             onClick={handleExportUV}
-            className="px-2.5 py-1 bg-indigo-600 hover:bg-indigo-500 border border-indigo-400 text-white text-[8.5px] font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer"
+            className="px-2.5 py-1 bg-black hover:bg-[#171717] border border-black text-white text-[8.5px] font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer"
             title="Export High-Res UV Blueprint"
           >
             <HiOutlineDownload size={13} />
@@ -476,37 +476,37 @@ const UVBlueprintView = ({
       </div>
 
       {/* Main UV Canvas Workspace */}
-      <div className="flex-1 relative flex items-center justify-center overflow-auto custom-scrollbar p-6 bg-[radial-gradient(#1e1b4b_1px,transparent_1px)] [background-size:24px_24px]">
+      <div className="flex-1 relative flex items-center justify-center overflow-auto custom-scrollbar p-6 bg-[radial-gradient(#D4D4D8_1px,transparent_1px)] [background-size:24px_24px]">
         {loading ? (
           <div className="flex flex-col items-center justify-center gap-3">
-            <div className="w-8 h-8 border-2 border-indigo-500 border-t-transparent rounded-full animate-spin" />
-            <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest">Unwrapping 3D Model UV Islands...</span>
+            <div className="w-8 h-8 border-2 border-black border-t-transparent rounded-full animate-spin" />
+            <span className="text-[9px] font-black text-[#525252] uppercase tracking-widest">Unwrapping 3D Model UV Islands...</span>
           </div>
         ) : (
           <div 
-            className="relative shadow-2xl transition-transform duration-150 border border-indigo-500/40 rounded-sm overflow-hidden"
+            className="relative shadow-2xl transition-transform duration-150 border border-black/30 rounded-sm overflow-hidden"
             style={{ transform: `scale(${zoom})`, transformOrigin: 'center center' }}
           >
             <canvas
               ref={canvasRef}
               width={1024}
               height={1024}
-              className="w-[340px] h-[340px] sm:w-[460px] sm:h-[460px] lg:w-[560px] lg:h-[560px] bg-[#060814] block"
+              className="w-[340px] h-[340px] sm:w-[460px] sm:h-[460px] lg:w-[560px] lg:h-[560px] bg-[#FAFAFA] block"
             />
 
             {/* Corner Coordinate Badges */}
-            <span className="absolute top-1 left-2 text-[7.5px] font-sans text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 0.0, V: 1.0</span>
-            <span className="absolute top-1 right-2 text-[7.5px] font-sans text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 1.0, V: 1.0</span>
-            <span className="absolute bottom-1 left-2 text-[7.5px] font-sans text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 0.0, V: 0.0</span>
-            <span className="absolute bottom-1 right-2 text-[7.5px] font-sans text-indigo-400/90 pointer-events-none bg-black/60 px-1 py-0.5 rounded">U: 1.0, V: 0.0</span>
+            <span className="absolute top-1 left-2 text-[7.5px] font-sans text-black pointer-events-none bg-white/90 border border-[#E5E5E5] px-1.5 py-0.5 rounded-[2px] font-semibold">U: 0.0, V: 1.0</span>
+            <span className="absolute top-1 right-2 text-[7.5px] font-sans text-black pointer-events-none bg-white/90 border border-[#E5E5E5] px-1.5 py-0.5 rounded-[2px] font-semibold">U: 1.0, V: 1.0</span>
+            <span className="absolute bottom-1 left-2 text-[7.5px] font-sans text-black pointer-events-none bg-white/90 border border-[#E5E5E5] px-1.5 py-0.5 rounded-[2px] font-semibold">U: 0.0, V: 0.0</span>
+            <span className="absolute bottom-1 right-2 text-[7.5px] font-sans text-black pointer-events-none bg-white/90 border border-[#E5E5E5] px-1.5 py-0.5 rounded-[2px] font-semibold">U: 1.0, V: 0.0</span>
           </div>
         )}
       </div>
 
       {/* Footer Info Strip */}
-      <div className="h-7 bg-[#070914] border-t border-white/5 px-4 flex items-center justify-between text-[7.5px] font-sans text-slate-500 z-20 flex-shrink-0">
+      <div className="h-7 bg-[#FAFAFA] border-t border-[#E5E5E5] px-4 flex items-center justify-between text-[7.5px] font-sans text-[#737373] z-20 flex-shrink-0">
         <div className="flex items-center gap-3">
-          <span className="text-indigo-400">ENGINE: 3D_GLTF_MATHEMATICAL_UV_UNWRAP</span>
+          <span className="text-black">ENGINE: 3D_GLTF_MATHEMATICAL_UV_UNWRAP</span>
           <span>PRECISION: FLOAT32_UV_BUFFER</span>
         </div>
         <span>FACTORY DYE-SUBLIMATION PRE-PRESS BLUEPRINT</span>

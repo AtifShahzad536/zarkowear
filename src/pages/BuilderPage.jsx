@@ -1,4 +1,4 @@
-import React, { useEffect, useState, Suspense, lazy, useMemo } from 'react';
+import React, { useEffect, useState, Suspense, useMemo } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate, useParams } from 'react-router-dom';
 import Navbar from '../features/builder/Navbar';
@@ -20,7 +20,7 @@ import {
   setGlobalPattern, setLightingPreset, setMaterialFinish, setMouseFollow,
   incrementRefreshKey, setFromPage
 } from '../features/builder/builderSlice';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 
 export const BuilderPage = () => {
   const { id } = useParams();
@@ -272,8 +272,8 @@ export const BuilderPage = () => {
   }, [id, config.dynamicDesigns, dispatch]);
 
   const handleSelectDesign = (design) => {
-    const categoryName = design.name.split(' / ')[0] || 'All';
-    navigate(`/builder/models?category=${encodeURIComponent(categoryName)}`);
+    if (!design?.id) return;
+    navigate(`/builder/${encodeURIComponent(design.id)}`);
   };
 
   const handleBackToLanding = () => {
@@ -281,20 +281,16 @@ export const BuilderPage = () => {
     dispatch(incrementRefreshKey());
     setTimeout(() => {
       setIsTransitioning(false);
-      if (window.history.length > 1) {
-        window.history.back();
-      } else {
-        navigate('/builder/models');
-      }
-    }, 200);
+      navigate('/builder');
+    }, 180);
   };
 
   if (isLoadingConfig) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-white">
         <div className="flex flex-col items-center gap-4">
-          <div className="w-12 h-12 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin" />
-          <span className="text-xs font-bold text-gray-500 uppercase tracking-widest">Loading customizer configs...</span>
+          <div className="w-10 h-10 border-2 border-black border-t-transparent rounded-full animate-spin" />
+          <span className="text-xs font-semibold text-[#525252] uppercase tracking-widest">Loading 3D Studio...</span>
         </div>
       </div>
     );
@@ -323,8 +319,8 @@ export const BuilderPage = () => {
             className="flex-1 flex flex-col items-center justify-center bg-white py-40"
           >
             <div className="flex flex-col items-center gap-4">
-              <div className="w-12 h-12 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin" />
-              <span className="text-[10px] font-black text-gray-400 uppercase tracking-widest">Clearing GPU Context...</span>
+              <div className="w-10 h-10 border-2 border-black border-t-transparent rounded-full animate-spin" />
+              <span className="text-[10px] font-bold text-[#525252] uppercase tracking-widest">Preparing 3D Studio...</span>
             </div>
           </motion.div>
         )}
@@ -375,9 +371,9 @@ export const BuilderPage = () => {
             <Navbar onBack={handleBackToLanding} backTo={fromPage} isEditor={true} />
             <div className="flex-1 overflow-hidden">
               <Suspense fallback={
-                <div className="w-full h-full flex flex-col items-center justify-center text-slate-400 gap-4">
-                  <div className="w-10 h-10 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin"></div>
-                  Loading 3D Engine...
+                <div className="w-full h-full flex flex-col items-center justify-center bg-white text-[#525252] gap-4">
+                  <div className="w-9 h-9 border-2 border-black border-t-transparent rounded-full animate-spin"></div>
+                  <span className="text-xs font-semibold uppercase tracking-widest">Loading 3D Engine...</span>
                 </div>
               }>
                 <Builder defaultPatterns={config.defaultPatterns} defaultLogos={config.defaultLogos} />

@@ -126,7 +126,7 @@ const Pattern2DView = ({
           <head>
             <title>Zarko - 2D Pattern Blueprint (${activeGarment.toUpperCase()})</title>
             <style>
-              body { background: #060814; color: #fff; font-family: monospace; padding: 20px; text-align: center; }
+              body { background: #ffffff; color: #000000; font-family: monospace; padding: 20px; text-align: center; }
               svg { max-width: 100%; height: auto; }
             </style>
           </head>
@@ -142,18 +142,18 @@ const Pattern2DView = ({
   };
 
   return (
-    <div className="absolute inset-0 bg-[#060814] flex flex-col select-none z-10 overflow-hidden font-['Outfit']">
+    <div className="absolute inset-0 bg-[#FAFAFA] flex flex-col select-none z-10 overflow-hidden ">
       
       {/* Top Controls Toolbar */}
-      <div className="h-10 border-b border-white/5 bg-[#090b17] px-4 flex items-center justify-between z-20 flex-shrink-0">
+      <div className="h-10 border-b border-[#E5E5E5] bg-white px-4 flex items-center justify-between z-20 flex-shrink-0">
         <div className="flex items-center gap-3">
-          <div className="flex items-center gap-1.5 px-2.5 py-1 bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-[9px] font-black uppercase tracking-wider">
+          <div className="flex items-center gap-1.5 px-2.5 py-1 bg-black/5 border border-black/20 text-black text-[9px] font-black uppercase tracking-wider">
             <HiOutlineScissors size={12} />
             <span>2D SEWING BLUEPRINT: {activeGarment.toUpperCase()}</span>
           </div>
 
           {/* Garment Selector Overrides */}
-          <div className="hidden lg:flex items-center gap-1 bg-white/5 p-0.5 border border-white/10">
+          <div className="hidden lg:flex items-center gap-1 bg-[#FAFAFA] p-0.5 border border-[#E5E5E5]">
             {[
               { id: 'shorts', label: 'SHORTS' },
               { id: 'jersey', label: 'JERSEY' },
@@ -167,8 +167,8 @@ const Pattern2DView = ({
                 onClick={() => setSelectedGarment(g.id)}
                 className={`px-2 py-0.5 text-[7.5px] font-bold uppercase tracking-wider transition-colors cursor-pointer ${
                   activeGarment === g.id
-                    ? 'bg-indigo-600 text-white font-black'
-                    : 'text-slate-400 hover:text-white'
+                    ? 'bg-black text-white font-black'
+                    : 'text-[#525252] hover:text-black'
                 }`}
               >
                 {g.id === autoType ? `* ${g.label}` : g.label}
@@ -182,7 +182,7 @@ const Pattern2DView = ({
           <button
             onClick={() => setShowSeamAllowance(!showSeamAllowance)}
             className={`px-2.5 py-1 border text-[8.5px] font-bold uppercase tracking-wider transition-colors cursor-pointer ${
-              showSeamAllowance ? 'bg-indigo-600 border-indigo-500 text-white' : 'bg-white/5 border-white/10 text-slate-400 hover:text-white'
+              showSeamAllowance ? 'bg-black border-black text-white' : 'bg-[#FAFAFA] border-[#E5E5E5] text-[#525252] hover:text-black'
             }`}
           >
             Seam (1.2cm)
@@ -191,26 +191,26 @@ const Pattern2DView = ({
           <button
             onClick={() => setShowDimensions(!showDimensions)}
             className={`px-2.5 py-1 border text-[8.5px] font-bold uppercase tracking-wider transition-colors cursor-pointer ${
-              showDimensions ? 'bg-indigo-600 border-indigo-500 text-white' : 'bg-white/5 border-white/10 text-slate-400 hover:text-white'
+              showDimensions ? 'bg-black border-black text-white' : 'bg-[#FAFAFA] border-[#E5E5E5] text-[#525252] hover:text-black'
             }`}
           >
             Dimensions
           </button>
 
-          <div className="flex items-center border border-white/10 bg-white/5">
+          <div className="flex items-center border border-[#E5E5E5] bg-[#FAFAFA]">
             <button
               onClick={() => setZoom((z) => Math.max(0.5, z - 0.15))}
-              className="px-2 py-1 text-slate-400 hover:text-white border-r border-white/10 transition cursor-pointer"
+              className="px-2 py-1 text-[#525252] hover:text-black border-r border-[#E5E5E5] transition cursor-pointer"
               title="Zoom Out"
             >
               <HiOutlineZoomOut size={13} />
             </button>
-            <span className="px-2 py-1 text-[8.5px] font-sans text-indigo-400 font-bold">
+            <span className="px-2 py-1 text-[8.5px] font-sans text-black font-bold">
               {Math.round(zoom * 100)}%
             </span>
             <button
               onClick={() => setZoom((z) => Math.min(2.5, z + 0.15))}
-              className="px-2 py-1 text-slate-400 hover:text-white transition cursor-pointer"
+              className="px-2 py-1 text-[#525252] hover:text-black transition cursor-pointer"
               title="Zoom In"
             >
               <HiOutlineZoomIn size={13} />
@@ -219,7 +219,7 @@ const Pattern2DView = ({
 
           <button
             onClick={() => setZoom(1)}
-            className="p-1.5 bg-white/5 hover:bg-white/10 border border-white/10 text-slate-400 hover:text-white transition cursor-pointer"
+            className="p-1.5 bg-[#FAFAFA] hover:bg-[#E5E5E5] border border-[#E5E5E5] text-[#525252] hover:text-black transition cursor-pointer"
             title="Reset Zoom"
           >
             <HiOutlineRefresh size={13} />
@@ -227,7 +227,7 @@ const Pattern2DView = ({
 
           <button
             onClick={handleExportPattern}
-            className="px-2.5 py-1 bg-indigo-600 hover:bg-indigo-500 border border-indigo-400 text-white text-[8.5px] font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer"
+            className="px-2.5 py-1 bg-black hover:bg-[#171717] border border-black text-white text-[8.5px] font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer"
             title="Export Production Blueprint"
           >
             <HiOutlineDownload size={13} />
@@ -239,18 +239,18 @@ const Pattern2DView = ({
       {/* Rulers Container */}
       <div className="flex-1 flex flex-col min-h-0 relative">
         {/* Top Horizontal Centimeter Ruler */}
-        <div className="h-5 border-b border-white/5 bg-[#090b17] flex items-center justify-between px-6 text-[7px] font-bold text-slate-500 font-sans flex-shrink-0 pl-16">
+        <div className="h-5 border-b border-[#E5E5E5] bg-white flex items-center justify-between px-6 text-[7px] font-bold text-[#737373] font-sans flex-shrink-0 pl-16">
           <span>0cm</span><span>20cm</span><span>40cm</span><span>60cm</span><span>80cm</span><span>100cm</span><span>120cm</span><span>140cm</span><span>160cm</span>
         </div>
 
         <div className="flex-1 flex flex-row min-h-0 relative">
           {/* Left Vertical Centimeter Ruler */}
-          <div className="w-10 border-r border-white/5 bg-[#090b17] flex flex-col justify-between py-8 items-center text-[7px] font-bold text-slate-500 font-sans flex-shrink-0">
+          <div className="w-10 border-r border-[#E5E5E5] bg-white flex flex-col justify-between py-8 items-center text-[7px] font-bold text-[#737373] font-sans flex-shrink-0">
             <span>0cm</span><span>20cm</span><span>40cm</span><span>60cm</span><span>80cm</span><span>100cm</span>
           </div>
 
           {/* Pattern Pieces Workspace */}
-          <div className="flex-1 flex items-center justify-center p-8 overflow-auto custom-scrollbar bg-[radial-gradient(#1e1b4b_1px,transparent_1px)] [background-size:24px_24px]">
+          <div className="flex-1 flex items-center justify-center p-8 overflow-auto custom-scrollbar bg-[radial-gradient(#D4D4D8_1px,transparent_1px)] [background-size:24px_24px]">
             <div 
               ref={blueprintContainerRef}
               className="flex items-center gap-8 md:gap-12 transition-transform duration-150 my-auto py-6"
@@ -265,18 +265,18 @@ const Pattern2DView = ({
                   {/* FRONT LEFT LEG */}
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
-                      <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">FRONT LEFT LEG</span>
-                      <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 (PAIR)</span>
+                      <span className="text-[8px] font-black uppercase tracking-widest text-black">FRONT LEFT LEG</span>
+                      <span className="text-[7px] font-bold text-[#737373] font-sans">CUT 1 (PAIR)</span>
                     </div>
 
-                    <div className="relative w-44 h-64 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
+                    <div className="relative w-44 h-64 border border-black/25 p-2 bg-white shadow-sm flex items-center justify-center">
                       <svg viewBox="0 0 100 130" className="w-full h-full filter drop-shadow-md">
                         {/* Seam Allowance */}
                         {showSeamAllowance && (
                           <path
                             d="M 12,12 L 82,12 C 84,40 85,75 88,118 L 18,118 C 14,88 12,60 12,12 Z"
                             fill="none"
-                            stroke="#6366f1"
+                            stroke="#525252"
                             strokeWidth="0.8"
                             strokeDasharray="2,2"
                             opacity="0.6"
@@ -286,15 +286,15 @@ const Pattern2DView = ({
                         <path
                           d="M 15,15 L 80,15 C 82,42 83,76 86,115 L 21,115 C 17,86 15,58 15,15 Z"
                           style={{ fill: renderFillStyle(primaryColor) }}
-                          stroke="#4f46e5"
+                          stroke="#171717"
                           strokeWidth="1.2"
                         />
                         {/* Front Inseam Curve */}
-                        <path d="M 80,15 C 65,45 68,85 86,115" fill="none" stroke="rgba(255,255,255,0.15)" strokeWidth="0.8" strokeDasharray="1,2" />
+                        <path d="M 80,15 C 65,45 68,85 86,115" fill="none" stroke="rgba(0,0,0,0.22)" strokeWidth="0.8" strokeDasharray="1,2" />
                         {/* Grainline */}
-                        <line x1="48" y1="35" x2="48" y2="95" stroke="rgba(255,255,255,0.3)" strokeWidth="0.8" />
-                        <polyline points="45,40 48,35 51,40" fill="none" stroke="rgba(255,255,255,0.5)" strokeWidth="0.8" />
-                        <polyline points="45,90 48,95 51,90" fill="none" stroke="rgba(255,255,255,0.5)" strokeWidth="0.8" />
+                        <line x1="48" y1="35" x2="48" y2="95" stroke="rgba(0,0,0,0.35)" strokeWidth="0.8" />
+                        <polyline points="45,40 48,35 51,40" fill="none" stroke="rgba(0,0,0,0.55)" strokeWidth="0.8" />
+                        <polyline points="45,90 48,95 51,90" fill="none" stroke="rgba(0,0,0,0.55)" strokeWidth="0.8" />
                       </svg>
 
                       {/* Decals / Thigh Logo Overlay */}
@@ -310,12 +310,12 @@ const Pattern2DView = ({
                             </div>
                           ))
                         ) : (
-                          <span className="text-[7.5px] font-black text-white/30 uppercase tracking-widest">THIGH CREST</span>
+                          <span className="text-[7.5px] font-black text-black/65 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase tracking-widest">THIGH CREST</span>
                         )}
                       </div>
 
                       {showDimensions && (
-                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-indigo-400 font-bold whitespace-nowrap">
+                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-black font-bold whitespace-nowrap">
                           W: 32.5 CM • L: 48.0 CM
                         </div>
                       )}
@@ -325,17 +325,17 @@ const Pattern2DView = ({
                   {/* BACK LEFT LEG (Deeper Crotch Rise for Seating Ergonomics) */}
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
-                      <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">BACK LEFT LEG</span>
-                      <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 (PAIR)</span>
+                      <span className="text-[8px] font-black uppercase tracking-widest text-black">BACK LEFT LEG</span>
+                      <span className="text-[7px] font-bold text-[#737373] font-sans">CUT 1 (PAIR)</span>
                     </div>
 
-                    <div className="relative w-44 h-64 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
+                    <div className="relative w-44 h-64 border border-black/25 p-2 bg-white shadow-sm flex items-center justify-center">
                       <svg viewBox="0 0 100 130" className="w-full h-full filter drop-shadow-md">
                         {showSeamAllowance && (
                           <path
                             d="M 12,8 L 88,14 C 92,48 94,80 96,118 L 18,118 C 14,88 12,60 12,8 Z"
                             fill="none"
-                            stroke="#6366f1"
+                            stroke="#525252"
                             strokeWidth="0.8"
                             strokeDasharray="2,2"
                             opacity="0.6"
@@ -344,28 +344,28 @@ const Pattern2DView = ({
                         <path
                           d="M 15,11 L 86,17 C 90,50 92,81 94,115 L 21,115 C 17,86 15,58 15,11 Z"
                           style={{ fill: renderFillStyle(primaryColor) }}
-                          stroke="#4f46e5"
+                          stroke="#171717"
                           strokeWidth="1.2"
                         />
                         {/* High Back Rise Curve */}
-                        <path d="M 86,17 C 60,45 65,90 94,115" fill="none" stroke="rgba(255,255,255,0.15)" strokeWidth="0.8" strokeDasharray="1,2" />
+                        <path d="M 86,17 C 60,45 65,90 94,115" fill="none" stroke="rgba(0,0,0,0.22)" strokeWidth="0.8" strokeDasharray="1,2" />
                         {/* Grainline */}
-                        <line x1="52" y1="35" x2="52" y2="95" stroke="rgba(255,255,255,0.3)" strokeWidth="0.8" />
-                        <polyline points="49,40 52,35 55,40" fill="none" stroke="rgba(255,255,255,0.5)" strokeWidth="0.8" />
-                        <polyline points="49,90 52,95 55,90" fill="none" stroke="rgba(255,255,255,0.5)" strokeWidth="0.8" />
+                        <line x1="52" y1="35" x2="52" y2="95" stroke="rgba(0,0,0,0.35)" strokeWidth="0.8" />
+                        <polyline points="49,40 52,35 55,40" fill="none" stroke="rgba(0,0,0,0.55)" strokeWidth="0.8" />
+                        <polyline points="49,90 52,95 55,90" fill="none" stroke="rgba(0,0,0,0.55)" strokeWidth="0.8" />
                       </svg>
 
                       {/* Back Decal Overlay */}
                       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
                         {backDecals.length > 0 && (
-                          <span className="text-[11px] font-black uppercase text-white/90 drop-shadow">
+                          <span className="text-[11px] font-black uppercase text-black bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/15 drop-shadow">
                             {backDecals[0].text || ''}
                           </span>
                         )}
                       </div>
 
                       {showDimensions && (
-                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-indigo-400 font-bold whitespace-nowrap">
+                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-black font-bold whitespace-nowrap">
                           W: 36.0 CM • L: 52.0 CM
                         </div>
                       )}
@@ -377,42 +377,42 @@ const Pattern2DView = ({
                     {/* Waistband Elastic Channel */}
                     <div className="flex flex-col items-center gap-1.5">
                       <div className="flex items-center justify-between w-full px-1">
-                        <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">ELASTIC WAISTBAND</span>
-                        <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
+                        <span className="text-[8px] font-black uppercase tracking-widest text-black">ELASTIC WAISTBAND</span>
+                        <span className="text-[7px] font-bold text-[#737373] font-sans">CUT 1 ON FOLD</span>
                       </div>
                       <div 
-                        className="w-56 h-12 border border-indigo-500/30 p-1 flex items-center justify-center shadow-lg relative overflow-hidden"
+                        className="w-56 h-12 border border-black/25 p-1 flex items-center justify-center shadow-lg relative overflow-hidden"
                         style={{ background: renderFillStyle(accentColor) }}
                       >
                         <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent,transparent_6px,rgba(255,255,255,0.06)_6px,rgba(255,255,255,0.06)_12px)]" />
                         <div className="flex items-center gap-3 z-10">
-                          <span className="text-[7.5px] font-sans text-white/80 font-bold">4.0CM ELASTIC CHANNEL</span>
-                          <span className="text-[6.5px] font-sans text-indigo-300">| DRAWSTRING NOTCH |</span>
+                          <span className="text-[7.5px] font-sans text-black/90 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 font-bold">4.0CM ELASTIC CHANNEL</span>
+                          <span className="text-[6.5px] font-sans text-black">| DRAWSTRING NOTCH |</span>
                         </div>
                       </div>
                       {showDimensions && (
-                        <span className="text-[6.5px] font-sans text-indigo-400">LENGTH: 86.0 CM • WIDTH: 8.0 CM</span>
+                        <span className="text-[6.5px] font-sans text-black">LENGTH: 86.0 CM • WIDTH: 8.0 CM</span>
                       )}
                     </div>
 
                     {/* Left & Right Side Accent Stripes */}
                     <div className="flex flex-col items-center gap-1.5">
                       <div className="flex items-center justify-between w-full px-1">
-                        <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">SIDE STRIPES (L & R)</span>
-                        <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 2</span>
+                        <span className="text-[8px] font-black uppercase tracking-widest text-black">SIDE STRIPES (L & R)</span>
+                        <span className="text-[7px] font-bold text-[#737373] font-sans">CUT 2</span>
                       </div>
                       <div className="flex items-center gap-3">
                         <div 
-                          className="w-24 h-28 border border-indigo-500/30 flex items-center justify-center shadow-lg relative"
+                          className="w-24 h-28 border border-black/25 flex items-center justify-center shadow-lg relative"
                           style={{ background: renderFillStyle(secondaryColor) }}
                         >
-                          <span className="text-[7px] font-black text-white/70 uppercase">L. SIDE PANEL</span>
+                          <span className="text-[7px] font-black text-black/85 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase">L. SIDE PANEL</span>
                         </div>
                         <div 
-                          className="w-24 h-28 border border-indigo-500/30 flex items-center justify-center shadow-lg relative"
+                          className="w-24 h-28 border border-black/25 flex items-center justify-center shadow-lg relative"
                           style={{ background: renderFillStyle(secondaryColor) }}
                         >
-                          <span className="text-[7px] font-black text-white/70 uppercase">R. SIDE PANEL</span>
+                          <span className="text-[7px] font-black text-black/85 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase">R. SIDE PANEL</span>
                         </div>
                       </div>
                     </div>
@@ -428,17 +428,17 @@ const Pattern2DView = ({
                   {/* FRONT SINGLET BODY */}
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
-                      <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">SINGLET FRONT BODY</span>
-                      <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
+                      <span className="text-[8px] font-black uppercase tracking-widest text-black">SINGLET FRONT BODY</span>
+                      <span className="text-[7px] font-bold text-[#737373] font-sans">CUT 1 ON FOLD</span>
                     </div>
 
-                    <div className="relative w-48 h-72 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
+                    <div className="relative w-48 h-72 border border-black/25 p-2 bg-white shadow-sm flex items-center justify-center">
                       <svg viewBox="0 0 100 150" className="w-full h-full filter drop-shadow-md">
                         {showSeamAllowance && (
                           <path
                             d="M 32,8 C 42,22 58,22 68,8 L 82,14 C 74,32 76,50 82,68 L 84,142 L 56,142 C 54,124 50,118 50,118 C 50,118 46,124 44,142 L 16,142 L 18,68 C 24,50 26,32 18,14 Z"
                             fill="none"
-                            stroke="#6366f1"
+                            stroke="#525252"
                             strokeWidth="0.8"
                             strokeDasharray="2,2"
                             opacity="0.6"
@@ -447,11 +447,11 @@ const Pattern2DView = ({
                         <path
                           d="M 34,11 C 44,24 56,24 66,11 L 80,16 C 72,34 74,52 80,70 L 82,139 L 58,139 C 56,122 50,116 50,116 C 50,116 44,122 42,139 L 18,139 L 20,70 C 26,52 28,34 20,16 Z"
                           style={{ fill: renderFillStyle(primaryColor) }}
-                          stroke="#4f46e5"
+                          stroke="#171717"
                           strokeWidth="1.2"
                         />
                         {/* Grainline */}
-                        <line x1="50" y1="40" x2="50" y2="100" stroke="rgba(255,255,255,0.3)" strokeWidth="0.8" />
+                        <line x1="50" y1="40" x2="50" y2="100" stroke="rgba(0,0,0,0.35)" strokeWidth="0.8" />
                       </svg>
 
                       {/* Chest Crest */}
@@ -467,12 +467,12 @@ const Pattern2DView = ({
                             </div>
                           ))
                         ) : (
-                          <span className="text-[7.5px] font-black text-white/30 uppercase tracking-widest">CHEST BADGE</span>
+                          <span className="text-[7.5px] font-black text-black/65 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase tracking-widest">CHEST BADGE</span>
                         )}
                       </div>
 
                       {showDimensions && (
-                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-indigo-400 font-bold whitespace-nowrap">
+                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-black font-bold whitespace-nowrap">
                           W: 42.0 CM • L: 84.0 CM
                         </div>
                       )}
@@ -482,17 +482,17 @@ const Pattern2DView = ({
                   {/* BACK RACERBACK SINGLET */}
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
-                      <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">SINGLET RACERBACK</span>
-                      <span className="text-[7px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
+                      <span className="text-[8px] font-black uppercase tracking-widest text-black">SINGLET RACERBACK</span>
+                      <span className="text-[7px] font-bold text-[#737373] font-sans">CUT 1 ON FOLD</span>
                     </div>
 
-                    <div className="relative w-48 h-72 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
+                    <div className="relative w-48 h-72 border border-black/25 p-2 bg-white shadow-sm flex items-center justify-center">
                       <svg viewBox="0 0 100 150" className="w-full h-full filter drop-shadow-md">
                         {showSeamAllowance && (
                           <path
                             d="M 36,6 C 44,14 56,14 64,6 L 80,12 C 68,36 72,56 82,68 L 84,142 L 56,142 C 54,124 50,118 50,118 C 50,118 46,124 44,142 L 16,142 L 18,68 C 28,56 32,36 20,12 Z"
                             fill="none"
-                            stroke="#6366f1"
+                            stroke="#525252"
                             strokeWidth="0.8"
                             strokeDasharray="2,2"
                             opacity="0.6"
@@ -501,7 +501,7 @@ const Pattern2DView = ({
                         <path
                           d="M 38,9 C 46,16 54,16 62,9 L 78,14 C 66,38 70,58 80,70 L 82,139 L 58,139 C 56,122 50,116 50,116 C 50,116 44,122 42,139 L 18,139 L 20,70 C 30,58 34,38 22,14 Z"
                           style={{ fill: renderFillStyle(primaryColor) }}
-                          stroke="#4f46e5"
+                          stroke="#171717"
                           strokeWidth="1.2"
                         />
                       </svg>
@@ -514,8 +514,8 @@ const Pattern2DView = ({
                           </span>
                         ) : (
                           <>
-                            <span className="text-[7.5px] font-black text-white/40 uppercase tracking-widest">USA / COUNTRY</span>
-                            <span className="text-sm font-black text-white/40">00</span>
+                            <span className="text-[7.5px] font-black text-black/75 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase tracking-widest">USA / COUNTRY</span>
+                            <span className="text-sm font-black text-black/75 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10">00</span>
                           </>
                         )}
                       </div>
@@ -525,30 +525,30 @@ const Pattern2DView = ({
                   {/* THIGH GRIPPERS & BINDING TRIMS */}
                   <div className="flex flex-col gap-4">
                     <div className="flex flex-col items-center gap-1.5">
-                      <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">THIGH GRIPPER BANDS</span>
+                      <span className="text-[8px] font-black uppercase tracking-widest text-black">THIGH GRIPPER BANDS</span>
                       <div className="flex items-center gap-3">
                         <div 
-                          className="w-24 h-10 border border-indigo-500/30 flex items-center justify-center shadow-lg"
+                          className="w-24 h-10 border border-black/25 flex items-center justify-center shadow-lg"
                           style={{ background: renderFillStyle(accentColor) }}
                         >
-                          <span className="text-[7px] font-sans text-white/80">L. GRIPPER</span>
+                          <span className="text-[7px] font-sans text-black/90 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10">L. GRIPPER</span>
                         </div>
                         <div 
-                          className="w-24 h-10 border border-indigo-500/30 flex items-center justify-center shadow-lg"
+                          className="w-24 h-10 border border-black/25 flex items-center justify-center shadow-lg"
                           style={{ background: renderFillStyle(accentColor) }}
                         >
-                          <span className="text-[7px] font-sans text-white/80">R. GRIPPER</span>
+                          <span className="text-[7px] font-sans text-black/90 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10">R. GRIPPER</span>
                         </div>
                       </div>
                     </div>
 
                     <div className="flex flex-col items-center gap-1.5">
-                      <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">ARMHOLE & NECK BINDING</span>
+                      <span className="text-[8px] font-black uppercase tracking-widest text-black">ARMHOLE & NECK BINDING</span>
                       <div 
-                        className="w-52 h-8 border border-indigo-500/30 flex items-center justify-center shadow-lg"
+                        className="w-52 h-8 border border-black/25 flex items-center justify-center shadow-lg"
                         style={{ background: renderFillStyle(secondaryColor) }}
                       >
-                        <span className="text-[7px] font-sans text-white/80">1.8CM ELASTANE BINDING STRIP</span>
+                        <span className="text-[7px] font-sans text-black/90 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10">1.8CM ELASTANE BINDING STRIP</span>
                       </div>
                     </div>
                   </div>
@@ -563,17 +563,17 @@ const Pattern2DView = ({
                   {/* FRONT TORSO PANEL */}
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
-                      <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">FRONT PANEL</span>
-                      <span className="text-[7.5px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
+                      <span className="text-[8px] font-black uppercase tracking-widest text-black">FRONT PANEL</span>
+                      <span className="text-[7.5px] font-bold text-[#737373] font-sans">CUT 1 ON FOLD</span>
                     </div>
 
-                    <div className="relative w-44 h-64 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
+                    <div className="relative w-44 h-64 border border-black/25 p-2 bg-white shadow-sm flex items-center justify-center">
                       <svg viewBox="0 0 100 140" className="w-full h-full filter drop-shadow-md">
                         {showSeamAllowance && (
                           <path
                             d="M 28,12 C 40,24 60,24 72,12 L 86,22 C 81,35 83,48 88,52 L 82,134 L 18,134 L 12,52 C 17,48 19,35 14,22 Z"
                             fill="none"
-                            stroke="#6366f1"
+                            stroke="#525252"
                             strokeWidth="0.8"
                             strokeDasharray="2,2"
                             opacity="0.6"
@@ -582,7 +582,7 @@ const Pattern2DView = ({
                         <path
                           d="M 30,15 C 40,26 60,26 70,15 L 84,24 C 79,36 81,46 86,50 L 80,130 L 20,130 L 14,50 C 19,46 21,36 16,24 Z"
                           style={{ fill: renderFillStyle(primaryColor) }}
-                          stroke="#4f46e5"
+                          stroke="#171717"
                           strokeWidth="1.2"
                         />
                         <line x1="50" y1="45" x2="50" y2="105" stroke="rgba(255,255,255,0.25)" strokeWidth="0.8" />
@@ -603,12 +603,12 @@ const Pattern2DView = ({
                             </div>
                           ))
                         ) : (
-                          <span className="text-[8px] font-black text-white/30 uppercase tracking-widest">CHEST CREST</span>
+                          <span className="text-[8px] font-black text-black/65 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase tracking-widest">CHEST CREST</span>
                         )}
                       </div>
 
                       {showDimensions && (
-                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-indigo-400 font-bold whitespace-nowrap">
+                        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 text-[7px] font-sans text-black font-bold whitespace-nowrap">
                           W: 54.0 CM • L: 72.0 CM
                         </div>
                       )}
@@ -618,17 +618,17 @@ const Pattern2DView = ({
                   {/* BACK TORSO PANEL */}
                   <div className="flex flex-col items-center gap-2 group">
                     <div className="flex items-center justify-between w-full px-1">
-                      <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">BACK PANEL</span>
-                      <span className="text-[7.5px] font-bold text-slate-500 font-sans">CUT 1 ON FOLD</span>
+                      <span className="text-[8px] font-black uppercase tracking-widest text-black">BACK PANEL</span>
+                      <span className="text-[7.5px] font-bold text-[#737373] font-sans">CUT 1 ON FOLD</span>
                     </div>
 
-                    <div className="relative w-44 h-64 border border-indigo-500/30 p-2 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
+                    <div className="relative w-44 h-64 border border-black/25 p-2 bg-white shadow-sm flex items-center justify-center">
                       <svg viewBox="0 0 100 140" className="w-full h-full filter drop-shadow-md">
                         {showSeamAllowance && (
                           <path
                             d="M 28,8 C 40,16 60,16 72,8 L 86,20 C 81,33 83,46 88,50 L 82,134 L 18,134 L 12,50 C 17,46 19,33 14,20 Z"
                             fill="none"
-                            stroke="#6366f1"
+                            stroke="#525252"
                             strokeWidth="0.8"
                             strokeDasharray="2,2"
                             opacity="0.6"
@@ -637,7 +637,7 @@ const Pattern2DView = ({
                         <path
                           d="M 30,11 C 40,18 60,18 70,11 L 84,22 C 79,34 81,44 86,48 L 80,130 L 20,130 L 14,48 C 19,44 21,34 16,22 Z"
                           style={{ fill: renderFillStyle(primaryColor) }}
-                          stroke="#4f46e5"
+                          stroke="#171717"
                           strokeWidth="1.2"
                         />
                       </svg>
@@ -656,8 +656,8 @@ const Pattern2DView = ({
                           ))
                         ) : (
                           <>
-                            <span className="text-[8px] font-black text-white/40 uppercase tracking-widest">PLAYER NAME</span>
-                            <span className="text-xl font-black text-white/40 tracking-tighter">00</span>
+                            <span className="text-[8px] font-black text-black/75 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase tracking-widest">PLAYER NAME</span>
+                            <span className="text-xl font-black text-black/75 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 tracking-tighter">00</span>
                           </>
                         )}
                       </div>
@@ -669,33 +669,33 @@ const Pattern2DView = ({
                     {/* Left & Right Sleeves */}
                     <div className="flex flex-col items-center gap-2">
                       <div className="flex items-center justify-between w-full px-1">
-                        <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">SLEEVES (L & R)</span>
-                        <span className="text-[7.5px] font-bold text-slate-500 font-sans">CUT 2 (PAIR)</span>
+                        <span className="text-[8px] font-black uppercase tracking-widest text-black">SLEEVES (L & R)</span>
+                        <span className="text-[7.5px] font-bold text-[#737373] font-sans">CUT 2 (PAIR)</span>
                       </div>
 
                       <div className="flex items-center gap-3">
-                        <div className="relative w-28 h-36 border border-indigo-500/30 p-1.5 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
+                        <div className="relative w-28 h-36 border border-black/25 p-1.5 bg-white shadow-sm flex items-center justify-center">
                           <svg viewBox="0 0 100 120" className="w-full h-full filter drop-shadow-md">
                             <path
                               d="M 15,40 C 28,12 72,12 85,40 L 78,110 L 22,110 Z"
                               style={{ fill: renderFillStyle(secondaryColor) }}
-                              stroke="#4f46e5"
+                              stroke="#171717"
                               strokeWidth="1.2"
                             />
                           </svg>
-                          <span className="absolute bottom-3 text-[7.5px] font-black text-white/60 uppercase">L. SLEEVE</span>
+                          <span className="absolute bottom-3 text-[7.5px] font-black text-black/80 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase">L. SLEEVE</span>
                         </div>
 
-                        <div className="relative w-28 h-36 border border-indigo-500/30 p-1.5 bg-[#090b17]/85 shadow-2xl flex items-center justify-center">
+                        <div className="relative w-28 h-36 border border-black/25 p-1.5 bg-white shadow-sm flex items-center justify-center">
                           <svg viewBox="0 0 100 120" className="w-full h-full filter drop-shadow-md">
                             <path
                               d="M 15,40 C 28,12 72,12 85,40 L 78,110 L 22,110 Z"
                               style={{ fill: renderFillStyle(secondaryColor) }}
-                              stroke="#4f46e5"
+                              stroke="#171717"
                               strokeWidth="1.2"
                             />
                           </svg>
-                          <span className="absolute bottom-3 text-[7.5px] font-black text-white/60 uppercase">R. SLEEVE</span>
+                          <span className="absolute bottom-3 text-[7.5px] font-black text-black/80 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase">R. SLEEVE</span>
                         </div>
                       </div>
                     </div>
@@ -703,15 +703,15 @@ const Pattern2DView = ({
                     {/* Collar Rib Piece */}
                     <div className="flex flex-col items-center gap-1.5">
                       <div className="flex items-center justify-between w-full px-1">
-                        <span className="text-[8px] font-black uppercase tracking-widest text-indigo-400">COLLAR RIB TRIM</span>
-                        <span className="text-[7.5px] font-bold text-slate-500 font-sans">CUT 1</span>
+                        <span className="text-[8px] font-black uppercase tracking-widest text-black">COLLAR RIB TRIM</span>
+                        <span className="text-[7.5px] font-bold text-[#737373] font-sans">CUT 1</span>
                       </div>
                       <div 
-                        className="w-full h-9 border border-indigo-500/30 flex items-center justify-center shadow-lg relative overflow-hidden"
+                        className="w-full h-9 border border-black/25 flex items-center justify-center shadow-lg relative overflow-hidden"
                         style={{ background: renderFillStyle(accentColor) }}
                       >
                         <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent,transparent_4px,rgba(255,255,255,0.06)_4px,rgba(255,255,255,0.06)_8px)]" />
-                        <span className="text-[8px] font-black text-white/80 uppercase tracking-widest z-10">COLLAR / RIB</span>
+                        <span className="text-[8px] font-black text-black/90 bg-white/85 px-1.5 py-0.5 rounded-[2px] border border-black/10 uppercase tracking-widest z-10">COLLAR / RIB</span>
                       </div>
                     </div>
                   </div>
@@ -724,9 +724,9 @@ const Pattern2DView = ({
       </div>
 
       {/* Footer Info Strip */}
-      <div className="h-7 bg-[#070914] border-t border-white/5 px-4 flex items-center justify-between text-[7.5px] font-sans text-slate-500 z-20 flex-shrink-0">
+      <div className="h-7 bg-[#FAFAFA] border-t border-[#E5E5E5] px-4 flex items-center justify-between text-[7.5px] font-sans text-[#737373] z-20 flex-shrink-0">
         <div className="flex items-center gap-3">
-          <span className="text-indigo-400">ACTIVE BLUEPRINT: {activeGarment.toUpperCase()}_PATTERN_ENGINE</span>
+          <span className="text-black">ACTIVE BLUEPRINT: {activeGarment.toUpperCase()}_PATTERN_ENGINE</span>
           <span>FORMAT: DXF / PDF / GERBER_COMPATIBLE</span>
         </div>
         <span>FACTORY LASER CUTTING & DYE-SUBLIMATION READY</span>

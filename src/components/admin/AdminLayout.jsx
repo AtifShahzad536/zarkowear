@@ -23,8 +23,11 @@ import {
   FaSearch,
   FaChevronLeft,
   FaChevronRight,
+  FaCube,
+  FaBuilding,
 } from 'react-icons/fa';
 import {
+  adminGetDashboardSummary,
   adminGetSettings,
   adminListNotifications,
   adminLogoutV1,
@@ -56,7 +59,9 @@ const NAV_GROUPS = [
     items: [
       { label: 'Products Catalog', to: '/admin/products', icon: FaBoxOpen },
       { label: 'Categories & Sports', to: '/admin/categories', icon: FaThLarge },
-      { label: 'Inquiries CRM', to: '/admin/inquiries', icon: FaInbox },
+      { label: '3D Design Queries', to: '/admin/3d-queries', icon: FaCube, badgeKey: 'pendingThreeDQueries' },
+      { label: 'Club & Store Queries', to: '/admin/club-queries', icon: FaBuilding, badgeKey: 'pendingClubQueries' },
+      { label: 'General Inquiries', to: '/admin/inquiries', icon: FaInbox, badgeKey: 'pendingGeneralQueries' },
     ],
   },
   {
@@ -82,6 +87,7 @@ export default function AdminLayout() {
   const [notifOpen, setNotifOpen] = useState(false);
   const [quickQuery, setQuickQuery] = useState('');
   const [idleMinutes, setIdleMinutes] = useState(120);
+  const [crmBadges, setCrmBadges] = useState({});
 
   const navigate = useNavigate();
   const location = useLocation();
@@ -100,15 +106,17 @@ export default function AdminLayout() {
         return;
       }
       try {
-        const [meRes, notifRes, settingsRes] = await Promise.all([
+        const [meRes, notifRes, settingsRes, summaryRes] = await Promise.all([
           adminMe(),
           adminListNotifications().catch(() => ({ data: { items: [], unreadCount: 0 } })),
           adminGetSettings().catch(() => ({ data: { settings: null } })),
+          adminGetDashboardSummary().catch(() => ({ data: { kpis: {} } })),
         ]);
         if (!active) return;
         setUser(meRes?.data?.user || null);
         setNotifications(notifRes?.data?.items || []);
         setUnreadCount(notifRes?.data?.unreadCount || 0);
+        setCrmBadges(summaryRes?.data?.kpis || {});
         const cfgMinutes = settingsRes?.data?.settings?.systemFeatures?.adminIdleTimeoutMinutes;
         if (cfgMinutes && cfgMinutes >= 5) {
           setIdleMinutes(cfgMinutes);
@@ -221,7 +229,16 @@ export default function AdminLayout() {
                     }
                   >
                     <Icon className="text-sm shrink-0" />
-                    {!collapsed && <span className="truncate">{item.label}</span>}
+                    {!collapsed && (
+                      <span className="flex-1 flex items-center justify-between gap-2 truncate">
+                        <span className="truncate">{item.label}</span>
+                        {item.badgeKey && crmBadges[item.badgeKey] > 0 && (
+                          <span className="px-1.5 py-0.5 rounded-full bg-[#4822A5] text-white text-[10px] font-bold leading-none">
+                            {crmBadges[item.badgeKey]}
+                          </span>
+                        )}
+                      </span>
+                    )}
                   </NavLink>
                 );
               })}

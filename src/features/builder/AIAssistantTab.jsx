@@ -245,7 +245,7 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
   };
 
   return (
-    <div className="flex flex-col h-full bg-[#0c0e1a]">
+    <div className="flex flex-col h-full bg-white">
       
       {/* 1. Scrollable Chat area (history and presets) */}
       <div 
@@ -255,9 +255,9 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
         {/* Welcome Message or Chat Log */}
         {history.length === 0 ? (
           <div className="flex flex-col items-center justify-center text-center p-6 opacity-60 min-h-[160px]">
-            <RiRobotLine className="text-4xl text-indigo-500 mb-2 animate-bounce" />
-            <h4 className="text-[11.5px] font-bold text-slate-300 uppercase tracking-widest">WearConnect AI Designer</h4>
-            <p className="text-[9px] text-slate-500 max-w-[200px] mt-1.5 font-medium leading-relaxed">
+            <RiRobotLine className="text-4xl text-black mb-2 animate-bounce" />
+            <h4 className="text-[11.5px] font-bold text-black uppercase tracking-widest">ZARKO AI Designer</h4>
+            <p className="text-[9px] text-[#737373] max-w-[200px] mt-1.5 font-medium leading-relaxed">
               Describe any color edits, text additions, or pattern styles in the chat box below to customize your 3D sportswear live.
             </p>
           </div>
@@ -270,16 +270,16 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
                   msg.role === 'user' ? 'items-end' : 'items-start'
                 }`}
               >
-                <span className="text-[8px] font-bold text-slate-500 uppercase tracking-wider">
+                <span className="text-[8px] font-bold text-[#737373] uppercase tracking-wider">
                   {msg.role === 'user' ? 'You' : msg.role === 'error' ? 'System Error' : 'AI Designer'}
                 </span>
                 <div
                   className={`p-3 rounded-xl text-[10.5px] font-medium leading-relaxed max-w-[85%] ${
                     msg.role === 'user'
-                      ? 'bg-indigo-600 text-white rounded-tr-none shadow-sm'
+                      ? 'bg-black text-white rounded-tr-none shadow-sm'
                       : msg.role === 'error'
                       ? 'bg-red-900/30 border border-red-500/30 text-red-400 rounded-tl-none font-semibold'
-                      : 'bg-[#161a2b] border border-white/5 text-slate-300 rounded-tl-none shadow-sm'
+                      : 'bg-white border border-[#E5E5E5] text-[#262626] rounded-tl-none shadow-sm'
                   }`}
                 >
                   {msg.text}
@@ -290,8 +290,8 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
         )}
 
         {/* Quick Design Presets */}
-        <div className="space-y-2.5 pt-4 border-t border-white/5 pb-4">
-          <p className="text-[8.5px] font-bold text-slate-500 uppercase tracking-widest">Quick Design Presets</p>
+        <div className="space-y-2.5 pt-4 border-t border-[#E5E5E5] pb-4">
+          <p className="text-[8.5px] font-bold text-[#737373] uppercase tracking-widest">Quick Design Presets</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
             {[
               { label: '🔥 Neon Cyberpunk', prompt: 'Stealth carbon black base panels with glowing neon cyan borders and neon pink sleeve trims.' },
@@ -303,7 +303,7 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
                 key={idx}
                 type="button"
                 onClick={() => applyPreset(preset.prompt)}
-                className="px-3 py-2 text-[9px] font-semibold text-slate-400 border border-white/10 hover:border-indigo-500 hover:bg-indigo-500/10 text-left transition-all rounded-lg cursor-pointer"
+                className="px-3 py-2 text-[9px] font-semibold text-[#525252] border border-[#E5E5E5] hover:border-black hover:bg-black/5 text-left transition-all rounded-lg cursor-pointer"
               >
                 {preset.label}
               </button>
@@ -313,15 +313,15 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
       </div>
 
       {/* 2. Fixed Bottom Input Area */}
-      <div className="flex-shrink-0 p-4 bg-[#0e101f] border-t border-white/5 space-y-3 relative">
+      <div className="flex-shrink-0 p-4 bg-[#FAFAFA] border-t border-[#E5E5E5] space-y-3 relative">
         
         {/* Processing Timer Mode (Thinking indicator) */}
         {isLoading && (
-          <div className="flex items-center gap-3 p-3 bg-indigo-900/20 border border-indigo-500/30 rounded-xl animate-pulse">
-            <div className="w-4 h-4 border-2 border-slate-600 border-t-indigo-500 rounded-full animate-spin flex-shrink-0" />
+          <div className="flex items-center gap-3 p-3 bg-[#FAFAFA] border border-black/25 rounded-xl animate-pulse">
+            <div className="w-4 h-4 border-2 border-[#D4D4D8] border-t-black rounded-full animate-spin flex-shrink-0" />
             <div className="flex-1 min-w-0">
-              <h5 className="text-[9.5px] font-bold text-slate-300 uppercase tracking-wider">AI Thinking & Customizing</h5>
-              <p className="text-[8px] font-semibold text-slate-500 uppercase mt-0.5">Elapsed time: {processingSeconds}s</p>
+              <h5 className="text-[9.5px] font-bold text-[#262626] uppercase tracking-wider">AI Thinking & Customizing</h5>
+              <p className="text-[8px] font-semibold text-[#737373] uppercase mt-0.5">Elapsed time: {processingSeconds}s</p>
             </div>
           </div>
         )}
@@ -332,7 +332,7 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
             <span className="text-sm">⚠️</span>
             <div className="flex-1 min-w-0">
               <p className="text-[10px] font-bold uppercase tracking-wider text-red-400">Zarko AI model quota out of reach</p>
-              <p className="text-[9px] font-medium opacity-90 mt-0.5 text-slate-300">Your Zarko AI design credits are depleted. Please check your config or recharge credits.</p>
+              <p className="text-[9px] font-medium opacity-90 mt-0.5 text-[#262626]">Your Zarko AI design credits are depleted. Please check your config or recharge credits.</p>
             </div>
           </div>
         )}
@@ -343,22 +343,22 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
             <span className="text-sm">❌</span>
             <div className="flex-1 min-w-0">
               <p className="text-[10px] font-bold uppercase tracking-wider text-red-400">AI Customization Failure</p>
-              <p className="text-[9px] font-semibold opacity-90 mt-0.5 text-slate-300">{error}</p>
+              <p className="text-[9px] font-semibold opacity-90 mt-0.5 text-[#262626]">{error}</p>
             </div>
           </div>
         )}
 
         <form onSubmit={handleAISubmit} className="space-y-1.5">
-          <label className="block text-[8px] font-bold text-slate-500 uppercase tracking-widest">What kind of design do you want?</label>
+          <label className="block text-[8px] font-bold text-[#737373] uppercase tracking-widest">What kind of design do you want?</label>
           
           {/* Chat Bar Container */}
-          <div className="relative border border-white/10 rounded-xl bg-[#161a2b] p-2 focus-within:ring-1 focus-within:ring-indigo-500 transition-all">
+          <div className="relative border border-[#E5E5E5] rounded-xl bg-white p-2 focus-within:ring-1 focus-within:border-black transition-all">
             
             {/* Attached Tags above text area */}
             {uploadedFiles.length > 0 && (
               <div className="flex flex-wrap gap-1.5 mb-2 px-1">
                 {uploadedFiles.map((file, idx) => (
-                  <div key={idx} className="flex items-center gap-1.5 px-2.5 py-1 bg-indigo-900/30 border border-indigo-500/30 rounded-lg text-[9px] font-semibold text-indigo-300">
+                  <div key={idx} className="flex items-center gap-1.5 px-2.5 py-1 bg-[#F4F4F5] border border-black/25 rounded-lg text-[9px] font-semibold text-black">
                     <span className="opacity-60">{file.type === 'logo' ? '🖼️ Logo:' : '🏁 Pattern:'}</span>
                     <span className="truncate max-w-[80px]">{file.name}</span>
                     <button 
@@ -379,20 +379,20 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
               onChange={(e) => setPrompt(e.target.value)}
               placeholder="e.g. Add glowing neon pink sleeve trims with stealth black body panels..."
               rows={2}
-              className="w-full text-[11px] font-medium px-2 py-1 bg-transparent border-none focus:outline-none resize-none text-slate-200 placeholder:text-slate-600"
+              className="w-full text-[11px] font-medium px-2 py-1 bg-transparent border-none focus:outline-none resize-none text-black placeholder:text-[#737373]"
               disabled={isLoading}
             />
 
             {/* Bottom bar with action (+) dropdown and send button */}
-            <div className="flex items-center justify-between border-t border-white/5 pt-2 px-1 relative">
+            <div className="flex items-center justify-between border-t border-[#E5E5E5] pt-2 px-1 relative">
               <div className="relative">
                 {/* Plus (+) Action Toggle Button */}
                 <button
                   type="button"
                   onClick={() => setDropdownOpen(!dropdownOpen)}
-                  className="w-7 h-7 flex items-center justify-center bg-white/5 hover:bg-white/10 rounded-full text-slate-400 transition-all cursor-pointer"
+                  className="w-7 h-7 flex items-center justify-center bg-[#FAFAFA] hover:bg-[#E5E5E5] rounded-full text-[#525252] transition-all cursor-pointer"
                 >
-                  <HiPlus className={`text-sm transition-transform duration-200 ${dropdownOpen ? 'rotate-45 text-indigo-400 bg-indigo-500/20 rounded-full p-0.5' : ''}`} />
+                  <HiPlus className={`text-sm transition-transform duration-200 ${dropdownOpen ? 'rotate-45 text-black bg-black/10 rounded-full p-0.5' : ''}`} />
                 </button>
 
                 {/* Add Context Action Menu dropdown */}
@@ -401,11 +401,11 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
                     {/* Backdrop to close dropdown on click outside */}
                     <div className="fixed inset-0 z-40" onClick={() => setDropdownOpen(false)} />
                     
-                    <div className="absolute bottom-9 left-0 w-36 bg-[#1e2338] text-slate-300 border border-white/10 rounded-xl shadow-2xl py-2 z-50 animate-in fade-in slide-in-from-bottom-2 duration-150 text-left">
-                      <p className="px-3 py-1 text-[8.5px] font-bold text-slate-500 uppercase tracking-widest border-b border-white/5 pb-1.5 mb-1">Add Context</p>
+                    <div className="absolute bottom-9 left-0 w-36 bg-white text-[#262626] border border-[#E5E5E5] rounded-xl shadow-2xl py-2 z-50 animate-in fade-in slide-in-from-bottom-2 duration-150 text-left">
+                      <p className="px-3 py-1 text-[8.5px] font-bold text-[#737373] uppercase tracking-widest border-b border-[#E5E5E5] pb-1.5 mb-1">Add Context</p>
                       
-                      <label className="flex items-center gap-2.5 px-3 py-2 text-[10px] font-semibold hover:bg-white/5 cursor-pointer transition-colors">
-                        <RiImageAddLine className="text-slate-400 text-sm" />
+                      <label className="flex items-center gap-2.5 px-3 py-2 text-[10px] font-semibold hover:bg-[#F4F4F5] cursor-pointer transition-colors">
+                        <RiImageAddLine className="text-[#525252] text-sm" />
                         <span>Upload Logo</span>
                         <input
                           type="file"
@@ -416,8 +416,8 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
                         />
                       </label>
 
-                      <label className="flex items-center gap-2.5 px-3 py-2 text-[10px] font-semibold hover:bg-white/5 cursor-pointer transition-colors">
-                        <HiOutlineCloudUpload className="text-slate-400 text-sm" />
+                      <label className="flex items-center gap-2.5 px-3 py-2 text-[10px] font-semibold hover:bg-[#F4F4F5] cursor-pointer transition-colors">
+                        <HiOutlineCloudUpload className="text-[#525252] text-sm" />
                         <span>Upload Pattern</span>
                         <input
                           type="file"
@@ -438,8 +438,8 @@ const AIAssistantTab = ({ meshes, meshStates, updateMeshStates, addDecal, decals
                 disabled={isLoading || !prompt.trim()}
                 className={`px-4 py-1.5 rounded-lg text-[9px] font-bold uppercase tracking-widest flex items-center gap-1.5 transition-all cursor-pointer ${
                   isLoading 
-                    ? 'bg-white/5 text-slate-500' 
-                    : 'bg-indigo-600 text-white hover:bg-indigo-500 shadow-lg shadow-indigo-600/20'
+                    ? 'bg-[#FAFAFA] text-[#737373]' 
+                    : 'bg-black text-white hover:bg-[#171717] shadow-lg shadow-black/10'
                 }`}
               >
                 {isLoading ? (

@@ -376,10 +376,10 @@ const Card2DPreview = ({
       {loading ? (
         <div className="flex flex-col items-center justify-center gap-3 animate-pulse">
           <div className="relative">
-            <div className="w-7 h-7 border-2 border-white/10 rounded-full" />
-            <div className="absolute top-0 left-0 w-7 h-7 border-2 border-t-indigo-500 rounded-full animate-spin" />
+            <div className="w-7 h-7 border-2 border-[#E5E5E5] rounded-full" />
+            <div className="absolute top-0 left-0 w-7 h-7 border-2 border-t-black rounded-full animate-spin" />
           </div>
-          <span className="text-[7.5px] font-black text-slate-400 uppercase tracking-[0.25em]">Loading Model</span>
+          <span className="text-[7.5px] font-bold text-[#737373] uppercase tracking-[0.25em]">Loading Model</span>
         </div>
       ) : (
         <canvas

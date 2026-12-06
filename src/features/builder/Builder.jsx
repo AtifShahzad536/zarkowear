@@ -358,21 +358,32 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
     }
 
     setSaveModalOpen(false);
-    const toastId = toast.loading('Saving custom design to your profile...')
-
-    dispatch(saveDesign({
-      name: saveName.trim(),
-      model_name: design.name || 'jersey',
-      design_data: { meshStates, decals, globalPattern, materialFinish, lightingPreset, modelUrl: design.modelUrl, layers_metadata: design.layers_metadata },
-      thumbnail: design.thumbnail || 'https://images.unsplash.com/photo-1551280857-2b9bbe52acf4?w=600&h=400&fit=crop&q=80'
-    }))
-      .unwrap()
-      .then((data) => {
-        toast.success(data.message || 'Design saved successfully!', { id: toastId, icon: '🎨' })
-      })
-      .catch((err) => {
-        toast.error(err || 'Failed to save design. Please try again.', { id: toastId })
-      })
+    const toastId = toast.loading('Saving custom design locally...');
+    try {
+      const entry = {
+        id: `zarko-${Date.now()}`,
+        name: saveName.trim(),
+        model_name: design.name || 'jersey',
+        category: design.category || 'Custom 3D',
+        design_data: {
+          meshStates,
+          decals,
+          globalPattern,
+          materialFinish,
+          lightingPreset,
+          modelUrl: design.modelUrl,
+          layers_metadata: design.layers_metadata,
+        },
+        thumbnail: design.thumbnail || '',
+        savedAt: new Date().toISOString(),
+      };
+      const existing = JSON.parse(localStorage.getItem('zarko_saved_3d_designs') || '[]');
+      const next = [entry, ...existing.filter((item) => item?.name !== entry.name)].slice(0, 20);
+      localStorage.setItem('zarko_saved_3d_designs', JSON.stringify(next));
+      toast.success(`"${entry.name}" saved to this browser!`, { id: toastId });
+    } catch {
+      toast.error('Failed to save design locally.', { id: toastId });
+    }
   };
 
   const handleCheckoutClick = () => {
@@ -447,17 +458,33 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
     toast.loading('Submitting inquiry...', { id: toastId });
 
     const rosterText = roster.map((r, i) => `${i + 1}. Name: "${r.name || '(Blank)'}", Number: "${r.number || '(Blank)'}", Size: "${r.size}"`).join('\n');
-    const message = `Custom 3D jersey inquiry submitted via customizer.\n\n` +
-      `Model: ${design.name || 'Custom Jersey'}\n` +
+    const message = `Custom 3D uniform inquiry submitted via ZARKO 3D Studio.\n\n` +
+      `Model: ${design.name || 'Custom Uniform'}\n` +
+      `Sport / Category: ${design.category || 'Custom 3D'}\n` +
+      `Total Roster Pieces: ${roster.length || 1}\n` +
       `Shipping Address: ${shippingAddress}, ${city}, ${zipCode}, ${country}\n\n` +
       `Roster:\n${rosterText}`;
 
     const payload = {
+      type: '3d_design',
       name: billingName,
       email: billingEmail,
       phone: contactPhone,
-      company: country,
-      message: message,
+      company: billingName,
+      country,
+      sport: design.category || 'Custom 3D',
+      quantity: roster.length || 1,
+      sourcePage: window.location.pathname || '/builder',
+      modelName: design.name || '',
+      roster,
+      metadata: {
+        shippingAddress,
+        city,
+        zipCode,
+        country,
+        category: design.category || '',
+      },
+      message,
       fileUrl: snapshots.front || design.thumbnail || '',
       modelUrl: design.modelUrl || '',
       layersMetadata: JSON.stringify(design.layers_metadata || {}),
@@ -487,10 +514,10 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
     }
   };
 
-  if (!design) return <div className="p-20 text-center font-bold text-gray-400">Loading Design...</div>;
+  if (!design) return <div className="p-20 text-center font-bold text-[#737373] bg-white">Loading Design...</div>;
 
   return (
-    <div className="flex-1 flex flex-col bg-[#090b15] relative h-full min-h-0 overflow-hidden font-['Outfit']" style={{ minWidth: 0 }}>
+    <div className="flex-1 flex flex-col bg-[#FAFAFA] relative h-full min-h-0 overflow-hidden" style={{ minWidth: 0 }}>
       
       {/* Main workspace panels wrapper */}
       <div className="flex-grow flex flex-col min-h-0 overflow-hidden relative">
@@ -521,9 +548,9 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
           assetSubTab={assetSubTab}
           setAssetSubTab={setAssetSubTab}
           rightPanelComponent={
-            <div className={`transition-all duration-500 ease-in-out bg-[#0A0C16] z-[70] 
-              max-md:fixed max-md:bottom-0 max-md:left-0 max-md:right-0 max-md:h-[45vh] max-md:rounded-t-3xl max-md:border-t max-md:border-white/10 max-md:shadow-[0_-10px_40px_rgba(0,0,0,0.8)]
-              md:relative md:h-full md:border-l md:border-white/5 md:flex-shrink-0
+            <div className={`transition-all duration-500 ease-in-out bg-white z-[70] 
+              max-md:fixed max-md:bottom-0 max-md:left-0 max-md:right-0 max-md:h-[45vh] max-md:rounded-t-2xl max-md:border-t max-md:border-black max-md:shadow-[0_-10px_40px_rgba(0,0,0,0.12)]
+              md:relative md:h-full md:border-l md:border-[#E5E5E5] md:flex-shrink-0
               ${isHUDVisible ? 'max-md:translate-y-0 md:w-[480px] opacity-100' : 'max-md:translate-y-full md:w-0 opacity-0 md:translate-x-full overflow-hidden border-none'}`}>
               
               {/* Mobile Drag Indicator Pill */}
@@ -565,23 +592,23 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
         />
       </div>
 
-      {/* ── 6. PREMIUM FOOTER STATUS BAR ── */}
-      <div className="h-6 bg-[#0c0e1a] border-t border-white/5 px-4 flex items-center justify-between text-[8px] font-bold text-slate-400 flex-shrink-0">
+      {/* ── 6. STUDIO FOOTER STATUS BAR ── */}
+      <div className="h-6 bg-white border-t border-[#E5E5E5] px-4 flex items-center justify-between text-[9px] font-bold text-[#737373] flex-shrink-0">
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-1.5">
-            <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse shadow-[0_0_8px_rgba(34,197,94,0.6)]" />
-            <span className="uppercase text-slate-350">3D ENGINE ONLINE</span>
+            <div className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
+            <span className="uppercase text-black tracking-wider">3D ENGINE ONLINE</span>
           </div>
           <div className="flex items-center gap-1">
-            <span className="text-emerald-500 font-bold">✓</span>
-            <span className="text-slate-500 uppercase">Autosaved 2m ago</span>
+            <span className="text-emerald-600 font-bold">✓</span>
+            <span className="text-[#737373] uppercase tracking-wider">ZARKO 3D Studio</span>
           </div>
         </div>
         <div className="flex items-center gap-3">
-          <span className="text-slate-550 tracking-wider">Version 1.0.4-PRO</span>
-          <div className="flex items-center gap-1 bg-indigo-500/10 border border-indigo-500/25 px-1.5 py-0.5 text-indigo-400">
-            <div className="w-1 h-1 bg-indigo-400" />
-            <span className="uppercase">LIVE</span>
+          <span className="text-[#737373] tracking-wider uppercase">Custom Uniform Configurator</span>
+          <div className="flex items-center gap-1 bg-black px-1.5 py-0.5 text-white rounded-[2px]">
+            <div className="w-1 h-1 bg-white rounded-full" />
+            <span className="uppercase tracking-wider">LIVE</span>
           </div>
         </div>
       </div>
@@ -589,8 +616,8 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
       {/* Cinematic View Helper */}
       {!isHUDVisible && (
         <div className="absolute bottom-4 left-1/2 -translate-x-1/2 pointer-events-none fade-up flex flex-col items-center">
-          <span className="text-[8px] font-semibold text-gray-400 uppercase tracking-[1em] mb-1">Cinematic Mode</span>
-          <div className="w-12 h-0.5 bg-indigo-600/30" />
+          <span className="text-[8px] font-semibold text-[#737373] uppercase tracking-[1em] mb-1">Cinematic Mode</span>
+          <div className="w-12 h-0.5 bg-black/30" />
         </div>
       )}
 
@@ -620,7 +647,7 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                   value={saveName}
                   onChange={(e) => setSaveName(e.target.value)}
                   placeholder="e.g. Home Kit 2026"
-                  className="w-full px-4 py-3.5 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 transition-all mb-8 font-medium text-slate-800"
+                  className="w-full px-4 py-3.5 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] focus:bg-white focus:outline-none focus:border-black transition-all mb-8 font-medium text-black"
                   autoFocus
                   onKeyDown={(e) => {
                     if (e.key === 'Enter') confirmSave();
@@ -631,15 +658,15 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                 <div className="flex gap-3 justify-end">
                   <button
                     onClick={() => setSaveModalOpen(false)}
-                    className="px-5 py-2.5 rounded-xl font-semibold text-slate-500 hover:bg-gray-100 hover:text-slate-800 transition-colors"
+                    className="px-5 py-2.5 rounded-[6px] font-semibold text-[#737373] border border-[#E5E5E5] hover:border-black hover:text-black transition-colors"
                   >
                     Cancel
                   </button>
                   <button
                     onClick={confirmSave}
-                    className="px-6 py-2.5 rounded-xl font-semibold bg-indigo-600 text-white hover:bg-indigo-700 shadow-lg shadow-zinc-200 hover:shadow-xl transition-all"
+                    className="px-6 py-2.5 rounded-[6px] font-semibold bg-black text-white hover:bg-[#171717] transition-all"
                   >
-                    Save to Portfolio
+                    Save Design
                   </button>
                 </div>
               </div>
@@ -756,7 +783,7 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                             placeholder="John Doe"
                             value={billingName}
                             onChange={(e) => setBillingName(e.target.value)}
-                            className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 transition-all font-medium text-slate-800 text-sm"
+                            className="w-full px-4 py-3 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] focus:bg-white focus:outline-none focus:border-black transition-all font-medium text-black text-sm"
                             disabled={isSubmitCheckingOut}
                           />
                         </div>
@@ -771,7 +798,7 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                             placeholder="you@example.com"
                             value={billingEmail}
                             onChange={(e) => setBillingEmail(e.target.value)}
-                            className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 transition-all font-medium text-slate-800 text-sm"
+                            className="w-full px-4 py-3 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] focus:bg-white focus:outline-none focus:border-black transition-all font-medium text-black text-sm"
                             disabled={isSubmitCheckingOut}
                           />
                         </div>
@@ -790,7 +817,7 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                           placeholder="Street address, apartment, suite..."
                           value={shippingAddress}
                           onChange={(e) => setShippingAddress(e.target.value.slice(0, 350))}
-                          className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 transition-all font-medium text-slate-800 text-sm"
+                          className="w-full px-4 py-3 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] focus:bg-white focus:outline-none focus:border-black transition-all font-medium text-black text-sm"
                           disabled={isSubmitCheckingOut}
                         />
                       </div>
@@ -807,7 +834,7 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                           placeholder="e.g. +1 555-123-4567"
                           value={contactPhone}
                           onChange={(e) => setContactPhone(e.target.value)}
-                          className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 transition-all font-medium text-slate-800 text-sm"
+                          className="w-full px-4 py-3 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] focus:bg-white focus:outline-none focus:border-black transition-all font-medium text-black text-sm"
                           disabled={isSubmitCheckingOut}
                         />
                       </div>
@@ -825,7 +852,7 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                             placeholder="City"
                             value={city}
                             onChange={(e) => setCity(e.target.value)}
-                            className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 transition-all font-medium text-slate-800 text-sm"
+                            className="w-full px-4 py-3 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] focus:bg-white focus:outline-none focus:border-black transition-all font-medium text-black text-sm"
                             disabled={isSubmitCheckingOut}
                           />
                         </div>
@@ -840,7 +867,7 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                             placeholder="10001"
                             value={zipCode}
                             onChange={(e) => setZipCode(e.target.value)}
-                            className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 transition-all font-medium text-slate-800 text-sm"
+                            className="w-full px-4 py-3 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] focus:bg-white focus:outline-none focus:border-black transition-all font-medium text-black text-sm"
                             disabled={isSubmitCheckingOut}
                           />
                         </div>
@@ -855,7 +882,7 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                             placeholder="USA"
                             value={country}
                             onChange={(e) => setCountry(e.target.value)}
-                            className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-gray-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 transition-all font-medium text-slate-800 text-sm"
+                            className="w-full px-4 py-3 rounded-[6px] border border-[#E5E5E5] bg-[#FAFAFA] focus:bg-white focus:outline-none focus:border-black transition-all font-medium text-black text-sm"
                             disabled={isSubmitCheckingOut}
                           />
                         </div>
@@ -876,17 +903,17 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
                       <button
                         type="button"
                         onClick={() => setCheckoutModalOpen(false)}
-                        className="px-5 py-2.5 rounded-xl font-semibold text-slate-500 hover:bg-gray-200 transition-colors"
+                        className="px-5 py-2.5 rounded-[6px] font-semibold text-[#737373] border border-[#E5E5E5] hover:border-black hover:text-black transition-colors"
                         disabled={isSubmitCheckingOut}
                       >
                         Cancel
                       </button>
                       <button
                         type="submit"
-                        className="px-6 py-2.5 rounded-xl font-semibold bg-indigo-600 text-white hover:bg-indigo-700 shadow-lg shadow-zinc-200 hover:shadow-xl transition-all disabled:opacity-50"
+                        className="px-6 py-2.5 rounded-[6px] font-semibold bg-black text-white hover:bg-[#171717] transition-all disabled:opacity-50"
                         disabled={isSubmitCheckingOut}
                       >
-                        {isSubmitCheckingOut ? 'Processing...' : 'Place Order'}
+                        {isSubmitCheckingOut ? 'Submitting...' : 'Submit 3D Order'}
                       </button>
                     </div>
                   </form>

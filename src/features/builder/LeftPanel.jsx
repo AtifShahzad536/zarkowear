@@ -89,12 +89,12 @@ const ActivityBtn = ({ icon, label, onClick, active = false }) => (
   <button
     onClick={onClick}
     className={`flex flex-col items-center justify-center transition-all relative group cursor-pointer w-12 h-12
-      ${active ? 'text-indigo-400' : 'text-slate-400 hover:text-white'}`}
+      ${active ? 'text-black' : 'text-[#525252] hover:text-black'}`}
     title={label}
   >
     <span className="text-xl">{icon}</span>
-    {active && <div className="absolute left-0 top-0 bottom-0 w-0.5 bg-indigo-500 shadow-[2px_0_8px_rgba(99,102,241,0.4)]" />}
-    <div className="absolute left-full ml-2 px-2 py-1 bg-slate-900 text-white text-[8px] font-bold uppercase tracking-widest rounded-[6px] opacity-0 group-hover:opacity-100 pointer-events-none whitespace-nowrap z-50 transition-opacity">
+    {active && <div className="absolute left-0 top-0 bottom-0 w-0.5 bg-black " />}
+    <div className="absolute left-full ml-2 px-2 py-1 bg-black text-white text-[8px] font-bold uppercase tracking-widest rounded-[6px] opacity-0 group-hover:opacity-100 pointer-events-none whitespace-nowrap z-50 transition-opacity">
       {label}
     </div>
   </button>
@@ -167,27 +167,27 @@ const LeftPanel = ({
     { id: 'jersey_knit', name: 'Jersey', color: '#7e8796', category: 'Performance' },
     { id: 'cotton', name: 'Cotton', color: '#cbd5e1', category: 'Natural' },
     { id: 'polyester', name: 'Polyester', color: '#475569', category: 'Synthetic' },
-    { id: 'ripstop', name: 'Ripstop', color: '#1e293b', category: 'Synthetic' },
+    { id: 'ripstop', name: 'Ripstop', color: '#e5e5e5', category: 'Synthetic' },
     { id: 'pique', name: 'Pique', color: '#334155', category: 'Performance' },
-    { id: 'wool', name: 'Wool', color: '#0f172a', category: 'Natural' },
+    { id: 'wool', name: 'Wool', color: '#ffffff', category: 'Natural' },
     { id: 'satin', name: 'Satin', color: '#e2e8f0', category: 'Natural' },
     { id: 'nylon', name: 'Nylon', color: '#94a3b8', category: 'Synthetic' },
   ];
 
   return (
-    <div className="flex-1 flex flex-col md:flex-row h-full relative bg-[#090b15] overflow-hidden font-['Outfit']">
+    <div className="flex-1 flex flex-col md:flex-row h-full relative bg-[#FAFAFA] overflow-hidden ">
 
       {/* ── MOBILE BACKDROP OVERLAY ── */}
       {isMobile && isSidebarOpen && (
         <div
-          className="fixed inset-0 bg-slate-950/60 backdrop-blur-[2px] z-[55] animate-in fade-in duration-300"
+          className="fixed inset-0 bg-[#F4F4F5] backdrop-blur-[2px] z-[55] animate-in fade-in duration-300"
           onClick={() => setIsSidebarOpen(false)}
         />
       )}
 
       {/* ── 1. ACTIVITY BAR ── */}
       {!isMobile && (
-        <div className={`transition-all duration-500 ease-in-out z-40 flex flex-col items-center bg-[#0c0e1a] border-r border-white/5 flex-shrink-0
+        <div className={`transition-all duration-500 ease-in-out z-40 flex flex-col items-center bg-white border-r border-[#E5E5E5] flex-shrink-0
           ${isHUDVisible ? 'w-12 h-full' : 'w-0 h-0 opacity-0 pointer-events-none'}`}
         >
           <ActivityBtn icon={<VscLayers size={20} />} label="Kit Designer" active={isSidebarOpen} onClick={() => setIsSidebarOpen(!isSidebarOpen)} />
@@ -195,16 +195,16 @@ const LeftPanel = ({
       )}
 
       {/* ── 2. SIDE BAR (Outliner + Properties Drawer) ── */}
-      <div className={`transition-all duration-500 ease-in-out z-[80] flex flex-col bg-[#0c0e1a] border-r border-white/5 flex-shrink-0 overflow-hidden
+      <div className={`transition-all duration-500 ease-in-out z-[80] flex flex-col bg-white border-r border-[#E5E5E5] flex-shrink-0 overflow-hidden
         ${isMobile ? 'fixed inset-y-0 left-0 shadow-2xl' : 'relative'}
         ${isHUDVisible && isSidebarOpen ? (isMobile ? 'w-64' : 'w-64') : 'w-0 opacity-0 pointer-events-none'}`}
       >
         {/* Header toolbar */}
-        <div className="h-11 px-4 flex items-center justify-between bg-[#0e101f] border-b border-white/5 flex-shrink-0">
-          <span className="text-[9px] font-bold text-slate-400 uppercase tracking-widest">OUTLINER & PROP</span>
+        <div className="h-11 px-4 flex items-center justify-between bg-[#FAFAFA] border-b border-[#E5E5E5] flex-shrink-0">
+          <span className="text-[9px] font-bold text-[#525252] uppercase tracking-widest">OUTLINER & PROP</span>
           <button
             onClick={() => setIsSidebarOpen(false)}
-            className="text-slate-400 hover:text-white transition-colors p-1 hover:bg-white/5 rounded-[6px] cursor-pointer"
+            className="text-[#525252] hover:text-black transition-colors p-1 hover:bg-[#F4F4F5] rounded-[6px] cursor-pointer"
           >
             {isMobile ? <HiOutlineX size={16} /> : <VscMenu size={12} />}
           </button>
@@ -213,20 +213,20 @@ const LeftPanel = ({
         <div className="flex-1 overflow-y-auto no-scrollbar" data-lenis-prevent>
           
           {/* OUTLINER SECTION */}
-          <div className="border-b border-white/5">
+          <div className="border-b border-[#E5E5E5]">
             <button
               onClick={() => setIsOutlinerExpanded(!isOutlinerExpanded)}
-              className="w-full flex items-center gap-1.5 px-3 py-2.5 hover:bg-white/5 transition-colors cursor-pointer group outline-none"
+              className="w-full flex items-center gap-1.5 px-3 py-2.5 hover:bg-[#F4F4F5] transition-colors cursor-pointer group outline-none"
             >
               {isOutlinerExpanded ? <HiOutlineChevronDown size={12} className="text-gray-400" /> : <HiOutlineChevronRight size={12} className="text-gray-400" />}
-              <span className="text-[10px] font-bold text-white uppercase tracking-wider">OUTLINER</span>
+              <span className="text-[10px] font-bold text-black uppercase tracking-wider">OUTLINER</span>
             </button>
 
             {isOutlinerExpanded && (
               <div className="px-3 pb-3 flex flex-col gap-2">
                 {/* Search sections */}
                 <div className="relative flex items-center">
-                  <span className="absolute left-2.5 flex items-center pointer-events-none text-slate-500">
+                  <span className="absolute left-2.5 flex items-center pointer-events-none text-[#737373]">
                     <HiOutlineSearch size={12} />
                   </span>
                   <input
@@ -234,7 +234,7 @@ const LeftPanel = ({
                     placeholder="Search sections..."
                     value={outlinerSearch}
                     onChange={(e) => setOutlinerSearch(e.target.value)}
-                    className="w-full pl-8 pr-3 py-1 bg-slate-950/40 border border-white/5 text-[10px] text-slate-350 outline-none focus:border-indigo-500/50"
+                    className="w-full pl-8 pr-3 py-1 bg-[#FAFAFA] border border-[#E5E5E5] text-[10px] text-[#262626] outline-none focus:border-black"
                   />
                 </div>
 
@@ -272,7 +272,7 @@ const LeftPanel = ({
                             }
                           }}
                           className={`group flex items-center gap-2 px-2.5 py-1.5 transition-all text-left relative outline-none rounded-[6px] cursor-pointer
-                            ${isActive ? 'bg-indigo-500/10 text-indigo-400 font-semibold border border-indigo-500/20' : 'text-slate-400 hover:bg-white/5 hover:text-white border border-transparent'}`}
+                            ${isActive ? 'bg-black/5 text-black font-semibold border border-black/20' : 'text-[#525252] hover:bg-[#F4F4F5] hover:text-black border border-transparent'}`}
                         >
                           <div 
                             className="w-2 h-2 rounded-[6px] flex-shrink-0"
@@ -280,7 +280,7 @@ const LeftPanel = ({
                           />
                           <div className="flex flex-col leading-none overflow-hidden flex-grow">
                             <span className="text-[10px] truncate tracking-tight">{formatMeshName(displayName)}</span>
-                            <span className="text-[6.5px] font-bold text-slate-500 uppercase tracking-widest mt-0.5">Section ID {String(idx + 1).padStart(2, '0')}</span>
+                            <span className="text-[6.5px] font-bold text-[#737373] uppercase tracking-widest mt-0.5">Section ID {String(idx + 1).padStart(2, '0')}</span>
                           </div>
                           {isLocked && <HiOutlineLockClosed size={10} className="text-amber-500 flex-shrink-0" />}
                         </button>
@@ -293,35 +293,35 @@ const LeftPanel = ({
 
           {/* PROPERTIES INSPECTOR SECTION */}
           {activeMesh && (
-            <div className="border-b border-white/5">
+            <div className="border-b border-[#E5E5E5]">
               <button
                 onClick={() => setIsPropertiesExpanded(!isPropertiesExpanded)}
-                className="w-full flex items-center gap-1.5 px-3 py-2.5 hover:bg-white/5 transition-colors cursor-pointer group outline-none"
+                className="w-full flex items-center gap-1.5 px-3 py-2.5 hover:bg-[#F4F4F5] transition-colors cursor-pointer group outline-none"
               >
                 {isPropertiesExpanded ? <HiOutlineChevronDown size={12} className="text-gray-400" /> : <HiOutlineChevronRight size={12} className="text-gray-400" />}
-                <span className="text-[10px] font-bold text-white uppercase tracking-wider">PROPERTIES</span>
+                <span className="text-[10px] font-bold text-black uppercase tracking-wider">PROPERTIES</span>
               </button>
 
               {isPropertiesExpanded && (
                 <div className="px-4 pb-3 flex flex-col gap-3 text-[10px]">
                   {/* Name change input */}
                   <div className="flex flex-col gap-1">
-                    <span className="text-slate-500 uppercase tracking-wider text-[7.5px] font-bold">Section Name</span>
+                    <span className="text-[#737373] uppercase tracking-wider text-[7.5px] font-bold">Section Name</span>
                     <input
                       type="text"
                       value={activeDisplayName}
                       onChange={(e) => updateMeshProp?.(activeMesh, 'displayName', e.target.value)}
-                      className="w-full px-2.5 py-1 bg-slate-950/40 border border-white/5 text-slate-200 outline-none focus:border-indigo-500/50"
+                      className="w-full px-2.5 py-1 bg-[#FAFAFA] border border-[#E5E5E5] text-black outline-none focus:border-black"
                     />
                   </div>
 
                   {/* Fabric selection */}
                   <div className="flex flex-col gap-1">
-                    <span className="text-slate-500 uppercase tracking-wider text-[7.5px] font-bold">Fabric</span>
+                    <span className="text-[#737373] uppercase tracking-wider text-[7.5px] font-bold">Fabric</span>
                     <select
                       value={activeState.fabricTexture || 'none'}
                       onChange={(e) => updateMeshProp?.(activeMesh, 'fabricTexture', e.target.value)}
-                      className="w-full px-2 py-1 bg-[#0c0e1a] border border-white/5 text-slate-200 outline-none focus:border-indigo-500/50 cursor-pointer"
+                      className="w-full px-2 py-1 bg-white border border-[#E5E5E5] text-black outline-none focus:border-black cursor-pointer"
                     >
                       <option value="none">None (Smooth)</option>
                       <option value="polyester">Polyester knit</option>
@@ -336,9 +336,9 @@ const LeftPanel = ({
 
                   {/* Color box picker */}
                   <div className="flex flex-col gap-1">
-                    <span className="text-slate-500 uppercase tracking-wider text-[7.5px] font-bold">Color</span>
+                    <span className="text-[#737373] uppercase tracking-wider text-[7.5px] font-bold">Color</span>
                     <div className="flex items-center gap-2">
-                      <div className="relative w-8 h-6 border border-white/10 flex-shrink-0 cursor-pointer overflow-hidden">
+                      <div className="relative w-8 h-6 border border-[#E5E5E5] flex-shrink-0 cursor-pointer overflow-hidden">
                         <input
                           type="color"
                           value={activeState.color || '#ffffff'}
@@ -356,7 +356,7 @@ const LeftPanel = ({
                         onChange={(e) => updateMeshProp?.(activeMesh, 'color', e.target.value)}
                         placeholder="#FFFFFF"
                         maxLength={7}
-                        className="w-full px-2.5 py-1 bg-slate-950/40 border border-white/5 text-slate-200 uppercase outline-none focus:border-indigo-500/50"
+                        className="w-full px-2.5 py-1 bg-[#FAFAFA] border border-[#E5E5E5] text-black uppercase outline-none focus:border-black"
                       />
                     </div>
                   </div>
@@ -364,8 +364,8 @@ const LeftPanel = ({
                   {/* Roughness range */}
                   <div className="flex flex-col gap-1">
                     <div className="flex items-center justify-between">
-                      <span className="text-slate-500 uppercase tracking-wider text-[7.5px] font-bold">Roughness</span>
-                      <span className="text-[9px] font-bold text-slate-400">{(activeState.roughness !== undefined ? activeState.roughness : 0.8).toFixed(2)}</span>
+                      <span className="text-[#737373] uppercase tracking-wider text-[7.5px] font-bold">Roughness</span>
+                      <span className="text-[9px] font-bold text-[#525252]">{(activeState.roughness !== undefined ? activeState.roughness : 0.8).toFixed(2)}</span>
                     </div>
                     <input
                       type="range"
@@ -374,15 +374,15 @@ const LeftPanel = ({
                       step={0.05}
                       value={activeState.roughness !== undefined ? activeState.roughness : 0.8}
                       onChange={(e) => updateMeshProp?.(activeMesh, 'roughness', parseFloat(e.target.value))}
-                      className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
+                      className="w-full accent-black bg-[#FAFAFA] h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
                     />
                   </div>
 
                   {/* Opacity range */}
                   <div className="flex flex-col gap-1">
                     <div className="flex items-center justify-between">
-                      <span className="text-slate-500 uppercase tracking-wider text-[7.5px] font-bold">Opacity</span>
-                      <span className="text-[9px] font-bold text-slate-400">{(activeState.opacity !== undefined ? activeState.opacity : 1.0).toFixed(2)}</span>
+                      <span className="text-[#737373] uppercase tracking-wider text-[7.5px] font-bold">Opacity</span>
+                      <span className="text-[9px] font-bold text-[#525252]">{(activeState.opacity !== undefined ? activeState.opacity : 1.0).toFixed(2)}</span>
                     </div>
                     <input
                       type="range"
@@ -391,7 +391,7 @@ const LeftPanel = ({
                       step={0.05}
                       value={activeState.opacity !== undefined ? activeState.opacity : 1.0}
                       onChange={(e) => updateMeshProp?.(activeMesh, 'opacity', parseFloat(e.target.value))}
-                      className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
+                      className="w-full accent-black bg-[#FAFAFA] h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
                     />
                   </div>
                 </div>
@@ -400,13 +400,13 @@ const LeftPanel = ({
           )}
 
           {/* ── ASSETS ACCORDION SEGMENT ── */}
-          <div className="border-b border-white/5">
+          <div className="border-b border-[#E5E5E5]">
             <button
               onClick={() => setIsAssetsExpanded(!isAssetsExpanded)}
-              className="w-full flex items-center gap-1.5 px-3 py-2.5 hover:bg-white/5 transition-colors cursor-pointer group outline-none"
+              className="w-full flex items-center gap-1.5 px-3 py-2.5 hover:bg-[#F4F4F5] transition-colors cursor-pointer group outline-none"
             >
               {isAssetsExpanded ? <HiOutlineChevronDown size={12} className="text-gray-400" /> : <HiOutlineChevronRight size={12} className="text-gray-400" />}
-              <span className="text-[10px] font-bold text-white uppercase tracking-wider">ASSETS</span>
+              <span className="text-[10px] font-bold text-black uppercase tracking-wider">ASSETS</span>
             </button>
 
             {isAssetsExpanded && (
@@ -417,8 +417,8 @@ const LeftPanel = ({
                     onClick={() => setAssetSubTab(assetTab)}
                     className={`w-full py-1.5 px-3 text-left text-[9px] font-bold uppercase tracking-wider transition-colors cursor-pointer rounded-[6px] border border-transparent
                       ${assetSubTab === assetTab 
-                        ? 'text-indigo-400 bg-indigo-500/10 border-indigo-500/25 font-black' 
-                        : 'text-slate-400 hover:bg-white/5 hover:text-white'}`}
+                        ? 'text-black bg-black/5 border-black/20 font-black' 
+                        : 'text-[#525252] hover:bg-[#F4F4F5] hover:text-black'}`}
                   >
                     {assetTab}
                   </button>
@@ -429,10 +429,10 @@ const LeftPanel = ({
         </div>
 
         {/* Footer info online status */}
-        <div className="px-4 py-2 bg-[#0e101f] border-t border-white/5 flex-shrink-0 flex items-center justify-between">
+        <div className="px-4 py-2 bg-[#FAFAFA] border-t border-[#E5E5E5] flex-shrink-0 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
-            <span className="text-[8px] font-bold text-slate-400 uppercase tracking-widest">3D Engine Online</span>
+            <span className="text-[8px] font-bold text-[#525252] uppercase tracking-widest">3D Engine Online</span>
           </div>
         </div>
       </div>
@@ -444,28 +444,28 @@ const LeftPanel = ({
         <div className="flex-1 flex flex-row min-h-0 overflow-hidden relative">
           
           {/* 3D Viewport canvas container */}
-          <div className="flex-grow flex flex-col min-h-0 relative bg-[#090b15] min-w-0">
-            <div className="h-10 bg-[#0c0e1a] border-b border-white/5 px-3 sm:px-4 flex items-center justify-between z-10 flex-shrink-0">
+          <div className="flex-grow flex flex-col min-h-0 relative bg-[#FAFAFA] min-w-0">
+            <div className="h-10 bg-white border-b border-[#E5E5E5] px-3 sm:px-4 flex items-center justify-between z-10 flex-shrink-0">
               <div className="flex items-center gap-2 sm:gap-3 flex-nowrap overflow-x-auto no-scrollbar py-0.5">
                 <button 
                   onClick={() => setIsSidebarOpen(true)}
-                  className="md:hidden px-2.5 py-1 flex items-center gap-1.5 bg-indigo-500/10 border border-indigo-500/20 text-[10px] font-bold uppercase tracking-wider text-indigo-400 hover:bg-indigo-500/20 rounded-lg cursor-pointer whitespace-nowrap flex-shrink-0 shadow-sm transition"
+                  className="md:hidden px-2.5 py-1 flex items-center gap-1.5 bg-black/5 border border-black/20 text-[10px] font-bold uppercase tracking-wider text-black hover:bg-black/10 rounded-lg cursor-pointer whitespace-nowrap flex-shrink-0 shadow-sm transition"
                 >
                   <VscLayers size={13} />
                   <span>Layers</span>
                 </button>
                 <button 
                   onClick={() => window.dispatchEvent(new CustomEvent('eay:toggleHUD'))}
-                  className="md:hidden px-3 py-1 flex items-center gap-1.5 bg-slate-800 border border-white/10 text-[10px] font-bold uppercase tracking-wider text-white hover:bg-slate-700 rounded-lg cursor-pointer whitespace-nowrap flex-shrink-0 shadow-sm transition"
+                  className="md:hidden px-3 py-1 flex items-center gap-1.5 bg-black border border-[#E5E5E5] text-[10px] font-bold uppercase tracking-wider text-white hover:bg-[#171717] rounded-lg cursor-pointer whitespace-nowrap flex-shrink-0 shadow-sm transition"
                 >
-                  <BiPalette size={13} className="text-indigo-400" />
+                  <BiPalette size={13} className="text-black" />
                   <span>{isHUDVisible ? 'Hide Tools' : 'Show Tools'}</span>
                 </button>
-                <button className="hidden md:block px-2.5 h-6 bg-slate-950/40 border border-white/5 text-[9px] font-bold uppercase tracking-wider text-slate-400 hover:text-white rounded-[6px] cursor-pointer">
+                <button className="hidden md:block px-2.5 h-6 bg-[#FAFAFA] border border-[#E5E5E5] text-[9px] font-bold uppercase tracking-wider text-[#525252] hover:text-black rounded-[6px] cursor-pointer">
                   Select
                 </button>
                 {/* Blueprint tabs (3D View, UV View, 2D Pattern) - hidden on mobile so mobile stays clean & 100% focused on 3D Customization */}
-                <div className="hidden md:flex items-center gap-1 border-l border-white/10 pl-3">
+                <div className="hidden md:flex items-center gap-1 border-l border-[#E5E5E5] pl-3">
                   {['3D View', 'UV View', '2D Pattern'].map((tab) => (
                     <button
                       key={tab}
@@ -476,7 +476,7 @@ const LeftPanel = ({
                         }
                       }}
                       className={`px-3 py-1 text-[8.5px] font-bold uppercase tracking-wider rounded-[6px] transition-colors cursor-pointer whitespace-nowrap
-                        ${activeTab === tab ? 'bg-indigo-500/10 border border-indigo-500/20 text-indigo-400' : 'text-slate-400 hover:text-white'}`}
+                        ${activeTab === tab ? 'bg-black/5 border border-black/20 text-black' : 'text-[#525252] hover:text-black'}`}
                     >
                       {tab}
                     </button>
@@ -488,10 +488,10 @@ const LeftPanel = ({
               <div className="flex items-center gap-1.5 flex-shrink-0 pl-2">
                 <button 
                   onClick={() => window.dispatchEvent(new CustomEvent('eay:resetCamera'))} 
-                  className="px-2.5 py-1 bg-slate-950/40 hover:bg-white/5 border border-white/10 text-slate-300 hover:text-white rounded-lg flex items-center gap-1 text-[9px] font-bold uppercase tracking-wider cursor-pointer whitespace-nowrap transition"
+                  className="px-2.5 py-1 bg-[#FAFAFA] hover:bg-[#F4F4F5] border border-[#E5E5E5] text-[#262626] hover:text-black rounded-lg flex items-center gap-1 text-[9px] font-bold uppercase tracking-wider cursor-pointer whitespace-nowrap transition"
                   title="Reset 3D View"
                 >
-                  <HiOutlineCamera size={12} className="text-indigo-400" />
+                  <HiOutlineCamera size={12} className="text-black" />
                   <span className="hidden sm:inline">Reset View</span>
                   <span className="sm:hidden">Reset</span>
                 </button>
@@ -545,36 +545,36 @@ const LeftPanel = ({
 
               <div className={`absolute top-3 left-3 pointer-events-none select-none z-10 transition-all duration-500 
                 ${isHUDVisible ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-4'}`}>
-                <div className="flex items-center gap-2 px-2.5 py-1 bg-[#090b15]/90 border border-white/5 rounded-lg shadow-sm">
-                  <div className="w-1.5 h-1.5 rounded-full bg-indigo-500 animate-pulse" />
-                  <span className="text-[9px] font-bold text-slate-350 tracking-wide">{meshes.length} Active Parts</span>
+                <div className="flex items-center gap-2 px-2.5 py-1 bg-[#FAFAFA]/90 border border-[#E5E5E5] rounded-lg shadow-sm">
+                  <div className="w-1.5 h-1.5 rounded-full bg-black animate-pulse" />
+                  <span className="text-[9px] font-bold text-[#262626] tracking-wide">{meshes.length} Active Parts</span>
                 </div>
               </div>
             </div>
 
             {/* ── 4. TIMELINE PLAYBACK SLIDER DOCK (Desktop Workstation only) ── */}
-            <div className={`hidden md:flex h-11 bg-[#0c0e1a] border-t border-white/5 items-center px-4 transition-all duration-500 flex-shrink-0 z-40
+            <div className={`hidden md:flex h-11 bg-white border-t border-[#E5E5E5] items-center px-4 transition-all duration-500 flex-shrink-0 z-40
               ${isHUDVisible ? 'opacity-100' : 'h-0 opacity-0 translate-y-full overflow-hidden'}`}>
               <div className="flex items-center gap-4 w-full">
                 {/* Play/Pause controls */}
                 <div className="flex items-center gap-1.5 flex-shrink-0">
                   <button 
                     onClick={() => setIsPlaying(!isPlaying)}
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center cursor-pointer"
+                    className="w-7 h-7 bg-[#FAFAFA] hover:bg-[#F4F4F5] border border-[#E5E5E5] text-[#525252] hover:text-black rounded-[6px] flex items-center justify-center cursor-pointer"
                     title={isPlaying ? "Pause Simulation" : "Play Simulation"}
                   >
                     {isPlaying ? <HiOutlinePause size={13} /> : <HiOutlinePlay size={13} />}
                   </button>
                   <button 
                     onClick={() => setTimelineVal(Math.max(0, timelineVal - 10))}
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center cursor-pointer"
+                    className="w-7 h-7 bg-[#FAFAFA] hover:bg-[#F4F4F5] border border-[#E5E5E5] text-[#525252] hover:text-black rounded-[6px] flex items-center justify-center cursor-pointer"
                     title="Step Backward"
                   >
                     <HiOutlineChevronLeft size={13} />
                   </button>
                   <button 
                     onClick={() => setTimelineVal(Math.min(100, timelineVal + 10))}
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center cursor-pointer"
+                    className="w-7 h-7 bg-[#FAFAFA] hover:bg-[#F4F4F5] border border-[#E5E5E5] text-[#525252] hover:text-black rounded-[6px] flex items-center justify-center cursor-pointer"
                     title="Step Forward"
                   >
                     <HiOutlineChevronRight size={13} />
@@ -589,9 +589,9 @@ const LeftPanel = ({
                     max={100}
                     value={timelineVal}
                     onChange={(e) => setTimelineVal(parseInt(e.target.value))}
-                    className="w-full accent-indigo-500 bg-slate-950/40 h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
+                    className="w-full accent-black bg-[#FAFAFA] h-1 rounded-[6px] outline-none appearance-none cursor-pointer"
                   />
-                  <div className="flex justify-between text-[6.5px] font-bold text-slate-600 px-0.5">
+                  <div className="flex justify-between text-[6.5px] font-bold text-[#737373] px-0.5">
                     {[0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100].map(val => (
                       <span key={val}>{val}</span>
                     ))}
@@ -599,10 +599,10 @@ const LeftPanel = ({
                 </div>
 
                 {/* Camera operations */}
-                <div className="flex items-center gap-1.5 pl-4 border-l border-white/10 flex-shrink-0">
+                <div className="flex items-center gap-1.5 pl-4 border-l border-[#E5E5E5] flex-shrink-0">
                   <button 
                     onClick={() => window.dispatchEvent(new CustomEvent('eay:resetCamera'))} 
-                    className="px-2.5 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center gap-1.5 transition-all cursor-pointer text-[8px] font-bold uppercase tracking-wider"
+                    className="px-2.5 h-7 bg-[#FAFAFA] hover:bg-[#F4F4F5] border border-[#E5E5E5] text-[#525252] hover:text-black rounded-[6px] flex items-center gap-1.5 transition-all cursor-pointer text-[8px] font-bold uppercase tracking-wider"
                     title="Reset Camera View"
                   >
                     <HiOutlineCamera size={12} />
@@ -610,14 +610,14 @@ const LeftPanel = ({
                   </button>
                   <button 
                     onClick={() => window.dispatchEvent(new CustomEvent('eay:zoom', { detail: -0.3 }))} 
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center transition-all cursor-pointer text-[11px] font-bold"
+                    className="w-7 h-7 bg-[#FAFAFA] hover:bg-[#F4F4F5] border border-[#E5E5E5] text-[#525252] hover:text-black rounded-[6px] flex items-center justify-center transition-all cursor-pointer text-[11px] font-bold"
                     title="Zoom In"
                   >
                     +
                   </button>
                   <button 
                     onClick={() => window.dispatchEvent(new CustomEvent('eay:zoom', { detail: 0.3 }))} 
-                    className="w-7 h-7 bg-slate-950/40 hover:bg-white/5 border border-white/5 text-slate-400 hover:text-white rounded-[6px] flex items-center justify-center transition-all cursor-pointer text-[11px] font-bold"
+                    className="w-7 h-7 bg-[#FAFAFA] hover:bg-[#F4F4F5] border border-[#E5E5E5] text-[#525252] hover:text-black rounded-[6px] flex items-center justify-center transition-all cursor-pointer text-[11px] font-bold"
                     title="Zoom Out"
                   >
                     −
@@ -632,15 +632,15 @@ const LeftPanel = ({
         </div>
 
         {/* ── 5. ASSETS LIBRARY HORIZONTAL PREVIEW CARDS (Desktop Workstation only) ── */}
-        <div className={`hidden md:flex h-32 bg-[#0A0C16] border-t border-white/5 flex-col transition-all duration-500 flex-shrink-0 z-40 overflow-hidden
+        <div className={`hidden md:flex h-32 bg-white border-t border-[#E5E5E5] flex-col transition-all duration-500 flex-shrink-0 z-40 overflow-hidden
           ${isHUDVisible ? 'opacity-100' : 'h-0 opacity-0 overflow-hidden'}`}>
           
           {/* Header search, filter and grid options */}
-          <div className="h-8 border-b border-white/5 px-4 flex items-center justify-between bg-[#0C0E1A]">
+          <div className="h-8 border-b border-[#E5E5E5] px-4 flex items-center justify-between bg-white">
             <div className="flex items-center gap-2">
-              <span className="text-[8px] font-bold text-slate-400 uppercase tracking-widest">{assetSubTab} Catalog</span>
+              <span className="text-[8px] font-bold text-[#525252] uppercase tracking-widest">{assetSubTab} Catalog</span>
               <div className="relative flex items-center">
-                <span className="absolute left-2.5 flex items-center pointer-events-none text-slate-500">
+                <span className="absolute left-2.5 flex items-center pointer-events-none text-[#737373]">
                   <HiOutlineSearch size={10} />
                 </span>
                 <input
@@ -648,7 +648,7 @@ const LeftPanel = ({
                   placeholder={`Search ${assetSubTab.toLowerCase()}...`}
                   value={assetSearch}
                   onChange={(e) => setAssetSearch(e.target.value)}
-                  className="bg-slate-950/40 border border-white/5 text-[8px] text-slate-350 outline-none pl-8 pr-2 py-0.5 w-44 focus:border-indigo-500/50"
+                  className="bg-[#FAFAFA] border border-[#E5E5E5] text-[8px] text-[#262626] outline-none pl-8 pr-2 py-0.5 w-44 focus:border-black"
                 />
               </div>
             </div>
@@ -657,7 +657,7 @@ const LeftPanel = ({
               <select 
                 value={assetFilter}
                 onChange={(e) => setAssetFilter(e.target.value)}
-                className="bg-[#0c0e1a] border border-white/5 text-[8px] font-bold text-slate-400 px-2 py-0.5 outline-none cursor-pointer"
+                className="bg-white border border-[#E5E5E5] text-[8px] font-bold text-[#525252] px-2 py-0.5 outline-none cursor-pointer"
               >
                 <option value="all">All Items</option>
                 <option value="Performance">Performance</option>
@@ -665,15 +665,15 @@ const LeftPanel = ({
                 <option value="Natural">Natural</option>
                 <option value="Warm">Warm</option>
               </select>
-              <div className="flex items-center gap-2 border-l border-white/10 pl-3">
-                <span onClick={() => setAssetViewMode('grid')} className={`text-[8.5px] font-bold cursor-pointer ${assetViewMode === 'grid' ? 'text-indigo-400' : 'text-slate-500 hover:text-white'}`}>Grid</span>
-                <span onClick={() => setAssetViewMode('list')} className={`text-[8.5px] font-bold cursor-pointer ${assetViewMode === 'list' ? 'text-indigo-400' : 'text-slate-500 hover:text-white'}`}>List</span>
+              <div className="flex items-center gap-2 border-l border-[#E5E5E5] pl-3">
+                <span onClick={() => setAssetViewMode('grid')} className={`text-[8.5px] font-bold cursor-pointer ${assetViewMode === 'grid' ? 'text-black' : 'text-[#737373] hover:text-black'}`}>Grid</span>
+                <span onClick={() => setAssetViewMode('list')} className={`text-[8.5px] font-bold cursor-pointer ${assetViewMode === 'list' ? 'text-black' : 'text-[#737373] hover:text-black'}`}>List</span>
               </div>
             </div>
           </div>
 
           {/* Scrollable grid tray of material spheres */}
-          <div className={`flex-1 overflow-x-auto custom-scrollbar flex ${assetViewMode === 'grid' ? 'items-center' : 'items-start pt-2'} gap-4 px-4 py-2 bg-[#070911]`}>
+          <div className={`flex-1 overflow-x-auto custom-scrollbar flex ${assetViewMode === 'grid' ? 'items-center' : 'items-start pt-2'} gap-4 px-4 py-2 bg-[#F4F4F5]`}>
             {assetSubTab === 'Fabrics' && (
               fabricPresets
                 .filter(f => f.name.toLowerCase().includes(assetSearch.toLowerCase()))
@@ -686,23 +686,23 @@ const LeftPanel = ({
                         updateMeshProp?.(activeMesh, 'fabricTexture', f.id);
                       }
                     }}
-                    className={`flex ${assetViewMode === 'grid' ? 'flex-col items-center gap-1.5' : 'flex-row items-center gap-3 w-32 bg-slate-900/50 p-2 rounded-lg border border-white/5 hover:border-indigo-500/50'} cursor-pointer group flex-shrink-0
-                      ${activeState.fabricTexture === f.id ? (assetViewMode === 'grid' ? 'scale-105' : 'border-indigo-500 bg-indigo-500/10') : 'opacity-85 hover:opacity-100'}`}
+                    className={`flex ${assetViewMode === 'grid' ? 'flex-col items-center gap-1.5' : 'flex-row items-center gap-3 w-32 bg-[#FAFAFA] p-2 rounded-lg border border-[#E5E5E5] hover:border-black'} cursor-pointer group flex-shrink-0
+                      ${activeState.fabricTexture === f.id ? (assetViewMode === 'grid' ? 'scale-105' : 'border-black bg-black/5') : 'opacity-85 hover:opacity-100'}`}
                   >
                     <div 
                       className={`${assetViewMode === 'grid' ? 'w-12 h-12 rounded-full' : 'w-8 h-8 rounded-md'} shadow-lg border transition-all duration-300 relative overflow-hidden group-hover:scale-105 flex-shrink-0
-                        ${activeState.fabricTexture === f.id ? 'border-indigo-500 shadow-indigo-500/20' : 'border-white/5'}`}
+                        ${activeState.fabricTexture === f.id ? 'border-black shadow-black/10' : 'border-[#E5E5E5]'}`}
                       style={{ 
-                        background: `radial-gradient(circle at 35% 35%, ${f.color}, #090c15)`,
-                        backgroundImage: `radial-gradient(circle at 35% 35%, ${f.color}, #090c15)`
+                        background: `radial-gradient(circle at 35% 35%, ${f.color}, #e5e5e5)`,
+                        backgroundImage: `radial-gradient(circle at 35% 35%, ${f.color}, #e5e5e5)`
                       }}
                     >
                       <div className="absolute inset-0 opacity-20 mix-blend-overlay bg-repeat" style={{ backgroundImage: `radial-gradient(circle at 1px 1px, rgba(255,255,255,0.2) 1px, transparent 0)`, backgroundSize: '6px 6px' }} />
                     </div>
                     <div className={`flex flex-col ${assetViewMode === 'grid' ? 'items-center' : 'items-start flex-1 overflow-hidden'}`}>
-                      <span className={`text-[7.5px] font-bold uppercase tracking-wider text-slate-400 group-hover:text-white leading-none ${assetViewMode === 'grid' ? 'text-center max-w-[50px]' : 'text-left w-full'} truncate`}>{f.name}</span>
+                      <span className={`text-[7.5px] font-bold uppercase tracking-wider text-[#525252] group-hover:text-black leading-none ${assetViewMode === 'grid' ? 'text-center max-w-[50px]' : 'text-left w-full'} truncate`}>{f.name}</span>
                       {assetViewMode === 'list' && (
-                        <span className="text-[6px] text-slate-500 uppercase tracking-widest mt-1">{f.category}</span>
+                        <span className="text-[6px] text-[#737373] uppercase tracking-widest mt-1">{f.category}</span>
                       )}
                     </div>
                   </button>
@@ -723,14 +723,14 @@ const LeftPanel = ({
                       }}
                       className="flex flex-col items-center gap-1.5 cursor-pointer group flex-shrink-0"
                     >
-                      <div className="w-12 h-12 rounded-full shadow-lg border border-white/5 transition-all duration-300 relative overflow-hidden group-hover:scale-105 bg-slate-950">
+                      <div className="w-12 h-12 rounded-full shadow-lg border border-[#E5E5E5] transition-all duration-300 relative overflow-hidden group-hover:scale-105 bg-[#F4F4F5]">
                         <img src={pat.imageUrl} alt={pat.name} className="w-full h-full object-cover" />
                       </div>
-                      <span className="text-[7.5px] font-bold uppercase tracking-wider text-slate-400 group-hover:text-white leading-none">{pat.name}</span>
+                      <span className="text-[7.5px] font-bold uppercase tracking-wider text-[#525252] group-hover:text-black leading-none">{pat.name}</span>
                     </button>
                   ))
               ) : (
-                <div className="text-slate-600 text-[8px] font-bold uppercase tracking-widest w-full text-center">No patterns available</div>
+                <div className="text-[#737373] text-[8px] font-bold uppercase tracking-widest w-full text-center">No patterns available</div>
               )
             )}
 
@@ -748,19 +748,19 @@ const LeftPanel = ({
                       }}
                       className="flex flex-col items-center gap-1.5 cursor-pointer group flex-shrink-0"
                     >
-                      <div className="w-12 h-12 rounded-full shadow-lg border border-white/5 transition-all duration-300 relative overflow-hidden group-hover:scale-105 bg-white p-1.5">
+                      <div className="w-12 h-12 rounded-full shadow-lg border border-[#E5E5E5] transition-all duration-300 relative overflow-hidden group-hover:scale-105 bg-white p-1.5">
                         <img src={logo.url} alt={logo.name} className="w-full h-full object-contain" />
                       </div>
-                      <span className="text-[7.5px] font-bold uppercase tracking-wider text-slate-400 group-hover:text-white leading-none truncate max-w-[60px]">{logo.name}</span>
+                      <span className="text-[7.5px] font-bold uppercase tracking-wider text-[#525252] group-hover:text-black leading-none truncate max-w-[60px]">{logo.name}</span>
                     </button>
                   ))
               ) : (
-                <div className="text-slate-655 text-[8px] font-bold uppercase tracking-widest w-full text-center">No logos available</div>
+                <div className="text-[#737373] text-[8px] font-bold uppercase tracking-widest w-full text-center">No logos available</div>
               )
             )}
 
             {assetSubTab !== 'Fabrics' && assetSubTab !== 'Patterns' && assetSubTab !== 'Logos' && (
-              <div className="text-slate-600 text-[8px] font-bold uppercase tracking-widest w-full text-center">
+              <div className="text-[#737373] text-[8px] font-bold uppercase tracking-widest w-full text-center">
                 Select an active {assetSubTab.toLowerCase().slice(0, -1)} layer to configure.
               </div>
             )}

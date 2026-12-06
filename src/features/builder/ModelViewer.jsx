@@ -376,17 +376,17 @@ const CoolLoader = memo(function CoolLoader() {
   const { progress } = useProgress();
   return (
     <Html center>
-      <div className="flex flex-col items-center justify-center gap-6 select-none pointer-events-none">
-        <div className="relative w-16 h-16 flex items-center justify-center">
-          <div className="w-6 h-6 bg-[#00b0f0] rounded flex items-center justify-center animate-pulse shadow-[0_0_15px_rgba(0,176,240,0.5)]">
-            <span className="text-white text-[8px] font-black">E</span>
+      <div className="flex flex-col items-center justify-center gap-5 select-none pointer-events-none">
+        <div className="relative w-14 h-14 flex items-center justify-center">
+          <div className="w-6 h-6 bg-black rounded-[4px] flex items-center justify-center shadow-sm">
+            <span className="text-white text-[10px] font-black">Z</span>
           </div>
-          <div className="absolute inset-0 rounded-full border-b-2 border-l-2 border-[#00b0f0] animate-spin" style={{ animationDuration: '1.2s' }} />
-          <div className="absolute inset-[-6px] rounded-full border-t border-r border-[#00b0f0]/30 animate-spin" style={{ animationDuration: '2.5s', animationDirection: 'reverse' }} />
+          <div className="absolute inset-0 rounded-full border-b-2 border-l-2 border-black animate-spin" style={{ animationDuration: '1.1s' }} />
+          <div className="absolute inset-[-5px] rounded-full border-t border-r border-black/25 animate-spin" style={{ animationDuration: '2.2s', animationDirection: 'reverse' }} />
         </div>
-        <div className="flex flex-col items-center gap-1.5">
-          <div className="text-[9px] font-black text-[#00b0f0] uppercase tracking-[0.4em] opacity-80">Initializing</div>
-          <div className="text-[14px] font-bold text-gray-400 tabular-nums">{Math.round(progress)}%</div>
+        <div className="flex flex-col items-center gap-1">
+          <div className="text-[9px] font-bold text-black uppercase tracking-[0.28em]">Initializing 3D</div>
+          <div className="text-[13px] font-bold text-[#737373] tabular-nums">{Math.round(progress)}%</div>
         </div>
       </div>
     </Html>
@@ -1959,7 +1959,7 @@ const ModelViewer = memo(({ modelUrl, layersMetadata = {}, meshStates, onMeshesD
   }, []);
 
   return (
-    <div className="flex-1 w-full bg-[#090b15] relative" style={{ height: '100%' }}>
+    <div className="flex-1 w-full bg-[#F4F4F5] relative" style={{ height: '100%' }}>
       <Canvas
         gl={{ preserveDrawingBuffer: true, antialias: true }}
         camera={{ position: [0, 0, isMobile ? 2.0 : 2.5], fov: isMobile ? 35 : 42 }}
