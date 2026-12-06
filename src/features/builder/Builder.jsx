@@ -177,27 +177,8 @@ const Builder = memo(({ defaultPatterns, defaultLogos }) => {
       window.dispatchEvent(new CustomEvent('eay:resetCamera'));
     };
 
-    const handleSave = async () => {
-      if (!isUserAuthenticated) {
-        toast.error('Please sign in to save your custom design!', { icon: '🔐' })
-        const toastId = toast.loading('Preparing design for save...');
-        const converted = await convertDesignForStorage({
-          designId: design.id,
-          meshStates,
-          decals,
-          globalPattern,
-          lightingPreset,
-          materialFinish,
-          roster,
-          autoOpenSave: true,
-        });
-        localStorage.setItem('pending_checkout_design', JSON.stringify(converted));
-        toast.dismiss(toastId);
-        router.visit('/auth')
-        return
-      }
-
-      setSaveName(design.name || "My Custom Design");
+    const handleSave = () => {
+      setSaveName(design.name || 'My Custom Design');
       setSaveModalOpen(true);
     };
 

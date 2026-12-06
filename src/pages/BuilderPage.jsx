@@ -20,7 +20,9 @@ import {
   setGlobalPattern, setLightingPreset, setMaterialFinish, setMouseFollow,
   incrementRefreshKey, setFromPage
 } from '../features/builder/builderSlice';
-import { AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
+
+const MotionDiv = motion.div;
 
 export const BuilderPage = () => {
   const { id } = useParams();
@@ -301,7 +303,7 @@ export const BuilderPage = () => {
   }
 
   return (
-    <motion.div
+    <MotionDiv
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       className={`min-h-[100dvh] flex flex-col bg-white ${isBuilderView ? 'h-[100dvh] overflow-hidden' : ''}`}
@@ -311,7 +313,7 @@ export const BuilderPage = () => {
 
         {/* ── GPU Clearing Transition Spinner ── */}
         {isTransitioning && (
-          <motion.div
+          <MotionDiv
             key="transition"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -322,12 +324,12 @@ export const BuilderPage = () => {
               <div className="w-10 h-10 border-2 border-black border-t-transparent rounded-full animate-spin" />
               <span className="text-[10px] font-bold text-[#525252] uppercase tracking-widest">Preparing 3D Studio...</span>
             </div>
-          </motion.div>
+          </MotionDiv>
         )}
 
         {/* ── Landing Page (/builder) ── */}
         {!isTransitioning && !isBuilderView && (
-          <motion.div
+          <MotionDiv
             key="landing"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -335,7 +337,7 @@ export const BuilderPage = () => {
             className="flex-1 flex flex-col"
           >
             <Navbar onBack={null} backTo={fromPage} isEditor={false} />
-            <Suspense fallback={<div className="flex-1 flex items-center justify-center text-slate-400">Loading Designs...</div>}>
+            <Suspense fallback={<div className="flex-1 flex items-center justify-center text-[#737373]">Loading Designs...</div>}>
               <LandingPage
                 availableDesigns={config.dynamicDesigns}
                 pagination={null}
@@ -356,12 +358,12 @@ export const BuilderPage = () => {
                 onSelectDesign={handleSelectDesign}
               />
             </Suspense>
-          </motion.div>
+          </MotionDiv>
         )}
 
         {/* ── 3D Builder (/builder/:id) ── */}
         {!isTransitioning && isBuilderView && (
-          <motion.div
+          <MotionDiv
             key={`builder-${refreshKey}`}
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
@@ -379,11 +381,11 @@ export const BuilderPage = () => {
                 <Builder defaultPatterns={config.defaultPatterns} defaultLogos={config.defaultLogos} />
               </Suspense>
             </div>
-          </motion.div>
+          </MotionDiv>
         )}
 
       </AnimatePresence>
-    </motion.div>
+    </MotionDiv>
   );
 };
 
