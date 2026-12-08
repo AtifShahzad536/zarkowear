@@ -5,29 +5,29 @@ import SeoHead from '../components/ui/SeoHead';
 
 const FALLBACK_ARTICLES = {
   'basketball-uniform-cost-for-local-teams': {
-    title: 'Basketball Uniform Cost for Local Teams: Per-Player Pricing Breakdown',
-    seoTitle: 'Basketball Uniform Cost for Local Teams | ZARKO',
+    title: 'Average Cost of Basketball Uniforms for Local Teams',
+    seoTitle: 'Average Cost of Basketball Uniforms for Teams | ZARKO',
     metaDescription:
-      'Transparent factory pricing for local basketball teams: custom jerseys from $36.99 & full game uniform sets from $59.99 with 10-set MOQ & DDP USA shipping.',
+      'Compare average cost of basketball uniforms for youth, high school & local teams ($36.99-$99.99). Bulk tiers, 10-set MOQ & factory-direct US quotes.',
     slug: 'basketball-uniform-cost-for-local-teams',
     author: 'Zarko Sportswear Editorial',
     image: '/images/hero/zarko-hero-basketball-jersey.webp',
-    coverImageAlt: 'Pro reversible basketball jersey manufactured by Zarko Sportswear',
+    coverImageAlt: 'Custom sublimated basketball jersey for high school and AAU local teams',
     datePublished: '2026-12-06',
-    dateModified: '2026-12-06',
+    dateModified: '2026-12-08',
     excerpt:
-      'Detailed factory-direct pricing breakdown for local recreation leagues, AAU squads, and men’s basketball teams.',
+      'Compare the average cost of basketball uniforms for youth rec leagues, high school varsity, and local AAU clubs with factory-direct bulk tiers.',
     content: `
-      <h2>How Much Do Custom Basketball Uniforms Cost for a Local Team?</h2>
-      <p>For local men’s leagues, rec clubs, AAU programs, and school squads ordering directly from our Sialkot factory, custom basketball uniform pricing depends on three practical choices: single-layer vs. reversible construction, 4K dye-sublimation vs. stitched tackle twill, and total roster quantity.</p>
-      <h2>Direct Factory Tiered Rates (DDP USA Shipping Included)</h2>
+      <h2>What Is the Average Cost of Basketball Uniforms for a Local Team?</h2>
+      <p>The average cost of basketball uniforms for a US local team ranges from <strong>$36.99 to $44.99</strong> for a standalone sublimated jersey and <strong>$59.99 to $69.99</strong> per player for a matched jersey-and-shorts game set, scaling to <strong>$89.99–$99.99</strong> for dual-layer reversible AAU tournament uniforms.</p>
+      <p>Ordering <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">custom basketball jerseys</a> and <a href="/products" class="underline font-semibold text-black">custom uniforms</a> directly from our Sialkot factory eliminates domestic distributor markups and includes unlimited team crests, player names, and numbers with zero screen setup charges.</p>
+      <h2>What Drives Basketball Uniform Cost per Player?</h2>
       <ul>
-        <li><strong>Pro Game Jersey (Single / Top Only):</strong> $44.99 per jersey at 10–24 units, scaling down to $36.99 at 101+ units.</li>
-        <li><strong>Complete Game Uniform Set (Jersey + Pro Shorts):</strong> $69.99 per set at 10–24 sets, $64.99 at 25–50 sets, and $59.99 at 101+ bulk orders.</li>
-        <li><strong>Dual-Layer Reversible Home &amp; Away Set:</strong> $99.99 per set at 10–24 sets, scaling down to $89.99 at bulk club volumes.</li>
+        <li><strong>Single-Layer vs. Reversible Mesh:</strong> 180 GSM single-layer jerseys keep youth &amp; rec budgets low, while dual-layer 150 GSM reversible sets give AAU teams two full colourways in one kit.</li>
+        <li><strong>Sublimation vs. Stitched Tackle Twill:</strong> 4K full-dye sublimation bonds artwork permanently at base price; stitched multi-layer tackle twill adds heavy pro texture for varsity rosters (+$6.50/unit).</li>
+        <li><strong>Roster Quantity &amp; DDP Air Freight:</strong> Orders start at a 10-set MOQ (mixing Youth YXS–YXL and Adult XS–4XL freely) and unlock steeper bulk discounts at 25, 51, and 101+ sets with all US import duties pre-paid.</li>
       </ul>
-      <h2>What Is Included Without Hidden Art or Setup Fees</h2>
-      <p>Every 10-set custom basketball kit order includes unlimited Pantone team colours, crest placement, individual player names and front/back numbers, Youth YXS–YXL and Men’s XS–4XL size mixing, and a 12-hour digital proof before laser cutting begins. Explore full specs on our <a href="/custom-basketball-uniforms">Custom Basketball Uniforms</a> page or customize a kit live in our <a href="/builder">3D Uniform Builder</a>.</p>
+      <p>Compare styles across our <a href="/products" class="underline font-semibold text-black">team custom uniforms</a> catalog or configure colours live on our <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">basketball jersey supplier</a> page.</p>
     `,
   },
   'custom-team-uniform-cost-guide-2026': {
@@ -50,6 +50,48 @@ const FALLBACK_ARTICLES = {
     `,
   },
 };
+
+const BASKETBALL_COST_TIERS = [
+  {
+    program: 'Youth / Local Rec Jersey Only',
+    spec: '160–180 GSM Open-Cell Mesh • Sublimated Names & Numbers',
+    t1: '$44.99',
+    t2: '$42.99',
+    t3: '$39.99',
+    t4: '$36.99',
+  },
+  {
+    program: 'High School / Men’s Game Set',
+    spec: 'Single-Layer Pro Mesh Top + 2-Inch Drawstring Shorts',
+    t1: '$69.99',
+    t2: '$64.99',
+    t3: '$62.99',
+    t4: '$59.99',
+  },
+  {
+    program: 'Pro / AAU Dual-Layer Reversible Set',
+    spec: 'Home & Away Two-Side Sublimated 150 GSM Air Mesh',
+    t1: '$99.99',
+    t2: '$94.99',
+    t3: '$92.99',
+    t4: '$89.99',
+  },
+];
+
+const BASKETBALL_COST_FAQS = [
+  {
+    q: 'What is the average cost to outfit a 12-player local basketball team?',
+    a: 'At ZARKO’s factory-direct rate of $69.99 per complete uniform set (10–24 tier), outfitting a 12-player local squad costs ~$839.88 total, or $539.88 if ordering game jerseys only ($44.99/player) with zero art setup fees.',
+  },
+  {
+    q: 'Why do reversible AAU basketball uniforms cost more than single-layer sets?',
+    a: 'Reversible basketball sets use two full layers of lightweight breathable mesh sewn cleanly together and printed twice via 4K dye-sublimation—eliminating the need to buy separate Home and Away jerseys.',
+  },
+  {
+    q: 'Are there extra charges for player names, numbers, or Youth/Adult size mixing?',
+    a: 'No. Individual player names, front and back NFHS-compliant numbers, custom team crests, and mixing Youth YXS–YXL with Adult XS–4XL inside a 10-set order are included in the base rate.',
+  },
+];
 
 function formatSeoTitle(rawTitle) {
   const clean = (rawTitle || 'Custom Sportswear Guide').trim();
@@ -129,6 +171,22 @@ export default function BlogDetailPage() {
   const publishedIso = currentBlog.datePublished || currentBlog.createdAt || '2026-11-29';
   const modifiedIso = currentBlog.dateModified || currentBlog.updatedAt || publishedIso;
 
+  const isBasketballCostGuide = slug === 'basketball-uniform-cost-for-local-teams' || currentBlog.slug === 'basketball-uniform-cost-for-local-teams';
+  const blogFaqs = Array.isArray(currentBlog.faqs) && currentBlog.faqs.length > 0
+    ? currentBlog.faqs
+    : isBasketballCostGuide
+      ? BASKETBALL_COST_FAQS
+      : [
+          {
+            q: 'What is ZARKO’s minimum order quantity for custom teamwear?',
+            a: 'Custom team uniform orders start at 10 sets per design with mixed Youth YXS–YXL and Adult XS–4XL sizing and free 12-hour digital mockups.',
+          },
+          {
+            q: 'How long does production and US DDP air shipping take?',
+            a: 'Manufacturing takes 10–12 business days in Sialkot after proof sign-off, followed by 4–6 business days DDP air courier delivery.',
+          },
+        ];
+
   const articleJsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -147,6 +205,14 @@ export default function BlogDetailPage() {
           '@id': 'https://www.zarkosportswear.com/#organization',
         },
         mainEntityOfPage: canonicalUrl,
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: blogFaqs.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
       },
       {
         '@type': 'BreadcrumbList',
@@ -208,16 +274,81 @@ export default function BlogDetailPage() {
           dangerouslySetInnerHTML={{ __html: currentBlog.content }}
         />
 
+        {isBasketballCostGuide && (
+          <section className="pt-6 border-t border-[#E5E5E5] space-y-6">
+            <div className="space-y-1">
+              <h2 className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">
+                Basketball Uniform Cost Breakdown: Youth vs. High School vs. Pro Tiers
+              </h2>
+              <p className="text-xs sm:text-sm text-[#525252]">
+                Factory-direct USD rates with 10-set MOQ, 4K dye-sublimation, and DDP air shipping to US clubs.
+              </p>
+            </div>
+
+            <div className="border border-black rounded-[6px] overflow-x-auto">
+              <table className="w-full text-left text-xs font-sans border-collapse">
+                <thead>
+                  <tr className="bg-black text-white uppercase tracking-wider">
+                    <th className="py-3 px-4">Program / Uniform Tier</th>
+                    <th className="py-3 px-4 text-center">10–24 Sets (MOQ)</th>
+                    <th className="py-3 px-4 text-center">25–50 Sets</th>
+                    <th className="py-3 px-4 text-center">51–100 Sets</th>
+                    <th className="py-3 px-4 text-center">101+ Bulk</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#E5E5E5]">
+                  {BASKETBALL_COST_TIERS.map((row) => (
+                    <tr key={row.program} className="hover:bg-[#FAFAFA]">
+                      <th scope="row" className="py-3.5 px-4 text-left align-top">
+                        <span className="block font-bold text-black">{row.program}</span>
+                        <span className="block font-normal text-[#525252] mt-0.5">{row.spec}</span>
+                      </th>
+                      <td className="py-3.5 px-4 text-center font-semibold text-black">{row.t1}</td>
+                      <td className="py-3.5 px-4 text-center font-semibold text-black">{row.t2}</td>
+                      <td className="py-3.5 px-4 text-center font-semibold text-black">{row.t3}</td>
+                      <td className="py-3.5 px-4 text-center font-bold text-black bg-[#F5F5F5]">{row.t4}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            <div className="space-y-3 pt-2">
+              <h2 className="font-display text-2xl font-extrabold uppercase text-black">
+                Basketball Uniform Cost FAQ
+              </h2>
+              <div className="divide-y divide-[#E5E5E5] border-t border-b border-[#E5E5E5]">
+                {blogFaqs.map((faq) => (
+                  <div key={faq.q} className="py-4 space-y-1.5">
+                    <h3 className="font-semibold text-sm text-black">{faq.q}</h3>
+                    <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">{faq.a}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
         <div className="border border-black rounded-[6px] bg-[#F5F5F5] p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="font-sans text-xs text-black">
-            Need pricing for your squad? Explore{' '}
-            <Link to="/sportswear-fabrics" className="underline">fabric specs</Link> or request a free 12-hour mockup.
+          <div className="font-sans text-xs text-black space-y-1">
+            <p className="font-bold uppercase tracking-wider">Ready to Order Factory-Direct Teamwear?</p>
+            <p className="text-[#525252]">
+              Explore{' '}
+              <Link to="/custom-basketball-uniforms" className="underline text-black font-semibold">
+                custom basketball jerseys
+              </Link>
+              , browse all{' '}
+              <Link to="/products" className="underline text-black font-semibold">
+                custom uniforms
+              </Link>
+              , or request a free 12-hour digital mockup.
+            </p>
           </div>
           <Link
-            to="/custom"
-            className="h-10 px-5 bg-black text-white font-sans text-xs uppercase tracking-widest inline-flex items-center justify-center rounded-[6px] shrink-0"
+            to={isBasketballCostGuide ? '/custom-basketball-uniforms' : '/custom'}
+            className="h-10 px-5 bg-black text-white border border-black hover:bg-white hover:text-black font-sans text-xs uppercase tracking-widest inline-flex items-center justify-center rounded-[6px] shrink-0 transition-colors"
           >
-            Start Custom Order
+            {isBasketballCostGuide ? 'Shop Basketball Kits' : 'Start Custom Order'}
           </Link>
         </div>
       </article>

@@ -43,6 +43,7 @@ const HERO_PRODUCTS = [
     id: 'football',
     category: 'Football',
     name: 'Elite Football Jersey',
+    alt: 'Custom sublimated football jersey for school and club teams — Zarko Sportswear',
     spec: '260 GSM Pro-Interlock • Double-Ply Shoulder Yoke',
     image: '/images/hero/zarko-hero-football-jersey.webp',
     link: '/custom-football-uniforms',
@@ -51,6 +52,7 @@ const HERO_PRODUCTS = [
     id: 'basketball',
     category: 'Basketball',
     name: 'Pro Basketball Jersey',
+    alt: 'Custom sublimated basketball jersey for college and AAU teams — Zarko Sportswear',
     spec: '180 GSM Dual-Layer Air Mesh • Reversible Court Cut',
     image: '/images/hero/zarko-hero-basketball-jersey.webp',
     link: '/custom-basketball-uniforms',
@@ -59,6 +61,7 @@ const HERO_PRODUCTS = [
     id: 'wrestling',
     category: 'Wrestling',
     name: 'Elite Wrestling Singlet',
+    alt: 'Custom sublimated wrestling singlet for high school and club athletes — Zarko Sportswear',
     spec: '280 GSM 4-Way Poly-Spandex • Silicone Leg Grippers',
     image: '/images/hero/zarko-hero-wrestling-singlet.webp',
     link: '/custom-wrestling-singlets',
@@ -67,6 +70,7 @@ const HERO_PRODUCTS = [
     id: 'cricket',
     category: 'Cricket',
     name: 'Premium Cricket Jersey',
+    alt: 'Custom sublimated T20 cricket uniform jersey in moisture-wicking mesh — Zarko Sportswear',
     spec: '160 GSM Dri-FIT Micro-Mesh • UPF 50+ Protection',
     image: '/images/hero/zarko-hero-cricket-jersey.webp',
     link: '/custom-cricket-uniforms',
@@ -75,6 +79,7 @@ const HERO_PRODUCTS = [
     id: 'gym',
     category: 'Gym',
     name: 'Performance Gym Hoodie',
+    alt: 'Custom athletic performance fleece hoodie for training clubs — Zarko Sportswear',
     spec: '300 GSM Stretch Tech Fleece • Flatlock Construction',
     image: '/images/hero/zarko-hero-gym-hoodie.webp',
     link: '/custom-gym-fitness-wear',
@@ -261,11 +266,11 @@ export default function HeroShowcaseSlider({ onStartOrder, sectionConfig = null 
                 <div className="w-[112px] h-[112px] sm:w-[245px] sm:h-[245px] flex items-center justify-center">
                   <img
                     src={imageUrl(prod.image, { width: 900, quality: 'auto:best' })}
-                    alt={`${prod.name} — Zarko Sportswear`}
+                    alt={prod.alt || `Custom sublimated ${prod.name} for athletic teams — Zarko Sportswear`}
                     width={245}
                     height={245}
                     loading={idx === 0 ? 'eager' : 'lazy'}
-                    fetchpriority={idx === 0 ? 'high' : 'low'}
+                    fetchPriority={idx === 0 ? 'high' : 'low'}
                     className="w-full h-full object-contain pointer-events-none"
                     onError={(e) => {
                       e.currentTarget.onerror = null;
@@ -330,7 +335,7 @@ export default function HeroShowcaseSlider({ onStartOrder, sectionConfig = null 
             {sectionConfig?.badge || 'YOUR TEAM. YOUR COLOURS. OUR FACTORY.'}
           </p>
           <h1 className="font-display text-3xl sm:text-4xl lg:text-[44px] font-extrabold uppercase tracking-tight leading-none text-black">
-            {sectionConfig?.title || 'CUSTOM SPORTSWEAR & TEAM UNIFORM MANUFACTURER'}
+            {sectionConfig?.title || 'CUSTOM SPORTSWEAR MANUFACTURER & TEAMWEAR FACTORY'}
           </h1>
           <p className="text-xs sm:text-sm text-[#525252] max-w-lg mx-auto font-normal leading-relaxed">
             {sectionConfig?.subtitle || 'Custom uniforms, sports apparel, and team clothing for schools, clubs, and brands — ordered direct from our Sialkot factory with 10-set MOQ and DDP air delivery.'}

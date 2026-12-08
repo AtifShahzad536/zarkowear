@@ -6,10 +6,10 @@ import SeoHead from '../components/ui/SeoHead';
 const FALLBACK_POSTS = [
   {
     slug: 'basketball-uniform-cost-for-local-teams',
-    title: 'Basketball Uniform Cost for Local Teams: 2026 Per-Player Factory Breakdown',
-    excerpt: 'Real wholesale pricing for men’s, AAU, and local league basketball uniforms ($36.99 jerseys, $59.99 full sets) with 10-set MOQ and DDP air delivery.',
+    title: 'Average Cost of Basketball Uniforms for Local Teams (Youth, High School & Pro)',
+    excerpt: 'Compare the average cost of basketball uniforms ($36.99–$99.99) across youth, high school, and AAU local teams with 10-set MOQ and DDP US shipping.',
     category: 'Basketball Pricing Guide',
-    date: '2026-12-06',
+    date: '2026-12-08',
     image: '/images/hero/zarko-hero-basketball-jersey.webp',
   },
   {

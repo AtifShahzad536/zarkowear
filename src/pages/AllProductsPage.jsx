@@ -6,12 +6,40 @@ import { fetchPublicProducts } from '../services/cmsApi';
 import { useSiteConfig } from '../context/SiteConfigContext';
 import { getProductUrl } from '../utils/seo-urls';
 
+const UNIFORM_SPECS = [
+  { label: 'Performance Fabrics', val: '150–320 GSM Moisture-Wicking Interlock, Air Mesh & 4-Way Stretch Lycra' },
+  { label: 'Printing & Decoration', val: '4K Full-Dye Sublimation (Zero Peel), Stitched Tackle Twill & 3D Embroidery' },
+  { label: 'Turnaround Time', val: '12-Hour Free Digital Mockups • 10–12 Business Days Factory Production' },
+  { label: 'Sizing & Roster Mixing', val: 'Youth YXS–YXL & Adult XS–4XL freely mixed inside one 10-set order' },
+  { label: 'US Delivery Method', val: 'Door-to-Door DHL / FedEx DDP Air Express with All US Import Duties Pre-Paid' },
+];
+
+const UNIFORM_FAQS = [
+  {
+    q: 'What is your minimum order quantity for custom uniforms?',
+    a: 'First-time team uniform orders start at just 10 sets per design, mixing Youth YXS–YXL and Adult XS–4XL sizes freely. Mid-season replacement reorders have no minimum.',
+  },
+  {
+    q: 'How fast does ZARKO ship custom uniforms to US schools and clubs?',
+    a: 'Digital proofs arrive within 12 hours, cut-and-sew production takes 10–12 business days in Sialkot, and DDP air shipping delivers to your US door in 4–6 business days.',
+  },
+  {
+    q: 'Do sublimated team uniforms peel, crack, or fade after washing?',
+    a: 'No. Our 4K molecular dye-sublimation bonds team colours, crests, and player numbers directly inside polyester yarns so graphics stay permanent through heavy season washing.',
+  },
+  {
+    q: 'Can wholesale buyers and schools mix multiple sports or add custom labels?',
+    a: 'Yes. Schools, clubs, and private-label apparel brands can order sublimated teamwear across 20+ sports with custom neck labels and matched Pantone colours.',
+  },
+];
+
 export default function AllProductsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const { categories } = useSiteConfig();
   const [products, setProducts] = useState([]);
   const [meta, setMeta] = useState({ page: 1, total: 0, totalPages: 1 });
   const [loading, setLoading] = useState(true);
+  const [openFaq, setOpenFaq] = useState(0);
 
   const activeCategory = searchParams.get('category') || '';
   const query = searchParams.get('q') || '';
@@ -47,17 +75,58 @@ export default function AllProductsPage() {
     setSearchParams(next);
   };
 
+  const uniformsJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        '@id': 'https://www.zarkosportswear.com/products#collection',
+        name: 'Custom Uniforms & Sublimated Teamwear',
+        description:
+          'Shop factory-direct custom uniforms & sublimated teamwear from Sialkot with 10-set MOQ, 12-hour mockups, Youth-4XL sizing & fast DDP US delivery.',
+        url: 'https://www.zarkosportswear.com/products',
+        isPartOf: { '@id': 'https://www.zarkosportswear.com/#website' },
+      },
+      {
+        '@type': 'Service',
+        serviceType: 'Custom Team Uniform Manufacturing',
+        provider: { '@id': 'https://www.zarkosportswear.com/#organization' },
+        areaServed: ['US', 'GB', 'CA', 'AU'],
+        description:
+          'Factory-direct Sialkot OEM sublimation, tackle twill, and embroidered custom uniforms starting at 10 sets with DDP air delivery.',
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: UNIFORM_FAQS.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.zarkosportswear.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Custom Uniforms', item: 'https://www.zarkosportswear.com/products' },
+        ],
+      },
+    ],
+  };
+
   return (
     <main className="bg-white min-h-screen text-black py-12 px-4 sm:px-8">
       <SeoHead
-        title="All Custom Sportswear Products | ZARKO Catalog"
-        description="Browse factory-direct custom uniforms, jerseys, singlets, and teamwear manufactured in Sialkot with 10-unit MOQs."
+        title="Custom Uniforms | Factory-Direct Teamwear | ZARKO"
+        description="Shop factory-direct custom uniforms & sublimated teamwear from Sialkot with 10-set MOQ, 12-hour mockups, Youth-4XL sizing & fast DDP US delivery."
+        canonical="https://www.zarkosportswear.com/products"
+        keywords="custom uniforms, team custom uniforms, sublimated teamwear, custom sports uniforms wholesale, factory direct uniform manufacturer"
+        jsonLd={uniformsJsonLd}
       />
       <div className="max-w-[1280px] mx-auto space-y-8">
         <div className="border-b border-black pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <p className="text-xs font-sans uppercase tracking-widest text-[#525252]">Factory Direct Catalog ({meta.total})</p>
-            <h1 className="text-4xl sm:text-5xl font-bold uppercase tracking-tight mt-1">All Custom Team Uniforms</h1>
+            <h1 className="text-4xl sm:text-5xl font-bold uppercase tracking-tight mt-1">Custom Uniforms &amp; Sublimated Teamwear</h1>
           </div>
           <div className="flex flex-wrap gap-3">
             <input
@@ -104,7 +173,9 @@ export default function AllProductsPage() {
                   <div className="aspect-[4/3] bg-[#FAFAFA] overflow-hidden">
                     <ResponsiveMedia
                       src={p.primaryImage || '/images/hero/zarko-hero-football-jersey.webp'}
-                      alt={p.name}
+                      alt={`Custom sublimated ${p.name} — ${p.categorySlug || 'teamwear'} for clubs and schools`}
+                      width={400}
+                      height={300}
                       className="w-full h-full object-contain p-3 group-hover:scale-105 transition-transform duration-300"
                     />
                   </div>
@@ -144,6 +215,75 @@ export default function AllProductsPage() {
             </button>
           </div>
         )}
+        {/* B2B Buyer Specs & Sublimated Teamwear Standards */}
+        <section className="pt-10 border-t border-black space-y-6">
+          <div className="border-b border-[#E5E5E5] pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <h2 className="font-display text-3xl font-extrabold uppercase text-black">
+              Team Custom Uniforms — B2B Buyer Specs
+            </h2>
+            <span className="font-sans text-xs uppercase text-[#525252]">Sialkot Factory Standards • US DDP Air</span>
+          </div>
+
+          <div className="border border-black rounded-[6px] overflow-x-auto">
+            <table className="w-full text-left text-xs font-sans border-collapse">
+              <tbody className="divide-y divide-[#E5E5E5]">
+                {UNIFORM_SPECS.map((row) => (
+                  <tr key={row.label}>
+                    <th scope="row" className="py-3 px-4 font-bold text-black bg-[#F5F5F5] border-r border-[#E5E5E5] w-56 uppercase">
+                      {row.label}
+                    </th>
+                    <td className="py-3 px-4 text-[#525252]">{row.val}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="flex flex-wrap gap-3 pt-1 font-sans text-xs">
+            <Link to="/custom-basketball-uniforms" className="px-3.5 py-2 border border-black rounded-[6px] hover:bg-black hover:text-white transition-colors">
+              Custom Basketball Jerseys &rarr;
+            </Link>
+            <Link to="/custom-ice-hockey-uniforms" className="px-3.5 py-2 border border-[#E5E5E5] hover:border-black rounded-[6px] transition-colors">
+              Ice Hockey Uniforms &rarr;
+            </Link>
+            <Link to="/custom-football-uniforms" className="px-3.5 py-2 border border-[#E5E5E5] hover:border-black rounded-[6px] transition-colors">
+              Custom Football Uniforms &rarr;
+            </Link>
+            <Link to="/custom-soccer-uniforms" className="px-3.5 py-2 border border-[#E5E5E5] hover:border-black rounded-[6px] transition-colors">
+              Custom Soccer Uniforms &rarr;
+            </Link>
+            <Link to="/custom" className="px-3.5 py-2 bg-black text-white border border-black rounded-[6px] hover:bg-white hover:text-black transition-colors">
+              Request 12h Mockup &rarr;
+            </Link>
+          </div>
+        </section>
+
+        {/* FAQ Accordion */}
+        <section className="pt-8 border-t border-[#E5E5E5] space-y-4">
+          <h2 className="font-display text-3xl font-extrabold uppercase text-black">
+            Custom Uniforms Ordering FAQ
+          </h2>
+          <div className="divide-y divide-[#E5E5E5] border-t border-b border-[#E5E5E5]">
+            {UNIFORM_FAQS.map((faq, idx) => {
+              const isOpen = openFaq === idx;
+              return (
+                <div key={faq.q} className="py-4">
+                  <button
+                    type="button"
+                    onClick={() => setOpenFaq(isOpen ? -1 : idx)}
+                    className="w-full flex items-center justify-between text-left gap-4 cursor-pointer"
+                  >
+                    <h3 className="font-semibold text-sm text-black">{faq.q}</h3>
+                    <span className="font-sans text-sm text-black">{isOpen ? '−' : '+'}</span>
+                  </button>
+                  {isOpen && (
+                    <p className="mt-2 text-xs sm:text-sm text-[#525252] leading-relaxed">{faq.a}</p>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </section>
       </div>
     </main>
   );

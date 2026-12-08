@@ -56,7 +56,7 @@ export default function ProductCatalogCard({
       <article className="group bg-white border border-[#E5E5E5] hover:border-black p-4 transition-colors flex flex-col sm:flex-row items-center justify-between gap-4 rounded-[6px]">
         <div className="h-32 w-full sm:w-32 shrink-0 bg-[#FAFAFA] border border-[#E5E5E5] rounded-[6px] p-3 flex items-center justify-center">
           <img
-            alt={`${name || 'Custom Team Uniform'} — ${sportName}`}
+            alt={`Custom sublimated ${name || 'team uniform'} for ${sportName.toLowerCase()} clubs and schools`}
             src={displayImage}
             width={128}
             height={128}
@@ -114,7 +114,7 @@ export default function ProductCatalogCard({
           className="h-full w-full flex items-center justify-center"
         >
           <img
-            alt={`${name || 'Custom Sportswear'} — ${sportName} Uniform`}
+            alt={`Custom sublimated ${name || 'sportswear kit'} for ${sportName.toLowerCase()} teams — Zarko Sportswear`}
             src={displayImage}
             width={300}
             height={300}

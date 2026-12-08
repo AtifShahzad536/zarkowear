@@ -54,6 +54,16 @@
       "permanent": true
     },
     {
+      "source": "/custom-basketball-jerseys",
+      "destination": "/custom-basketball-uniforms",
+      "permanent": true
+    },
+    {
+      "source": "/custom-uniforms",
+      "destination": "/products",
+      "permanent": true
+    },
+    {
       "source": "/soccer",
       "destination": "/custom-soccer-uniforms",
       "permanent": true

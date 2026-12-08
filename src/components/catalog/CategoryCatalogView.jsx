@@ -329,6 +329,24 @@ export default function CategoryCatalogView({ slug }) {
         a: 'Every singlet uses flush 6-thread flatlock stitching so interior seams sit smooth against the skin.',
       },
     ],
+    'ice-hockey': [
+      {
+        q: 'What fabric weight do your custom ice hockey uniforms use?',
+        a: 'Our ice hockey uniforms and jerseys are cut from 220–260 GSM heavyweight air-knit polyester with double-layer elbows and reinforced shoulder yokes.',
+      },
+      {
+        q: 'Do you manufacture oversized goalie cuts and lace-up pro collars?',
+        a: 'Yes. We offer skater cuts (S–3XL), dedicated Goalie cuts, lace-up or V-neck collars, and integrated fight straps on pro-spec hockey orders.',
+      },
+      {
+        q: 'Can teams choose stitched tackle twill crests over sublimation?',
+        a: 'Yes. Order crisp 4K full-dye sublimation with unlimited artwork or multi-layer zig-zag stitched tackle twill crests and player numbers.',
+      },
+      {
+        q: 'What is the minimum order for custom ice hockey jerseys and socks?',
+        a: 'Custom ice hockey uniform sets and jerseys start at 10 pieces per design, shipped door-to-door DDP to the US and Canada.',
+      },
+    ],
   };
 
   const faqs = SPORT_SPECIFIC_FAQS[(slug || '').toLowerCase()] || [
@@ -350,6 +368,15 @@ export default function CategoryCatalogView({ slug }) {
     },
   ];
 
+  const relatedSports = [
+    { slug: 'basketball', label: 'Custom Basketball Jerseys & Uniforms', to: '/custom-basketball-uniforms' },
+    { slug: 'volleyball', label: 'Custom Volleyball Uniforms', to: '/custom-volleyball-uniforms' },
+    { slug: 'softball', label: 'Custom Softball Uniforms', to: '/custom-softball-uniforms' },
+    { slug: 'ice-hockey', label: 'Ice Hockey Uniforms & Jerseys', to: '/custom-ice-hockey-uniforms' },
+    { slug: 'football', label: 'Custom Football Uniforms', to: '/custom-football-uniforms' },
+    { slug: 'soccer', label: 'Custom Soccer Uniforms', to: '/custom-soccer-uniforms' },
+  ].filter((item) => item.slug !== (slug || '').toLowerCase());
+
   const categoryJsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -360,6 +387,30 @@ export default function CategoryCatalogView({ slug }) {
         description: pageDescription,
         url: canonicalCategoryUrl,
         isPartOf: { '@id': 'https://www.zarkosportswear.com/#website' },
+      },
+      {
+        '@type': 'Product',
+        name: fallbackConfig?.h1Title || `Custom ${cleanSport} Uniforms`,
+        description: pageDescription,
+        image: `https://www.zarkosportswear.com${SPORT_ACTION_PHOTO[slug] || '/images/hero/zarko-hero-football-jersey.webp'}`,
+        brand: { '@type': 'Brand', name: 'Zarko Sportswear' },
+        manufacturer: { '@id': 'https://www.zarkosportswear.com/#organization' },
+        category: `${cleanSport} Teamwear`,
+        offers: {
+          '@type': 'AggregateOffer',
+          priceCurrency: 'USD',
+          lowPrice: slug === 'basketball' ? '36.99' : slug === 'wrestling' ? '46.99' : '29.99',
+          highPrice: '99.99',
+          offerCount: String(filteredProducts.length || 12),
+          availability: 'https://schema.org/InStock',
+          url: canonicalCategoryUrl,
+        },
+      },
+      {
+        '@type': 'Service',
+        serviceType: `Custom ${cleanSport} Uniform & Jersey Manufacturing`,
+        provider: { '@id': 'https://www.zarkosportswear.com/#organization' },
+        areaServed: ['US', 'GB', 'CA', 'AU'],
       },
       {
         '@type': 'BreadcrumbList',
@@ -385,7 +436,7 @@ export default function CategoryCatalogView({ slug }) {
         title={pageTitle}
         description={pageDescription}
         canonical={canonicalCategoryUrl}
-        keywords={`custom ${cleanSport.toLowerCase()} uniforms, ${cleanSport.toLowerCase()} jersey manufacturer, teamwear factory`}
+        keywords={fallbackConfig?.seoKeywords || `custom ${cleanSport.toLowerCase()} uniforms, ${cleanSport.toLowerCase()} jersey supplier, sublimated teamwear`}
         jsonLd={categoryJsonLd}
       />
 
@@ -393,7 +444,7 @@ export default function CategoryCatalogView({ slug }) {
       <section className="relative w-full bg-black text-white border-b border-black py-14 sm:py-20 overflow-hidden">
         <img
           src={SPORT_ACTION_PHOTO[slug] || '/images/fullwidth/hero_stadium.jpg'}
-          alt={`${cleanSport} athletics in action — Zarko Sportswear`}
+          alt={`Custom sublimated ${cleanSport.toLowerCase()} uniform action showcase — Zarko Sportswear`}
           width={1440}
           height={640}
           className="absolute inset-0 w-full h-full object-cover"
@@ -417,7 +468,7 @@ export default function CategoryCatalogView({ slug }) {
             </nav>
 
             <h1 className="font-display text-4xl sm:text-6xl font-extrabold uppercase tracking-tight leading-[0.95] text-white">
-              Custom {cleanSport} Uniforms
+              {fallbackConfig?.h1Title || `Custom ${cleanSport} Uniforms`}
             </h1>
 
             <p className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed">
@@ -619,7 +670,7 @@ export default function CategoryCatalogView({ slug }) {
                     onClick={() => setActiveFaq(isOpen ? -1 : idx)}
                     className="w-full flex items-center justify-between text-left gap-4 cursor-pointer"
                   >
-                    <span className="font-semibold text-sm text-black">{faq.q}</span>
+                    <h3 className="font-semibold text-sm text-black">{faq.q}</h3>
                     <span className="font-sans text-sm text-black">{isOpen ? '−' : '+'}</span>
                   </button>
                   {isOpen && (
@@ -629,6 +680,30 @@ export default function CategoryCatalogView({ slug }) {
               );
             })}
           </div>
+        </section>
+
+        {/* Related Sports Cross-Links */}
+        <section className="py-8 border-t border-[#E5E5E5] space-y-4">
+          <h2 className="font-display text-2xl font-extrabold uppercase text-black">
+            Related Sublimated Teamwear &amp; Sports Uniforms
+          </h2>
+          <nav aria-label="Related sports categories" className="flex flex-wrap gap-2.5 font-sans text-xs">
+            {relatedSports.map((rel) => (
+              <Link
+                key={rel.slug}
+                to={rel.to}
+                className="px-3.5 py-2 border border-[#E5E5E5] hover:border-black bg-[#FAFAFA] hover:bg-black hover:text-white rounded-[6px] transition-colors"
+              >
+                {rel.label} &rarr;
+              </Link>
+            ))}
+            <Link
+              to="/products"
+              className="px-3.5 py-2 border border-black bg-white text-black hover:bg-black hover:text-white rounded-[6px] transition-colors font-semibold"
+            >
+              All Custom Uniforms &rarr;
+            </Link>
+          </nav>
         </section>
 
         {/* Embedded Custom Order Form */}
@@ -669,7 +744,7 @@ export default function CategoryCatalogView({ slug }) {
                   width: 800,
                   quality: 'auto:best',
                 })}
-                alt={`${quickViewProduct.name} — Custom ${cleanSport} Uniform`}
+                alt={`Custom sublimated ${quickViewProduct.name} for ${cleanSport.toLowerCase()} teams — Zarko Sportswear`}
                 width={320}
                 height={320}
                 className="max-h-72 object-contain"

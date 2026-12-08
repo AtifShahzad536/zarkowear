@@ -1,7 +1,7 @@
 const homeSeo = {
-  title: 'Custom Sportswear Manufacturer & Supplier | ZARKO',
+  title: 'Custom Sportswear Manufacturer for US Teams | ZARKO',
   description:
-    'Custom sportswear manufacturer & team clothing supplier in Sialkot. Bulk & 10-set custom uniforms, 4K sublimation, 12h mockups & DDP USA shipping.',
+    'Custom sportswear manufacturer in Sialkot exporting sublimated team uniforms & kits to US schools & clubs. 10-set MOQ, 12h mockup & DDP air shipping.',
   canonical: 'https://www.zarkosportswear.com/',
   keywords:
     'custom sportswear, custom sportswear manufacturer, custom team clothing, custom teamwear manufacturer, custom uniforms, custom sportswear suppliers, sportswear manufacturer sialkot',
@@ -12,9 +12,9 @@ const homeSeo = {
   siteName: 'Zarko Sportswear',
   locale: 'en_US',
   openGraph: {
-    'og:title': 'Custom Sportswear Manufacturer & Supplier | ZARKO',
+    'og:title': 'Custom Sportswear Manufacturer for US Teams | ZARKO',
     'og:description':
-      'Custom sportswear manufacturer & team clothing supplier in Sialkot. Bulk & 10-set custom uniforms, 4K sublimation, 12h mockups & DDP USA shipping.',
+      'Custom sportswear manufacturer in Sialkot exporting sublimated team uniforms & kits to US schools & clubs. 10-set MOQ, 12h mockup & DDP air shipping.',
     'og:url': 'https://www.zarkosportswear.com/',
     'og:image': 'https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp',
     'og:image:width': '1200',
@@ -24,9 +24,9 @@ const homeSeo = {
     'og:locale': 'en_US',
   },
   twitter: {
-    'twitter:title': 'Custom Sportswear Manufacturer & Supplier | ZARKO',
+    'twitter:title': 'Custom Sportswear Manufacturer for US Teams | ZARKO',
     'twitter:description':
-      'Custom sportswear manufacturer & team clothing supplier in Sialkot. Bulk & 10-set custom uniforms, 4K sublimation, 12h mockups & DDP USA shipping.',
+      'Custom sportswear manufacturer in Sialkot exporting sublimated team uniforms & kits to US schools & clubs. 10-set MOQ, 12h mockup & DDP air shipping.',
     'twitter:card': 'summary_large_image',
     'twitter:image': 'https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp',
     'twitter:site': '@zarkosportswear',
