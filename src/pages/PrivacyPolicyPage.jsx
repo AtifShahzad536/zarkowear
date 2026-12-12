@@ -32,7 +32,7 @@ export default function PrivacyPolicyPage() {
         <section className="space-y-3 text-sm text-[#525252] leading-relaxed">
           <h2 className="font-display text-2xl font-bold uppercase text-black">2. Use &amp; Confidentiality</h2>
           <p>
-            Artwork and roster files are used solely to produce your digital 12-hour proofs, manufacture uniforms, and arrange DDP courier delivery (DHL/FedEx) to your address. We never sell client contact lists or designs.
+            Artwork and roster files are used solely to produce your free digital mockups (within 24–48 hours), manufacture uniforms, and arrange free express duty-paid courier delivery (DHL, FedEx, or UPS) to your address. We never sell client contact lists or designs.
           </p>
         </section>
 

@@ -98,7 +98,7 @@ export default function CategoryCatalogView({ slug }) {
 
   const [quickViewProduct, setQuickViewProduct] = useState(null);
   const [quickViewSize, setQuickViewSize] = useState('L');
-  const [quickViewVolume, setQuickViewVolume] = useState('10 Sets (MOQ)');
+  const [quickViewVolume, setQuickViewVolume] = useState('1–20 Pcs (No Min)');
   const [activeFaq, setActiveFaq] = useState(0);
 
   useEffect(() => {
@@ -129,7 +129,7 @@ export default function CategoryCatalogView({ slug }) {
         setData({
           ...(fallbackConfig || {}),
           ...d,
-          description: d.description || fallbackConfig?.description,
+          description: fallbackConfig?.description || d.description,
           products: resolvedProducts,
         });
         setError('');
@@ -235,7 +235,7 @@ export default function CategoryCatalogView({ slug }) {
   const pageTitle = fallbackConfig?.seoTitle || `Custom ${cleanSport} Uniforms | ZARKO`;
   const pageDescription =
     fallbackConfig?.seoDescription ||
-    `Order custom ${cleanSport.toLowerCase()} uniforms direct from our Sialkot factory. 10-set MOQ, 12-hour digital mockup, and DDP air delivery.`;
+    `Order custom ${cleanSport.toLowerCase()} uniforms direct from Sialkot. No minimum (order 1+ piece), all-inclusive pricing, 24–48h free mockups & free express shipping.`;
   const canonicalCategoryUrl = `https://www.zarkosportswear.com${getCategoryUrl(slug)}`;
 
   const SPORT_SPECIFIC_FAQS = {
@@ -250,11 +250,11 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Do you manufacture 7-pad slotted and integrated football pants?',
-        a: 'Yes. Both slotted belt-tunnel pants and integrated 7-pad game pants are made in matching Pantone shades starting at 10 sets.',
+        a: 'Yes. Both slotted belt-tunnel pants and integrated 7-pad game pants are made in matching Pantone shades with no minimum order (order from 1 piece).',
       },
       {
         q: 'How long do custom football uniform orders take?',
-        a: 'Digital proofs arrive within 12 hours, factory production takes 10–12 business days, and DDP air express takes 4–6 days.',
+        a: 'Free digital mockups arrive within 24–48 hours with unlimited revisions and no setup fees. Bulk production takes 15–25 days (10 days for a sample), and free express shipping takes 4–7 days via DHL, FedEx, or UPS.',
       },
     ],
     soccer: [
@@ -268,11 +268,11 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Are numbers and club crests included without extra screen charges?',
-        a: 'Yes. Full-dye sublimation bonds team crests, sponsor graphics, player names, and numbers into the yarn with zero per-colour setup fees.',
+        a: 'Yes. All prices are all-inclusive covering fabric, cut and sew, names, numbers, logos, private labelling, packaging, free express shipping, and import duty—zero design or setup fees.',
       },
       {
         q: 'Can clubs reorder single replacement soccer jerseys mid-season?',
-        a: 'Yes. We archive your Pantone formula and pattern cut so add-on player kits match your original batch.',
+        a: 'Yes. There is no minimum on initial orders or reorders—order even 1 piece if that is all you need, colour-matched to your original archive.',
       },
     ],
     basketball: [
@@ -286,11 +286,11 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'What is the minimum order for AAU or school basketball sets?',
-        a: 'Minimum order is 10 sets per design layout, with full mixing across Youth YXS–YXL and Adult XS–4XL.',
+        a: 'There is no minimum order—order one piece or full rosters across Youth YXS–YXL and Adult XS–4XL. Six volume tiers run from 1–20 up to 501–1000 pieces.',
       },
       {
         q: 'Can we choose V-neck or round-neck basketball collars?',
-        a: 'Yes. V-neck, round-neck, and wishbone collars are available in sublimated knit or striped rib trim.',
+        a: 'Yes. V-neck, round-neck, and wishbone collars are available in sublimated knit or striped rib trim at all-inclusive pricing.',
       },
     ],
     rugby: [
@@ -304,11 +304,11 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Can we mix tight forward-pack cuts and semi-fit back cuts?',
-        a: 'Yes. You can specify snug pro-fit or semi-fit sizing across your roster within the 10-kit minimum.',
+        a: 'Yes. You can specify snug pro-fit or semi-fit sizing across any roster size with no minimum order quantity (1+ piece).',
       },
       {
         q: 'Are sponsor logos and club crests sublimated into the shirt?',
-        a: 'Yes. Full-dye sublimation infuses graphics directly into the 320 GSM blend so nothing peels during rucks or washing.',
+        a: 'Yes. Full-dye sublimation infuses graphics directly into the 320 GSM blend—all names, numbers, crests, private labelling, free express shipping, and import duty are included.',
       },
     ],
     wrestling: [
@@ -322,7 +322,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Can teams order 2-piece compression shirts and fight shorts?',
-        a: 'Yes. Both traditional one-piece singlets and sanctioned 2-piece compression gear are available starting at 10 pieces.',
+        a: 'Yes. Both traditional one-piece singlets and sanctioned 2-piece compression gear are available with no minimum order (order from 1 piece).',
       },
       {
         q: 'How are seams finished to prevent mat burn?',
@@ -340,11 +340,11 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Can teams choose stitched tackle twill crests over sublimation?',
-        a: 'Yes. Order crisp 4K full-dye sublimation with unlimited artwork or multi-layer zig-zag stitched tackle twill crests and player numbers.',
+        a: 'Yes. Order crisp 4K full-dye sublimation with unlimited artwork or stitched tackle twill crests and player numbers, with zero design or setup fees.',
       },
       {
         q: 'What is the minimum order for custom ice hockey jerseys and socks?',
-        a: 'Custom ice hockey uniform sets and jerseys start at 10 pieces per design, shipped door-to-door DDP to the US and Canada.',
+        a: 'No minimum order—order one piece if needed, with reorders also zero minimum. All prices include free express duty-paid delivery in 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
       },
     ],
   };
@@ -352,19 +352,19 @@ export default function CategoryCatalogView({ slug }) {
   const faqs = SPORT_SPECIFIC_FAQS[(slug || '').toLowerCase()] || [
     {
       q: `What is the minimum order for custom ${cleanSport.toLowerCase()} uniforms?`,
-      a: `Factory minimum is 10 sets per custom ${cleanSport.toLowerCase()} layout, mixing youth and adult sizes freely.`,
+      a: `There is no minimum order for custom ${cleanSport.toLowerCase()} apparel—order from 1 piece up to 1000+ pieces across six volume tiers, and reorders carry zero minimum.`,
     },
     {
       q: `How do I customize ${cleanSport.toLowerCase()} colours, logos, and player numbers?`,
-      a: 'Share your crest and colour notes for a free 12-hour digital mockup, or preview combinations in our 3D Kit Builder before ordering.',
+      a: 'Share your crest and colour notes for a free digital mockup within 24–48 hours with unlimited revisions and no design or setup fees, or use our 3D Kit Builder.',
     },
     {
       q: 'What production and shipping timeline should our program plan for?',
-      a: 'Production takes 10–12 business days after mockup approval, plus 4–6 days door-to-door DDP air courier transit.',
+      a: 'Samples finish in 10 days (credited in full against bulk orders). Bulk production runs 15–25 days after mockup approval, plus free 4–7 day express duty-paid delivery via DHL, FedEx, or UPS across 50+ countries.',
     },
     {
-      q: 'Can we order replacement player sets later in the season?',
-      a: 'Yes. Your team pattern, Pantone profile, and artwork remain archived so future add-on pieces match your first batch.',
+      q: 'What is included in your listed uniform price?',
+      a: 'Every listed USD price is all-inclusive: fabric, cut & sew, names, numbers, logos, private labelling, packaging, free express shipping, and import duty. Payment is 50% deposit and 50% before dispatch (orders under $500 paid in full upfront); quotes valid 30 days.',
     },
   ];
 
@@ -376,6 +376,28 @@ export default function CategoryCatalogView({ slug }) {
     { slug: 'football', label: 'Custom Football Uniforms', to: '/custom-football-uniforms' },
     { slug: 'soccer', label: 'Custom Soccer Uniforms', to: '/custom-soccer-uniforms' },
   ].filter((item) => item.slug !== (slug || '').toLowerCase());
+
+  const pricedValues = filteredProducts.flatMap((p) => {
+    if (p?.isQuoteOnly || !Array.isArray(p?.tiers) || p.tiers.length === 0) return [];
+    return p.tiers.map((t) => Number(t.price)).filter((v) => Number.isFinite(v) && v > 0);
+  });
+
+  const schemaOffer = pricedValues.length > 0
+    ? {
+        '@type': 'AggregateOffer',
+        priceCurrency: 'USD',
+        lowPrice: Math.min(...pricedValues).toFixed(2),
+        highPrice: Math.max(...pricedValues).toFixed(2),
+        offerCount: String(filteredProducts.length || 12),
+        availability: 'https://schema.org/InStock',
+        url: canonicalCategoryUrl,
+      }
+    : {
+        '@type': 'Offer',
+        priceCurrency: 'USD',
+        availability: 'https://schema.org/InStock',
+        url: canonicalCategoryUrl,
+      };
 
   const categoryJsonLd = {
     '@context': 'https://schema.org',
@@ -396,15 +418,7 @@ export default function CategoryCatalogView({ slug }) {
         brand: { '@type': 'Brand', name: 'Zarko Sportswear' },
         manufacturer: { '@id': 'https://www.zarkosportswear.com/#organization' },
         category: `${cleanSport} Teamwear`,
-        offers: {
-          '@type': 'AggregateOffer',
-          priceCurrency: 'USD',
-          lowPrice: slug === 'basketball' ? '36.99' : slug === 'wrestling' ? '46.99' : '29.99',
-          highPrice: '99.99',
-          offerCount: String(filteredProducts.length || 12),
-          availability: 'https://schema.org/InStock',
-          url: canonicalCategoryUrl,
-        },
+        offers: schemaOffer,
       },
       {
         '@type': 'Service',
@@ -473,7 +487,7 @@ export default function CategoryCatalogView({ slug }) {
 
             <p className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed">
               {data?.description ||
-                `Factory-direct custom ${cleanSport.toLowerCase()} jerseys, pants, and team kits manufactured in Sialkot with 10-set MOQ and DDP air delivery to the USA.`}
+                `Factory-direct custom ${cleanSport.toLowerCase()} jerseys, pants, and team kits manufactured in Sialkot with no minimum order (order 1+ piece), all-inclusive pricing, and free express duty-paid delivery.`}
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -793,7 +807,7 @@ export default function CategoryCatalogView({ slug }) {
                     Volume
                   </span>
                   <div className="grid grid-cols-2 gap-1">
-                    {['10 Sets (MOQ)', '25 Sets', '50 Sets', '100+ Sets'].map((vol) => (
+                    {['1–20 Pcs (No Min)', '21–50 Pcs', '51–100 Pcs', '101–200 Pcs', '201–500 Pcs', '501–1000 Pcs'].map((vol) => (
                       <button
                         key={vol}
                         type="button"

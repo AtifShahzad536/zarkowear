@@ -50,12 +50,12 @@ export const BuilderPage = () => {
       const designName = rawDesign.toUpperCase();
       return {
         title: pageTitle,
-        description: `Customize your ${rawDesign.toLowerCase()} in real-time 3D with Pantone colours, vector team logos, and player numbers. Direct factory 10-set MOQ.`,
+        description: `Customize your ${rawDesign.toLowerCase()} in real-time 3D with Pantone colours, vector team logos, and player numbers. No minimum order (1+ pc).`,
         keywords: `design custom ${designName.toLowerCase()}, custom ${designName.toLowerCase()} 3d, 3d jersey builder, sublimation jersey customizer`,
         canonical: `https://www.zarkosportswear.com/builder/${id}`,
         openGraph: {
           'og:title': pageTitle,
-          'og:description': `Customize your ${rawDesign.toLowerCase()} online in 360° 3D with factory sublimation manufacturing and DDP shipping.`,
+          'og:description': `Customize your ${rawDesign.toLowerCase()} online in 360° 3D with factory sublimation manufacturing and free express duty-paid shipping.`,
           'og:type': 'website',
           'og:url': `https://www.zarkosportswear.com/builder/${id}`
         },
@@ -91,7 +91,7 @@ export const BuilderPage = () => {
     } else {
       return {
         title: '3D Uniform Builder & Custom Jersey Creator | ZARKO',
-        description: "Customize a jersey online with ZARKO's 3D sports uniform customizer & uniform designer. Choose Pantone colours, upload team crests & order from 10 sets.",
+        description: "Customize a jersey online with ZARKO's 3D sports uniform customizer & uniform designer. Choose Pantone colours, upload team crests & order with no minimum.",
         keywords: 'uniform builder, custom uniform builder, sports uniform customizer, customize a jersey, jersey creator, custom uniform designer, 3d jersey builder',
         canonical: 'https://www.zarkosportswear.com/builder',
         openGraph: {
@@ -143,7 +143,7 @@ export const BuilderPage = () => {
                   "name": "What is the MOQ for custom team uniforms in 3D?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "We offer low minimum order quantities starting at just 10 units per custom design with full sublimation printing and express USA shipping."
+                    "text": "There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum, all with free express shipping."
                   }
                 },
                 {
@@ -159,7 +159,7 @@ export const BuilderPage = () => {
                   "name": "Can I add custom team logos and player rosters?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes, you can upload your vector team crest, sponsor logos, and provide individual player names and numbers with zero extra setup fees."
+                    "text": "Yes, you can upload your vector team crest, sponsor logos, and provide individual player names and numbers—zero design or setup fees."
                   }
                 },
                 {
@@ -167,7 +167,7 @@ export const BuilderPage = () => {
                   "name": "How long does USA delivery take?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Production and international express air delivery to any US state takes approximately 10 to 14 business days from mockup approval."
+                    "text": "Free digital mockups arrive within 24–48 hours with unlimited revisions. Bulk production runs 15–25 days (10 days for a sample) plus 4–7 days free express duty-paid shipping."
                   }
                 }
               ]

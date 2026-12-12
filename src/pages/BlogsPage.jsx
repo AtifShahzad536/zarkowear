@@ -7,15 +7,15 @@ const FALLBACK_POSTS = [
   {
     slug: 'basketball-uniform-cost-for-local-teams',
     title: 'Average Cost of Basketball Uniforms for Local Teams (Youth, High School & Pro)',
-    excerpt: 'Compare the average cost of basketball uniforms ($36.99–$99.99) across youth, high school, and AAU local teams with 10-set MOQ and DDP US shipping.',
+    excerpt: 'Compare 6-tier basketball uniform pricing (practice tees from $9.21, uniform sets from $20.19, reversible sets from $26.49) with no minimum order and free express shipping.',
     category: 'Basketball Pricing Guide',
     date: '2026-12-08',
     image: '/images/hero/zarko-hero-basketball-jersey.webp',
   },
   {
     slug: 'custom-team-uniform-cost-guide-2026',
-    title: 'Custom Team Uniform Cost Guide 2026: Factory-Direct Pricing per Player',
-    excerpt: 'Transparent breakdown of custom team uniform pricing from Sialkot direct to the USA with DDP air delivery.',
+    title: 'Custom Team Uniform Cost Guide 2026: Factory-Direct 6-Tier Pricing',
+    excerpt: 'Transparent 6-tier factory pricing (1–20 up to 501–1000 pieces) with no minimum order, free express duty-paid shipping, and zero setup fees.',
     category: 'Pricing Guide',
     date: '2026-11-29',
     image: '/images/hero/zarko-hero-football-jersey.webp',
@@ -30,7 +30,10 @@ export default function BlogsPage() {
     window.scrollTo(0, 0);
     getBlogs()
       .then((data) => {
-        if (Array.isArray(data) && data.length > 0) setBlogs(data);
+        if (Array.isArray(data) && data.length > 0) {
+          const fallbackMap = new Map(FALLBACK_POSTS.map((p) => [p.slug, p]));
+          setBlogs(data.map((post) => (fallbackMap.has(post.slug) ? { ...post, ...fallbackMap.get(post.slug) } : post)));
+        }
       })
       .catch(() => {})
       .finally(() => setLoading(false));

@@ -7,24 +7,24 @@ const PROCESS_STEPS = [
     title: '1. Send your idea',
     summary: 'Sport, colours, logo and quantity',
     detail:
-      'Share your sport, Pantone team colours, rough sketch or existing kit photo, and estimated count (starting at 10 sets). Our art desk cleans vector logos, sets up collar trims, and matches player fonts at zero setup charge.',
-    timeline: 'Free digital brief review • Same day',
+      'Share your sport, Pantone team colours, rough sketch or existing kit photo, and quantity (no minimum—order even 1 piece if that is all you need). Our art desk cleans logos and digitises crests at zero design or setup fees.',
+    timeline: 'No minimum order • Free brief review',
   },
   {
     num: '02',
     title: '2. Approve the mockup',
     summary: 'Check names, numbers and sizes',
     detail:
-      'Within 12 hours you receive front, back, and side digital proofs along with your complete roster breakdown (Youth YXS–YXL and Adult XS–4XL). Nothing is laser-cut until you verify every player name, number contrast, and seam line.',
-    timeline: 'Free 12-hour turnaround proof',
+      'Within 24–48 hours you receive digital proofs with unlimited revisions until approved, along with your roster sizes (Youth YXS–YXL and Adult XS–4XL). Need a test unit first? One sample takes 10 days at the 1–20 price and is credited in full against your bulk order.',
+    timeline: 'Free 24–48h mockup • Unlimited edits',
   },
   {
     num: '03',
     title: '3. Receive your kit',
-    summary: 'We make it and ship it to your door',
+    summary: 'We make it and ship free express',
     detail:
-      'Once approved, your fabrics go straight to 4K dye-sublimation, triple-needle bar-tacked stitching, and four-stage QC in Sialkot. Packed sets ship door-to-door by DHL or FedEx DDP air express with all US customs duties pre-paid.',
-    timeline: '10–12 days production + DDP air delivery',
+      'Once approved and deposited (50% deposit, 50% before dispatch; under $500 upfront), bulk production completes in 15–25 days. Every order ships free express (4–7 days via DHL, FedEx, or UPS across 50+ countries) with import duty paid and zero surprise bills.',
+    timeline: '15–25 days bulk + 4–7 days free express',
   },
 ];
 
@@ -47,7 +47,7 @@ export default function OrderingProcessSteps({ onStartOrder }) {
                 HOW IT WORKS
               </h2>
               <p className="text-sm sm:text-base text-[#525252] leading-relaxed">
-                From your first crest file to team delivery on the sidelines, every stage runs in-house at our Sialkot factory with direct account support and zero distributor markups.
+                From your first crest file to delivery across 50+ countries, all-inclusive pricing covers fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping, and import duty.
               </p>
             </div>
 

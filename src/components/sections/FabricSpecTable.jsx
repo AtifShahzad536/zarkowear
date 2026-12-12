@@ -17,7 +17,7 @@ export default function FabricSpecTable() {
         </h2>
 
         <p className="text-sm sm:text-base text-[#525252] font-normal leading-relaxed max-w-3xl mx-auto">
-          We cut and sew team uniforms in Sialkot from 160 GSM moisture-wicking polyester knit alongside 280–320 GSM rugby collision shells. Every uniform in an order is dyed from the same batch so colours match side by side. Using full dye-sublimation, your team colours, crest, player names, and numbers soak directly into the fibers. Nothing peels or cracks after wash day. Stitched tackle twill lettering, embroidery, and screen printing are also run in-house whenever a roster wants raised crests. Send your brief and we email a free digital mockup in 12 hours with unlimited edits. Nothing enters production until you approve the proof.
+          We cut and sew team uniforms in Sialkot from 160 GSM moisture-wicking polyester knit alongside 280–320 GSM rugby collision shells. Every uniform in an order is dyed from the same batch so colours match side by side. Using full dye-sublimation, your team colours, crest, player names, and numbers soak directly into the fibers. Nothing peels or cracks after wash day. Stitched tackle twill lettering, embroidery, and screen printing are also run in-house whenever a roster wants raised crests. Send your brief and receive a free digital mockup within 24–48 hours with unlimited revisions and no design or setup fees. Nothing enters production until you approve the proof.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3 pt-2">

@@ -338,7 +338,7 @@ export default function HeroShowcaseSlider({ onStartOrder, sectionConfig = null 
             {sectionConfig?.title || 'CUSTOM SPORTSWEAR MANUFACTURER & TEAMWEAR FACTORY'}
           </h1>
           <p className="text-xs sm:text-sm text-[#525252] max-w-lg mx-auto font-normal leading-relaxed">
-            {sectionConfig?.subtitle || 'Custom uniforms, sports apparel, and team clothing for schools, clubs, and brands — ordered direct from our Sialkot factory with 10-set MOQ and DDP air delivery.'}
+            {sectionConfig?.subtitle || 'Custom uniforms, sports apparel, and team clothing for schools, clubs, and brands — ordered direct from our Sialkot factory with no minimum order and free express duty-paid shipping.'}
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">

@@ -5,31 +5,32 @@ import ResponsiveMedia from '../components/ui/ResponsiveMedia';
 import { fetchPublicProducts } from '../services/cmsApi';
 import { useSiteConfig } from '../context/SiteConfigContext';
 import { getProductUrl } from '../utils/seo-urls';
+import { getExactProductPricing } from '../utils/catalogPricing';
 
 const UNIFORM_SPECS = [
   { label: 'Performance Fabrics', val: '150–320 GSM Moisture-Wicking Interlock, Air Mesh & 4-Way Stretch Lycra' },
-  { label: 'Printing & Decoration', val: '4K Full-Dye Sublimation (Zero Peel), Stitched Tackle Twill & 3D Embroidery' },
-  { label: 'Turnaround Time', val: '12-Hour Free Digital Mockups • 10–12 Business Days Factory Production' },
-  { label: 'Sizing & Roster Mixing', val: 'Youth YXS–YXL & Adult XS–4XL freely mixed inside one 10-set order' },
-  { label: 'US Delivery Method', val: 'Door-to-Door DHL / FedEx DDP Air Express with All US Import Duties Pre-Paid' },
+  { label: 'Printing & Decoration', val: 'All-Inclusive Names, Numbers, Logos & Private Labelling (Zero Design/Setup Fees)' },
+  { label: 'Turnaround Time', val: '24–48h Free Mockup (Unlimited Revisions) • 10d Sample • 15–25d Bulk' },
+  { label: 'Minimum Order & Sizing', val: 'No Minimum (Order 1+ Piece, Reorders 0 Min) • Youth YXS–YXL & Adult XS–4XL' },
+  { label: 'Express Shipping & Terms', val: 'Free Express Shipping 4–7 Days (DHL/FedEx/UPS, 50+ Countries, Duty Paid) • 50/50 Pay (<$500 Upfront)' },
 ];
 
 const UNIFORM_FAQS = [
   {
     q: 'What is your minimum order quantity for custom uniforms?',
-    a: 'First-time team uniform orders start at just 10 sets per design, mixing Youth YXS–YXL and Adult XS–4XL sizes freely. Mid-season replacement reorders have no minimum.',
+    a: 'There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum. Volume discounts span six tiers from 1–20 up to 501–1000 pieces.',
   },
   {
-    q: 'How fast does ZARKO ship custom uniforms to US schools and clubs?',
-    a: 'Digital proofs arrive within 12 hours, cut-and-sew production takes 10–12 business days in Sialkot, and DDP air shipping delivers to your US door in 4–6 business days.',
+    q: 'How fast does ZARKO ship custom uniforms and what is included?',
+    a: 'Free digital mockups arrive within 24–48 hours with unlimited revisions and no design/setup fees. Samples (at the 1–20 price, credited in full against bulk) finish in 10 days, bulk production in 15–25 days, and free duty-paid express shipping takes 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
   },
   {
-    q: 'Do sublimated team uniforms peel, crack, or fade after washing?',
-    a: 'No. Our 4K molecular dye-sublimation bonds team colours, crests, and player numbers directly inside polyester yarns so graphics stay permanent through heavy season washing.',
+    q: 'Are freight, import duties, private labelling, and decoration included?',
+    a: 'Yes. All listed USD prices are all-inclusive covering fabric, cut & sew, names, numbers, logos, private labelling, packaging, free express shipping, and import duty—no surprise bill on delivery.',
   },
   {
-    q: 'Can wholesale buyers and schools mix multiple sports or add custom labels?',
-    a: 'Yes. Schools, clubs, and private-label apparel brands can order sublimated teamwear across 20+ sports with custom neck labels and matched Pantone colours.',
+    q: 'What are your payment and quote validity terms?',
+    a: 'Standard terms are 50% deposit and 50% before dispatch; orders under $500 are paid in full upfront. Every custom quote remains valid for 30 days.',
   },
 ];
 
@@ -83,7 +84,7 @@ export default function AllProductsPage() {
         '@id': 'https://www.zarkosportswear.com/products#collection',
         name: 'Custom Uniforms & Sublimated Teamwear',
         description:
-          'Shop factory-direct custom uniforms & sublimated teamwear from Sialkot with 10-set MOQ, 12-hour mockups, Youth-4XL sizing & fast DDP US delivery.',
+          'Shop factory-direct custom uniforms & sublimated teamwear from Sialkot with no minimum order (1+ pc), all-inclusive pricing, 24–48h free mockups & free express delivery.',
         url: 'https://www.zarkosportswear.com/products',
         isPartOf: { '@id': 'https://www.zarkosportswear.com/#website' },
       },
@@ -93,7 +94,7 @@ export default function AllProductsPage() {
         provider: { '@id': 'https://www.zarkosportswear.com/#organization' },
         areaServed: ['US', 'GB', 'CA', 'AU'],
         description:
-          'Factory-direct Sialkot OEM sublimation, tackle twill, and embroidered custom uniforms starting at 10 sets with DDP air delivery.',
+          'Factory-direct Sialkot OEM sublimation, tackle twill, and embroidered custom uniforms with no minimum order (1+ pc) and free 4–7 day express duty-paid shipping.',
       },
       {
         '@type': 'FAQPage',
@@ -116,8 +117,8 @@ export default function AllProductsPage() {
   return (
     <main className="bg-white min-h-screen text-black py-12 px-4 sm:px-8">
       <SeoHead
-        title="Custom Uniforms | Factory-Direct Teamwear | ZARKO"
-        description="Shop factory-direct custom uniforms & sublimated teamwear from Sialkot with 10-set MOQ, 12-hour mockups, Youth-4XL sizing & fast DDP US delivery."
+        title="Custom Uniforms | No Minimum Factory-Direct | ZARKO"
+        description="Shop factory-direct custom uniforms from Sialkot with no minimum (1+ pc), all-inclusive pricing, 24–48h free mockups & free 4–7 day express shipping."
         canonical="https://www.zarkosportswear.com/products"
         keywords="custom uniforms, team custom uniforms, sublimated teamwear, custom sports uniforms wholesale, factory direct uniform manufacturer"
         jsonLd={uniformsJsonLd}
@@ -163,34 +164,37 @@ export default function AllProductsPage() {
           </div>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-            {products.map((p) => (
-              <Link
-                key={p._id}
-                to={getProductUrl({ id: p.legacyId || p.slug, name: p.name, categorySlug: p.categorySlug }, p.categorySlug)}
-                className="group border border-[#E5E5E5] hover:border-black rounded-[6px] overflow-hidden bg-white flex flex-col justify-between transition-colors"
-              >
-                <div>
-                  <div className="aspect-[4/3] bg-[#FAFAFA] overflow-hidden">
-                    <ResponsiveMedia
-                      src={p.primaryImage || '/images/hero/zarko-hero-football-jersey.webp'}
-                      alt={`Custom sublimated ${p.name} — ${p.categorySlug || 'teamwear'} for clubs and schools`}
-                      width={400}
-                      height={300}
-                      className="w-full h-full object-contain p-3 group-hover:scale-105 transition-transform duration-300"
-                    />
+            {products.map((p) => {
+              const cardPricing = getExactProductPricing(p.name, p.categorySlug);
+              return (
+                <Link
+                  key={p._id}
+                  to={getProductUrl({ id: p.legacyId || p.slug, name: p.name, categorySlug: p.categorySlug }, p.categorySlug)}
+                  className="group border border-[#E5E5E5] hover:border-black rounded-[6px] overflow-hidden bg-white flex flex-col justify-between transition-colors"
+                >
+                  <div>
+                    <div className="aspect-[4/3] bg-[#FAFAFA] overflow-hidden">
+                      <ResponsiveMedia
+                        src={p.primaryImage || '/images/hero/zarko-hero-football-jersey.webp'}
+                        alt={`Custom sublimated ${p.name} — ${p.categorySlug || 'teamwear'} for clubs and schools`}
+                        width={400}
+                        height={300}
+                        className="w-full h-full object-contain p-3 group-hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                    <div className="p-4 space-y-1.5">
+                      <p className="text-[11px] uppercase tracking-wider text-[#525252]">{p.categorySlug}</p>
+                      <h2 className="text-lg font-bold uppercase leading-tight">{p.name}</h2>
+                      {p.shortDescription && <p className="text-xs text-[#525252] line-clamp-2">{p.shortDescription}</p>}
+                    </div>
                   </div>
-                  <div className="p-4 space-y-1.5">
-                    <p className="text-[11px] uppercase tracking-wider text-[#525252]">{p.categorySlug}</p>
-                    <h2 className="text-lg font-bold uppercase leading-tight">{p.name}</h2>
-                    {p.shortDescription && <p className="text-xs text-[#525252] line-clamp-2">{p.shortDescription}</p>}
+                  <div className="px-4 py-3 border-t border-[#E5E5E5] flex items-center justify-between text-xs font-semibold uppercase tracking-wider">
+                    <span>{cardPricing.label} • No Min</span>
+                    <span>View Specs &rarr;</span>
                   </div>
-                </div>
-                <div className="px-4 py-3 border-t border-[#E5E5E5] flex items-center justify-between text-xs font-semibold uppercase tracking-wider">
-                  <span>MOQ {p.moq || 10}</span>
-                  <span>View Specs &rarr;</span>
-                </div>
-              </Link>
-            ))}
+                </Link>
+              );
+            })}
           </div>
         )}
 
@@ -221,7 +225,7 @@ export default function AllProductsPage() {
             <h2 className="font-display text-3xl font-extrabold uppercase text-black">
               Team Custom Uniforms — B2B Buyer Specs
             </h2>
-            <span className="font-sans text-xs uppercase text-[#525252]">Sialkot Factory Standards • US DDP Air</span>
+            <span className="font-sans text-xs uppercase text-[#525252]">Sialkot Factory Standards • Free Express Shipping</span>
           </div>
 
           <div className="border border-black rounded-[6px] overflow-x-auto">
@@ -253,7 +257,7 @@ export default function AllProductsPage() {
               Custom Soccer Uniforms &rarr;
             </Link>
             <Link to="/custom" className="px-3.5 py-2 bg-black text-white border border-black rounded-[6px] hover:bg-white hover:text-black transition-colors">
-              Request 12h Mockup &rarr;
+              Request 24–48h Mockup &rarr;
             </Link>
           </div>
         </section>

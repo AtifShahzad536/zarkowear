@@ -25,17 +25,17 @@ export default function ManufacturingPage() {
 
   const hero = sections.find((s) => s.sectionKey === 'hero') || {};
   const stats = sections.find((s) => s.sectionKey === 'stats_bar')?.items || [
-    { label: 'Minimum Order', value: '10 Units' },
-    { label: 'Digital Mockup', value: '12 Hours' },
-    { label: 'Bulk Turnaround', value: '14–21 Days' },
-    { label: 'US Delivery Mode', value: 'DDP Air Door-to-Door' },
+    { label: 'Minimum Order', value: 'No Minimum (1+ Pc)' },
+    { label: 'Digital Mockup', value: '24–48 Hours Free' },
+    { label: 'Sample / Bulk', value: '10d / 15–25 Days' },
+    { label: 'Express Shipping', value: 'Free (4–7d • Duty Paid)' },
   ];
 
   return (
     <main className="bg-white min-h-screen text-black">
       <SeoHead
         title={cmsPage?.seo?.metaTitle || 'Sportswear Manufacturer in Sialkot | Direct Factory | ZARKO'}
-        description={cmsPage?.seo?.metaDescription || 'ZARKO Sportswear is a direct sports garments & sportswear manufacturer in Sialkot producing custom team clothing with 10-set MOQ & DDP USA air delivery.'}
+        description={cmsPage?.seo?.metaDescription || 'ZARKO Sportswear is a direct sports garments & sportswear manufacturer in Sialkot producing custom team clothing with no minimum order (1+ pc) & free express shipping.'}
         keywords="sportswear manufacturer in sialkot, sportswear manufacturer sialkot, sports wear sialkot, sports garments sialkot, custom teamwear manufacturer, custom sports clothing manufacturers"
       />
       <section className="bg-black text-white py-16 px-4 sm:px-8 border-b border-black">
@@ -45,7 +45,7 @@ export default function ManufacturingPage() {
             {hero.title || 'DIRECT SPORTSWEAR MANUFACTURER IN SIALKOT'}
           </h1>
           <p className="text-base text-neutral-300 max-w-2xl">
-            {hero.subtitle || 'From mill knitting and Mimaki sublimation transfer to flatlock assembly and AQL packing, our sports garments Sialkot facility operates under one roof producing custom team clothing and sports wear with 10-set MOQ and DDP air delivery.'}
+            {hero.subtitle || 'From mill knitting and Mimaki sublimation transfer to flatlock assembly and AQL packing, our sports garments Sialkot facility operates under one roof producing custom team clothing with no minimum order (1+ piece), all-inclusive pricing, and free express duty-paid shipping.'}
           </p>
           <div className="pt-2 flex flex-wrap gap-3">
             <Link to={hero.ctaUrl || '/contact'} className="px-6 py-3 bg-white text-black font-semibold text-xs uppercase tracking-widest rounded-[6px] hover:bg-neutral-200">

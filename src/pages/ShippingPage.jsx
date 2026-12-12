@@ -21,32 +21,32 @@ export default function ShippingPage() {
   return (
     <main className="bg-white min-h-screen text-black py-14 px-4 sm:px-8">
       <SeoHead
-        title={cmsPage?.seo?.metaTitle || 'DDP Air Shipping & US Delivery | ZARKO Sportswear'}
-        description={cmsPage?.seo?.metaDescription || 'Door-to-door Delivered Duty Paid (DDP) air express from Sialkot to US schools and clubs.'}
+        title={cmsPage?.seo?.metaTitle || 'Free Express Shipping, Sample & Payment Terms | ZARKO'}
+        description={cmsPage?.seo?.metaDescription || 'Free express duty-paid shipping in 4–7 days via DHL, FedEx or UPS to 50+ countries. No minimum order, 10-day sample, 15–25 days bulk & 50/50 payment.'}
       />
       <div className="max-w-[1000px] mx-auto space-y-10">
         <div className="border-b border-black pb-6 space-y-3">
-          <p className="text-xs uppercase tracking-widest text-[#525252]">{hero.badge || 'DELIVERED DUTY PAID (DDP)'}</p>
+          <p className="text-xs uppercase tracking-widest text-[#525252]">{hero.badge || 'FREE EXPRESS SHIPPING • DUTY PAID'}</p>
           <h1 className="text-4xl sm:text-5xl font-bold uppercase">
-            {hero.title || 'STRAIGHT TO YOUR LOCKER ROOM WITH DUTIES PAID'}
+            {hero.title || 'FREE EXPRESS DUTY-PAID DELIVERY ON EVERY ORDER'}
           </h1>
           <p className="text-base text-[#525252] max-w-2xl">
-            {hero.subtitle || 'Every ZARKO uniform shipment travels air express with customs brokerage, duties, and last-mile delivery included upfront.'}
+            {hero.subtitle || 'Free express shipping on every order with no minimum via DHL, FedEx, or UPS across 50+ countries. Duty is paid upfront—zero surprise bill on delivery.'}
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="border-l-4 border-black pl-4 space-y-1.5">
-            <h2 className="text-xl font-bold uppercase">Sample Orders</h2>
-            <p className="text-sm text-[#525252]">5–7 working days production + 3–4 day DHL/FedEx Air Express.</p>
+            <h2 className="text-xl font-bold uppercase">Sample Orders (10 Days)</h2>
+            <p className="text-sm text-[#525252]">Order 1 sample at the 1–20 piece price. Produced in 10 days and credited in full against your bulk order. Free digital mockup in 24–48 hours with unlimited revisions and no design or setup fees.</p>
           </div>
           <div className="border-l-4 border-black pl-4 space-y-1.5">
-            <h2 className="text-xl font-bold uppercase">Team Production</h2>
-            <p className="text-sm text-[#525252]">14–21 days factory manufacture followed by 4–6 day tracked air freight.</p>
+            <h2 className="text-xl font-bold uppercase">Bulk Production (15–25 Days)</h2>
+            <p className="text-sm text-[#525252]">Bulk orders complete in 15–25 days after mockup approval, followed by 4–7 day tracked express air transit via DHL, FedEx, or UPS to 50+ countries.</p>
           </div>
           <div className="border-l-4 border-black pl-4 space-y-1.5">
-            <h2 className="text-xl font-bold uppercase">Zero Customs Surprises</h2>
-            <p className="text-sm text-[#525252]">US import tariffs and brokerage are paid by ZARKO before courier dispatch.</p>
+            <h2 className="text-xl font-bold uppercase">Payment &amp; Zero Surprise Bills</h2>
+            <p className="text-sm text-[#525252]">50% deposit and 50% before dispatch (orders under $500 paid in full upfront). Quotes valid 30 days. Import duties paid before courier dispatch—no surprise bill on delivery.</p>
           </div>
         </div>
 

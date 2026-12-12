@@ -35,12 +35,12 @@ const COLOR_SCHEMES = [
 ];
 
 const CUSTOMIZATION_OPTIONS = [
-  'Full 360-Degree All-Over Digital Sublimation',
-  'Multi-Layer Stitched Tackle Twill Crests & Numbers',
-  'Triple-Needle Bar-Tacked Stress Zone Seams',
-  'Individual Player Name & Roster Number Personalization',
-  'Custom Woven Neck Labels & Reinforced Neck Loops',
-  'Delivered Duty Paid (DDP) USA Express Air Freight',
+  'Full 360-Degree All-Over Digital Sublimation (Zero Setup Fee)',
+  'Fabric, Cut & Sew, Names, Numbers & Logos Included',
+  'Private Labelling, Woven Neck Tags & Polybag Packaging Included',
+  'Free Digital Mockup Within 24–48 Hours (Unlimited Revisions)',
+  '1 Sample at 1–20 Price (10 Days) Credited in Full Against Bulk',
+  'Free Express Shipping (4–7 Days via DHL/FedEx/UPS) — Duty Paid',
 ];
 
 export default function ProductDetailView() {
@@ -62,7 +62,7 @@ export default function ProductDetailView() {
   const [relatedProductsState, setRelatedProductsState] = useState([]);
   const [selectedSize, setSelectedSize] = useState('L');
   const [selectedColorScheme, setSelectedColorScheme] = useState('Custom Team Pantone Matching');
-  const [selectedQty] = useState('10 Sets (MOQ)');
+  const [selectedQty] = useState('1–20 pcs (No Minimum)');
 
   useEffect(() => {
     getCategories()
@@ -203,7 +203,7 @@ export default function ProductDetailView() {
       `Colours: ${selectedColorScheme}\n` +
       `Volume: ${selectedQty}\n` +
       (customMsg ? `Notes: ${customMsg}\n` : '') +
-      `Please prepare a 12-hour free digital mockup.`;
+      `Please prepare a free digital mockup (24-48 hours, unlimited revisions).`;
     window.open(`https://wa.me/923039200750?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
   };
 
@@ -285,12 +285,22 @@ export default function ProductDetailView() {
     );
   }
 
+  const rawLowerName = (product.name || '').toLowerCase().trim();
+  const matchedCatalogItem =
+    catalogProducts.find(
+      (p) => p.name.toLowerCase() === rawLowerName || p.slug === cleanSlug(product.name)
+    ) || null;
+
   const canonicalUrl = `https://www.zarkosportswear.com${getProductUrl(product, sportInfo.slug)}`;
   const rawName = (product.name || 'Custom Team Uniform').trim();
   const maxBaseLen = 58;
   const trimmedName = rawName.length > maxBaseLen ? `${rawName.slice(0, maxBaseLen).trim()}` : rawName;
   const pageTitle = `${trimmedName} | ZARKO`;
-  const baseDesc = `Order ${rawName.toLowerCase()} direct from our Sialkot factory. Custom colours, player names, 10-set MOQ, 12-hour mockup, and DDP air delivery.`;
+  const priceSnippet =
+    matchedCatalogItem && !matchedCatalogItem.isQuoteOnly && matchedCatalogItem.tiers?.length
+      ? `From ${matchedCatalogItem.tiers[5].formatted}/${matchedCatalogItem.unitType || 'pc'}. `
+      : '';
+  const baseDesc = `Order ${rawName.toLowerCase()} with no minimum order (1+ pc). ${priceSnippet}24–48h free mockup, free express duty-paid shipping in 4–7 days.`;
   const pageDescription = baseDesc.length > 160 ? `${baseDesc.slice(0, 157).trim()}...` : baseDesc;
 
   const productJsonLd = {
@@ -368,12 +378,12 @@ export default function ProductDetailView() {
 
             <div className="grid grid-cols-2 gap-4 font-sans text-xs">
               <div className="border border-black bg-[#F5F5F5] p-4 rounded-[6px]">
-                <div className="font-bold text-black uppercase">10 Sets MOQ</div>
-                <div className="text-[#525252] mt-0.5">Youth &amp; adult size mixing</div>
+                <div className="font-bold text-black uppercase">No Minimum Order</div>
+                <div className="text-[#525252] mt-0.5">Order 1 piece • Zero reorder minimum</div>
               </div>
               <div className="border border-black bg-[#F5F5F5] p-4 rounded-[6px]">
-                <div className="font-bold text-black uppercase">DDP Air Delivery</div>
-                <div className="text-[#525252] mt-0.5">USA import duties pre-paid</div>
+                <div className="font-bold text-black uppercase">Free Express Shipping</div>
+                <div className="text-[#525252] mt-0.5">4–7 days duty-paid (DHL/FedEx/UPS)</div>
               </div>
             </div>
           </div>
@@ -406,19 +416,19 @@ export default function ProductDetailView() {
             <div className="border border-black bg-[#FAFAFA] p-5 grid grid-cols-2 gap-4 font-sans text-xs rounded-[6px]">
               <div>
                 <span className="text-[#525252] uppercase text-[10px] block">Minimum Order</span>
-                <span className="font-bold text-black">10 Sets / Design</span>
+                <span className="font-bold text-black">No Minimum (1+ Piece)</span>
               </div>
               <div>
                 <span className="text-[#525252] uppercase text-[10px] block">Mockup Proof</span>
-                <span className="font-bold text-black">Free in 12 Hours</span>
+                <span className="font-bold text-black">Free in 24–48h (Unlimited)</span>
               </div>
               <div>
-                <span className="text-[#525252] uppercase text-[10px] block">Production Time</span>
-                <span className="font-bold text-black">10–12 Business Days</span>
+                <span className="text-[#525252] uppercase text-[10px] block">Sample / Bulk Production</span>
+                <span className="font-bold text-black">10 Days / 15–25 Days</span>
               </div>
               <div>
-                <span className="text-[#525252] uppercase text-[10px] block">Delivery Terms</span>
-                <span className="font-bold text-black">DDP Air to USA</span>
+                <span className="text-[#525252] uppercase text-[10px] block">Shipping &amp; Duty</span>
+                <span className="font-bold text-black">Free Express (4–7 Days, Duty Paid)</span>
               </div>
             </div>
 
@@ -627,7 +637,7 @@ export default function ProductDetailView() {
                 <div className="space-y-4 py-4 font-sans text-xs">
                   <div className="p-3 bg-black text-white">Inquiry logged for {inquirySuccess.product}.</div>
                   <p className="text-[#525252]">
-                    Our team will reply to {inquirySuccess.email} within 12 hours with your digital mockup.
+                    Our team will reply to {inquirySuccess.email} within 24–48 hours with your free digital mockup. Quotes are valid 30 days.
                   </p>
                   <button
                     type="button"
@@ -666,7 +676,7 @@ export default function ProductDetailView() {
                     name="quantity"
                     defaultValue={selectedQty}
                     required
-                    placeholder="Quantity (min. 15) *"
+                    placeholder="Quantity (Order from 1 piece) *"
                     className="w-full h-11 px-3 border border-black text-sm focus:outline-none rounded-[6px]"
                   />
                   <textarea

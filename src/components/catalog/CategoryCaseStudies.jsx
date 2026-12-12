@@ -6,7 +6,7 @@ const REVIEWS = [
     role: 'Varsity Soccer Head Coach',
     team: 'North Texas Premier Elite Academy',
     location: 'Dallas, TX, USA',
-    text: 'Ordered 550 complete matchday kits across 14 divisions. 3D mockups came in under 12 hours and DHL delivered directly with zero customs duty hassle.',
+    text: 'Ordered 550 complete matchday kits across 14 divisions. Free digital mockups arrived within 24–48 hours and DHL delivered directly in 4–7 days with zero customs duty hassle.',
   },
   {
     name: 'David Reynolds',

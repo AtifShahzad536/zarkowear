@@ -2,34 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { imageUrl } from '../../services/api';
 import { getProductUrl } from '../../utils/seo-urls';
-import catalogProducts from '../../data/catalog-products.data.json';
-
-function getExactProductPricing(productName = '', rawPrice) {
-  if (rawPrice && typeof rawPrice === 'number' && rawPrice > 0) {
-    return { label: `From $${rawPrice.toFixed(2)}`, type: 'Wholesale' };
-  }
-
-  const nameLow = (productName || '').toLowerCase().trim();
-  const exact = catalogProducts.find(
-    (p) => p.name.toLowerCase() === nameLow || p.slug === nameLow.replace(/[^a-z0-9]+/g, '-')
-  );
-
-  if (exact) {
-    const isSet = /set|kit|uniform/i.test(exact.name) && !/jersey|pant|short|hoodie/i.test(exact.name);
-    return {
-      label: `From ${exact.t4 || '$' + exact.price.toFixed(2)}`,
-      type: isSet ? 'Full Kit' : 'Single Item',
-    };
-  }
-
-  const isSet = /set|kit|uniform/i.test(nameLow);
-  if (/short/i.test(nameLow)) return { label: 'From $29.99', type: 'Shorts' };
-  if (/pant/i.test(nameLow)) return { label: 'From $39.99', type: 'Pants' };
-  if (/jersey|shirt|top/i.test(nameLow)) return { label: 'From $28.99', type: 'Jersey' };
-  if (isSet) return { label: 'From $64.99', type: 'Full Set' };
-
-  return { label: 'From $34.99', type: 'Single Item' };
-}
+import { getExactProductPricing } from '../../utils/catalogPricing';
 
 export default function ProductCatalogCard({
   id,
@@ -48,7 +21,7 @@ export default function ProductCatalogCard({
     quality: 'auto:best',
   });
   const targetUrl = getProductUrl({ id, name, categorySlug, sport: sportName }, categorySlug);
-  const displayPrice = getExactProductPricing(name, price);
+  const displayPrice = getExactProductPricing(name, categorySlug, price);
   const productData = { id, name, image, description, price, discount, categorySlug, sportName };
 
   if (viewMode === 'list') {
@@ -72,7 +45,7 @@ export default function ProductCatalogCard({
         <div className="flex-1 space-y-1 text-left w-full">
           <div className="flex items-center gap-2 font-sans text-[10px] uppercase tracking-wider">
             <span className="border border-black bg-black text-white px-2 py-0.5 rounded-[6px]">{sportName}</span>
-            <span className="border border-[#E5E5E5] bg-[#F5F5F5] text-[#525252] px-2 py-0.5 rounded-[6px]">MOQ 10 SETS</span>
+            <span className="border border-[#E5E5E5] bg-[#F5F5F5] text-[#525252] px-2 py-0.5 rounded-[6px]">NO MINIMUM • 1 PC</span>
           </div>
 
           <h3 className="font-display font-bold text-black text-lg uppercase tracking-tight">
@@ -80,7 +53,7 @@ export default function ProductCatalogCard({
           </h3>
 
           <p className="text-xs text-[#525252] line-clamp-1">
-            {description || 'Export-grade dry-fit interlock, NFHS regulation cuts, triple-needle reinforced seams.'}
+            {description || 'All-inclusive fabric, decoration, private labelling & free express duty-paid shipping.'}
           </p>
         </div>
 
@@ -88,7 +61,7 @@ export default function ProductCatalogCard({
           <div className="text-left sm:text-right">
             <span className="block font-sans text-xs font-bold text-black">{displayPrice.label}</span>
             <span className="font-sans text-[10px] text-[#525252] uppercase block">
-              {displayPrice.type} • MOQ 10
+              {displayPrice.type} • Free Express Shipping
             </span>
           </div>
 
@@ -160,7 +133,7 @@ export default function ProductCatalogCard({
               {displayPrice.label}
             </span>
             <span className="font-sans text-[9px] text-[#525252] uppercase tracking-wider">
-              {displayPrice.type} • MOQ 10
+              {displayPrice.type} • No Minimum Order
             </span>
           </div>
         </div>

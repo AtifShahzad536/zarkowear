@@ -21,8 +21,8 @@ const EMPTY_FORM = {
   description: '',
   fabricSpec: '',
   gsmWeight: '',
-  moq: 10,
-  leadTimeDays: '14–21 days',
+  moq: 1,
+  leadTimeDays: '15–25 days',
   primaryImage: '',
   isFeatured: false,
   status: 'published',
@@ -75,8 +75,8 @@ export default function AdminProductsPage() {
         description: prod.description || '',
         fabricSpec: prod.fabricSpec || '',
         gsmWeight: prod.gsmWeight || '',
-        moq: prod.moq || 10,
-        leadTimeDays: prod.leadTimeDays || '14–21 days',
+        moq: prod.moq ?? 1,
+        leadTimeDays: prod.leadTimeDays || '15–25 days',
         primaryImage: prod.primaryImage || '',
         isFeatured: Boolean(prod.isFeatured),
         status: prod.status || 'published',
@@ -265,7 +265,7 @@ export default function AdminProductsPage() {
                     </td>
                     <td className="py-3 px-4 capitalize text-xs font-medium text-slate-700">{p.categorySlug}</td>
                     <td className="py-3 px-4 text-xs text-slate-600">
-                      <span className="font-mono">{p.sku}</span> &bull; MOQ {p.moq || 10}
+                      <span className="font-mono">{p.sku}</span> &bull; {p.moq > 1 ? `MOQ ${p.moq}` : 'No Min (1+ Pc)'}
                     </td>
                     <td className="py-3 px-4">
                       <span className={`px-2.5 py-0.5 rounded-full text-xs font-semibold capitalize ${

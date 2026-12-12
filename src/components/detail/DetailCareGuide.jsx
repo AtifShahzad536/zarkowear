@@ -5,7 +5,7 @@ export default function DetailCareGuide({ cleanSport = 'Sports' }) {
     { num: '01', title: 'Confirm Fit & Pad Clearance', desc: 'Select semi-fitted cuts for speed positions or wide articulated shoulder yokes for padded contact play.' },
     { num: '02', title: 'Check NFHS / NCAA Rules', desc: 'Verify 4-inch front / 8-inch back number contrast requirements before approving your mockup.' },
     { num: '03', title: 'Select Right GSM Weight', desc: 'Heavy contact turf sports perform best with 240–320 GSM interlock; indoor court play excels with 160–180 GSM air mesh.' },
-    { num: '04', title: 'Schedule Season Lead Time', desc: 'Allow 10–12 business days production plus 4–6 days DDP air shipping before team media day.' },
+    { num: '04', title: 'Schedule Season Lead Time', desc: 'Sample orders take 10 days (credited in full against bulk); bulk runs finish in 15–25 days after mockup approval plus 4–7 day free express shipping.' },
     { num: '05', title: 'Lock Roster Sizes Early', desc: 'Use chest/waist tape measurements instead of guessing retail shirt sizes for youth and adult rosters.' },
   ];
 

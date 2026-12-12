@@ -23,15 +23,15 @@ export default function DetailFaqAccordion({ productName = 'Custom Team Uniform'
     },
     {
       q: `What is the minimum order quantity (MOQ) for ${productName}?`,
-      a: 'Factory minimum is 10 pieces per custom design layout, with full mixing across youth and adult sizes.',
+      a: 'No minimum order—order even a single piece if needed. Reorders also carry zero minimum with full Youth and Adult size mixing.',
     },
     {
-      q: 'How fast is manufacturing and DDP air shipping?',
-      a: 'Digital mockups arrive within 12 hours, production finishes in 10–12 business days, and DDP air transit takes 4–6 days.',
+      q: 'How do samples, digital mockups, and production timelines work?',
+      a: 'Free digital mockups arrive within 24–48 hours with unlimited revisions and no design/setup fees. Samples (at the 1–20 piece rate) finish in 10 days and are credited in full against your bulk order (15–25 days).',
     },
     {
-      q: 'Can we reorder single replacement pieces later in the season?',
-      a: 'Yes. Team artwork and Pantone colour profiles stay archived so fill-in replacements match your original batch.',
+      q: 'What are your shipping and payment terms?',
+      a: 'Free express shipping via DHL, FedEx, or UPS (4–7 days across 50+ countries) with import duty paid—zero surprise bill on delivery. Payment is 50% deposit, 50% before dispatch (orders under $500 paid in full upfront).',
     },
   ];
 

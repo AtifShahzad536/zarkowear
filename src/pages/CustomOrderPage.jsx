@@ -38,7 +38,7 @@ export default function CustomOrderPage({ isEmbedded = false }) {
         throw new Error(message || 'Submit failed');
       }
 
-      setStatus((isJson && payload?.message) || 'Your request has been logged. Digital mockup will arrive within 12 hours.');
+      setStatus((isJson && payload?.message) || 'Your request has been logged. Free digital mockup will arrive within 24–48 hours (valid 30 days).');
       formEl.reset();
       setFileName('');
     } catch (err) {
@@ -112,14 +112,14 @@ export default function CustomOrderPage({ isEmbedded = false }) {
 
           <div>
             <label htmlFor="custom-qty" className="block font-sans text-[11px] uppercase tracking-wider text-black mb-1.5">
-              Quantity (Min. 10) *
+              Quantity (No Minimum — 1+) *
             </label>
             <input
               id="custom-qty"
               name="quantity"
               type="number"
-              min={10}
-              defaultValue={35}
+              min={1}
+              defaultValue={25}
               required
               className="w-full h-11 px-3 bg-white border border-black font-sans text-sm text-black focus:outline-none rounded-[6px]"
             />
@@ -190,7 +190,7 @@ export default function CustomOrderPage({ isEmbedded = false }) {
     <main className="bg-white min-h-screen text-black border-b border-black">
       <SeoHead
         title="Order Custom Team Uniforms & Mockups | ZARKO"
-        description="Submit your sport, colours, logo, and roster size (10-set MOQ) for a free 12-hour uniform mockup and direct factory pricing with DDP shipping."
+        description="Order custom sportswear from 1 piece (no minimum). Free 24–48h digital mockup with unlimited revisions & free express duty-paid shipping in 4–7 days."
         canonical="https://www.zarkosportswear.com/custom"
       />
 
@@ -200,7 +200,7 @@ export default function CustomOrderPage({ isEmbedded = false }) {
             Start Your Custom Team Uniform Order
           </h1>
           <p className="text-sm sm:text-base text-[#525252] mt-3 max-w-2xl">
-            Send your sport, colours, logo and quantity. Minimum order is 10 sets. We return a digital mockup within 12 hours and ship DDP air to the USA with all duties paid.
+            No minimum order—order one piece if needed. Send your sport, colours, and crest for a free digital mockup within 24–48 hours (unlimited revisions) and free express duty-paid shipping.
           </p>
         </div>
       </section>
@@ -209,24 +209,28 @@ export default function CustomOrderPage({ isEmbedded = false }) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 space-y-6">
             <h2 className="font-display text-3xl font-bold uppercase text-black">
-              Manufacturing Terms
+              Manufacturing &amp; Payment Terms
             </h2>
             <div className="border-t border-black divide-y divide-[#E5E5E5] font-sans text-xs">
               <div className="py-3.5 flex justify-between">
                 <span className="text-[#525252] uppercase">Minimum Order</span>
-                <span className="font-bold text-black">10 sets per design</span>
+                <span className="font-bold text-black">No minimum (order 1+ piece)</span>
               </div>
               <div className="py-3.5 flex justify-between">
-                <span className="text-[#525252] uppercase">Mockup Proof</span>
-                <span className="font-bold text-black">Free within 12 hours</span>
+                <span className="text-[#525252] uppercase">Mockup &amp; Revisions</span>
+                <span className="font-bold text-black">Free in 24–48h (unlimited)</span>
               </div>
               <div className="py-3.5 flex justify-between">
-                <span className="text-[#525252] uppercase">Production Lead Time</span>
-                <span className="font-bold text-black">10-12 business days</span>
+                <span className="text-[#525252] uppercase">Sample / Bulk Lead</span>
+                <span className="font-bold text-black">10 days sample • 15–25 days bulk</span>
               </div>
               <div className="py-3.5 flex justify-between">
-                <span className="text-[#525252] uppercase">Shipping Method</span>
-                <span className="font-bold text-black">DDP air (No duty bill)</span>
+                <span className="text-[#525252] uppercase">Express Shipping</span>
+                <span className="font-bold text-black">Free • 4–7 days duty paid (50+ countries)</span>
+              </div>
+              <div className="py-3.5 flex justify-between">
+                <span className="text-[#525252] uppercase">Payment Terms</span>
+                <span className="font-bold text-black">50% deposit / 50% dispatch (&lt;$500 upfront)</span>
               </div>
               <div className="py-3.5 flex justify-between">
                 <span className="text-[#525252] uppercase">Direct WhatsApp</span>

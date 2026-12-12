@@ -432,7 +432,7 @@ const LandingPage = ({
           <div className="flex flex-col lg:flex-row lg:items-end justify-between border-b border-black pb-6 gap-5">
             <div className="space-y-1.5">
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#525252]">
-                Direct Sialkot Factory &bull; 10-Set Minimum
+                Direct Sialkot Factory &bull; No Minimum Order (1+ Pc)
               </span>
               <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-black uppercase tracking-tight leading-none">
                 3D Sports Uniform Builder &amp; Jersey Creator
@@ -554,8 +554,8 @@ const LandingPage = ({
               {[
                 { step: '01', title: 'Select Any Model', desc: 'Click any jersey or singlet above to launch the full 360° 3D studio directly.' },
                 { step: '02', title: 'Customize Panels & Logos', desc: 'Apply Pantone solid or gradient fills, vector crests, names, and numbers.' },
-                { step: '03', title: 'Enter Roster Quantities', desc: 'Mix Youth YXS to Adult 4XL sizes starting at just 10 sets per design.' },
-                { step: '04', title: '12h Proof & DDP Air', desc: 'Our Sialkot factory sends your pre-press proof within 12 hours and ships duty-paid.' },
+                { step: '03', title: 'Enter Roster Quantities', desc: 'Mix Youth YXS to Adult 4XL sizes with no minimum—order from 1 piece up to 1000+ pcs.' },
+                { step: '04', title: '24–48h Proof & Free Express', desc: 'Receive a free digital mockup within 24–48 hours, 15–25d bulk production, and 4–7d duty-paid delivery.' },
               ].map((s) => (
                 <div key={s.step} className="p-5 bg-[#FAFAFA] border border-[#E5E5E5] rounded-[6px] space-y-2">
                   <span className="font-display text-2xl font-extrabold text-black">{s.step}</span>
@@ -574,19 +574,19 @@ const LandingPage = ({
             <div className="space-y-2.5">
               <FAQItem
                 question="What is the minimum order quantity for 3D customized uniforms?"
-                answer="Custom orders start at 10 sets per design. Schools and clubs can freely mix Youth and Adult sizes within those 10 sets."
+                answer="There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum. Schools and clubs can mix any Youth and Adult sizes freely."
               />
               <FAQItem
                 question="Can I customize a jersey online without a graphic designer?"
-                answer="Yes. Our interactive 3D uniform builder and jersey creator lets coaches apply colours, patterns, player names, and logos live in the browser — then our Sialkot art team delivers a print-ready proof within 12 hours."
+                answer="Yes. Our interactive 3D uniform builder and jersey creator lets coaches apply colours, patterns, player names, and logos live in the browser — then our Sialkot art team delivers a free digital mockup within 24–48 hours with unlimited revisions and no design fees."
               />
               <FAQItem
                 question="Do colors and logos from the 3D customizer match final production?"
                 answer="Yes. Your submitted 3D snapshots, Pantone hex profiles, decals, and roster are calibrated directly into our 4K full-dye sublimation workflow in Sialkot."
               />
               <FAQItem
-                question="How long does production and USA DDP delivery take?"
-                answer="Production takes 10–12 business days after digital proof approval, followed by 4–6 business days via DHL/FedEx air express with customs duties pre-paid."
+                question="How long does production and free express delivery take?"
+                answer="Samples finish in 10 days (credited in full against bulk), bulk production runs 15–25 days after mockup approval, and free duty-paid express shipping takes 4–7 days via DHL, FedEx, or UPS across 50+ countries."
               />
             </div>
           </section>

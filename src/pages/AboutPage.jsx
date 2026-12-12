@@ -5,15 +5,15 @@ import SeoHead from '../components/ui/SeoHead';
 const TIMELINE = [
   { step: '01', title: 'Sialkot Cut & Sew Roots', desc: 'Built in Sialkot, Pakistan to manufacture custom match uniforms and teamwear directly for clubs and schools.' },
   { step: '02', title: 'In-House Sublimation', desc: 'Integrated 4K dye-sublimation printers, pattern cutting, tackle twill, and embroidery under one roof.' },
-  { step: '03', title: 'Direct DDP Air Logistics', desc: 'Door-to-door Delivered Duty Paid (DDP) air freight across the USA, UK, Canada, and Australia.' },
-  { step: '04', title: 'Flexible 10-Set Production', desc: 'Consistent dye-lot archiving and 10-set minimums so teams reorder exact replacement kits any season.' },
+  { step: '03', title: 'Free Express Duty-Paid Delivery', desc: 'Free express shipping on every order (4–7 days via DHL, FedEx, or UPS across 50+ countries) with import duty paid.' },
+  { step: '04', title: 'No Minimum Order Quantity', desc: 'Order one piece if that is all you need—zero minimum on initial kits and zero minimum on replacement reorders.' },
 ];
 
 const CAPABILITIES = [
-  { title: '150–320 GSM Fabrics', desc: 'Breathable micro-mesh, double-knit interlock, 280 GSM stretch lycra, and 320 GSM collision blends.' },
-  { title: 'Bar-Tacked Stress Seams', desc: 'Multi-needle flatlock and reinforced neck loops engineered for high-contact field and mat play.' },
-  { title: '12-Hour Mockup Proofs', desc: 'Free digital proofs showing player numbers, crests, and Pantone panels before any fabric is cut.' },
-  { title: 'DDP Air Express', desc: '10–12 business day production plus air courier transit with import duties handled upfront.' },
+  { title: 'All-Inclusive Pricing', desc: 'Fabric, cut & sew, names/numbers/logos, private labelling, packaging, shipping & import duty all included.' },
+  { title: '10-Day Sample Credit', desc: 'Order 1 sample at the 1–20 piece price in 10 days; full sample fee credited against your bulk order (15–25 days).' },
+  { title: '24–48h Free Mockup Proofs', desc: 'Free digital mockups within 24–48 hours with unlimited revisions until approved and zero design or setup fees.' },
+  { title: 'Flexible Payment Terms', desc: '50% deposit, 50% before dispatch (orders under $500 paid in full upfront). Quoted pricing valid 30 days.' },
 ];
 
 export default function AboutPage() {

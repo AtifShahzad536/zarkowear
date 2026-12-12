@@ -25,15 +25,15 @@ const US_STATES = {
     name: 'Florida',
     code: 'FL',
     desc: 'Breathable open-mesh 160 GSM knit uniforms built for humid turf seasons in Miami, Orlando, Tampa, and Jacksonville.',
-    transit: '4–5 business days DHL/FedEx DDP to Florida',
+    transit: '4–7 days free express DHL/FedEx/UPS to Florida (duty paid)',
   },
 };
 
 const REGIONAL_SPECS = [
-  { label: 'Minimum Order', val: '10 sets per kit', note: 'Mix Youth YXS–YXL and Adult XS–4XL freely.' },
-  { label: 'Digital Proof', val: '12 hours free', note: 'Unlimited colour and number edits before cutting.' },
-  { label: 'Factory Output', val: '10–12 business days', note: 'Sublimation, tackle twill, embroidery stitched in Sialkot.' },
-  { label: 'Customs Terms', val: 'DDP Air Express', note: 'All US import duties pre-paid prior to dispatch.' },
+  { label: 'Minimum Order', val: 'No minimum (1+ piece)', note: 'Order 1 piece if needed; reorders also zero minimum.' },
+  { label: 'Digital Proof', val: '24–48 hours free', note: 'Unlimited revisions until approved; zero design/setup fees.' },
+  { label: 'Sample / Bulk', val: '10d sample / 15–25d bulk', note: 'Sample at 1–20 price credited in full against bulk order.' },
+  { label: 'Express Shipping', val: 'Free express (duty paid)', note: '4–7 days via DHL, FedEx or UPS across 50+ countries.' },
 ];
 
 export default function LocalLandingPage() {
@@ -43,7 +43,7 @@ export default function LocalLandingPage() {
     name: state ? state.charAt(0).toUpperCase() + state.slice(1) : 'USA',
     code: 'US',
     desc: `Custom team uniforms, soccer kits, football jerseys, and wrestling singlets manufactured in Sialkot and delivered door-to-door across ${state || 'the United States'} with duties pre-paid.`,
-    transit: `4–6 business days DDP air courier to ${state || 'USA'}`,
+    transit: `4–7 days free express duty-paid courier to ${state || 'USA'}`,
   };
 
   useEffect(() => {
@@ -51,7 +51,7 @@ export default function LocalLandingPage() {
   }, [slug]);
 
   const pageTitle = `Custom Team Sports Uniforms in ${stateData.name} | Zarko Sportswear`;
-  const pageDesc = `Order custom team uniforms directly from our factory in Sialkot to ${stateData.name}. 10-set minimum order, 12-hour free digital mockup, and DDP air delivery.`;
+  const pageDesc = `Order custom team uniforms directly from our factory in Sialkot to ${stateData.name}. No minimum order (1+ pc), 24–48h free digital mockup, and free express duty-paid shipping.`;
   const canonicalUrl = `https://www.zarkosportswear.com/custom-sportswear-${slug}`;
 
   const jsonLd = {

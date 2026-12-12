@@ -1,124 +1,29 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import wholesaleData from '../../data/wholesale-prices.data.json';
 import catalogProducts from '../../data/catalog-products.data.json';
 
-function resolveProductCatalog(productName = '', sportSlug = '') {
-  const nameLow = (productName || '').toLowerCase();
-  const slugClean = (sportSlug || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+function resolveProductEntry(productName = '', sportSlug = '') {
+  const nameLow = (productName || '').toLowerCase().trim();
+  const slugClean = (sportSlug || '').toLowerCase().trim();
 
-  const isPant = /pants?|trousers?|knickers?|shell|girdle/i.test(nameLow);
-  const isShort = /shorts?/i.test(nameLow) && !isPant;
-  const isSinglet = /singlet/i.test(nameLow);
-  const isHoodie = /hoodie|jacket|sweatshirt|pullover|coat/i.test(nameLow);
-  const isSock = /socks?/i.test(nameLow);
-  const isJersey = /jersey|shirt|top|tee/i.test(nameLow) && !/set|kit/i.test(nameLow);
-  const isSet =
-    (/set|kit|uniform|bundle/i.test(nameLow) && !isPant && !isShort && !isJersey && !isHoodie && !isSock) ||
-    /two-piece/i.test(nameLow);
-
-  let categoryLabel = 'Single Item';
-  let currentCategory = 'single';
-
-  if (isSet) {
-    currentCategory = 'set';
-    categoryLabel = 'Full Uniform Set';
-  } else if (isPant) {
-    currentCategory = 'pants';
-    categoryLabel = 'Game Pants / Bottoms Only';
-  } else if (isShort) {
-    currentCategory = 'shorts';
-    categoryLabel = 'Game Shorts Only';
-  } else if (isSinglet) {
-    currentCategory = 'singlet';
-    categoryLabel = 'One-Piece Singlet';
-  } else if (isHoodie) {
-    currentCategory = 'outerwear';
-    categoryLabel = 'Outerwear / Jacket Only';
-  } else if (isSock) {
-    currentCategory = 'socks';
-    categoryLabel = 'Match Socks Only';
-  } else if (isJersey) {
-    currentCategory = 'jersey';
-    categoryLabel = 'Game Jersey / Top Only';
-  }
-
-  // 1. Try matching curated catalog product first
-  const exactCatalogProduct = catalogProducts.find((p) => {
-    const pName = p.name.toLowerCase();
-    return pName === nameLow || p.slug === nameLow.replace(/[^a-z0-9]+/g, '-') || nameLow.includes(pName);
-  });
-
-  if (exactCatalogProduct) {
-    const companionSet =
-      catalogProducts.find(
-        (p) => p.sport === exactCatalogProduct.sport && /uniform-set|uniforms-set/i.test(p.slug)
-      ) || exactCatalogProduct;
-
-    return {
-      matchedSport: exactCatalogProduct.sport,
-      currentCategory,
-      categoryLabel,
-      matchedItem: exactCatalogProduct,
-      companionSet,
-    };
-  }
-
-  // 2. Fallback to wholesale price matrix JSON
-  let matchedSportKey = null;
-  for (const k of Object.keys(wholesaleData)) {
-    const kClean = k.toLowerCase().replace(/[^a-z0-9]/g, '');
-    if (kClean === slugClean || slugClean.includes(kClean) || kClean.includes(slugClean)) {
-      matchedSportKey = k;
-      break;
-    }
-  }
-  if (!matchedSportKey) matchedSportKey = 'Soccer';
-  const sportItems = wholesaleData[matchedSportKey] || [];
-
-  let matchedItem = null;
-  for (const it of sportItems) {
-    const inLow = it.name.toLowerCase();
-    if (isPant && (inLow.includes('pant') || inLow.includes('knicker'))) {
-      matchedItem = it;
-      break;
-    } else if (isShort && inLow.includes('short')) {
-      matchedItem = it;
-      break;
-    } else if (isSinglet && inLow.includes('singlet')) {
-      matchedItem = it;
-      break;
-    } else if (isHoodie && (inLow.includes('hoodie') || inLow.includes('jacket') || inLow.includes('sweatshirt'))) {
-      matchedItem = it;
-      break;
-    } else if (isSock && inLow.includes('sock')) {
-      matchedItem = it;
-      break;
-    } else if (isJersey && (inLow.includes('jersey') || inLow.includes('shirt') || inLow.includes('top'))) {
-      matchedItem = it;
-      break;
-    } else if (isSet && (inLow.includes('uniform') || inLow.includes('set'))) {
-      matchedItem = it;
-      break;
-    }
-  }
-
-  if (!matchedItem && isPant) {
-    matchedItem = { name: `${matchedSportKey} Game Pants`, t1: '$49.99', t2: '$47.99', t3: '$44.99', t4: '$39.99' };
-  } else if (!matchedItem && sportItems.length > 0) {
-    matchedItem = sportItems[0];
-  }
+  const exact =
+    catalogProducts.find(
+      (p) =>
+        (p.name.toLowerCase() === nameLow || p.slug === nameLow.replace(/[^a-z0-9]+/g, '-')) &&
+        (!slugClean || p.sport.toLowerCase() === slugClean)
+    ) ||
+    catalogProducts.find(
+      (p) => p.name.toLowerCase() === nameLow || p.slug === nameLow.replace(/[^a-z0-9]+/g, '-')
+    );
 
   const companionSet =
-    sportItems.find((it) => it.type === 'Full Set' || /uniform|set/i.test(it.name)) ||
-    { name: `${matchedSportKey} Full Uniform Set`, t1: '$89.99', t2: '$84.99', t3: '$79.99', t4: '$72.99' };
+    catalogProducts.find(
+      (p) =>
+        p.sport.toLowerCase() === (exact?.sport || slugClean) &&
+        !p.isQuoteOnly &&
+        p.unitType === 'set'
+    ) || null;
 
-  return {
-    matchedSport: matchedSportKey,
-    currentCategory,
-    categoryLabel,
-    matchedItem,
-    companionSet,
-  };
+  return { exact, companionSet };
 }
 
 export default function DetailPricingCalculator({
@@ -126,213 +31,244 @@ export default function DetailPricingCalculator({
   sportSlug = 'soccer',
   cleanSport = 'Soccer',
 }) {
-  const catalogMeta = useMemo(
-    () => resolveProductCatalog(productName, sportSlug),
+  const resolved = useMemo(
+    () => resolveProductEntry(productName, sportSlug),
     [productName, sportSlug]
   );
 
-  const isDefaultSet = catalogMeta.currentCategory === 'set';
-  const [selectedMode, setSelectedMode] = useState(isDefaultSet ? 'set' : 'this_item');
+  const [selectedMode, setSelectedMode] = useState('this_item');
   const [quantity, setQuantity] = useState(25);
-  const [decoration, setDecoration] = useState('sublimation');
 
   useEffect(() => {
-    setSelectedMode(isDefaultSet ? 'set' : 'this_item');
-  }, [productName, isDefaultSet]);
+    setSelectedMode('this_item');
+  }, [productName]);
 
-  const activeCatalogItem = useMemo(() => {
-    if (selectedMode === 'set' && catalogMeta.companionSet) {
-      return catalogMeta.companionSet;
-    }
-    return catalogMeta.matchedItem || catalogMeta.companionSet;
-  }, [selectedMode, catalogMeta]);
+  const activeItem =
+    selectedMode === 'set' && resolved.companionSet
+      ? resolved.companionSet
+      : resolved.exact;
 
-  const tiers = useMemo(() => {
-    if (!activeCatalogItem) {
-      return { t1: 49.99, t2: 47.99, t3: 44.99, t4: 39.99 };
-    }
-    const cleanNum = (str) => Number((str || '').toString().replace(/[^0-9.]/g, '')) || 0;
-    return {
-      t1: cleanNum(activeCatalogItem.t1) || 49.99,
-      t2: cleanNum(activeCatalogItem.t2) || 47.99,
-      t3: cleanNum(activeCatalogItem.t3) || 44.99,
-      t4: cleanNum(activeCatalogItem.t4) || 39.99,
-    };
-  }, [activeCatalogItem]);
+  const isQuoteOnly = !activeItem || activeItem.isQuoteOnly || !Array.isArray(activeItem.tiers) || activeItem.tiers.length === 0;
+  const tiers = useMemo(() => (Array.isArray(activeItem?.tiers) ? activeItem.tiers : []), [activeItem]);
+  const unitWord = activeItem?.unitType === 'set' ? 'set' : activeItem?.unitType === 'pair' ? 'pair' : 'piece';
 
-  const decoAddon = decoration === 'tackle-twill' ? 6.5 : 0;
-
-  const { baseUnitRate, tierLabel } = useMemo(() => {
-    if (quantity >= 101) return { baseUnitRate: tiers.t4, tierLabel: '101+ Sets (Bulk Wholesale)' };
-    if (quantity >= 51) return { baseUnitRate: tiers.t3, tierLabel: '51–100 Sets (Club Volume)' };
-    if (quantity >= 25) return { baseUnitRate: tiers.t2, tierLabel: '25–50 Sets (Standard Team)' };
-    return { baseUnitRate: tiers.t1, tierLabel: '10–24 Sets (Low MOQ)' };
+  const activeTier = useMemo(() => {
+    if (!tiers.length) return null;
+    const q = Math.max(1, Number(quantity) || 1);
+    return (
+      tiers.find((t) => q >= t.minQty && q <= t.maxQty) ||
+      tiers[tiers.length - 1]
+    );
   }, [quantity, tiers]);
 
-  const unitPrice = Number((baseUnitRate + decoAddon).toFixed(2));
-  const totalEstimate = Number((unitPrice * quantity).toFixed(2));
+  const unitPrice = activeTier ? activeTier.price : 0;
+  const totalEstimate = Number((unitPrice * Math.max(1, Number(quantity) || 1)).toFixed(2));
 
   const whatsappMessage = encodeURIComponent(
-    `Hello Zarko Sportswear,\nFactory quotation request:\n• Product: ${activeCatalogItem?.name || productName}\n• Sport: ${cleanSport}\n• Configuration: ${selectedMode === 'set' ? 'Full Uniform Set' : catalogMeta.categoryLabel}\n• Quantity: ${quantity} units (${tierLabel})\n• Decoration: ${decoration === 'sublimation' ? '4K Full Dye-Sublimation' : 'Stitched Tackle Twill'}\n• Estimated Landed Rate: $${unitPrice.toFixed(2)}/unit (Total: $${totalEstimate.toLocaleString()})\nPlease send 12-hour digital mockup.`
+    isQuoteOnly
+      ? `Hello Zarko Sportswear,\nCustom quote requested for:\n• Product: ${productName}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (No Minimum)\nPlease share all-inclusive factory pricing (duty-paid express shipping included) and free 24-48h mockup.`
+      : `Hello Zarko Sportswear,\nFactory order inquiry:\n• Product: ${activeItem.name}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (${activeTier?.label} @ $${unitPrice.toFixed(2)}/${unitWord})\n• Estimated All-Inclusive Total: $${totalEstimate.toLocaleString()} (fabric, decoration, private labelling, duty-paid express shipping included)\nPlease confirm my 24-48 hour free mockup.`
   );
 
   return (
-    <section className="py-10 border-t border-[#E5E5E5] space-y-6">
-      <div className="border-b border-black pb-4">
-        <h2 className="font-display text-3xl sm:text-4xl font-extrabold uppercase tracking-tight text-black">
-          Instant Wholesale Pricing Calculator
-        </h2>
-        <p className="text-xs sm:text-sm text-[#525252] mt-1">
-          Active Item Detected: <strong className="text-black">{catalogMeta.categoryLabel}</strong> ({cleanSport}). Door-to-door DDP air delivery to USA with pre-paid import duties included.
-        </p>
+    <section className="py-10 border-t border-[#E5E5E5] space-y-8">
+      <div className="border-b border-black pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <h2 className="font-display text-3xl sm:text-4xl font-extrabold uppercase tracking-tight text-black">
+            All-Inclusive 6-Tier Factory Pricing
+          </h2>
+          <p className="text-xs sm:text-sm text-[#525252] mt-1">
+            Order from <strong>1 {unitWord}</strong> with zero minimum order. Price includes fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping (4–7 days), and import duty.
+          </p>
+        </div>
+        <span className="font-sans text-[11px] uppercase tracking-wider border border-black bg-[#FAFAFA] px-3 py-1 rounded-[6px] shrink-0">
+          Quote Valid 30 Days
+        </span>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        {/* Controls */}
-        <div className="lg:col-span-7 space-y-6">
-          <div>
-            <span className="block font-sans text-xs uppercase tracking-wider text-black mb-2 font-semibold">
-              1. Uniform Configuration
-            </span>
-            <div className="grid grid-cols-2 gap-2">
-              <button
-                type="button"
-                onClick={() => setSelectedMode('this_item')}
-                className={`py-3 px-3 font-sans text-xs uppercase tracking-wider border transition-colors cursor-pointer ${
-                  selectedMode === 'this_item'
-                    ? 'bg-black border-black text-white'
-                    : 'bg-[#FAFAFA] border-[#E5E5E5] text-black hover:border-black'
-                }`}
-              >
-                {catalogMeta.categoryLabel}
-              </button>
-              <button
-                type="button"
-                onClick={() => setSelectedMode('set')}
-                className={`py-3 px-3 font-sans text-xs uppercase tracking-wider border transition-colors cursor-pointer ${
-                  selectedMode === 'set'
-                    ? 'bg-black border-black text-white'
-                    : 'bg-[#FAFAFA] border-[#E5E5E5] text-black hover:border-black'
-                }`}
-              >
-                Full Uniform Set
-              </button>
-            </div>
-          </div>
-
-          <div>
-            <div className="flex items-center justify-between mb-2 font-sans text-xs">
-              <label htmlFor="detail-calc-qty" className="uppercase tracking-wider text-black font-semibold">
-                2. Order Quantity (Min. 10)
-              </label>
-              <span className="border border-black bg-[#F5F5F5] px-2.5 py-0.5 font-bold text-black rounded-[6px]">
-                {quantity} Units
-              </span>
-            </div>
-            <input
-              id="detail-calc-qty"
-              type="range"
-              min={10}
-              max={250}
-              step={1}
-              value={quantity}
-              onChange={(e) => setQuantity(Number(e.target.value))}
-              className="w-full mono-slider"
-            />
-            <div className="flex justify-between font-sans text-[10px] text-[#525252] uppercase mt-2">
-              <span>10 (MOQ)</span>
-              <span>25 (Team)</span>
-              <span>50 (Club)</span>
-              <span>100+ (Bulk)</span>
-            </div>
-          </div>
-
-          <div>
-            <span className="block font-sans text-xs uppercase tracking-wider text-black mb-2 font-semibold">
-              3. Customization &amp; Decoration
-            </span>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <button
-                type="button"
-                onClick={() => setDecoration('sublimation')}
-                className={`p-3.5 text-left border transition-colors cursor-pointer ${
-                  decoration === 'sublimation'
-                    ? 'border-black bg-black text-white'
-                    : 'border-[#E5E5E5] bg-white text-black hover:border-black'
-                }`}
-              >
-                <div className="font-sans text-xs font-bold uppercase">4K Dye-Sublimation</div>
-                <p className={`text-[11px] mt-1 ${decoration === 'sublimation' ? 'text-[#D4D4D4]' : 'text-[#525252]'}`}>
-                  All logos, names &amp; numbers included at $0 added cost.
-                </p>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setDecoration('tackle-twill')}
-                className={`p-3.5 text-left border transition-colors cursor-pointer ${
-                  decoration === 'tackle-twill'
-                    ? 'border-black bg-black text-white'
-                    : 'border-[#E5E5E5] bg-white text-black hover:border-black'
-                }`}
-              >
-                <div className="font-sans text-xs font-bold uppercase">Stitched Tackle Twill</div>
-                <p className={`text-[11px] mt-1 ${decoration === 'tackle-twill' ? 'text-[#D4D4D4]' : 'text-[#525252]'}`}>
-                  Heavy stitched pro numbers (+$6.50 / unit).
-                </p>
-              </button>
-            </div>
+      {/* Mode Switch if a matching Full Set exists */}
+      {resolved.companionSet && resolved.exact?.name !== resolved.companionSet.name && (
+        <div>
+          <span className="block font-sans text-xs uppercase tracking-wider text-black mb-2 font-semibold">
+            View Pricing For
+          </span>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-w-xl">
+            <button
+              type="button"
+              onClick={() => setSelectedMode('this_item')}
+              className={`py-3 px-4 font-sans text-xs uppercase tracking-wider border transition-colors cursor-pointer rounded-[6px] ${
+                selectedMode === 'this_item'
+                  ? 'bg-black border-black text-white'
+                  : 'bg-[#FAFAFA] border-[#E5E5E5] text-black hover:border-black'
+              }`}
+            >
+              {productName}
+            </button>
+            <button
+              type="button"
+              onClick={() => setSelectedMode('set')}
+              className={`py-3 px-4 font-sans text-xs uppercase tracking-wider border transition-colors cursor-pointer rounded-[6px] ${
+                selectedMode === 'set'
+                  ? 'bg-black border-black text-white'
+                  : 'bg-[#FAFAFA] border-[#E5E5E5] text-black hover:border-black'
+              }`}
+            >
+              {resolved.companionSet.name} (Full Set)
+            </button>
           </div>
         </div>
+      )}
 
-        {/* Summary Panel */}
-        <div className="lg:col-span-5 bg-black text-white p-6 sm:p-7 space-y-5">
-          <div className="border-b border-[#525252] pb-4 flex items-end justify-between">
-            <div>
-              <span className="font-sans text-[10px] uppercase tracking-widest text-[#A3A3A3] block">
-                Estimated Landed Cost
-              </span>
-              <div className="flex items-baseline gap-2 mt-1">
-                <span className="font-sans text-3xl sm:text-4xl font-bold text-white">
-                  ${unitPrice.toFixed(2)}
-                </span>
-                <span className="font-sans text-xs text-[#A3A3A3] uppercase">/ unit</span>
-              </div>
-            </div>
-            <span className="font-sans text-[10px] border border-white px-2 py-0.5 uppercase rounded-[6px]">
-              DDP USA
+      {/* Full 6-Tier USD Pricing Table */}
+      {isQuoteOnly ? (
+        <div className="border border-black bg-[#FAFAFA] p-6 sm:p-8 rounded-[6px] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="space-y-1.5">
+            <span className="inline-block border border-black bg-black text-white px-2.5 py-0.5 text-[10px] font-sans uppercase tracking-wider rounded-[6px]">
+              Custom Quote Only
             </span>
+            <h3 className="font-display text-2xl font-bold uppercase text-black">
+              {productName} — Priced on Request
+            </h3>
+            <p className="text-xs sm:text-sm text-[#525252] max-w-xl">
+              This specialty style is quoted custom based on your specs, order volume (1+ piece, no minimum), and fabric choice—always all-inclusive with free duty-paid express shipping.
+            </p>
           </div>
-
-          <div className="space-y-2.5 font-sans text-xs">
-            <div className="flex justify-between">
-              <span className="text-[#A3A3A3]">Selected Item:</span>
-              <span className="text-white text-right">{activeCatalogItem?.name || productName}</span>
-            </div>
-            <div className="flex justify-between">
-              <span className="text-[#A3A3A3]">Active Tier:</span>
-              <span className="text-white">{tierLabel}</span>
-            </div>
-            <div className="flex justify-between">
-              <span className="text-[#A3A3A3]">Production Lead:</span>
-              <span className="text-white">10–12 Business Days</span>
-            </div>
-            <div className="flex justify-between pt-3 border-t border-[#525252] text-sm">
-              <span className="text-[#D4D4D4] uppercase">Estimated Total ({quantity} units):</span>
-              <span className="font-bold text-white">${totalEstimate.toLocaleString()}</span>
-            </div>
-          </div>
-
           <a
             href={`https://wa.me/923039200750?text=${whatsappMessage}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full h-12 bg-white text-black border border-white hover:bg-black hover:text-white font-sans text-xs font-semibold uppercase tracking-widest flex items-center justify-center transition-colors rounded-[6px]"
+            className="h-11 px-6 bg-black text-white border border-black hover:bg-white hover:text-black font-sans text-xs font-semibold uppercase tracking-widest inline-flex items-center justify-center rounded-[6px] shrink-0 transition-colors"
           >
-            Lock This Price on WhatsApp
+            Request Custom Quote &rarr;
           </a>
         </div>
-      </div>
+      ) : (
+        <>
+          <div className="border border-black rounded-[6px] overflow-x-auto">
+            <table className="w-full text-left text-xs sm:text-sm border-collapse font-sans">
+              <thead>
+                <tr className="bg-black text-white text-[11px] uppercase tracking-wider">
+                  <th className="py-3 px-4">Quantity Tier ({unitWord}s)</th>
+                  {tiers.map((t) => (
+                    <th key={t.label} className="py-3 px-4 text-center">
+                      {t.label}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="bg-white">
+                  <th scope="row" className="py-4 px-4 font-bold text-black bg-[#FAFAFA] border-r border-[#E5E5E5]">
+                    USD / {unitWord} (All-Inclusive)
+                  </th>
+                  {tiers.map((t, idx) => {
+                    const isSelected = activeTier?.label === t.label;
+                    return (
+                      <td
+                        key={t.label}
+                        className={`py-4 px-4 text-center font-bold border-l border-[#E5E5E5] ${
+                          isSelected
+                            ? 'bg-black text-white'
+                            : idx === tiers.length - 1
+                              ? 'bg-[#F5F5F5] text-black'
+                              : 'text-black'
+                        }`}
+                      >
+                        {t.formatted}
+                      </td>
+                    );
+                  })}
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-7 space-y-5">
+              <div>
+                <div className="flex items-center justify-between mb-2 font-sans text-xs">
+                  <label htmlFor="detail-calc-qty" className="uppercase tracking-wider text-black font-semibold">
+                    Select Quantity (No Minimum — 1+ {unitWord})
+                  </label>
+                  <span className="border border-black bg-[#F5F5F5] px-2.5 py-0.5 font-bold text-black rounded-[6px]">
+                    {quantity} {unitWord}(s)
+                  </span>
+                </div>
+                <input
+                  id="detail-calc-qty"
+                  type="range"
+                  min={1}
+                  max={1000}
+                  step={1}
+                  value={quantity}
+                  onChange={(e) => setQuantity(Number(e.target.value))}
+                  className="w-full mono-slider"
+                />
+                <div className="flex justify-between font-sans text-[10px] text-[#525252] uppercase mt-2">
+                  <span>1–20 (Sample / Small)</span>
+                  <span>51–100</span>
+                  <span>201–500</span>
+                  <span>501–1000 (Lowest)</span>
+                </div>
+              </div>
+
+              <div className="border border-[#E5E5E5] bg-[#FAFAFA] p-4 rounded-[6px] grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-sans text-[#525252]">
+                <div><strong className="text-black">100% All-Inclusive:</strong> Fabric, cut &amp; sew, names, numbers, logos, private labelling &amp; packaging.</div>
+                <div><strong className="text-black">Free Express Shipping:</strong> Duty-paid delivery in 4–7 days via DHL, FedEx, or UPS to 50+ countries.</div>
+                <div><strong className="text-black">Sample Policy:</strong> 1 sample made in 10 days at the 1–20 rate—credited in full against your bulk order.</div>
+                <div><strong className="text-black">Payment Terms:</strong> 50% deposit, 50% before dispatch (orders under $500 paid in full upfront).</div>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5 bg-black text-white p-6 sm:p-7 space-y-5 rounded-[6px]">
+              <div className="border-b border-[#525252] pb-4 flex items-end justify-between">
+                <div>
+                  <span className="font-sans text-[10px] uppercase tracking-widest text-[#A3A3A3] block">
+                    All-Inclusive Unit Rate
+                  </span>
+                  <div className="flex items-baseline gap-2 mt-1">
+                    <span className="font-sans text-3xl sm:text-4xl font-bold text-white">
+                      ${unitPrice.toFixed(2)}
+                    </span>
+                    <span className="font-sans text-xs text-[#A3A3A3] uppercase">/ {unitWord}</span>
+                  </div>
+                </div>
+                <span className="font-sans text-[10px] border border-white px-2 py-0.5 uppercase rounded-[6px]">
+                  Free Duty-Paid Express
+                </span>
+              </div>
+
+              <div className="space-y-2.5 font-sans text-xs">
+                <div className="flex justify-between">
+                  <span className="text-[#A3A3A3]">Active Bracket:</span>
+                  <span className="text-white">{activeTier?.label} {unitWord}s</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-[#A3A3A3]">Mockup &amp; Setup:</span>
+                  <span className="text-white">Free (24–48h, Unlimited Edits)</span>
+                </div>
+                <div className="flex justify-between">
+                  <span className="text-[#A3A3A3]">Sample / Bulk Lead:</span>
+                  <span className="text-white">10 Days / 15–25 Days</span>
+                </div>
+                <div className="flex justify-between pt-3 border-t border-[#525252] text-sm">
+                  <span className="text-[#D4D4D4] uppercase">Total ({quantity} {unitWord}s):</span>
+                  <span className="font-bold text-white">${totalEstimate.toLocaleString()}</span>
+                </div>
+              </div>
+
+              <a
+                href={`https://wa.me/923039200750?text=${whatsappMessage}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full h-12 bg-white text-black border border-white hover:bg-black hover:text-white font-sans text-xs font-semibold uppercase tracking-widest flex items-center justify-center transition-colors rounded-[6px]"
+              >
+                Lock Quote on WhatsApp (30d Valid)
+              </a>
+            </div>
+          </div>
+        </>
+      )}
     </section>
   );
 }

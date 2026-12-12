@@ -6,7 +6,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Rec League Soccer Uniforms (Ages U6 to U18)',
       desc: '150 GSM micro-interlock fabric paired with flatlock interior seams and heavy drawstring shorts built to wash clean every weekend.',
-      bullets: ['Machine-washable stain-resistant knit', 'Youth YXS through YXL sizing', 'Pre-numbered player sets', '10-kit low minimum order'],
+      bullets: ['Machine-washable stain-resistant knit', 'Youth YXS through YXL sizing', 'Pre-numbered player sets', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'High School Varsity & JV Soccer Kits (NFHS Compliant)',
@@ -34,7 +34,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Rec Basketball Uniforms (YXS to YXL)',
       desc: 'Breathable 160 GSM open-cell mesh with smooth inner finish that stays cool on court floors.',
-      bullets: ['Lightweight breathable poly-mesh', 'Triple-stitched drawstring shorts', 'Youth YXS through YXL sizing', '10-set minimum order'],
+      bullets: ['Lightweight breathable poly-mesh', 'Triple-stitched drawstring shorts', 'Youth YXS through YXL sizing', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'High School Varsity & JV Basketball (NFHS Compliant)',
@@ -44,7 +44,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'AAU Circuit & Travel Tournament Basketball Kits',
       desc: 'Reversible two-layer practice and tournament sets built for back-to-back weekend games.',
-      bullets: ['Dual-layer reversible scrimmage sets', 'Reinforced neckline & armholes', '10–12 day factory production', 'Express DDP USA air shipping'],
+      bullets: ['Dual-layer reversible scrimmage sets', 'Reinforced neckline & armholes', '15–25 days bulk • 10 days sample', 'Free express duty-paid shipping (4–7 days)'],
     },
     womens: {
       title: "Women's & Girls' Basketball Uniforms",
@@ -62,7 +62,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth Tackle Football Uniforms (Pad-Ready Cuts)',
       desc: '240 GSM interlock jerseys graded over youth shoulder pads paired with slotted elastic waist pants.',
-      bullets: ['Generous sleeve cuff over pads', 'Bar-tacked V-neck gussets', 'Integrated or slotted pad pants', '10-set minimum order'],
+      bullets: ['Generous sleeve cuff over pads', 'Bar-tacked V-neck gussets', 'Integrated or slotted pad pants', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'Varsity & JV Football Jerseys (NFHS Rule 1-5)',
@@ -90,7 +90,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Junior Rugby Kits',
       desc: '260 GSM interlock jerseys that protect young players in tackles without weighing down open-field runs.',
-      bullets: ['Reinforced collar loops', 'Elasticated ripstop rugby shorts', 'Youth YXS to YXL sizing', '10-kit minimum order'],
+      bullets: ['Reinforced collar loops', 'Elasticated ripstop rugby shorts', 'Youth YXS to YXL sizing', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'High School & Collegiate Rugby Uniforms',
@@ -100,7 +100,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Men’s & Women’s Senior Club Rugby Kits',
       desc: 'Tackle-resistant sublimated kits engineered to endure rucks, mauls, and weekly mud washes.',
-      bullets: ['Silicone grip hem option', 'Sublimated sponsor & crest art', 'Single-piece reorder archive', 'DDP delivery to USA, UK & AU'],
+      bullets: ['Silicone grip hem option', 'Sublimated sponsor & crest art', 'Zero-minimum single-piece reorders', 'DDP delivery to USA, UK & AU'],
     },
     womens: {
       title: "Women's Rugby & Sevens Match Kits",
@@ -118,7 +118,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Club Wrestling Singlets',
       desc: '260–280 GSM 4-way stretch poly-lycra with soft flatlock interior seams and non-pinch leg bands.',
-      bullets: ['Zero-chafe 6-thread flatlock seams', 'Non-slip silicone leg grippers', 'Sublimated ink never cracks', '10-piece minimum order'],
+      bullets: ['Zero-chafe 6-thread flatlock seams', 'Non-slip silicone leg grippers', 'Sublimated ink never cracks', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'High School & College Singlets (NFHS Compliant)',
@@ -128,7 +128,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Two-Piece Fight Gear & Travel Sets',
       desc: 'Tight-fit compression rash guards paired with pocketless fight shorts and internal waist drawstrings.',
-      bullets: ['Sanctioned 2-piece uniform option', 'Anti-slip silicone hem on tops', 'Matching warm-up hoodies & bags', '10–12 day production'],
+      bullets: ['Sanctioned 2-piece uniform option', 'Anti-slip silicone hem on tops', 'Matching warm-up hoodies & bags', '15–25 days bulk • 10 days sample'],
     },
     womens: {
       title: "Women's & Girls' Freestyle Singlets",
@@ -146,7 +146,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Junior & Academy Cricket Kits',
       desc: 'Lightweight 150 GSM UPF-shielded shirts and track trousers built for weekend outdoor innings.',
-      bullets: ['Breathable 150 GSM dry-fit knit', 'UPF sun-shielded outdoor weave', 'Youth sizing YXS–YXL', '10-kit minimum order'],
+      bullets: ['Breathable 150 GSM dry-fit knit', 'UPF sun-shielded outdoor weave', 'Youth sizing YXS–YXL', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'Club T20 Coloured Kits & ODI Sets',
@@ -174,7 +174,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Little League & Youth Travel Baseball Sets',
       desc: 'Easy-wash 200 GSM double-knit jerseys and piped pants engineered for dirt slides and weekend tournaments.',
-      bullets: ['2-button or full-button plackets', 'Stain-release double-knit poly', 'Youth YXS to YXL sizing', '10-set minimum order'],
+      bullets: ['2-button or full-button plackets', 'Stain-release double-knit poly', 'Youth YXS to YXL sizing', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'High School Varsity Full-Button & Tackle Twill',
@@ -202,7 +202,7 @@ const BUYER_CONTENT = {
     youth: {
       title: '8U–14U Youth Fastpitch Softball Uniforms',
       desc: 'Lightweight 180 GSM quick-dry racerbacks and two-button jerseys paired with durable sliding shorts.',
-      bullets: ['8U, 10U, 12U, 14U graded fits', 'Two-button & V-neck options', 'Dirt-resistant polyester knit', '10-set minimum order'],
+      bullets: ['8U, 10U, 12U, 14U graded fits', 'Two-button & V-neck options', 'Dirt-resistant polyester knit', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'High School Varsity Fastpitch Uniforms',
@@ -212,7 +212,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Tournament Travel Softball Packages',
       desc: 'Mix home jerseys, alternate racerbacks, visors, and team gear bags in one cohesive dye batch.',
-      bullets: ['Matching visors & headbands', 'Zero-fade 4K dye sublimation', '10–12 day factory production', 'DDP air shipping to USA'],
+      bullets: ['Matching visors & headbands', 'Zero-fade 4K dye sublimation', '15–25 days bulk • 10 days sample', 'Free express duty-paid shipping (4–7 days)'],
     },
     womens: {
       title: "Women's Collegiate & Adult Slowpitch Kits",
@@ -230,7 +230,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth & Club Volleyball Uniforms',
       desc: '180 GSM 4-way stretch interlock tops with breathable underarm zones and matching spandex shorts.',
-      bullets: ['Sleeveless & cap-sleeve cuts', 'Flatlock seams prevent floor chafe', 'Youth sizing YXS–YXL', '10-set minimum order'],
+      bullets: ['Sleeveless & cap-sleeve cuts', 'Flatlock seams prevent floor chafe', 'Youth sizing YXS–YXL', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'Varsity & USAV Libero Jersey Sets',
@@ -240,7 +240,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Travel Volleyball & Beach Apparel',
       desc: 'Full tournament kits including warm-up pullovers, knee-pad friendly shorts, and team backpacks.',
-      bullets: ['Overhead spike shoulder flex', 'Zero-peel sublimated graphics', '10–12 day factory turnaround', 'Express DDP USA delivery'],
+      bullets: ['Overhead spike shoulder flex', 'Zero-peel sublimated graphics', '15–25 days bulk • 10 days sample', 'Free express duty-paid shipping (4–7 days)'],
     },
     womens: {
       title: "Women's & Girls' Athletic Volleyball Cuts",
@@ -258,7 +258,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth Ice Hockey Sweaters & Socks',
       desc: '220–250 GSM heavyweight pro-knit jerseys sized cleanly over youth chest protectors and elbow pads.',
-      bullets: ['Pad-ready oversized shoulder cut', 'Double-layer elbow reinforcement', 'Matched sublimated knit socks', '10-piece minimum order'],
+      bullets: ['Pad-ready oversized shoulder cut', 'Double-layer elbow reinforcement', 'Matched sublimated knit socks', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'Varsity & Travel Club Hockey Jerseys',
@@ -268,7 +268,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Senior League & Beer-League Custom Sets',
       desc: 'Full home and away hockey jerseys with custom shoulder patches, captain letters, and player numbers.',
-      bullets: ['Captain "C" & "A" twill letters', 'Reinforced double-ply yokes', '10–12 day production', 'DDP express delivery'],
+      bullets: ['Captain "C" & "A" twill letters', 'Reinforced double-ply yokes', '15–25 days bulk • 10 days sample', 'Free express duty-paid shipping (4–7 days)'],
     },
     womens: {
       title: "Women's & Girls' Ice Hockey & Goalie Cuts",
@@ -286,7 +286,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth Lacrosse Jerseys & Reversible Pinnies',
       desc: '160–180 GSM breathable pinhole mesh pinnies and practice sets designed to clear shoulder pads easily.',
-      bullets: ['Dual-layer reversible pinnies', 'Wide shoulder pad armholes', 'Youth YXS to YXL sizing', '10-set minimum order'],
+      bullets: ['Dual-layer reversible pinnies', 'Wide shoulder pad armholes', 'Youth YXS to YXL sizing', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'High School Men’s & Women’s Lacrosse Kits',
@@ -296,7 +296,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Travel & Showcase Tournament Pinnies',
       desc: 'Fast-turnaround reversible sublimated pinnies and shooter shirts for summer showcase events.',
-      bullets: ['12-hour free digital mockup', 'Two-sided full-bleed graphics', 'Matched team duffel bags', 'DDP air express shipping'],
+      bullets: ['Free 24–48h digital mockup', 'Two-sided full-bleed graphics', 'Matched team duffel bags', 'Free express duty-paid shipping (4–7 days)'],
     },
     womens: {
       title: "Women's Lacrosse Racerbacks & Skorts",
@@ -314,7 +314,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'Youth NFL Flag & Rec League Sets',
       desc: '180 GSM smooth interlock jerseys with tucked or fitted hems that stay clear of flag belts.',
-      bullets: ['Zero-snag fitted jersey cut', 'Pocketless game shorts included', 'Youth YXS to YXL sizing', '10-set minimum order'],
+      bullets: ['Zero-snag fitted jersey cut', 'Pocketless game shorts included', 'Youth YXS to YXL sizing', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'Girls High School Flag Football Uniforms',
@@ -342,7 +342,7 @@ const BUYER_CONTENT = {
     youth: {
       title: 'High School & Collegiate Esports Jerseys',
       desc: '160 GSM cool-touch anti-snag interlock jerseys with school crests, gamertags, and sponsor zones.',
-      bullets: ['Individual gamertags included', 'Anti-snag cooling micro-mesh', 'Youth & adult XS–5XL sizing', '10-piece minimum order'],
+      bullets: ['Individual gamertags included', 'Anti-snag cooling micro-mesh', 'Youth & adult XS–5XL sizing', 'No minimum order — order 1+ piece'],
     },
     highSchool: {
       title: 'Pro Tournament & LAN Event Teamwear',
@@ -352,7 +352,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Streamer Hoodies, Sleeves & Arm Compression',
       desc: 'Complete organization merch drops including sublimated arm sleeves, zip hoodies, and player jerseys.',
-      bullets: ['Sublimated gaming arm sleeves', 'Heavyweight team zip hoodies', '10–12 day production', 'Worldwide courier shipping'],
+      bullets: ['Sublimated gaming arm sleeves', 'Heavyweight team zip hoodies', '15–25 days bulk • 10 days sample', 'Free express shipping across 50+ countries'],
     },
     womens: {
       title: "Women's & Unisex Esports Apparel",
@@ -372,7 +372,7 @@ const DEFAULT_BUYER_CONTENT = {
   youth: {
     title: 'Youth & Rec League Uniforms',
     desc: 'Lightweight 160 GSM knit with reinforced collar seams built to survive grass stains and weekly washes.',
-    bullets: ['Youth YXS to YXL sizing', 'Stain-resistant interlock polyester', 'Pre-numbered player sets', '10-set minimum order'],
+    bullets: ['Youth YXS to YXL sizing', 'Stain-resistant interlock polyester', 'Pre-numbered player sets', 'No minimum order — order 1+ piece'],
   },
   highSchool: {
     title: 'High School Varsity & JV Teamwear (NFHS Compliant)',

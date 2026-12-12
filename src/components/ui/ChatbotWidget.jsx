@@ -14,7 +14,7 @@ const cannedFaq = [
   { q: 'basketball', a: <>Browse kits at <Link to="/custom-basketball-uniforms" className="underline font-semibold">Basketball</Link>.</> },
   { q: 'hockey', a: <>Browse kits at <Link to="/custom-ice-hockey-uniforms" className="underline font-semibold">Ice Hockey</Link>.</> },
   { q: 'rugby', a: <>Browse kits at <Link to="/custom-rugby-uniforms" className="underline font-semibold">Rugby</Link>.</> },
-  { q: 'shipping', a: <>DDP air delivery to USA in 4-6 business days with all import duties paid. See <Link to="/contact" className="underline font-semibold">Contact</Link>.</> },
+  { q: 'shipping', a: <>Free express shipping in 4–7 days via DHL, FedEx or UPS across 50+ countries (duty paid). See <Link to="/shipping" className="underline font-semibold">Shipping</Link>.</> },
   { q: 'size', a: <>Sizes Youth YXS-YXL and Adult XS-5XL. Custom sizing available via <Link to="/custom" className="underline font-semibold">Custom</Link>.</> },
 ];
 
@@ -51,8 +51,8 @@ function answerFor(text) {
         Factory Desk Assistant. Ask about:
         <ul className="list-disc ml-4 mt-2 text-xs space-y-1">
           <li>Football / Soccer / Rugby</li>
-          <li>Shipping (DDP USA)</li>
-          <li>Minimum order (10 sets)</li>
+          <li>Shipping (Free Express)</li>
+          <li>No minimum order (1+ pc)</li>
         </ul>
       </>
     ),

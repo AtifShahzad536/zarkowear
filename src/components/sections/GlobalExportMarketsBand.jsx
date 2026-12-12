@@ -2,7 +2,7 @@ import React from 'react';
 
 const EXPORT_MARKETS = [
   { code: 'US', flag: '/images/flags/us.svg', name: 'United States', note: 'DDP Air Express' },
-  { code: 'UK', flag: '/images/flags/gb.svg', name: 'United Kingdom', note: '3–5 Days Courier' },
+  { code: 'UK', flag: '/images/flags/gb.svg', name: 'United Kingdom', note: '4–7 Days Free Express' },
   { code: 'DE', flag: '/images/flags/de.svg', name: 'Germany', note: 'Club & League Direct' },
   { code: 'FR', flag: '/images/flags/fr.svg', name: 'France', note: 'Private Label OEM' },
   { code: 'NL', flag: '/images/flags/nl.svg', name: 'Netherlands', note: 'Teamwear Wholesale' },

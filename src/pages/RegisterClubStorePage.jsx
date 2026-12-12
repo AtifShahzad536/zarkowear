@@ -19,17 +19,19 @@ const SPORTS_LINES = [
 ];
 
 const VOLUME_TIERS = [
-  '10–49 sets / year (Club Starter)',
-  '50–149 sets / year (Multi-Team Club)',
-  '150–499 sets / year (League / Regional Store)',
-  '500+ sets / year (Wholesale Store Account)',
+  '1–20 pcs (No Minimum / Sample or Small Roster)',
+  '21–50 pcs (Team Roster)',
+  '51–100 pcs (Multi-Team Club)',
+  '101–200 pcs (School / Program)',
+  '201–500 pcs (League / Regional Store)',
+  '501–1000+ pcs (Wholesale Store Account)',
 ];
 
 const DISCOUNT_TABLE = [
-  { volume: '10 – 49 Sets', rate: 'Direct Club Pricing', notes: 'Custom rate discussed with your quote • Full Youth YXS–4XL mix' },
-  { volume: '50 – 149 Sets', rate: 'Multi-Team Partner Rate', notes: 'Priority cutting queue + locked Pantone dye profile' },
-  { volume: '150 – 499 Sets', rate: 'League & Store Account', notes: 'Dedicated account lead + free fabric swatch book' },
-  { volume: '500+ Sets / Year', rate: 'Wholesale Dealer Contract', notes: 'Custom neck labels, blind drop-ship & PO billing' },
+  { volume: '1 – 20 Pcs', rate: 'Standard Tier 1 Rate', notes: 'No minimum (order even 1 piece); sample fee credited in full against bulk' },
+  { volume: '21 – 50 Pcs', rate: 'Team Bracket (~8.9% off)', notes: 'Full Youth YXS–4XL mix, names, numbers, logos & free express shipping' },
+  { volume: '51 – 200 Pcs', rate: 'Club / Program Tiers', notes: 'Progressive savings (17.4%–21.5% off Tier 1) + private labelling' },
+  { volume: '201 – 1000+ Pcs', rate: 'Wholesale Dealer Tiers', notes: 'Best "From $" rates (~33%–40% off Tier 1) + duty-paid express & 50/50 payment' },
 ];
 
 export default function RegisterClubStorePage() {
@@ -188,16 +190,16 @@ export default function RegisterClubStorePage() {
               <div className="text-xs text-[#525252]">Tailored direct per club &amp; store agreement</div>
             </div>
             <div className="p-5 space-y-1">
-              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">10 Sets</div>
-              <div className="text-xs text-[#525252]">Minimum order across any youth or adult sizes</div>
+              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">No Minimum</div>
+              <div className="text-xs text-[#525252]">Order 1+ piece; reorders also zero minimum</div>
             </div>
             <div className="p-5 space-y-1">
-              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">12 Hours</div>
-              <div className="text-xs text-[#525252]">Priority digital mockup turnaround</div>
+              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">24–48 Hours</div>
+              <div className="text-xs text-[#525252]">Free mockup with unlimited revisions &amp; $0 fees</div>
             </div>
             <div className="p-5 space-y-1">
-              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">DDP Air</div>
-              <div className="text-xs text-[#525252]">Pre-paid customs direct to club or store</div>
+              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">Free Express</div>
+              <div className="text-xs text-[#525252]">Duty-paid 4–7d delivery via DHL, FedEx or UPS</div>
             </div>
           </div>
         </div>
@@ -288,7 +290,7 @@ export default function RegisterClubStorePage() {
                   Thank you, <strong className="text-black">{submittedRecord.contactName}</strong>. Your{' '}
                   <strong className="text-black">{submittedRecord.accountType}</strong> application for{' '}
                   <strong className="text-black">{submittedRecord.orgName}</strong> ({submittedRecord.annualVolume}) has been routed to our B2B wholesale desk. Expect your rate sheet and partner discount code at{' '}
-                  <span className="text-black font-semibold">{submittedRecord.email}</span> within 12 hours.
+                  <span className="text-black font-semibold">{submittedRecord.email}</span> within 24–48 hours.
                 </p>
 
                 <div className="flex flex-wrap gap-3 pt-2">

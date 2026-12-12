@@ -8,33 +8,33 @@ const METHODS = [
     bestFor: 'All-over patterns, gradients, unlimited team logos, names & numbers',
     feel: 'Zero hand-feel — ink fuses directly into polyester yarn',
     durability: 'Will not peel, crack, or flake across season washes',
-    moq: '10 sets per design (zero per-colour screen setup fees)',
+    moq: 'No minimum (1+ piece; zero design or setup fees)',
   },
   {
     name: 'Stitched Tackle Twill',
     bestFor: 'Classic varsity football, baseball, and ice hockey lettering',
     feel: 'Raised stitched twill layers on heavy 240–280 GSM shells',
     durability: 'Zig-zag stitched borders engineered for tackle abrasion',
-    moq: '10 sets per design',
+    moq: 'No minimum (1+ piece; zero-minimum reorders)',
   },
   {
     name: '3D Embroidery & Patches',
     bestFor: 'Team crests, caps, coach polos, fleece hoodies, and tracksuits',
     feel: 'Textured raised thread or woven crest patch',
     durability: 'High-density backing prevents puckering on cotton or poly blends',
-    moq: '10 pieces per style',
+    moq: 'No minimum (1+ piece; zero-minimum reorders)',
   },
   {
     name: 'Screen Printing',
     bestFor: 'Cotton/poly practice tees, event shirts, and simple 1–2 colour prints',
     feel: 'Soft-hand or plastisol surface print',
     durability: 'Cured for athletic wash cycles',
-    moq: '10 pieces per design',
+    moq: 'No minimum (1+ piece; zero-minimum reorders)',
   },
 ];
 
 const WORKFLOW = [
-  { step: '01', title: 'Artwork & Pantone Check', desc: 'Send your crest (AI, PDF, EPS, or PNG) and team colours. We return a digital proof in 12 hours.' },
+  { step: '01', title: 'Artwork & Pantone Check', desc: 'Send your crest (AI, PDF, EPS, or PNG) and team colours. Receive a free digital mockup within 24–48 hours with unlimited revisions and no design or setup fees.' },
   { step: '02', title: 'High-Res Transfer Print', desc: 'Approved panels are printed onto transfer paper using high-density sublimation inks.' },
   { step: '03', title: '400°F Heat Infusion', desc: 'Heat-press rollers convert ink into gas so colour bonds permanently inside the polyester fibers.' },
   { step: '04', title: 'Cut, Sew & Roster QC', desc: 'Laser-cut panels are stitched, checked against your player list, and packed for DDP air dispatch.' },
@@ -182,7 +182,7 @@ export default function SublimationSportswearPage() {
             <p className="text-xs sm:text-sm text-[#525252]">
               Explore <Link to="/custom-soccer-uniforms" className="underline text-black">custom soccer uniforms</Link>,{' '}
               <Link to="/custom-basketball-uniforms" className="underline text-black">basketball sets</Link>, or{' '}
-              <Link to="/custom-football-uniforms" className="underline text-black">football uniforms</Link>, or send your crest for a 12-hour proof.
+              <Link to="/custom-football-uniforms" className="underline text-black">football uniforms</Link>, or send your crest for a free 24–48h proof.
             </p>
           </div>
           <Link

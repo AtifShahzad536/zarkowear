@@ -8,88 +8,104 @@ const FALLBACK_ARTICLES = {
     title: 'Average Cost of Basketball Uniforms for Local Teams',
     seoTitle: 'Average Cost of Basketball Uniforms for Teams | ZARKO',
     metaDescription:
-      'Compare average cost of basketball uniforms for youth, high school & local teams ($36.99-$99.99). Bulk tiers, 10-set MOQ & factory-direct US quotes.',
+      'Compare 6-tier basketball uniform costs: uniform sets from $20.19, reversible sets from $26.49, no minimum order (1+ pc) & free express duty-paid shipping.',
     slug: 'basketball-uniform-cost-for-local-teams',
     author: 'Zarko Sportswear Editorial',
     image: '/images/hero/zarko-hero-basketball-jersey.webp',
     coverImageAlt: 'Custom sublimated basketball jersey for high school and AAU local teams',
     datePublished: '2026-12-06',
-    dateModified: '2026-12-08',
+    dateModified: '2026-12-10',
     excerpt:
-      'Compare the average cost of basketball uniforms for youth rec leagues, high school varsity, and local AAU clubs with factory-direct bulk tiers.',
+      'Compare 6-tier factory-direct basketball uniform costs for youth rec leagues, high school varsity, and local AAU clubs with no minimum order and all-inclusive shipping.',
     content: `
       <h2>What Is the Average Cost of Basketball Uniforms for a Local Team?</h2>
-      <p>The average cost of basketball uniforms for a US local team ranges from <strong>$36.99 to $44.99</strong> for a standalone sublimated jersey and <strong>$59.99 to $69.99</strong> per player for a matched jersey-and-shorts game set, scaling to <strong>$89.99–$99.99</strong> for dual-layer reversible AAU tournament uniforms.</p>
-      <p>Ordering <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">custom basketball jerseys</a> and <a href="/products" class="underline font-semibold text-black">custom uniforms</a> directly from our Sialkot factory eliminates domestic distributor markups and includes unlimited team crests, player names, and numbers with zero screen setup charges.</p>
+      <p>The factory-direct all-inclusive cost of basketball uniforms for a local team scales across six quantity tiers (from <strong>1–20 pieces</strong> up to <strong>501–1000 pieces</strong>): complete Round-Neck or V-Neck Basketball Uniform Sets range from <strong>$33.54</strong> (1–20 pcs) down to <strong>$20.19 per set</strong> (501–1000 pcs), while Dual-Layer Reversible Uniform Sets run <strong>$43.98 down to $26.49 per set</strong>.</p>
+      <p>Ordering <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">custom basketball jerseys</a> and <a href="/products" class="underline font-semibold text-black">custom uniforms</a> directly from our Sialkot factory carries <strong>no minimum order quantity</strong> (order even 1 piece, with zero minimum on reorders) and is 100% all-inclusive: fabric, cut and sew, names, numbers, logos, private labelling, packaging, free express shipping (4–7 days via DHL/FedEx/UPS across 50+ countries), and import duty.</p>
       <h2>What Drives Basketball Uniform Cost per Player?</h2>
       <ul>
-        <li><strong>Single-Layer vs. Reversible Mesh:</strong> 180 GSM single-layer jerseys keep youth &amp; rec budgets low, while dual-layer 150 GSM reversible sets give AAU teams two full colourways in one kit.</li>
-        <li><strong>Sublimation vs. Stitched Tackle Twill:</strong> 4K full-dye sublimation bonds artwork permanently at base price; stitched multi-layer tackle twill adds heavy pro texture for varsity rosters (+$6.50/unit).</li>
-        <li><strong>Roster Quantity &amp; DDP Air Freight:</strong> Orders start at a 10-set MOQ (mixing Youth YXS–YXL and Adult XS–4XL freely) and unlock steeper bulk discounts at 25, 51, and 101+ sets with all US import duties pre-paid.</li>
+        <li><strong>Single-Layer Uniform Sets vs. Reversible Sets:</strong> Standard Round/V-Neck Game Sets ($20.19–$33.54) serve youth &amp; school budgets cleanly, while Dual-Layer Reversible Kits ($26.49–$43.98) combine Home and Away looks in one reversible uniform.</li>
+        <li><strong>Decoration &amp; Zero Setup Fees:</strong> Names, numbers, logos, private labelling, and free digital mockups (within 24–48 hours with unlimited revisions) carry zero design or setup fees.</li>
+        <li><strong>Samples, Bulk Lead Time &amp; Payment Terms:</strong> Order 1 sample at the 1–20 piece price (10-day production, credited in full against your bulk order), bulk production runs 15–25 days after mockup approval, payment is 50% deposit / 50% before dispatch (orders under $500 paid in full upfront), and quotes stay valid 30 days.</li>
       </ul>
-      <p>Compare styles across our <a href="/products" class="underline font-semibold text-black">team custom uniforms</a> catalog or configure colours live on our <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">basketball jersey supplier</a> page.</p>
+      <p>Compare styles across our <a href="/products" class="underline font-semibold text-black">team custom uniforms</a> catalog or view live 6-tier tables on our <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">basketball jersey supplier</a> page.</p>
     `,
   },
   'custom-team-uniform-cost-guide-2026': {
     title: 'Custom Team Uniform Cost Guide 2026',
     seoTitle: 'Custom Team Uniform Cost Guide 2026 | ZARKO',
     metaDescription:
-      'Transparent breakdown of custom team uniform pricing from Sialkot direct to the USA, covering sublimation, tackle twill, MOQs, and DDP shipping.',
+      'Transparent 6-tier custom team uniform pricing from Sialkot: no minimum order (1+ pc), all-inclusive fabric, decoration, free express shipping & duty paid.',
     slug: 'custom-team-uniform-cost-guide-2026',
     author: 'Zarko Sportswear Editorial',
     image: '/images/hero/zarko-hero-football-jersey.webp',
     coverImageAlt: 'Custom sublimated football jersey manufactured by Zarko Sportswear',
     datePublished: '2026-11-29',
-    dateModified: '2026-11-29',
-    excerpt: 'Transparent breakdown of factory-direct uniform manufacturing costs with DDP air shipping included.',
+    dateModified: '2026-12-10',
+    excerpt: 'Transparent 6-tier factory-direct uniform manufacturing costs with no minimum order and all-inclusive express duty-paid shipping.',
     content: `
       <h2>How Much Do Custom Team Uniforms Cost?</h2>
-      <p>When teams order directly from our factory in Sialkot with Delivered Duty Paid (DDP) terms, distributor markups and surprise import brokerage fees are removed. Dye-sublimation quotes include full colour artwork, player numbers, and roster names with zero screen setup charges.</p>
-      <h2>Standard Minimums &amp; Lead Times</h2>
-      <p>Factory minimum is 10 sets per custom design, digital mockups are completed within 12 hours, and bulk production finishes in 10–12 business days before air courier dispatch.</p>
+      <p>All Zarko Sportswear prices are all-inclusive: fabric, cut and sew, full decoration with names, numbers and logos, private labelling, packaging, free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries), and import duty included. There are no separate freight, duty, design, or setup charges.</p>
+      <h2>No Minimum Order &amp; Production Terms</h2>
+      <p>There is no minimum order—order one piece if that is all you need, and reorders also carry zero minimum. Volume discounts run across six tiers (1–20, 21–50, 51–100, 101–200, 201–500, and 501–1000 pieces). Free digital mockups arrive in 24–48 hours with unlimited revisions. Samples finish in 10 days (1–20 price, credited in full against bulk), bulk production runs 15–25 days after mockup approval, and payment is 50% deposit / 50% before dispatch (orders under $500 upfront; quote valid 30 days).</p>
     `,
   },
 };
 
 const BASKETBALL_COST_TIERS = [
   {
-    program: 'Youth / Local Rec Jersey Only',
-    spec: '160–180 GSM Open-Cell Mesh • Sublimated Names & Numbers',
-    t1: '$44.99',
-    t2: '$42.99',
-    t3: '$39.99',
-    t4: '$36.99',
+    program: 'Basketball Practice T-Shirts',
+    spec: 'Lightweight Performance Knit • Names, Numbers & Logos Included',
+    t1: '$15.31',
+    t2: '$13.95',
+    t3: '$12.65',
+    t4: '$12.02',
+    t5: '$10.27',
+    t6: '$9.21',
   },
   {
-    program: 'High School / Men’s Game Set',
-    spec: 'Single-Layer Pro Mesh Top + 2-Inch Drawstring Shorts',
-    t1: '$69.99',
-    t2: '$64.99',
-    t3: '$62.99',
-    t4: '$59.99',
+    program: 'Basketball Performance Shorts',
+    spec: '2-Inch Waistband & Drawstring • All-Inclusive Pricing',
+    t1: '$19.25',
+    t2: '$17.54',
+    t3: '$15.90',
+    t4: '$15.11',
+    t5: '$12.92',
+    t6: '$11.59',
   },
   {
-    program: 'Pro / AAU Dual-Layer Reversible Set',
-    spec: 'Home & Away Two-Side Sublimated 150 GSM Air Mesh',
-    t1: '$99.99',
-    t2: '$94.99',
-    t3: '$92.99',
-    t4: '$89.99',
+    program: 'Round / V-Neck Basketball Uniform Set',
+    spec: 'Full Game Jersey + Shorts • Youth YXS–4XL Mix',
+    t1: '$33.54',
+    t2: '$30.56',
+    t3: '$27.72',
+    t4: '$26.33',
+    t5: '$22.52',
+    t6: '$20.19',
+  },
+  {
+    program: 'Dual-Layer Reversible Uniform Set',
+    spec: 'Two-Side Sublimated Home & Away Kit • No Min Order',
+    t1: '$43.98',
+    t2: '$40.06',
+    t3: '$36.34',
+    t4: '$34.53',
+    t5: '$29.53',
+    t6: '$26.49',
   },
 ];
 
 const BASKETBALL_COST_FAQS = [
   {
     q: 'What is the average cost to outfit a 12-player local basketball team?',
-    a: 'At ZARKO’s factory-direct rate of $69.99 per complete uniform set (10–24 tier), outfitting a 12-player local squad costs ~$839.88 total, or $539.88 if ordering game jerseys only ($44.99/player) with zero art setup fees.',
+    a: 'At ZARKO’s 1–20 piece all-inclusive tier ($33.54 per full Round/V-Neck set), outfitting a 12-player local squad costs $402.48 total—already covering custom names, numbers, crests, private labelling, free express shipping, and import duty with zero setup fees.',
   },
   {
     q: 'Why do reversible AAU basketball uniforms cost more than single-layer sets?',
-    a: 'Reversible basketball sets use two full layers of lightweight breathable mesh sewn cleanly together and printed twice via 4K dye-sublimation—eliminating the need to buy separate Home and Away jerseys.',
+    a: 'Reversible basketball sets ($26.49–$43.98) use two full layers of lightweight breathable mesh sewn cleanly together and printed twice via 4K dye-sublimation—eliminating the need to buy separate Home and Away uniforms.',
   },
   {
-    q: 'Are there extra charges for player names, numbers, or Youth/Adult size mixing?',
-    a: 'No. Individual player names, front and back NFHS-compliant numbers, custom team crests, and mixing Youth YXS–YXL with Adult XS–4XL inside a 10-set order are included in the base rate.',
+    q: 'Are there minimum order limits, setup fees, or extra shipping charges?',
+    a: 'No. Order even 1 piece if needed (zero-minimum reorders), free digital mockups arrive in 24–48 hours with unlimited revisions, and freight plus import duty are included across all six quantity tiers.',
   },
 ];
 
@@ -118,11 +134,12 @@ export default function BlogDetailPage() {
     setNotFound(false);
     getBlogBySlug(slug)
       .then((data) => {
-        if (data && data.title) {
+        if (FALLBACK_ARTICLES[slug]) {
+          setBlog({ ...(data || {}), ...FALLBACK_ARTICLES[slug] });
+          setNotFound(false);
+        } else if (data && data.title) {
           setBlog(data);
           setNotFound(false);
-        } else if (FALLBACK_ARTICLES[slug]) {
-          setBlog(FALLBACK_ARTICLES[slug]);
         } else {
           setNotFound(true);
         }
@@ -179,11 +196,11 @@ export default function BlogDetailPage() {
       : [
           {
             q: 'What is ZARKO’s minimum order quantity for custom teamwear?',
-            a: 'Custom team uniform orders start at 10 sets per design with mixed Youth YXS–YXL and Adult XS–4XL sizing and free 12-hour digital mockups.',
+            a: 'There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum, with free 24–48h digital mockups and zero setup fees.',
           },
           {
-            q: 'How long does production and US DDP air shipping take?',
-            a: 'Manufacturing takes 10–12 business days in Sialkot after proof sign-off, followed by 4–6 business days DDP air courier delivery.',
+            q: 'How long do samples, bulk production, and free express shipping take?',
+            a: 'Samples finish in 10 days (credited in full against bulk), bulk production runs 15–25 days after mockup approval, and free duty-paid express shipping takes 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
           },
         ];
 
@@ -278,10 +295,10 @@ export default function BlogDetailPage() {
           <section className="pt-6 border-t border-[#E5E5E5] space-y-6">
             <div className="space-y-1">
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">
-                Basketball Uniform Cost Breakdown: Youth vs. High School vs. Pro Tiers
+                6-Tier Basketball Uniform Cost Breakdown (All-Inclusive USD)
               </h2>
               <p className="text-xs sm:text-sm text-[#525252]">
-                Factory-direct USD rates with 10-set MOQ, 4K dye-sublimation, and DDP air shipping to US clubs.
+                All prices include fabric, cut &amp; sew, names, numbers, logos, private labelling, packaging, free express shipping (4–7 days), and import duty. No minimum order.
               </p>
             </div>
 
@@ -289,11 +306,13 @@ export default function BlogDetailPage() {
               <table className="w-full text-left text-xs font-sans border-collapse">
                 <thead>
                   <tr className="bg-black text-white uppercase tracking-wider">
-                    <th className="py-3 px-4">Program / Uniform Tier</th>
-                    <th className="py-3 px-4 text-center">10–24 Sets (MOQ)</th>
-                    <th className="py-3 px-4 text-center">25–50 Sets</th>
-                    <th className="py-3 px-4 text-center">51–100 Sets</th>
-                    <th className="py-3 px-4 text-center">101+ Bulk</th>
+                    <th className="py-3 px-4">Uniform Tier / Style</th>
+                    <th className="py-3 px-3 text-center">1–20 pcs</th>
+                    <th className="py-3 px-3 text-center">21–50 pcs</th>
+                    <th className="py-3 px-3 text-center">51–100 pcs</th>
+                    <th className="py-3 px-3 text-center">101–200 pcs</th>
+                    <th className="py-3 px-3 text-center">201–500 pcs</th>
+                    <th className="py-3 px-3 text-center">501–1000 pcs</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#E5E5E5]">
@@ -303,10 +322,12 @@ export default function BlogDetailPage() {
                         <span className="block font-bold text-black">{row.program}</span>
                         <span className="block font-normal text-[#525252] mt-0.5">{row.spec}</span>
                       </th>
-                      <td className="py-3.5 px-4 text-center font-semibold text-black">{row.t1}</td>
-                      <td className="py-3.5 px-4 text-center font-semibold text-black">{row.t2}</td>
-                      <td className="py-3.5 px-4 text-center font-semibold text-black">{row.t3}</td>
-                      <td className="py-3.5 px-4 text-center font-bold text-black bg-[#F5F5F5]">{row.t4}</td>
+                      <td className="py-3.5 px-3 text-center font-semibold text-black">{row.t1}</td>
+                      <td className="py-3.5 px-3 text-center font-semibold text-black">{row.t2}</td>
+                      <td className="py-3.5 px-3 text-center font-semibold text-black">{row.t3}</td>
+                      <td className="py-3.5 px-3 text-center font-semibold text-black">{row.t4}</td>
+                      <td className="py-3.5 px-3 text-center font-semibold text-black">{row.t5}</td>
+                      <td className="py-3.5 px-3 text-center font-bold text-black bg-[#F5F5F5]">{row.t6}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -341,7 +362,7 @@ export default function BlogDetailPage() {
               <Link to="/products" className="underline text-black font-semibold">
                 custom uniforms
               </Link>
-              , or request a free 12-hour digital mockup.
+              , or request a free 24–48h digital mockup with zero setup fees.
             </p>
           </div>
           <Link

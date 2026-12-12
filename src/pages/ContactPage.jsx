@@ -67,7 +67,7 @@ export default function ContactPage() {
     <main className="bg-white min-h-screen text-black border-b border-black">
       <SeoHead
         title="Contact Zarko Sportswear — Factory Quote Desk"
-        description="Message Zarko Sportswear on WhatsApp or email for custom uniform pricing, fabric questions, and 12-hour digital mockups direct from Sialkot."
+        description="Message Zarko Sportswear on WhatsApp or email for no-minimum uniform pricing, fabric specs, and free 24–48h mockups with duty-paid express shipping."
         canonical="https://www.zarkosportswear.com/contact"
         jsonLd={{
           '@context': 'https://schema.org',
@@ -83,7 +83,7 @@ export default function ContactPage() {
             Contact Our Uniform Manufacturing Desk
           </h1>
           <p className="text-sm sm:text-base text-[#525252] mt-3 max-w-xl">
-            Replies within 2–4 hours. Free digital mockups delivered within 12 hours.
+            No minimum order (1+ piece). Free digital mockups delivered in 24–48 hours with unlimited revisions. Quotes valid 30 days.
           </p>
         </div>
       </section>
@@ -144,8 +144,8 @@ export default function ContactPage() {
                   </select>
                 </div>
                 <div>
-                  <label htmlFor="contact-qty" className="block font-sans text-[11px] uppercase mb-1.5">Quantity (Min. 10)</label>
-                  <input id="contact-qty" name="quantity" type="number" min={10} value={formData.quantity} onChange={handleChange} className="w-full h-11 px-3 bg-white border border-black font-sans text-sm focus:outline-none rounded-[6px]" />
+                  <label htmlFor="contact-qty" className="block font-sans text-[11px] uppercase mb-1.5">Quantity (No Minimum)</label>
+                  <input id="contact-qty" name="quantity" type="number" min={1} value={formData.quantity} onChange={handleChange} className="w-full h-11 px-3 bg-white border border-black font-sans text-sm focus:outline-none rounded-[6px]" />
                 </div>
               </div>
 

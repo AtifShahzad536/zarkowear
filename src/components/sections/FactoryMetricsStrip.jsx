@@ -1,10 +1,10 @@
 import React from 'react';
 
 const METRICS = [
-  { value: '10 sets', label: 'Minimum order' },
-  { value: '12 hours', label: 'Free digital mockup' },
-  { value: '10-12 days', label: 'Production time' },
-  { value: 'DDP air', label: 'No duty bill on arrival' },
+  { value: 'No Minimum', label: 'Order from 1 piece (reorders 1+)' },
+  { value: '24–48 hrs', label: 'Free mockup • unlimited edits' },
+  { value: '15–25 days', label: 'Bulk production (10d sample)' },
+  { value: 'Free Express', label: 'Duty paid 4–7d • 50+ countries' },
 ];
 
 export default function FactoryMetricsStrip() {

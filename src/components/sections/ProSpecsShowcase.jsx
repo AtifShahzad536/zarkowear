@@ -44,7 +44,7 @@ const SPEC_CARDS = [
   {
     tag: 'FULL-RANGE SIZING',
     title: "Men's, Women's, Youth. XS to 4XL.",
-    body: "Adult cuts run XS through 4XL alongside Women's athletic silhouettes and Youth YXS through YXL. Free digital mockups arrive within 12 hours with unlimited edits, and cutting starts only after written approval. Custom player measurements carry no extra grading fee.",
+    body: "Adult cuts run XS through 4XL alongside Women's athletic silhouettes and Youth YXS through YXL. Free digital mockups arrive within 24–48 hours with unlimited revisions, no design or setup fees, and cutting starts only after approval.",
     highlighted: false,
     chips: [
       { label: "Men's Cut", dark: false },
