@@ -25,18 +25,16 @@
   <link rel="dns-prefetch" href="https://wear-backend-seven.vercel.app" />
   <link rel="dns-prefetch" href="https://res.cloudinary.com" />
 
-  <!-- LCP Hero Image Preload -->
+  <!-- LCP Hero Image & Brand Logo Preload -->
+  <link rel="preload" as="image" href="/new-logo.webp" type="image/webp" fetchpriority="high" />
   <link rel="preload" as="image" href="/images/hero/zarko-hero-football-jersey.webp" type="image/webp"
     fetchpriority="high" />
 
-  <!-- Fonts: Barlow Condensed + Inter -->
+  <!-- Fonts: Barlow Condensed + Inter (Immediate stylesheet, zero deferred FOUT flash) -->
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
-    media="print" onload="this.media='all'" />
-  <noscript>
-    <link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
-  </noscript>
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
 
   <!-- Primary Meta Tags -->
   <title>Custom Sportswear Manufacturer for US Teams | ZARKO</title>
@@ -166,6 +164,89 @@
 </head>
 
 <body class="bg-white text-black antialiased">
+  <!-- Zero-Flash Monochrome Preloader (covers raw prerendered HTML shell until React + CSS paint) -->
+  <style>
+    #zarko-preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      opacity: 1;
+      transition: opacity 0.25s ease;
+    }
+    #zarko-preloader.is-hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .zarko-loader-brand {
+      font-family: 'Barlow Condensed', Impact, sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #000000;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .zarko-loader-bar {
+      width: 140px;
+      height: 2px;
+      background: #e5e5e5;
+      overflow: hidden;
+      position: relative;
+      border-radius: 2px;
+    }
+    .zarko-loader-bar::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: #000000;
+      animation: zarkoSlide 0.9s ease-in-out infinite;
+    }
+    @keyframes zarkoSlide {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(250%); }
+    }
+  </style>
+  <noscript>
+    <style>#zarko-preloader { display: none !important; }</style>
+  </noscript>
+  <div id="zarko-preloader" aria-hidden="true">
+    <div class="zarko-loader-brand">
+      <img src="/new-logo.webp" alt="" width="34" height="34" style="width:34px;height:34px;object-fit:contain;" />
+      <span>ZARKO</span>
+    </div>
+    <div class="zarko-loader-bar"></div>
+  </div>
+  <script>
+    (function () {
+      var hidden = false;
+      function hidePreloader() {
+        if (hidden) return;
+        hidden = true;
+        var el = document.getElementById('zarko-preloader');
+        if (!el) return;
+        el.classList.add('is-hidden');
+        setTimeout(function () {
+          if (el && el.parentNode) el.parentNode.removeChild(el);
+        }, 280);
+      }
+      window.__hideZarkoPreloader = hidePreloader;
+      // Safety fallback so preloader can never hang
+      window.addEventListener('load', function () {
+        setTimeout(hidePreloader, 1800);
+      });
+      setTimeout(hidePreloader, 4500);
+    })();
+  </script>
+
   <div id="root">
     <!-- Pure Monochrome Static Shell (Zero CLS, Zero Colors) -->
     <style>

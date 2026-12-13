@@ -246,3 +246,11 @@ createRoot(document.getElementById('root')).render(
     </Provider>
   </StrictMode>
 );
+
+if (typeof window !== 'undefined' && typeof window.__hideZarkoPreloader === 'function') {
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      window.__hideZarkoPreloader();
+    });
+  });
+}
