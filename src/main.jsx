@@ -26,7 +26,6 @@ import NotFoundPage from './pages/NotFoundPage.jsx';
 const CustomOrderPage = lazyWithRetry(() => import('./pages/CustomOrderPage.jsx'), 'CustomOrderPage');
 const ContactPage = lazyWithRetry(() => import('./pages/ContactPage.jsx'), 'ContactPage');
 const AboutPage = lazyWithRetry(() => import('./pages/AboutPage.jsx'), 'AboutPage');
-const RegisterClubStorePage = lazyWithRetry(() => import('./pages/RegisterClubStorePage.jsx'), 'RegisterClubStorePage');
 const AdminLayout = lazyWithRetry(() => import('./components/admin/AdminLayout.jsx'), 'AdminLayout');
 const AdminLogin = lazyWithRetry(() => import('./pages/AdminLogin.jsx'), 'AdminLogin');
 const BuilderPage = lazyWithRetry(() => import('./pages/BuilderPage.jsx'), 'BuilderPage');
@@ -78,8 +77,8 @@ const router = createBrowserRouter([
       { path: 'about-us', element: <AboutPage /> },
       { path: 'contact', element: <ContactPage /> },
       { path: 'custom', element: <CustomOrderPage /> },
-      { path: 'register-club-store', element: <RegisterClubStorePage /> },
-      { path: 'register', element: <Navigate to="/register-club-store" replace /> },
+      { path: 'register-club-store', element: <Navigate to="/contact" replace /> },
+      { path: 'register', element: <Navigate to="/contact" replace /> },
       { path: 'detail', element: <ProductDetailView /> },
       { path: 'blogs', element: <BlogsPage /> },
       { path: 'blogs/:slug', element: <BlogDetailPage /> },

@@ -42,7 +42,6 @@ const DEFAULT_COMPANY = [
   { label: 'Free Express Shipping', url: '/shipping' },
   { label: 'New York / Manhattan Supply', url: '/custom-sportswear-new-york' },
   { label: 'Texas, CA, FL & IL Supply', url: '/custom-sportswear-texas' },
-  { label: 'Club & Store Program', url: '/register-club-store' },
   { label: 'B2B Buyer Guides', url: '/blogs' },
   { label: 'FAQ & Payment Terms', url: '/faq' },
   { label: 'About & Contact', url: '/contact' },

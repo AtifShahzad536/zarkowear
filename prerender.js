@@ -54,14 +54,6 @@ const routesData = {
     priority: '0.80',
     changefreq: 'weekly',
   },
-  '/register-club-store': {
-    title: 'Club & Store Wholesale Accounts | ZARKO Sportswear',
-    description: 'Register your school, sports club, or retail store with Zarko Sportswear for 6-tier wholesale pricing, saved colour profiles, and direct factory supply.',
-    canonical: `${BASE_URL}/register-club-store`,
-    h1: 'Club & Store Wholesale Partner Registration',
-    priority: '0.80',
-    changefreq: 'weekly',
-  },
   '/custom': {
     title: 'Order Custom Team Uniforms & Mockups | ZARKO',
     description: 'Submit your sport, colours, logo, and roster size (no minimum order — 1+ pc) for a free 24–48h uniform mockup and free express duty-paid shipping.',
@@ -520,7 +512,7 @@ function buildSharedFooterHtml() {
   return `<div style="display:flex;flex-direction:column;gap:12px;">
           <div><strong>Sports &amp; Categories:</strong> ${categoryLinks}</div>
           <div><strong>USA Regional Supply:</strong> <a href="/custom-sportswear-new-york">New York / Manhattan NY</a> · <a href="/custom-sportswear-texas">Texas</a> · <a href="/custom-sportswear-california">California</a> · <a href="/custom-sportswear-florida">Florida</a> · <a href="/custom-sportswear-illinois">Illinois / Chicago</a></div>
-          <div><strong>Factory &amp; Ordering:</strong> <a href="/">Home</a> · <a href="/products">All Products</a> · <a href="/custom">Start Custom Order</a> · <a href="/builder">3D Builder</a> · <a href="/builder/basketball">3D Basketball</a> · <a href="/builder/soccer">3D Soccer</a> · <a href="/builder/models">3D Templates</a> · <a href="/sportswear-fabrics">Fabrics</a> · <a href="/sublimation-sportswear">Sublimation</a> · <a href="/manufacturing">Manufacturing</a> · <a href="/shipping">Free Express Shipping</a> · <a href="/faq">FAQ</a> · <a href="/register-club-store">Club &amp; Store</a> · <a href="/blogs">Blogs</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
+          <div><strong>Factory &amp; Ordering:</strong> <a href="/">Home</a> · <a href="/products">All Products</a> · <a href="/custom">Start Custom Order</a> · <a href="/builder">3D Builder</a> · <a href="/builder/basketball">3D Basketball</a> · <a href="/builder/soccer">3D Soccer</a> · <a href="/builder/models">3D Templates</a> · <a href="/sportswear-fabrics">Fabrics</a> · <a href="/sublimation-sportswear">Sublimation</a> · <a href="/manufacturing">Manufacturing</a> · <a href="/shipping">Free Express Shipping</a> · <a href="/faq">FAQ</a> · <a href="/blogs">Blogs</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
         </div>`;
 }
 
@@ -622,7 +614,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
       .filter(([r]) => r.startsWith('/blogs/'))
       .map(([r, m]) => `<li><a href="${r}">${escapeHtml(m.h1)}</a></li>`)
       .join('');
-    const infoLinks = ['/products', '/custom', '/builder', '/builder/basketball', '/builder/softball', '/builder/football', '/builder/soccer', '/builder/rugby', '/builder/models', '/sportswear-fabrics', '/sublimation-sportswear', '/manufacturing', '/shipping', '/faq', '/register-club-store', '/custom-sportswear-new-york', '/custom-sportswear-texas', '/custom-sportswear-california', '/custom-sportswear-florida', '/custom-sportswear-illinois', '/about', '/contact', '/blogs', '/privacy-policy', '/terms']
+    const infoLinks = ['/products', '/custom', '/builder', '/builder/basketball', '/builder/softball', '/builder/football', '/builder/soccer', '/builder/rugby', '/builder/models', '/sportswear-fabrics', '/sublimation-sportswear', '/manufacturing', '/shipping', '/faq', '/custom-sportswear-new-york', '/custom-sportswear-texas', '/custom-sportswear-california', '/custom-sportswear-florida', '/custom-sportswear-illinois', '/about', '/contact', '/blogs', '/privacy-policy', '/terms']
       .map((r) => `<li><a href="${r}">${escapeHtml(routesData[r]?.h1 || r)}</a></li>`)
       .join('');
     return `<section class="zarko-shell-kpis">

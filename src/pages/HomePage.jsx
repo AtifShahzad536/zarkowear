@@ -11,7 +11,6 @@ import QualityControlShowcase from '../components/sections/QualityControlShowcas
 import ProSpecsShowcase from '../components/sections/ProSpecsShowcase';
 import FabricSpecTable from '../components/sections/FabricSpecTable';
 import InstagramShowcaseMosaic from '../components/sections/InstagramShowcaseMosaic';
-import ClubStorePartnerBand from '../components/sections/ClubStorePartnerBand';
 import SizeChartSection from '../components/sections/SizeChartSection';
 import StartOrderCalloutBand from '../components/sections/StartOrderCalloutBand';
 import MockupQuoteForm from '../components/sections/MockupQuoteForm';
@@ -40,7 +39,6 @@ export default function HomePage() {
 
   const getSectionData = (key) => (homeSections || []).find((s) => s.sectionKey === key) || null;
   const builderEnabled = homeSettings?.customBuilderEnabled !== false && siteSettings?.systemFeatures?.builder3dEnabled !== false;
-  const clubEnabled = siteSettings?.systemFeatures?.clubRegistrationEnabled !== false;
 
   return (
     <main className="bg-white min-h-screen text-black">
@@ -75,8 +73,6 @@ export default function HomePage() {
       {isSectionVisible('size_chart') && <SizeChartSection onSubmitRoster={() => scrollToQuote('')} />}
 
       {isSectionVisible('gallery_mosaic') && <InstagramShowcaseMosaic />}
-
-      {clubEnabled && isSectionVisible('club_partner_cta') && <ClubStorePartnerBand />}
 
       {isSectionVisible('start_order_cta') && (
         <StartOrderCalloutBand onStartOrder={() => scrollToQuote('')} />

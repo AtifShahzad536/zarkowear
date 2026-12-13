@@ -204,8 +204,13 @@
       "permanent": true
     },
     {
+      "source": "/register-club-store",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
       "source": "/register",
-      "destination": "/register-club-store",
+      "destination": "/contact",
       "permanent": true
     },
     {

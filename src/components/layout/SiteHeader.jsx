@@ -67,7 +67,6 @@ const MEGA_MENU_GROUPS = [
       { label: 'Free Express Shipping', to: '/shipping' },
       { label: 'New York / Manhattan Supply', to: '/custom-sportswear-new-york' },
       { label: 'Texas, CA, FL & IL Supply', to: '/custom-sportswear-california' },
-      { label: 'Club & Store Accounts', to: '/register-club-store' },
       { label: 'Buyer Guides & Cost Blog', to: '/blogs' },
     ],
   },
@@ -150,9 +149,6 @@ export default function SiteHeader() {
           </Link>
           <Link to="/sportswear-fabrics" className="hover:text-[#525252] transition-colors">
             Fabrics
-          </Link>
-          <Link to="/register-club-store" className="hover:text-[#525252] transition-colors">
-            Club &amp; Store
           </Link>
           <Link to="/builder" className="hover:text-[#525252] transition-colors">
             3D Builder
