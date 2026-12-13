@@ -154,6 +154,31 @@
       "permanent": true
     },
     {
+      "source": "/uniform-builder",
+      "destination": "/builder",
+      "permanent": true
+    },
+    {
+      "source": "/uniform-builder/:sport",
+      "destination": "/builder/:sport",
+      "permanent": true
+    },
+    {
+      "source": "/custom-ice-hockey-jerseys",
+      "destination": "/custom-ice-hockey-uniforms",
+      "permanent": true
+    },
+    {
+      "source": "/custom-activewear-manufacturer",
+      "destination": "/custom-gym-fitness-wear",
+      "permanent": true
+    },
+    {
+      "source": "/private-label-low-moq",
+      "destination": "/custom-gym-fitness-wear",
+      "permanent": true
+    },
+    {
       "source": "/oem-private-label-sportswear",
       "destination": "/custom-gym-fitness-wear",
       "permanent": true
@@ -161,11 +186,6 @@
     {
       "source": "/private-label-activewear-low-moq",
       "destination": "/custom-gym-fitness-wear",
-      "permanent": true
-    },
-    {
-      "source": "/custom-sportswear-:state",
-      "destination": "/custom",
       "permanent": true
     },
     {
@@ -291,8 +311,32 @@
       "destination": "/builder/models.html"
     },
     {
+      "source": "/builder/basketball",
+      "destination": "/builder/basketball.html"
+    },
+    {
+      "source": "/builder/softball",
+      "destination": "/builder/softball.html"
+    },
+    {
+      "source": "/builder/football",
+      "destination": "/builder/football.html"
+    },
+    {
+      "source": "/builder/soccer",
+      "destination": "/builder/soccer.html"
+    },
+    {
+      "source": "/builder/rugby",
+      "destination": "/builder/rugby.html"
+    },
+    {
       "source": "/builder/:id+",
       "destination": "/index.html"
+    },
+    {
+      "source": "/blogs/basketball-uniform-cost-for-local-teams",
+      "destination": "/blogs/basketball-uniform-cost-for-local-teams.html"
     },
     {
       "source": "/blogs/why-custom-sportswear-is-essential-for-modern-teams-1",
@@ -309,6 +353,26 @@
     {
       "source": "/blogs/how-zarko-sportswear-delivers-factory",
       "destination": "/blogs/how-zarko-sportswear-delivers-factory.html"
+    },
+    {
+      "source": "/blogs/custom-sportswear-fabrics-gsm-weights-guide",
+      "destination": "/blogs/custom-sportswear-fabrics-gsm-weights-guide.html"
+    },
+    {
+      "source": "/blogs/order-custom-team-uniforms-sialkot-to-usa",
+      "destination": "/blogs/order-custom-team-uniforms-sialkot-to-usa.html"
+    },
+    {
+      "source": "/blogs/sublimation-vs-tackle-twill-vs-screen-printing",
+      "destination": "/blogs/sublimation-vs-tackle-twill-vs-screen-printing.html"
+    },
+    {
+      "source": "/blogs/youth-club-uniform-sizing-chart-roster-guide",
+      "destination": "/blogs/youth-club-uniform-sizing-chart-roster-guide.html"
+    },
+    {
+      "source": "/blogs/launch-private-label-activewear-no-minimum",
+      "destination": "/blogs/launch-private-label-activewear-no-minimum.html"
     },
     {
       "source": "/blogs/:slug+",

@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <script>
-    window.addEventListener('vite:preloadError', function(event) {
+    window.addEventListener('vite:preloadError', function (event) {
       event.preventDefault();
       var key = 'vite_chunk_preload_ts';
       var last = sessionStorage.getItem(key);
@@ -26,7 +26,8 @@
   <link rel="dns-prefetch" href="https://res.cloudinary.com" />
 
   <!-- LCP Hero Image Preload -->
-  <link rel="preload" as="image" href="/images/hero/zarko-hero-football-jersey.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="/images/hero/zarko-hero-football-jersey.webp" type="image/webp"
+    fetchpriority="high" />
 
   <!-- Fonts: Barlow Condensed + Inter -->
   <link rel="stylesheet"
@@ -65,7 +66,8 @@
   <meta property="og:description"
     content="Custom sportswear manufacturer in Sialkot exporting sublimated team uniforms &amp; kits worldwide. No minimum order (1+ pc), 24–48h free mockup &amp; free express shipping." />
   <meta property="og:image" content="https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp" />
-  <meta property="og:image:secure_url" content="https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp" />
+  <meta property="og:image:secure_url"
+    content="https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="900" />
   <meta property="og:image:alt" content="Zarko Sportswear custom factory football jersey" />
@@ -167,30 +169,173 @@
   <div id="root">
     <!-- Pure Monochrome Static Shell (Zero CLS, Zero Colors) -->
     <style>
-      .zarko-shell { display: flex; flex-direction: column; min-height: 100vh; background: #ffffff; color: #000000; font-family: Inter, system-ui, sans-serif; }
-      .zarko-shell a { color: inherit; text-decoration: none; }
-      .zarko-shell a:hover { text-decoration: underline; }
-      .zarko-shell-bar { background: #000000; color: #ffffff; border-bottom: 1px solid #000000; padding: 8px 16px; text-align: center; font-family: Inter, system-ui, sans-serif; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
-      .zarko-shell-header { height: 72px; background: #ffffff; border-bottom: 1px solid #000000; display: flex; align-items: center; justify-content: space-between; padding: 0 32px; gap: 16px; }
-      .zarko-shell-nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
-      .zarko-shell-main { flex: 1; display: grid; grid-template-columns: 1fr; max-width: 1280px; margin: 0 auto; width: 100%; padding: 48px 32px; gap: 28px; box-sizing: border-box; }
-      .zarko-shell-title { font-family: "Barlow Condensed", sans-serif; font-size: clamp(40px, 6vw, 72px); font-weight: 800; line-height: 0.95; text-transform: uppercase; letter-spacing: -0.02em; margin: 0 0 16px 0; }
-      .zarko-shell-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px 18px; margin: 0; padding: 0; list-style: none; font-size: 13px; }
-      .zarko-shell-links a { display: inline-block; padding: 4px 0; border-bottom: 1px solid #e5e5e5; }
-      .zarko-shell-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin: 0; padding: 0; }
-      .zarko-shell-card { border: 1px solid #e5e5e5; border-radius: 6px; padding: 14px; background: #fff; display: flex; flex-direction: column; gap: 8px; }
-      .zarko-shell-card img { width: 100%; height: 180px; object-fit: contain; background: #fafafa; padding: 8px; box-sizing: border-box; }
-      .zarko-shell-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
-      .zarko-shell-kpi { border: 1px solid #000; padding: 14px; border-radius: 6px; background: #fafafa; }
-      .zarko-shell-table { width: 100%; border-collapse: collapse; font-size: 13px; border: 1px solid #e5e5e5; }
-      .zarko-shell-table th, .zarko-shell-table td { border: 1px solid #e5e5e5; padding: 8px 10px; text-align: left; }
-      .zarko-shell-table th { background: #000; color: #fff; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
-      .zarko-shell-footer { border-top: 1px solid #000000; padding: 32px; max-width: 1280px; margin: 0 auto; width: 100%; box-sizing: border-box; font-size: 12px; }
+      .zarko-shell {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        background: #ffffff;
+        color: #000000;
+        font-family: Inter, system-ui, sans-serif;
+      }
+
+      .zarko-shell a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .zarko-shell a:hover {
+        text-decoration: underline;
+      }
+
+      .zarko-shell-bar {
+        background: #000000;
+        color: #ffffff;
+        border-bottom: 1px solid #000000;
+        padding: 8px 16px;
+        text-align: center;
+        font-family: Inter, system-ui, sans-serif;
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .zarko-shell-header {
+        height: 72px;
+        background: #ffffff;
+        border-bottom: 1px solid #000000;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 32px;
+        gap: 16px;
+      }
+
+      .zarko-shell-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .zarko-shell-main {
+        flex: 1;
+        display: grid;
+        grid-template-columns: 1fr;
+        max-width: 1280px;
+        margin: 0 auto;
+        width: 100%;
+        padding: 48px 32px;
+        gap: 28px;
+        box-sizing: border-box;
+      }
+
+      .zarko-shell-title {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: clamp(40px, 6vw, 72px);
+        font-weight: 800;
+        line-height: 0.95;
+        text-transform: uppercase;
+        letter-spacing: -0.02em;
+        margin: 0 0 16px 0;
+      }
+
+      .zarko-shell-links {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 10px 18px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        font-size: 13px;
+      }
+
+      .zarko-shell-links a {
+        display: inline-block;
+        padding: 4px 0;
+        border-bottom: 1px solid #e5e5e5;
+      }
+
+      .zarko-shell-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 16px;
+        margin: 0;
+        padding: 0;
+      }
+
+      .zarko-shell-card {
+        border: 1px solid #e5e5e5;
+        border-radius: 6px;
+        padding: 14px;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .zarko-shell-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: contain;
+        background: #fafafa;
+        padding: 8px;
+        box-sizing: border-box;
+      }
+
+      .zarko-shell-kpis {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 12px;
+      }
+
+      .zarko-shell-kpi {
+        border: 1px solid #000;
+        padding: 14px;
+        border-radius: 6px;
+        background: #fafafa;
+      }
+
+      .zarko-shell-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+        border: 1px solid #e5e5e5;
+      }
+
+      .zarko-shell-table th,
+      .zarko-shell-table td {
+        border: 1px solid #e5e5e5;
+        padding: 8px 10px;
+        text-align: left;
+      }
+
+      .zarko-shell-table th {
+        background: #000;
+        color: #fff;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+
+      .zarko-shell-footer {
+        border-top: 1px solid #000000;
+        padding: 32px;
+        max-width: 1280px;
+        margin: 0 auto;
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 12px;
+      }
     </style>
     <div class="zarko-shell">
-      <div class="zarko-shell-bar">Made in Sialkot. No minimum order (1+ pc) &amp; free express shipping (duty paid).</div>
+      <div class="zarko-shell-bar">Made in Sialkot. No minimum order (1+ pc) &amp; free express shipping (duty paid).
+      </div>
       <header class="zarko-shell-header">
-        <a href="/" style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.06em;">ZARKO</a>
+        <a href="/"
+          style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.06em;">ZARKO</a>
         <nav class="zarko-shell-nav" aria-label="Primary">
           <a href="/products">All Products</a>
           <a href="/custom-football-uniforms">Football</a>
@@ -203,12 +348,16 @@
           <a href="/about">About</a>
           <a href="/register-club-store">Club &amp; Store</a>
         </nav>
-        <a href="/contact" style="font-family: Inter, system-ui, sans-serif; font-size: 11px; text-transform: uppercase; border: 1px solid #000; padding: 8px 14px;">Get a quote</a>
+        <a href="/contact"
+          style="font-family: Inter, system-ui, sans-serif; font-size: 11px; text-transform: uppercase; border: 1px solid #000; padding: 8px 14px;">Get
+          a quote</a>
       </header>
       <main class="zarko-shell-main">
         <div>
           <h1 class="zarko-shell-title">CUSTOM SPORTSWEAR MANUFACTURER FOR TEAMS &amp; CLUBS</h1>
-          <p class="zarko-shell-lead" style="color: #525252; font-size: 16px; max-width: 720px; margin: 0;">Custom uniforms for schools, clubs and brands, ordered direct from our Sialkot factory with no minimum order (1+ piece) and free express duty-paid shipping.</p>
+          <p class="zarko-shell-lead" style="color: #525252; font-size: 16px; max-width: 720px; margin: 0;">Custom
+            uniforms for schools, clubs and brands, ordered direct from our Sialkot factory with no minimum order (1+
+            piece) and free express duty-paid shipping.</p>
         </div>
         <!-- PRERENDER_LINKS -->
       </main>

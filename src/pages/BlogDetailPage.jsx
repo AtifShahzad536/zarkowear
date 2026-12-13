@@ -49,6 +49,122 @@ const FALLBACK_ARTICLES = {
       <p>There is no minimum order—order one piece if that is all you need, and reorders also carry zero minimum. Volume discounts run across six tiers (1–20, 21–50, 51–100, 101–200, 201–500, and 501–1000 pieces). Free digital mockups arrive in 24–48 hours with unlimited revisions. Samples finish in 10 days (1–20 price, credited in full against bulk), bulk production runs 15–25 days after mockup approval, and payment is 50% deposit / 50% before dispatch (orders under $500 upfront; quote valid 30 days).</p>
     `,
   },
+  'custom-sportswear-fabrics-gsm-weights-guide': {
+    title: 'Complete Guide to Custom Sportswear Fabrics & GSM Weights',
+    seoTitle: 'Custom Sportswear Fabrics & GSM Weights Guide | ZARKO',
+    metaDescription: 'Compare 150–380 GSM sportswear fabrics: air mesh, interlock, pro dazzle, compression lycra & rugby poly-elastane for sublimation vs cut & sew.',
+    slug: 'custom-sportswear-fabrics-gsm-weights-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/zarko-sport-rugby.jpg',
+    coverImageAlt: 'Custom heavy-duty 320 GSM sublimated rugby and collision sportswear fabric',
+    datePublished: '2026-12-12',
+    dateModified: '2026-12-13',
+    excerpt: 'Compare athletic GSM textile weights across soccer, basketball, tackle football, wrestling, rugby, and activewear.',
+    content: `
+      <h2>Why Fabric GSM Weight Determines Game-Day Performance</h2>
+      <p>Choosing the wrong grams-per-square-meter (GSM) textile weight leads either to overheated summer players or torn shoulder yokes during tackle plays. Inside our <a href="/manufacturing" class="underline font-semibold text-black">Sialkot sportswear manufacturing facility</a>, every sport runs calibrated synthetic yarn grades audited before cutting.</p>
+      <h2>GSM Breakdown by Sport Category</h2>
+      <ul>
+        <li><strong>150–160 GSM Birdseye &amp; Pin-Dot Air Mesh:</strong> Ultra-breathable moisture wicking engineered for <a href="/custom-soccer-uniforms" class="underline font-semibold text-black">custom soccer jerseys</a>, single-layer &amp; reversible <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">basketball kits</a>, and esports jerseys.</li>
+        <li><strong>180–220 GSM Performance Interlock:</strong> Matte opaque stretch weave for fastpitch softball, volleyball, and lacrosse match uniforms.</li>
+        <li><strong>220–260 GSM Pro-Dazzle &amp; Air-Knit:</strong> Abrasion-resistant gridiron shoulder cowls, sliding baseball pants, and double-elbow ice hockey sweaters.</li>
+        <li><strong>260–280 GSM 92/8 Poly-Spandex Lycra:</strong> 4-way mat compression stretch paired with flush 6-thread flatlock seams on NFHS wrestling singlets and OEM gym layers.</li>
+        <li><strong>280–380 GSM Collision Knit &amp; Combed Fleece:</strong> Heavyweight tackle rugby shells and private-label activewear hoodies (<a href="/custom-gym-fitness-wear" class="underline font-semibold text-black">OEM activewear catalog</a>).</li>
+      </ul>
+      <p>Compare technical swatches live on our <a href="/sportswear-fabrics" class="underline font-semibold text-black">Sportswear Fabrics &amp; GSM Specs</a> hub or request a 10-day factory sample at the 1–20 price (credited in full toward your bulk order).</p>
+    `,
+  },
+  'order-custom-team-uniforms-sialkot-to-usa': {
+    title: 'How to Order Custom Team Uniforms from Sialkot to USA',
+    seoTitle: 'Order Custom Uniforms Sialkot to USA Guide | ZARKO',
+    metaDescription: 'Complete buyer guide to ordering uniforms from Sialkot to New York, Texas, California & Florida: 24–48h mockups, 10d samples & free express duty-paid delivery.',
+    slug: 'order-custom-team-uniforms-sialkot-to-usa',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/factory/zarko-factory-ddp-cargo.jpg',
+    coverImageAlt: 'Sialkot custom sportswear export dispatch packed for USA schools and clubs',
+    datePublished: '2026-12-12',
+    dateModified: '2026-12-13',
+    excerpt: 'Transparent timeline, sizing, and all-inclusive duty-paid shipping guide for US athletic directors and team managers.',
+    content: `
+      <h2>All-Inclusive USA Uniform Procurement Without Hidden Freight Bills</h2>
+      <p>Athletic directors across <a href="/custom-sportswear-new-york" class="underline font-semibold text-black">New York &amp; Manhattan</a>, <a href="/custom-sportswear-texas" class="underline font-semibold text-black">Texas</a>, <a href="/custom-sportswear-california" class="underline font-semibold text-black">California</a>, <a href="/custom-sportswear-florida" class="underline font-semibold text-black">Florida</a>, and <a href="/custom-sportswear-illinois" class="underline font-semibold text-black">Illinois</a> often avoid direct factory sourcing out of fear of customs brokerage headaches or high minimums. ZARKO removes both barriers completely.</p>
+      <h2>Timeline, No Minimum Order &amp; Free Express Logistics</h2>
+      <ul>
+        <li><strong>No Minimum Order Quantity:</strong> Order even 1 piece to test quality, and reorder individual player replacements anytime at zero minimum.</li>
+        <li><strong>24–48h Free Mockups:</strong> Receive full front/back artwork proofs with unlimited revisions and $0 design or setup fees.</li>
+        <li><strong>Samples &amp; Bulk Output:</strong> 1 sample finishes in 10 days (at the 1–20 price, credited in full against your bulk run); bulk production takes 15–25 days after proof approval.</li>
+        <li><strong>Free 4–7 Day Express Shipping (Duty Paid):</strong> Every USD quote on our <a href="/shipping" class="underline font-semibold text-black">Free Express Shipping</a> policy already includes DHL/FedEx/UPS air courier and import duty—no surprise invoice at your school or gym door.</li>
+      </ul>
+      <p>Explore 6-tier USD rates across <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">basketball uniforms</a>, <a href="/custom-softball-uniforms" class="underline font-semibold text-black">softball uniforms</a>, and <a href="/custom-football-uniforms" class="underline font-semibold text-black">football uniforms</a>.</p>
+    `,
+  },
+  'sublimation-vs-tackle-twill-vs-screen-printing': {
+    title: 'Sublimation vs. Tackle Twill vs. Screen Printing for Jerseys',
+    seoTitle: 'Sublimation vs Tackle Twill vs Screen Printing | ZARKO',
+    metaDescription: 'Compare 4K full-dye sublimation, stitched tackle twill & screen printing for basketball, football & ice hockey uniforms. Zero setup fees.',
+    slug: 'sublimation-vs-tackle-twill-vs-screen-printing',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/zarko-sport-ice-hockey.jpg',
+    coverImageAlt: 'Custom stitched tackle twill vs sublimated ice hockey and football jersey comparison',
+    datePublished: '2026-12-12',
+    dateModified: '2026-12-13',
+    excerpt: 'Which jersey decoration method matches your sport budget, durability needs, and varsity uniform aesthetic?',
+    content: `
+      <h2>Matching Decoration Tech to Your Sport</h2>
+      <p>Every jersey surface behaves differently under turf abrasion, weekly wash cycles, and summer heat. Selecting between dye-sublimation, zig-zag stitched tackle twill, and screen printing changes breathability, weight, and roster longevity.</p>
+      <h2>Side-by-Side Comparison for Teams &amp; Schools</h2>
+      <ul>
+        <li><strong>4K Full-Dye Sublimation:</strong> Ink converts to gas at 400°F and dyes the polyester yarn itself. Zero weight, zero peeling, unlimited colours, names, and numbers included across <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">basketball uniforms</a> and <a href="/custom-soccer-uniforms" class="underline font-semibold text-black">soccer kits</a>.</li>
+        <li><strong>Stitched Tackle Twill:</strong> Heavy zig-zag embroidered fabric layers prized by varsity <a href="/custom-football-uniforms" class="underline font-semibold text-black">American football</a> and <a href="/custom-ice-hockey-uniforms" class="underline font-semibold text-black">ice hockey</a> teams demanding traditional raised crests.</li>
+        <li><strong>Screen Printing &amp; 3D Embroidery:</strong> Ideal for cotton/poly sideline hoodies, coaching polos, and structured team caps.</li>
+      </ul>
+      <p>Read complete construction breakdowns on our <a href="/sublimation-sportswear" class="underline font-semibold text-black">Full-Dye Sublimation Guide</a> page with $0 design or setup charges.</p>
+    `,
+  },
+  'youth-club-uniform-sizing-chart-roster-guide': {
+    title: '2026 Youth & Club Uniform Sizing Chart & Roster Guide',
+    seoTitle: '2026 Youth & Club Uniform Sizing Guide | ZARKO',
+    metaDescription: 'North American Youth YXS–YXL & Adult XS–5XL uniform measurement guide for coaches submitting player rosters with no minimum order.',
+    slug: 'youth-club-uniform-sizing-chart-roster-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/zarko-sport-basketball.jpg',
+    coverImageAlt: 'Youth and adult basketball roster wearing Zarko Sportswear custom jerseys',
+    datePublished: '2026-12-12',
+    dateModified: '2026-12-13',
+    excerpt: 'Avoid ill-fitting jerseys before tournament weekend using exact North American chest, waist, and pad-allowance guidelines.',
+    content: `
+      <h2>Collecting Accurate Roster Sizes Without Delay</h2>
+      <p>Most tournament headaches start when teams order generic sizing instead of true North American Youth YXS–YXL, Women’s contoured, and Adult XS–5XL cuts. Before exporting your Excel sheet, measure athletes around the fullest chest circumference rather than guessing by t-shirt habits—especially when football pads or hockey chest protectors sit underneath.</p>
+      <h2>Checklist for Coaches &amp; Athletic Directors</h2>
+      <ul>
+        <li><strong>Freely Mix Youth &amp; Adult Cuts:</strong> Combine 8U–14U fastpitch cuts, tapered Youth YXS–YXL, Women’s contoured armholes, and Adult XS–4XL in any order quantity with zero minimum order.</li>
+        <li><strong>Pad Clearance Allowance:</strong> Add 1 size up over shoulder pads on contact football and goalie hockey builds unless ordering our pre-graded oversized Pro-Goalie / Pad cuts.</li>
+        <li><strong>Preview Before Production:</strong> Map your team colourway first on our <a href="/builder/basketball" class="underline font-semibold text-black">3D Basketball Builder</a> or full <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a>, then send your roster spreadsheet via <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a free 24–48h proof.</li>
+      </ul>
+    `,
+  },
+  'launch-private-label-activewear-no-minimum': {
+    title: 'How Clothing Startups Launch Private Label Activewear with No Minimum',
+    seoTitle: 'Launch Private Label Activewear No Minimum | ZARKO',
+    metaDescription: 'Start your own gym wear or activewear brand direct from Sialkot with no minimum order, 10-day custom samples & woven neck labels.',
+    slug: 'launch-private-label-activewear-no-minimum',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/hero/zarko-hero-gym-hoodie.webp',
+    coverImageAlt: 'Private label French terry gym hoodie and OEM athletic apparel by Zarko',
+    datePublished: '2026-12-12',
+    dateModified: '2026-12-13',
+    excerpt: 'Test fit, woven labels, silicone logos, and packaging with 1 sample before scaling wholesale activewear runs.',
+    content: `
+      <h2>Why Zero-Minimum OEM Manufacturing Wins for New Fitness Brands</h2>
+      <p>Early-stage activewear founders rarely fail on branding—they stall because traditional factories demand 300+ pieces per SKU and colorway. At ZARKO Sportswear, clothing startups use our <a href="/custom-gym-fitness-wear" class="underline font-semibold text-black">Private Label Activewear &amp; Gym OEM line</a> with zero minimum order quantity.</p>
+      <h2>Startup Sample-to-Scale Workflow</h2>
+      <ul>
+        <li><strong>Step 1 — Order 1 Sample First:</strong> Validate 220–260 GSM nylon-spandex compression stretch, 380 GSM French terry shrinkage, and woven neck labels in 10 days (at the 1–20 tier price, credited in full against your bulk run).</li>
+        <li><strong>Step 2 — Free 24–48h Tech Mockups &amp; Zero Setup Fees:</strong> Approve seamless graphics, silicone heat transfers, or 3D puff embroidery with unlimited revisions.</li>
+        <li><strong>Step 3 — All-Inclusive Global Fulfillment:</strong> Scale across 6 bulk tiers (1–20 up to 501–1000 pieces) with packaging and free 4–7 day express duty-paid shipping across 50+ countries. Payment is 50% deposit and 50% before dispatch (orders under $500 upfront).</li>
+      </ul>
+    `,
+  },
 };
 
 const BASKETBALL_COST_TIERS = [

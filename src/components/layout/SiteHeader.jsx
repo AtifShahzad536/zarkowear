@@ -6,7 +6,7 @@ import TopAnnouncementBar from './TopAnnouncementBar';
 import BrandWordmark from './BrandWordmark';
 import { useSiteConfig } from '../../context/SiteConfigContext';
 
-export const PRODUCT_NAV_LINKS = [
+const PRODUCT_NAV_LINKS = [
   { id: 'football', label: 'Football', to: '/custom-football-uniforms' },
   { id: 'soccer', label: 'Soccer', to: '/custom-soccer-uniforms' },
   { id: 'basketball', label: 'Basketball', to: '/custom-basketball-uniforms' },
@@ -21,8 +21,61 @@ export const PRODUCT_NAV_LINKS = [
   { id: 'esports', label: 'Esports', to: '/custom-esports-uniforms' },
 ];
 
+const MEGA_MENU_GROUPS = [
+  {
+    heading: 'Team Sports',
+    links: [
+      { label: 'American Football Uniforms', to: '/custom-football-uniforms' },
+      { label: '7v7 Flag Football Kits', to: '/custom-flag-football-uniforms' },
+      { label: 'Basketball Jerseys & Sets', to: '/custom-basketball-uniforms' },
+      { label: 'Soccer Kits & Goalkeeper', to: '/custom-soccer-uniforms' },
+      { label: 'Baseball Uniforms & Pants', to: '/custom-baseball-uniforms' },
+      { label: 'Softball Fastpitch Kits', to: '/custom-softball-uniforms' },
+      { label: 'Volleyball & Libero Sets', to: '/custom-volleyball-uniforms' },
+      { label: 'Ice Hockey Jerseys & Socks', to: '/custom-ice-hockey-uniforms' },
+      { label: 'Rugby Kits & Sweatshirts', to: '/custom-rugby-uniforms' },
+      { label: 'Lacrosse Pinnies & Skorts', to: '/custom-lacrosse-uniforms' },
+      { label: 'Field Hockey Kits & Kilts', to: '/custom-field-hockey-uniforms' },
+      { label: 'Cricket T20 & Test Kits', to: '/custom-cricket-uniforms' },
+    ],
+  },
+  {
+    heading: 'Combat, Activewear & Gear',
+    links: [
+      { label: 'Wrestling Singlets (NFHS)', to: '/custom-wrestling-singlets' },
+      { label: 'Esports & Gaming Jerseys', to: '/custom-esports-uniforms' },
+      { label: 'Activewear & Private Label Gym', to: '/custom-gym-fitness-wear' },
+      { label: 'Streetwear, Hoodies & Polos', to: '/custom-streetwear-apparel' },
+      { label: 'Running & Track Singlets', to: '/custom-running-apparel' },
+      { label: 'Tennis Polos & Skorts', to: '/custom-tennis-apparel' },
+      { label: 'Goalkeeper Padded Kits', to: '/custom-goalkeeper-uniforms' },
+      { label: 'Team Gear Bags & Backpacks', to: '/custom-sports-gear-bags' },
+      { label: 'Custom Embroidered Caps', to: '/custom-sports-caps-headwear' },
+      { label: 'Batting & Receiver Gloves', to: '/custom-sports-gloves' },
+    ],
+  },
+  {
+    heading: '3D Builder, Factory & USA Delivery',
+    links: [
+      { label: 'All Custom Uniforms', to: '/products' },
+      { label: '3D Uniform Builder Hub', to: '/builder' },
+      { label: '3D Basketball Builder', to: '/builder/basketball' },
+      { label: '3D Football & Soccer Builder', to: '/builder/football' },
+      { label: 'Manufacturing & Machinery', to: '/manufacturing' },
+      { label: 'Sportswear Fabrics & GSM', to: '/sportswear-fabrics' },
+      { label: 'Sublimation vs. Tackle Twill', to: '/sublimation-sportswear' },
+      { label: 'Free Express Shipping', to: '/shipping' },
+      { label: 'New York / Manhattan Supply', to: '/custom-sportswear-new-york' },
+      { label: 'Texas, CA, FL & IL Supply', to: '/custom-sportswear-california' },
+      { label: 'Club & Store Accounts', to: '/register-club-store' },
+      { label: 'Buyer Guides & Cost Blog', to: '/blogs' },
+    ],
+  },
+];
+
 export default function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [megaOpen, setMegaOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
   const { navigation } = useSiteConfig();
@@ -33,16 +86,20 @@ export default function SiteHeader() {
 
   useEffect(() => {
     setMobileOpen(false);
+    setMegaOpen(false);
   }, [location.pathname, location.hash]);
 
   useEffect(() => {
-    if (!mobileOpen) return undefined;
+    if (!mobileOpen && !megaOpen) return undefined;
     const onKeyDown = (e) => {
-      if (e.key === 'Escape') setMobileOpen(false);
+      if (e.key === 'Escape') {
+        setMobileOpen(false);
+        setMegaOpen(false);
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [mobileOpen]);
+  }, [mobileOpen, megaOpen]);
 
   const handleSectionLink = (e, sectionId) => {
     e.preventDefault();
@@ -69,36 +126,39 @@ export default function SiteHeader() {
           <BrandWordmark />
         </Link>
 
-        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-7 text-xs font-sans uppercase tracking-wider text-black">
-          <a
-            href="/#pick-your-sport"
-            onClick={(e) => handleSectionLink(e, 'pick-your-sport')}
-            className="hover:text-[#525252] transition-colors"
+        <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-6 text-xs font-sans uppercase tracking-wider text-black">
+          <div
+            className="relative"
+            onMouseEnter={() => setMegaOpen(true)}
+            onMouseLeave={() => setMegaOpen(false)}
           >
-            Sports
-          </a>
-          <a
-            href="/#how-it-works"
-            onClick={(e) => handleSectionLink(e, 'how-it-works')}
-            className="hover:text-[#525252] transition-colors"
-          >
-            How it works
-          </a>
-          <a
-            href="/#built-for-contact"
-            onClick={(e) => handleSectionLink(e, 'built-for-contact')}
-            className="hover:text-[#525252] transition-colors"
-          >
-            Fabric
-          </a>
-          <Link to="/custom" className="hover:text-[#525252] transition-colors">
-            Custom Orders
+            <button
+              type="button"
+              onClick={() => setMegaOpen((prev) => !prev)}
+              aria-expanded={megaOpen}
+              className="hover:text-[#525252] transition-colors cursor-pointer uppercase tracking-wider inline-flex items-center gap-1 py-2"
+            >
+              <span>Sports &amp; Apparel</span>
+              <span className="text-[10px]" aria-hidden="true">{megaOpen ? '▲' : '▼'}</span>
+            </button>
+          </div>
+          <Link to="/products" className="hover:text-[#525252] transition-colors">
+            All Uniforms
+          </Link>
+          <Link to="/manufacturing" className="hover:text-[#525252] transition-colors">
+            Factory
+          </Link>
+          <Link to="/sportswear-fabrics" className="hover:text-[#525252] transition-colors">
+            Fabrics
           </Link>
           <Link to="/register-club-store" className="hover:text-[#525252] transition-colors">
             Club &amp; Store
           </Link>
           <Link to="/builder" className="hover:text-[#525252] transition-colors">
             3D Builder
+          </Link>
+          <Link to="/blogs" className="hover:text-[#525252] transition-colors">
+            Guides
           </Link>
           <Link to="/contact" className="hover:text-[#525252] transition-colors">
             Contact
@@ -137,7 +197,46 @@ export default function SiteHeader() {
         </div>
       </div>
 
-      {/* Product Category Navlinks Strip (Flat Monochrome, Zero Dropdowns) */}
+      {/* Desktop Monochrome Mega-Menu Directory */}
+      <AnimatePresence initial={false}>
+        {megaOpen && (
+          <Motion.div
+            key="desktop-mega-menu"
+            initial={{ opacity: 0, y: -6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.16, ease: 'easeOut' }}
+            onMouseEnter={() => setMegaOpen(true)}
+            onMouseLeave={() => setMegaOpen(false)}
+            className="hidden lg:block absolute left-0 right-0 bg-white border-b border-black shadow-lg z-50"
+          >
+            <div className="max-w-[1280px] mx-auto px-8 py-6 grid grid-cols-3 gap-8">
+              {MEGA_MENU_GROUPS.map((group) => (
+                <div key={group.heading} className="space-y-3">
+                  <p className="font-sans text-[11px] font-bold uppercase tracking-widest text-[#525252] border-b border-[#E5E5E5] pb-2">
+                    {group.heading}
+                  </p>
+                  <ul className="grid grid-cols-1 gap-1.5 text-xs font-sans">
+                    {group.links.map((item) => (
+                      <li key={item.to + item.label}>
+                        <Link
+                          to={item.to}
+                          onClick={() => setMegaOpen(false)}
+                          className="text-black hover:underline underline-offset-4 block py-0.5"
+                        >
+                          {item.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </Motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Product Category Navlinks Strip */}
       <nav
         aria-label="Product category navigation"
         className="bg-[#FAFAFA] border-t border-[#E5E5E5]"
@@ -196,31 +295,23 @@ export default function SiteHeader() {
               </div>
 
               <div className="border-t border-[#E5E5E5] pt-4 grid grid-cols-2 gap-2 font-sans text-xs uppercase">
-                <a
-                  href="/#how-it-works"
-                  onClick={(e) => handleSectionLink(e, 'how-it-works')}
-                  className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors"
-                >
-                  How it works
-                </a>
-                <a
-                  href="/#built-for-contact"
-                  onClick={(e) => handleSectionLink(e, 'built-for-contact')}
-                  className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors"
-                >
-                  Fabric
-                </a>
-                <Link to="/custom" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
-                  Custom Orders
+                <Link to="/manufacturing" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
+                  Manufacturing
                 </Link>
-                <Link to="/register-club-store" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
-                  Club &amp; Store
+                <Link to="/sportswear-fabrics" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
+                  Fabrics &amp; GSM
+                </Link>
+                <Link to="/custom-gym-fitness-wear" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
+                  Activewear OEM
+                </Link>
+                <Link to="/custom-sportswear-new-york" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
+                  USA Supply
                 </Link>
                 <Link to="/builder" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
                   3D Builder
                 </Link>
-                <Link to="/contact" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
-                  Contact
+                <Link to="/blogs" onClick={() => setMobileOpen(false)} className="p-2.5 border border-[#E5E5E5] hover:border-black text-black text-center rounded-[6px] transition-colors">
+                  Buying Guides
                 </Link>
               </div>
             </Motion.div>

@@ -38,6 +38,7 @@ const TermsPage = lazyWithRetry(() => import('./pages/TermsPage.jsx'), 'TermsPag
 const SportswearFabricsPage = lazyWithRetry(() => import('./pages/SportswearFabricsPage.jsx'), 'SportswearFabricsPage');
 const SublimationSportswearPage = lazyWithRetry(() => import('./pages/SublimationSportswearPage.jsx'), 'SublimationSportswearPage');
 const AllProductsPage = lazyWithRetry(() => import('./pages/AllProductsPage.jsx'), 'AllProductsPage');
+const LocalLandingPage = lazyWithRetry(() => import('./pages/LocalLandingPage.jsx'), 'LocalLandingPage');
 const ManufacturingPage = lazyWithRetry(() => import('./pages/ManufacturingPage.jsx'), 'ManufacturingPage');
 const ShippingPage = lazyWithRetry(() => import('./pages/ShippingPage.jsx'), 'ShippingPage');
 const FaqPage = lazyWithRetry(() => import('./pages/FaqPage.jsx'), 'FaqPage');
@@ -84,7 +85,12 @@ const router = createBrowserRouter([
       { path: 'blogs/:slug', element: <BlogDetailPage /> },
       { path: 'blog', element: <Navigate to="/blogs" replace /> },
       { path: 'blog/:slug', element: <Navigate to="/blogs" replace /> },
-      { path: 'custom-sportswear-:state', element: <Navigate to="/custom" replace /> },
+      { path: 'custom-sportswear-california', element: <LocalLandingPage stateSlug="california" /> },
+      { path: 'custom-sportswear-texas', element: <LocalLandingPage stateSlug="texas" /> },
+      { path: 'custom-sportswear-new-york', element: <LocalLandingPage stateSlug="new-york" /> },
+      { path: 'custom-sportswear-florida', element: <LocalLandingPage stateSlug="florida" /> },
+      { path: 'custom-sportswear-illinois', element: <LocalLandingPage stateSlug="illinois" /> },
+      { path: 'custom-sportswear-:state', element: <LocalLandingPage /> },
       { path: 'privacy-policy', element: <PrivacyPolicyPage /> },
       { path: 'terms', element: <TermsPage /> },
       { path: 'terms-conditions', element: <Navigate to="/terms" replace /> },
@@ -123,6 +129,8 @@ const router = createBrowserRouter([
       { path: 'custom-running-apparel', element: <CategoryRoutePage slug="running" /> },
       { path: 'gym', element: <Navigate to="/custom-gym-fitness-wear" replace /> },
       { path: 'custom-gym-fitness-wear', element: <CategoryRoutePage slug="gym" /> },
+      { path: 'custom-activewear-manufacturer', element: <Navigate to="/custom-gym-fitness-wear" replace /> },
+      { path: 'private-label-low-moq', element: <Navigate to="/custom-gym-fitness-wear" replace /> },
       { path: 'oem-private-label-sportswear', element: <Navigate to="/custom-gym-fitness-wear" replace /> },
       { path: 'private-label-activewear-low-moq', element: <Navigate to="/custom-gym-fitness-wear" replace /> },
       { path: 'softball', element: <Navigate to="/custom-softball-uniforms" replace /> },
@@ -135,6 +143,7 @@ const router = createBrowserRouter([
       { path: 'volleyball', element: <Navigate to="/custom-volleyball-uniforms" replace /> },
       { path: 'custom-volleyball-uniforms', element: <CategoryRoutePage slug="volleyball" /> },
       { path: 'ice-hockey', element: <Navigate to="/custom-ice-hockey-uniforms" replace /> },
+      { path: 'custom-ice-hockey-jerseys', element: <Navigate to="/custom-ice-hockey-uniforms" replace /> },
       { path: 'custom-ice-hockey-uniforms', element: <CategoryRoutePage slug="ice-hockey" /> },
       { path: 'baseball', element: <Navigate to="/custom-baseball-uniforms" replace /> },
       { path: 'custom-baseball-uniforms', element: <CategoryRoutePage slug="baseball" /> },
@@ -167,7 +176,14 @@ const router = createBrowserRouter([
 
       // 3D Builder Routes
       { path: 'builder', element: <BuilderPage /> },
+      { path: 'uniform-builder', element: <Navigate to="/builder" replace /> },
+      { path: 'uniform-builder/:id', element: <Navigate to="/builder" replace /> },
       { path: 'builder/models', element: <ModelSelectionPage /> },
+      { path: 'builder/basketball', element: <BuilderPage sportSlug="basketball" /> },
+      { path: 'builder/softball', element: <BuilderPage sportSlug="softball" /> },
+      { path: 'builder/football', element: <BuilderPage sportSlug="football" /> },
+      { path: 'builder/soccer', element: <BuilderPage sportSlug="soccer" /> },
+      { path: 'builder/rugby', element: <BuilderPage sportSlug="rugby" /> },
       { path: 'builder/:id', element: <BuilderPage /> },
 
       // Admin Routes

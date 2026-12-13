@@ -7,27 +7,45 @@ import { trackSocialClick } from '../../services/cmsApi';
 
 const DEFAULT_SPORTS = [
   { label: 'Football', url: '/custom-football-uniforms' },
+  { label: 'Flag Football', url: '/custom-flag-football-uniforms' },
   { label: 'Soccer', url: '/custom-soccer-uniforms' },
   { label: 'Basketball', url: '/custom-basketball-uniforms' },
   { label: 'Baseball', url: '/custom-baseball-uniforms' },
-  { label: 'Wrestling', url: '/custom-wrestling-singlets' },
-  { label: 'Rugby', url: '/custom-rugby-uniforms' },
-  { label: 'Cricket', url: '/custom-cricket-uniforms' },
+  { label: 'Softball', url: '/custom-softball-uniforms' },
   { label: 'Volleyball', url: '/custom-volleyball-uniforms' },
+  { label: 'Ice Hockey', url: '/custom-ice-hockey-uniforms' },
+  { label: 'Rugby', url: '/custom-rugby-uniforms' },
+  { label: 'Lacrosse', url: '/custom-lacrosse-uniforms' },
   { label: 'Field Hockey', url: '/custom-field-hockey-uniforms' },
-  { label: 'Tennis', url: '/custom-tennis-apparel' },
+  { label: 'Cricket', url: '/custom-cricket-uniforms' },
+];
+
+const COMBAT_INDIVIDUAL_SPORTS = [
+  { label: 'Wrestling Singlets', url: '/custom-wrestling-singlets' },
+  { label: 'Esports Jerseys', url: '/custom-esports-uniforms' },
+  { label: 'Activewear & Gym OEM', url: '/custom-gym-fitness-wear' },
+  { label: 'Streetwear & Hoodies', url: '/custom-streetwear-apparel' },
+  { label: 'Running & Track', url: '/custom-running-apparel' },
+  { label: 'Tennis Apparel', url: '/custom-tennis-apparel' },
+  { label: 'Goalkeeper Kits', url: '/custom-goalkeeper-uniforms' },
+  { label: 'Sports Gear Bags', url: '/custom-sports-gear-bags' },
+  { label: 'Caps & Headwear', url: '/custom-sports-caps-headwear' },
+  { label: 'Sports Gloves', url: '/custom-sports-gloves' },
 ];
 
 const DEFAULT_COMPANY = [
-  { label: 'About', url: '/about' },
-  { label: 'Manufacturing', url: '/manufacturing' },
-  { label: 'Shipping & DDP', url: '/shipping' },
-  { label: 'FAQ', url: '/faq' },
-  { label: 'Club & Store Discount', url: '/register-club-store' },
-  { label: 'Blog', url: '/blogs' },
-  { label: 'Contact', url: '/contact' },
-  { label: 'Privacy', url: '/privacy-policy' },
-  { label: 'Terms', url: '/terms' },
+  { label: 'All Uniforms', url: '/products' },
+  { label: '3D Uniform Builder', url: '/builder' },
+  { label: 'Manufacturing & Machinery', url: '/manufacturing' },
+  { label: 'Sportswear Fabrics & GSM', url: '/sportswear-fabrics' },
+  { label: 'Sublimation vs. Tackle Twill', url: '/sublimation-sportswear' },
+  { label: 'Free Express Shipping', url: '/shipping' },
+  { label: 'New York / Manhattan Supply', url: '/custom-sportswear-new-york' },
+  { label: 'Texas, CA, FL & IL Supply', url: '/custom-sportswear-texas' },
+  { label: 'Club & Store Program', url: '/register-club-store' },
+  { label: 'B2B Buyer Guides', url: '/blogs' },
+  { label: 'FAQ & Payment Terms', url: '/faq' },
+  { label: 'About & Contact', url: '/contact' },
 ];
 
 export default function SiteFooter() {
@@ -36,15 +54,17 @@ export default function SiteFooter() {
   const contact = siteSettings?.contactInfo || {};
   const footerCfg = siteSettings?.footerConfig || {};
 
-  const sportLinks = navigation?.footer_sports?.length ? navigation.footer_sports : DEFAULT_SPORTS;
-  const companyLinks = navigation?.footer_company?.length ? navigation.footer_company : DEFAULT_COMPANY;
+  const sportLinks = DEFAULT_SPORTS.length >= (navigation?.footer_sports?.length || 0)
+    ? DEFAULT_SPORTS
+    : navigation.footer_sports;
+  const companyLinks = DEFAULT_COMPANY;
 
   const whatsapp = contact.whatsapp || '+92 303 9200750';
   const whatsappUrl = contact.whatsappUrl || 'https://wa.me/923039200750';
   const email = contact.email || 'zarkosportswear@gmail.com';
   const aboutText =
     footerCfg.aboutText ||
-    'ZARKO — Sportswear manufacturer, Sialkot, Pakistan. Custom team uniforms for schools, clubs, and brands with DDP air delivery to the USA.';
+    'ZARKO — Sportswear manufacturer, Sialkot, Pakistan. Custom team uniforms with no minimum order and free express duty-paid delivery across 50+ countries.';
   const copyrightText =
     footerCfg.copyrightText ||
     `© ${new Date().getFullYear()} ZARKO — Sportswear manufacturer, Sialkot, Pakistan.`;
@@ -60,7 +80,7 @@ export default function SiteFooter() {
       <div className="max-w-[1280px] mx-auto px-4 sm:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-[#E5E5E5]">
           {/* Brand Summary */}
-          <div className="md:col-span-5 space-y-3">
+          <div className="md:col-span-4 space-y-3">
             <div>
               <BrandWordmark lazy />
             </div>
@@ -106,12 +126,12 @@ export default function SiteFooter() {
             )}
           </div>
 
-          {/* Core Sports Directory Links */}
-          <div className="md:col-span-4 space-y-3">
+          {/* Team Sports Directory */}
+          <div className="md:col-span-3 space-y-3">
             <h3 className="font-sans text-xs uppercase tracking-widest font-semibold text-black">
-              Sport Catalogs
+              Team Sports
             </h3>
-            <ul className="grid grid-cols-2 gap-y-2 gap-x-4 text-xs font-sans text-[#525252]">
+            <ul className="grid grid-cols-2 md:grid-cols-1 gap-y-2 gap-x-4 text-xs font-sans text-[#525252]">
               {sportLinks.map((item, idx) => (
                 <li key={item.id || idx}>
                   <Link to={item.url || item.to} className="hover:text-black">
@@ -122,12 +142,28 @@ export default function SiteFooter() {
             </ul>
           </div>
 
-          {/* Required Legal & Company Links */}
+          {/* Combat & Individual Sports */}
+          <div className="md:col-span-2 space-y-3">
+            <h3 className="font-sans text-xs uppercase tracking-widest font-semibold text-black">
+              Individual &amp; Gear
+            </h3>
+            <ul className="grid grid-cols-2 md:grid-cols-1 gap-y-2 gap-x-4 text-xs font-sans text-[#525252]">
+              {COMBAT_INDIVIDUAL_SPORTS.map((item) => (
+                <li key={item.url}>
+                  <Link to={item.url} className="hover:text-black">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* B2B Services, USA Supply & Company */}
           <div className="md:col-span-3 space-y-3">
             <h3 className="font-sans text-xs uppercase tracking-widest font-semibold text-black">
-              Company
+              B2B Services &amp; USA Supply
             </h3>
-            <ul className="space-y-2 text-xs font-sans text-[#525252]">
+            <ul className="grid grid-cols-2 md:grid-cols-1 gap-y-2 gap-x-4 text-xs font-sans text-[#525252]">
               {companyLinks.map((item, idx) => (
                 <li key={item.id || idx}>
                   <Link to={item.url || item.to} className="hover:text-black">

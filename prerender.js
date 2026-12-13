@@ -11,7 +11,7 @@ const PUBLIC_DIR = path.join(__dirname, 'public');
 const INDEX_HTML_PATH = path.join(DIST_DIR, 'index.html');
 const CATALOG_PRODUCTS_PATH = path.join(__dirname, 'src', 'data', 'catalog-products.data.json');
 const BASE_URL = 'https://www.zarkosportswear.com';
-const TODAY_ISO = '2026-12-10T00:00:00+05:00';
+const TODAY_ISO = '2026-12-13T00:00:00+05:00';
 
 function escapeAttr(str) {
   return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;');
@@ -150,6 +150,126 @@ const routesData = {
     priority: '0.75',
     changefreq: 'monthly',
   },
+  '/blogs/custom-sportswear-fabrics-gsm-weights-guide': {
+    title: 'Custom Sportswear Fabrics & GSM Weights Guide | ZARKO',
+    description: 'Compare 150–380 GSM sportswear fabrics: air mesh, interlock, pro dazzle, compression lycra & rugby poly-elastane for sublimation vs cut & sew.',
+    canonical: `${BASE_URL}/blogs/custom-sportswear-fabrics-gsm-weights-guide`,
+    h1: 'Complete Guide to Custom Sportswear Fabrics & GSM Weights',
+    priority: '0.80',
+    changefreq: 'weekly',
+  },
+  '/blogs/order-custom-team-uniforms-sialkot-to-usa': {
+    title: 'Order Custom Uniforms Sialkot to USA Guide | ZARKO',
+    description: 'Complete buyer guide to ordering uniforms from Sialkot to New York, Texas, California & Florida: 24–48h mockups, 10d samples & free express duty-paid delivery.',
+    canonical: `${BASE_URL}/blogs/order-custom-team-uniforms-sialkot-to-usa`,
+    h1: 'How to Order Custom Team Uniforms from Sialkot to USA',
+    priority: '0.80',
+    changefreq: 'weekly',
+  },
+  '/blogs/sublimation-vs-tackle-twill-vs-screen-printing': {
+    title: 'Sublimation vs Tackle Twill vs Screen Printing | ZARKO',
+    description: 'Compare 4K full-dye sublimation, stitched tackle twill & screen printing for basketball, football & ice hockey uniforms. Zero setup fees.',
+    canonical: `${BASE_URL}/blogs/sublimation-vs-tackle-twill-vs-screen-printing`,
+    h1: 'Sublimation vs. Tackle Twill vs. Screen Printing for Jerseys',
+    priority: '0.80',
+    changefreq: 'weekly',
+  },
+  '/blogs/youth-club-uniform-sizing-chart-roster-guide': {
+    title: '2026 Youth & Club Uniform Sizing Guide | ZARKO',
+    description: 'North American Youth YXS–YXL & Adult XS–5XL uniform measurement guide for coaches submitting player rosters with no minimum order.',
+    canonical: `${BASE_URL}/blogs/youth-club-uniform-sizing-chart-roster-guide`,
+    h1: '2026 Youth & Club Uniform Sizing Chart & Roster Guide',
+    priority: '0.80',
+    changefreq: 'weekly',
+  },
+  '/blogs/launch-private-label-activewear-no-minimum': {
+    title: 'Launch Private Label Activewear No Minimum | ZARKO',
+    description: 'Start your own gym wear or activewear brand direct from Sialkot with no minimum order, 10-day custom samples & woven neck labels.',
+    canonical: `${BASE_URL}/blogs/launch-private-label-activewear-no-minimum`,
+    h1: 'How Clothing Startups Launch Private Label Activewear with No Minimum',
+    priority: '0.80',
+    changefreq: 'weekly',
+  },
+  '/builder/basketball': {
+    title: '3D Basketball Uniform Builder & Jersey Designer | ZARKO',
+    description: 'Design your own custom basketball jerseys in 3D online. Choose mesh colours, reversible trim & numbers. Sets from $20.19, no minimum order & free express delivery.',
+    canonical: `${BASE_URL}/builder/basketball`,
+    h1: '3D Custom Basketball Jersey Builder & Designer',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/builder/softball': {
+    title: '3D Softball Uniform Builder & Jersey Customizer | ZARKO',
+    description: 'Customize fastpitch softball racerbacks, two-button jerseys & sliding sets in 3D online. No minimum order, 24–48h free mockup & free 4–7d express delivery.',
+    canonical: `${BASE_URL}/builder/softball`,
+    h1: '3D Fastpitch Softball Uniform Builder & Customizer',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/builder/football': {
+    title: '3D Football Uniform Builder & Jersey Customizer | ZARKO',
+    description: 'Design custom football jerseys and 7v7 flag kits in 3D online. Heavyweight pad-ready yokes, no minimum order (1+ pc) & free express duty-paid delivery.',
+    canonical: `${BASE_URL}/builder/football`,
+    h1: '3D American Football Jersey Builder & Customizer',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/builder/soccer': {
+    title: '3D Soccer Kit Builder & Uniform Customizer | ZARKO',
+    description: 'Design sublimated custom soccer jerseys and club kits in 3D online. Kits from $17.16, no minimum order, 24–48h free proof & free 4–7d express shipping.',
+    canonical: `${BASE_URL}/builder/soccer`,
+    h1: '3D Custom Soccer Jersey Builder & Kit Designer',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/builder/rugby': {
+    title: '3D Rugby Uniform Builder & Kit Customizer | ZARKO',
+    description: 'Customize heavyweight 320 GSM rugby jerseys and team kits in 3D online. Reinforced yokes, no minimum order (1+ pc) & free express duty-paid shipping.',
+    canonical: `${BASE_URL}/builder/rugby`,
+    h1: '3D Custom Rugby Uniform Builder & Jersey Creator',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/custom-sportswear-new-york': {
+    title: 'Custom Uniforms New York & Manhattan NY | ZARKO',
+    description: 'Order custom softball, basketball & team uniforms in New York & Manhattan NY from Sialkot. No minimum (1+ pc), 24–48h mockup & free 4–7d express shipping.',
+    canonical: `${BASE_URL}/custom-sportswear-new-york`,
+    h1: 'Custom Team Uniforms Delivered to New York & Manhattan NY',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/custom-sportswear-texas': {
+    title: 'Custom Team Uniforms Texas | No Minimum | ZARKO',
+    description: 'Factory-direct custom football, baseball & soccer uniforms delivered duty-paid to Texas (Houston, Dallas, Austin). No minimum order & free 4–7d express shipping.',
+    canonical: `${BASE_URL}/custom-sportswear-texas`,
+    h1: 'Custom Team Uniforms Delivered to Texas',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/custom-sportswear-california': {
+    title: 'Custom Team Uniforms California | No Minimum | ZARKO',
+    description: 'Custom soccer, wrestling & fastpitch uniforms delivered duty-paid to Los Angeles, San Diego & California schools. No minimum (1+ pc) & free express shipping.',
+    canonical: `${BASE_URL}/custom-sportswear-california`,
+    h1: 'Custom Team Uniforms Delivered to California',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/custom-sportswear-florida': {
+    title: 'Custom Team Uniforms Florida | No Minimum | ZARKO',
+    description: 'Breathable sublimated uniforms shipped duty-paid to Miami, Orlando & Tampa clubs. No minimum order (1+ pc), 24–48h free mockup & free 4–7d express shipping.',
+    canonical: `${BASE_URL}/custom-sportswear-florida`,
+    h1: 'Custom Team Uniforms Delivered to Florida',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
+  '/custom-sportswear-illinois': {
+    title: 'Custom Team Uniforms Illinois & Chicago | ZARKO',
+    description: 'Custom basketball, football & ice hockey uniforms delivered duty-paid to Chicago and Illinois programs. No minimum order & free 4–7d express shipping.',
+    canonical: `${BASE_URL}/custom-sportswear-illinois`,
+    h1: 'Custom Team Uniforms Delivered to Illinois & Chicago',
+    priority: '0.85',
+    changefreq: 'weekly',
+  },
   '/privacy-policy': {
     title: 'Privacy Policy | ZARKO Sportswear',
     description: 'Read how Zarko Sportswear collects, secures, and handles team artwork, player rosters, and customer contact information on quote orders.',
@@ -175,11 +295,11 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/manufacturing': {
-    title: 'Sportswear Manufacturer in Sialkot | Direct Factory | ZARKO',
-    description: 'ZARKO Sportswear is a direct sports garments & sportswear manufacturer in Sialkot producing custom team clothing with no minimum order (1+ pc) & free express shipping.',
+    title: 'Custom Sportswear Manufacturer in Sialkot | ZARKO',
+    description: 'ZARKO Sportswear is a Sialkot custom sportswear manufacturer & supplier producing sublimated uniforms with no minimum (1+ pc), 24–48h mockups & free express shipping.',
     canonical: `${BASE_URL}/manufacturing`,
     h1: 'Direct Sportswear Manufacturer in Sialkot',
-    priority: '0.80',
+    priority: '0.85',
     changefreq: 'weekly',
   },
   '/shipping': {
@@ -201,8 +321,8 @@ const routesData = {
 
   // Canonical Sport Category Pages
   '/custom-soccer-uniforms': {
-    title: 'Custom Soccer Uniforms & Jerseys | ZARKO',
-    description: "Design custom soccer uniforms and jerseys tailored to your club's colours and roster. No minimum order (1+ pc), 24–48h free mockups & free express delivery.",
+    title: 'Custom Soccer Uniforms & Jerseys Factory | ZARKO',
+    description: 'Order custom soccer jerseys from $10.03 & kits from $17.16 with no minimum order. All-inclusive sublimation, 24–48h free mockup & free 4–7d express delivery.',
     canonical: `${BASE_URL}/custom-soccer-uniforms`,
     h1: 'Custom Soccer Uniforms',
     priority: '0.95',
@@ -249,8 +369,8 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/custom-baseball-uniforms': {
-    title: 'Custom Baseball Uniforms & Jerseys | ZARKO',
-    description: 'Full-button and two-button custom baseball uniforms with tackle twill or sublimated lettering, matched pants, and youth-to-adult team sizing.',
+    title: 'Custom Baseball Uniforms & Button Jerseys | ZARKO',
+    description: 'Custom full-button & two-button baseball jerseys from $11.66, sets from $22.37, piped pants from $12.76. No minimum, 24–48h mockup & free express delivery.',
     canonical: `${BASE_URL}/custom-baseball-uniforms`,
     h1: 'Custom Baseball Uniforms',
     priority: '0.90',
@@ -321,11 +441,11 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/custom-gym-fitness-wear': {
-    title: 'Custom Gym & Private Label Activewear | ZARKO',
-    description: 'Direct factory OEM gym wear and private label activewear with custom woven neck tags, 4-way stretch fabrics, and no minimum order quantity (1+ piece).',
+    title: 'Custom Activewear & Private Label Gym Wear | ZARKO',
+    description: 'OEM private label gym wear, compression gear, custom tracksuits & team hoodies from Sialkot. No minimum order (1+ pc), custom labels & free express shipping.',
     canonical: `${BASE_URL}/custom-gym-fitness-wear`,
     h1: 'Custom Gym & Fitness Uniforms',
-    priority: '0.80',
+    priority: '0.85',
     changefreq: 'weekly',
   },
   '/custom-streetwear-apparel': {
@@ -399,7 +519,8 @@ function buildSharedFooterHtml() {
     .join(' · ');
   return `<div style="display:flex;flex-direction:column;gap:12px;">
           <div><strong>Sports &amp; Categories:</strong> ${categoryLinks}</div>
-          <div><strong>Factory &amp; Ordering:</strong> <a href="/">Home</a> · <a href="/products">All Products</a> · <a href="/custom">Start Custom Order</a> · <a href="/builder">3D Builder</a> · <a href="/builder/models">3D Templates</a> · <a href="/sportswear-fabrics">Fabrics</a> · <a href="/sublimation-sportswear">Sublimation</a> · <a href="/manufacturing">Manufacturing</a> · <a href="/shipping">DDP Shipping</a> · <a href="/faq">FAQ</a> · <a href="/register-club-store">Club &amp; Store</a> · <a href="/blogs">Blogs</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
+          <div><strong>USA Regional Supply:</strong> <a href="/custom-sportswear-new-york">New York / Manhattan NY</a> · <a href="/custom-sportswear-texas">Texas</a> · <a href="/custom-sportswear-california">California</a> · <a href="/custom-sportswear-florida">Florida</a> · <a href="/custom-sportswear-illinois">Illinois / Chicago</a></div>
+          <div><strong>Factory &amp; Ordering:</strong> <a href="/">Home</a> · <a href="/products">All Products</a> · <a href="/custom">Start Custom Order</a> · <a href="/builder">3D Builder</a> · <a href="/builder/basketball">3D Basketball</a> · <a href="/builder/soccer">3D Soccer</a> · <a href="/builder/models">3D Templates</a> · <a href="/sportswear-fabrics">Fabrics</a> · <a href="/sublimation-sportswear">Sublimation</a> · <a href="/manufacturing">Manufacturing</a> · <a href="/shipping">Free Express Shipping</a> · <a href="/faq">FAQ</a> · <a href="/register-club-store">Club &amp; Store</a> · <a href="/blogs">Blogs</a> · <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/privacy-policy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
         </div>`;
 }
 
@@ -501,7 +622,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
       .filter(([r]) => r.startsWith('/blogs/'))
       .map(([r, m]) => `<li><a href="${r}">${escapeHtml(m.h1)}</a></li>`)
       .join('');
-    const infoLinks = ['/products', '/custom', '/builder', '/builder/models', '/sportswear-fabrics', '/sublimation-sportswear', '/manufacturing', '/shipping', '/faq', '/register-club-store', '/about', '/contact', '/blogs', '/privacy-policy', '/terms']
+    const infoLinks = ['/products', '/custom', '/builder', '/builder/basketball', '/builder/softball', '/builder/football', '/builder/soccer', '/builder/rugby', '/builder/models', '/sportswear-fabrics', '/sublimation-sportswear', '/manufacturing', '/shipping', '/faq', '/register-club-store', '/custom-sportswear-new-york', '/custom-sportswear-texas', '/custom-sportswear-california', '/custom-sportswear-florida', '/custom-sportswear-illinois', '/about', '/contact', '/blogs', '/privacy-policy', '/terms']
       .map((r) => `<li><a href="${r}">${escapeHtml(routesData[r]?.h1 || r)}</a></li>`)
       .join('');
     return `<section class="zarko-shell-kpis">
@@ -623,6 +744,41 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
         ${related ? `<section><h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">More in ${escapeHtml(meta.parentLabel || 'This Category')}</h2><ul class="zarko-shell-links">${related}</ul></section>` : ''}`;
   }
 
+  if (route === '/builder' || route.startsWith('/builder/')) {
+    const sportHubLinks = ['/builder', '/builder/basketball', '/builder/softball', '/builder/football', '/builder/soccer', '/builder/rugby']
+      .map((r) => `<li><a href="${r}">${escapeHtml(routesData[r]?.h1 || r)}</a></li>`)
+      .join('');
+    return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <a href="/builder">3D Builder</a> / <span>${escapeHtml(meta.h1)}</span></nav>
+      <section style="border:1px solid #000;padding:24px;border-radius:6px;background:#fafafa;">
+        <h2 style="font-size:18px;text-transform:uppercase;margin:0 0 10px 0;">How to Design Your Team Jersey Online in 3D</h2>
+        <p style="font-size:14px;color:#333;margin:0 0 14px 0;">Customize Pantone body, sleeve, and collar colours with zero minimum order (1+ piece), 10-day samples, 15–25d bulk production, free 24–48h mockups, and free 4–7 day express duty-paid shipping across 50+ countries.</p>
+        <table class="zarko-shell-table">
+          <thead><tr><th>Fabric Selector Option</th><th>GSM Weight</th><th>Best Sport Use</th></tr></thead>
+          <tbody>
+            <tr><td>Air-Mesh Polyester</td><td>150–160 GSM</td><td>Basketball, Soccer, Flag Football</td></tr>
+            <tr><td>Pro Performance Interlock</td><td>180–220 GSM</td><td>Softball, Volleyball, Lacrosse</td></tr>
+            <tr><td>Pro-Dazzle &amp; Heavy Knit</td><td>240–260 GSM</td><td>American Football &amp; Ice Hockey</td></tr>
+            <tr><td>Collision Poly-Elastane</td><td>280–320 GSM</td><td>Wrestling Singlets &amp; Match Rugby</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section><h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">Sport 3D Uniform Builders</h2><ul class="zarko-shell-links">${sportHubLinks}</ul></section>`;
+  }
+
+  if (route.startsWith('/custom-sportswear-')) {
+    const stateLinks = ['/custom-sportswear-new-york', '/custom-sportswear-texas', '/custom-sportswear-california', '/custom-sportswear-florida', '/custom-sportswear-illinois']
+      .map((r) => `<li><a href="${r}">${escapeHtml(routesData[r]?.h1 || r)}</a></li>`)
+      .join('');
+    return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <span>${escapeHtml(meta.h1)}</span></nav>
+      <section class="zarko-shell-kpis">
+        <div class="zarko-shell-kpi"><strong>NO MINIMUM</strong><br/><span style="font-size:12px;color:#525252;">Order 1+ Piece • Reorders 0 Min</span></div>
+        <div class="zarko-shell-kpi"><strong>24–48 HOURS</strong><br/><span style="font-size:12px;color:#525252;">Free Mockup • Zero Setup Fees</span></div>
+        <div class="zarko-shell-kpi"><strong>15–25 DAYS</strong><br/><span style="font-size:12px;color:#525252;">Bulk Production (10d Sample)</span></div>
+        <div class="zarko-shell-kpi"><strong>FREE EXPRESS</strong><br/><span style="font-size:12px;color:#525252;">4–7d DHL/FedEx/UPS • Duty Paid</span></div>
+      </section>
+      <section><h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">USA Regional Team Uniform Supply</h2><ul class="zarko-shell-links">${stateLinks}</ul></section>`;
+  }
+
   return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <span>${escapeHtml(meta.h1)}</span></nav>
       <section style="border:1px solid #e5e5e5;padding:20px;border-radius:6px;">
         <h2 style="font-size:16px;text-transform:uppercase;margin:0 0 10px 0;">Factory Direct Specifications &amp; Ordering</h2>
@@ -738,6 +894,26 @@ function writeRouteFiles(route, html) {
   fs.writeFileSync(cleanFilePath, html, 'utf-8');
 }
 
+function generateSitemapIndexXml(sitemapUrls) {
+  const blocks = sitemapUrls
+    .map(
+      (loc) => `  <sitemap>
+    <loc>${loc}</loc>
+    <lastmod>${TODAY_ISO}</lastmod>
+  </sitemap>`
+    )
+    .join('\n\n');
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+${blocks}
+
+</sitemapindex>
+`;
+}
+
 function generateSitemapXml(allEntries) {
   const urlBlocks = allEntries
     .map(
@@ -828,22 +1004,29 @@ function runPrerender() {
     .replace('<!-- PRERENDER_NOSCRIPT -->', '');
   fs.writeFileSync(INDEX_HTML_PATH, cleanRootHtml, 'utf-8');
 
-  const sitemapEntries = [
+  const pageEntries = [
     { loc: `${BASE_URL}/`, changefreq: 'daily', priority: '1.00' },
   ];
+  const blogEntries = [];
+  const productEntries = [];
 
-  // 1. Prerender core, info & canonical sport routes
+  // 1. Prerender core, info, builder, USA geo & canonical sport routes
   const coreEntries = Object.entries(routesData);
   coreEntries.forEach(([route, meta]) => {
     const shellHtml = buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList);
     const jsonLd = buildRouteJsonLd(route, meta, categoryProductsMap);
     const html = buildRouteHtml(baseHtml, route, meta, shellHtml, footerHtml, jsonLd);
     writeRouteFiles(route, html);
-    sitemapEntries.push({
+    const entry = {
       loc: meta.canonical,
       changefreq: meta.changefreq || 'weekly',
       priority: meta.priority || '0.80',
-    });
+    };
+    if (route === '/blogs' || route.startsWith('/blogs/')) {
+      blogEntries.push(entry);
+    } else {
+      pageEntries.push(entry);
+    }
   });
 
   // 2. Prerender all catalog product detail routes & add to sitemap
@@ -852,17 +1035,35 @@ function runPrerender() {
     const jsonLd = buildRouteJsonLd(item.route, item, categoryProductsMap);
     const html = buildRouteHtml(baseHtml, item.route, item, shellHtml, footerHtml, jsonLd);
     writeRouteFiles(item.route, html);
-    sitemapEntries.push({
+    productEntries.push({
       loc: item.canonical,
       changefreq: 'monthly',
       priority: '0.70',
     });
   });
 
-  // 3. Write complete XML sitemap to dist/sitemap.xml & public/sitemap.xml
-  const sitemapXml = generateSitemapXml(sitemapEntries);
-  fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
-  fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
+  // 3. Write segmented sitemaps (sitemap-index.xml, sitemap-pages.xml, sitemap-products.xml, sitemap-blog.xml) + unified sitemap.xml
+  const sitemapEntries = [...pageEntries, ...blogEntries, ...productEntries];
+  const pagesXml = generateSitemapXml(pageEntries);
+  const productsXml = generateSitemapXml(productEntries);
+  const blogXml = generateSitemapXml(blogEntries);
+  const fullSitemapXml = generateSitemapXml(sitemapEntries);
+  const indexXml = generateSitemapIndexXml([
+    `${BASE_URL}/sitemap-pages.xml`,
+    `${BASE_URL}/sitemap-products.xml`,
+    `${BASE_URL}/sitemap-blog.xml`,
+  ]);
+
+  [
+    ['sitemap.xml', fullSitemapXml],
+    ['sitemap-index.xml', indexXml],
+    ['sitemap-pages.xml', pagesXml],
+    ['sitemap-products.xml', productsXml],
+    ['sitemap-blog.xml', blogXml],
+  ].forEach(([fileName, content]) => {
+    fs.writeFileSync(path.join(DIST_DIR, fileName), content, 'utf-8');
+    fs.writeFileSync(path.join(PUBLIC_DIR, fileName), content, 'utf-8');
+  });
 
   // 4. Create dedicated 404.html with proper 404 title & noindex meta (never flashes homepage title)
   const meta404 = {

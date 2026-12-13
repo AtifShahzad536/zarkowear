@@ -5,6 +5,7 @@ import ProductCatalogCard from './ProductCatalogCard';
 import CustomOrderPage from '../../pages/CustomOrderPage';
 import CategoryPricingCalculator from './CategoryPricingCalculator';
 import CategoryBuyerGuide from './CategoryBuyerGuide';
+import CategorySeoEditorial from './CategorySeoEditorial';
 import CategorySizeChart from './CategorySizeChart';
 import CategorySeasonDeadlines from './CategorySeasonDeadlines';
 import CategoryCaseStudies from './CategoryCaseStudies';
@@ -661,6 +662,7 @@ export default function CategoryCatalogView({ slug }) {
         {/* Supporting B2B Conversion Sections */}
         <CategoryPricingCalculator slug={slug} cleanSport={cleanSport} />
         <CategoryBuyerGuide slug={slug} cleanSport={cleanSport} />
+        <CategorySeoEditorial slug={slug} cleanSport={cleanSport} />
         <CategorySizeChart cleanSport={cleanSport} />
         <CategorySeasonDeadlines cleanSport={cleanSport} />
         <CategoryFabricSpecs cleanSport={cleanSport} slug={slug} />

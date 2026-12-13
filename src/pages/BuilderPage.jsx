@@ -24,7 +24,65 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const MotionDiv = motion.div;
 
-export const BuilderPage = () => {
+const SPORT_CUSTOMIZER_META = {
+  basketball: {
+    slug: 'basketball',
+    label: 'Basketball',
+    filterKey: 'BASKETBALL',
+    h1: '3D Custom Basketball Jersey Builder & Designer',
+    seoTitle: '3D Basketball Uniform Builder & Jersey Designer | ZARKO',
+    seoDescription: 'Design your own custom basketball jerseys in 3D online. Choose mesh colours, reversible trim & numbers. Sets from $20.19, no minimum order & free express delivery.',
+    intro: 'Customize single-layer 180 GSM basketball uniforms and dual-layer reversible AAU sets in real-time 360° 3D before production.',
+    categoryTo: '/custom-basketball-uniforms',
+    ctaHeading: 'Browse 6-Tier Custom Basketball Uniforms',
+  },
+  softball: {
+    slug: 'softball',
+    label: 'Softball',
+    filterKey: 'SOFTBALL',
+    h1: '3D Fastpitch Softball Uniform Builder & Customizer',
+    seoTitle: '3D Softball Uniform Builder & Jersey Customizer | ZARKO',
+    seoDescription: 'Customize fastpitch softball racerbacks, two-button jerseys & sliding sets in 3D online. No minimum order, 24–48h free mockup & free 4–7d express delivery.',
+    intro: 'Preview racerback sleeveless tops, two-button fastpitch jerseys, and double-knit tournament sets in real-time 3D.',
+    categoryTo: '/custom-softball-uniforms',
+    ctaHeading: 'Browse 6-Tier Custom Softball Uniforms',
+  },
+  football: {
+    slug: 'football',
+    label: 'Football',
+    filterKey: 'FOOTBALL',
+    h1: '3D American Football Jersey Builder & Customizer',
+    seoTitle: '3D Football Uniform Builder & Jersey Customizer | ZARKO',
+    seoDescription: 'Design custom football jerseys and 7v7 flag kits in 3D online. Heavyweight pad-ready yokes, no minimum order (1+ pc) & free express duty-paid delivery.',
+    intro: 'Configure 240–260 GSM varsity football jerseys, dazzle cowls, and 7v7 flag compression tops in interactive 360° 3D.',
+    categoryTo: '/custom-football-uniforms',
+    ctaHeading: 'Browse 6-Tier Custom Football Uniforms',
+  },
+  soccer: {
+    slug: 'soccer',
+    label: 'Soccer',
+    filterKey: 'SOCCER',
+    h1: '3D Custom Soccer Jersey Builder & Kit Designer',
+    seoTitle: '3D Soccer Kit Builder & Uniform Customizer | ZARKO',
+    seoDescription: 'Design sublimated custom soccer jerseys and club kits in 3D online. Kits from $17.16, no minimum order, 24–48h free proof & free 4–7d express shipping.',
+    intro: 'Create matching home, away, and goalkeeper soccer kits on breathable 150–160 GSM micro-interlock templates in real-time 3D.',
+    categoryTo: '/custom-soccer-uniforms',
+    ctaHeading: 'Browse 6-Tier Custom Soccer Uniforms',
+  },
+  rugby: {
+    slug: 'rugby',
+    label: 'Rugby',
+    filterKey: 'RUGBY',
+    h1: '3D Custom Rugby Uniform Builder & Jersey Creator',
+    seoTitle: '3D Rugby Uniform Builder & Kit Customizer | ZARKO',
+    seoDescription: 'Customize heavyweight 320 GSM rugby jerseys and team kits in 3D online. Reinforced yokes, no minimum order (1+ pc) & free express duty-paid shipping.',
+    intro: 'Preview 280–320 GSM scrum-ready rugby jerseys, reinforced collars, and striped club hoops in 360° 3D.',
+    categoryTo: '/custom-rugby-uniforms',
+    ctaHeading: 'Browse 6-Tier Custom Rugby Uniforms',
+  },
+};
+
+export const BuilderPage = ({ sportSlug: propSportSlug }) => {
   const { id } = useParams();
   const dispatch = useDispatch();
   const navigate = useNavigate();
@@ -40,7 +98,9 @@ export const BuilderPage = () => {
 
   // Local transition state
   const [isTransitioning, setIsTransitioning] = useState(false);
-  const isBuilderView = !!id;
+  const normalizedParam = (propSportSlug || id || '').toLowerCase();
+  const sportHubMeta = SPORT_CUSTOMIZER_META[normalizedParam] || null;
+  const isBuilderView = Boolean(id && !sportHubMeta);
 
   const seoData = useMemo(() => {
     if (isBuilderView) {
@@ -88,6 +148,40 @@ export const BuilderPage = () => {
           ]
         }
       };
+    } else if (sportHubMeta) {
+      return {
+        title: sportHubMeta.seoTitle,
+        description: sportHubMeta.seoDescription,
+        keywords: `custom ${sportHubMeta.slug} jersey builder, 3d ${sportHubMeta.slug} uniform designer, customize a ${sportHubMeta.slug} jersey online, team uniform customizer`,
+        canonical: `https://www.zarkosportswear.com/builder/${sportHubMeta.slug}`,
+        openGraph: {
+          'og:title': sportHubMeta.seoTitle,
+          'og:description': sportHubMeta.seoDescription,
+          'og:type': 'website',
+          'og:url': `https://www.zarkosportswear.com/builder/${sportHubMeta.slug}`
+        },
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "SoftwareApplication",
+              "name": sportHubMeta.h1,
+              "applicationCategory": "DesignApplication",
+              "operatingSystem": "Web Browser",
+              "url": `https://www.zarkosportswear.com/builder/${sportHubMeta.slug}`,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.zarkosportswear.com/" },
+                { "@type": "ListItem", "position": 2, "name": "3D Builder", "item": "https://www.zarkosportswear.com/builder" },
+                { "@type": "ListItem", "position": 3, "name": sportHubMeta.label, "item": `https://www.zarkosportswear.com/builder/${sportHubMeta.slug}` }
+              ]
+            }
+          ]
+        }
+      };
     } else {
       return {
         title: '3D Uniform Builder & Custom Jersey Creator | ZARKO',
@@ -104,11 +198,11 @@ export const BuilderPage = () => {
           "@context": "https://schema.org",
           "@graph": [
             {
-              "@type": "WebApplication",
+              "@type": ["WebApplication", "SoftwareApplication"],
               "@id": "https://www.zarkosportswear.com/builder#app",
               "name": "Zarko 3D Custom Sports Jersey & Uniform Builder",
               "url": "https://www.zarkosportswear.com/builder",
-              "description": "Professional 3D sports apparel customization tool for USA athletic teams, schools, and clubs.",
+              "description": "Professional 3D sports apparel customization tool for athletic teams, schools, and clubs.",
               "applicationCategory": "DesignApplication",
               "operatingSystem": "All (Web Browser, iOS, Android, macOS, Windows)",
               "offers": {
@@ -214,7 +308,7 @@ export const BuilderPage = () => {
         }
       };
     }
-  }, [isBuilderView, selectedDesign, id]);
+  }, [isBuilderView, selectedDesign, id, sportHubMeta]);
 
   // Fetch builder configuration (models, patterns, logos) from Express API
   useEffect(() => {
@@ -270,16 +364,16 @@ export const BuilderPage = () => {
     return () => window.removeEventListener('eay:resetAll', handleResetAllColors);
   }, [dispatch]);
 
-  // Load the correct design when ID changes
+  // Load the correct design when ID changes (skip when rendering sport hub page)
   useEffect(() => {
-    if (id && config.dynamicDesigns.length > 0) {
+    if (isBuilderView && id && config.dynamicDesigns.length > 0) {
       const decodedId = decodeURIComponent(id);
       const design = config.dynamicDesigns.find(d => d.id === decodedId || d.name.toUpperCase() === decodedId.toUpperCase());
       if (design) {
         dispatch(setSelectedDesign(design));
       }
     }
-  }, [id, config.dynamicDesigns, dispatch]);
+  }, [isBuilderView, id, config.dynamicDesigns, dispatch]);
 
   const handleSelectDesign = (design) => {
     if (!design?.id) return;
@@ -349,6 +443,8 @@ export const BuilderPage = () => {
               <LandingPage
                 availableDesigns={config.dynamicDesigns}
                 pagination={null}
+                initialSport={sportHubMeta?.filterKey || 'ALL'}
+                sportMeta={sportHubMeta}
                 {...builderState}
                 setPrimaryColor={(val) => dispatch(setPrimaryColor(val))}
                 setPrimaryIsGrad={(val) => dispatch(setPrimaryIsGrad(val))}

@@ -1,8 +1,24 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import { colors } from './data/designs';
 import Card2DPreview from './Card2DPreview';
 import { HiArrowRight, HiViewGrid, HiOutlineColorSwatch, HiOutlineX, HiSearch } from 'react-icons/hi';
 import { FaChevronDown } from 'react-icons/fa';
+
+const SPORT_BUILDER_GUIDES = [
+  { key: 'basketball', label: 'Basketball 3D Builder', to: '/builder/basketball', categoryTo: '/custom-basketball-uniforms' },
+  { key: 'softball', label: 'Softball 3D Builder', to: '/builder/softball', categoryTo: '/custom-softball-uniforms' },
+  { key: 'football', label: 'Football 3D Builder', to: '/builder/football', categoryTo: '/custom-football-uniforms' },
+  { key: 'soccer', label: 'Soccer 3D Builder', to: '/builder/soccer', categoryTo: '/custom-soccer-uniforms' },
+  { key: 'rugby', label: 'Rugby 3D Builder', to: '/builder/rugby', categoryTo: '/custom-rugby-uniforms' },
+];
+
+const FABRIC_PREVIEW_OPTIONS = [
+  { name: '150–160 GSM Air-Mesh Polyester', finish: 'Matte Breathable Pin-Dot', use: 'Basketball, Soccer, Flag Football & Esports' },
+  { name: '180–220 GSM Performance Interlock', finish: 'Smooth High-Stretch Knit', use: 'Fastpitch Softball, Volleyball & Lacrosse' },
+  { name: '240–260 GSM Pro-Dazzle & Heavy Knit', finish: 'Reinforced Double Yoke', use: 'American Football & Ice Hockey Sweaters' },
+  { name: '280–320 GSM Collision Poly-Elastane', finish: '4-Way Stretch & Flatlock', use: 'NFHS Wrestling Singlets & Match Rugby' },
+];
 
 const ColorGridMini = ({ label, selected, onSelect, isGrad, onToggleGrad, selected2, onSelect2 }) => (
   <div className="flex flex-col gap-3 p-3.5 bg-white border border-[#E5E5E5] rounded-[6px]">
@@ -228,11 +244,17 @@ const LandingPage = ({
   setMaterialFinish,
   mouseFollow,
   setMouseFollow,
+  initialSport = 'ALL',
+  sportMeta = null,
 }) => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   const [comparing, setComparing] = useState([]);
   const [searchQuery, setSearchQuery] = useState('');
-  const [selectedSport, setSelectedSport] = useState('ALL');
+  const [selectedSport, setSelectedSport] = useState(initialSport || 'ALL');
+
+  useEffect(() => {
+    setSelectedSport(initialSport || 'ALL');
+  }, [initialSport]);
 
   const sportOptions = useMemo(() => {
     const map = new Map();
@@ -435,11 +457,35 @@ const LandingPage = ({
                 Direct Sialkot Factory &bull; No Minimum Order (1+ Pc)
               </span>
               <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-black uppercase tracking-tight leading-none">
-                3D Sports Uniform Builder &amp; Jersey Creator
+                {sportMeta?.h1 || '3D Sports Uniform Builder & Jersey Creator'}
               </h1>
               <p className="text-xs sm:text-sm text-[#525252] max-w-2xl">
-                Use our interactive sports uniform customizer and designer to customize a jersey in real-time 360&deg; 3D. Pick any model below to launch the editor directly.
+                {sportMeta?.intro ||
+                  'Use our interactive sports uniform customizer and online uniform designer to customize a jersey in real-time 360° 3D. Pick any model below to launch the editor directly.'}
               </p>
+              <div className="flex flex-wrap gap-2 pt-2">
+                <Link
+                  to="/builder"
+                  className={`px-3 py-1 border rounded-[4px] text-[10px] font-bold uppercase tracking-wider transition-colors ${
+                    !sportMeta ? 'bg-black text-white border-black' : 'bg-[#FAFAFA] text-black border-[#E5E5E5] hover:border-black'
+                  }`}
+                >
+                  All 3D Builders
+                </Link>
+                {SPORT_BUILDER_GUIDES.map((g) => (
+                  <Link
+                    key={g.key}
+                    to={g.to}
+                    className={`px-3 py-1 border rounded-[4px] text-[10px] font-bold uppercase tracking-wider transition-colors ${
+                      sportMeta?.slug === g.key
+                        ? 'bg-black text-white border-black'
+                        : 'bg-[#FAFAFA] text-black border-[#E5E5E5] hover:border-black'
+                    }`}
+                  >
+                    {g.label}
+                  </Link>
+                ))}
+              </div>
             </div>
 
             <div className="flex items-center gap-3 w-full lg:w-auto">
@@ -540,6 +586,43 @@ const LandingPage = ({
               ))}
             </div>
           )}
+
+          {/* Indexable "How to Design Your Team Jersey Online" Guide & Fabric Selector Previews */}
+          <section className="mt-4 pt-8 border-t border-[#E5E5E5] space-y-6" aria-label="How to Design Your Team Jersey Online">
+            <div className="space-y-2">
+              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-black uppercase tracking-tight">
+                How to Design Your Team Jersey Online with ZARKO 3D Builder
+              </h2>
+              <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
+                Whether you are an athletic director outfitting high school programs, a travel tournament coach, or an independent club launching custom sportswear, designing your own jersey online eliminates slow back-and-forth mockups. Inside the ZARKO uniform designer, you start with production-calibrated 3D templates—the exact collar seams, raglan armhole cuts, and side mesh gussets used on our Sialkot cutting tables. Apply Pantone-matched solid colours or vertical/radial gradients to body panels, sleeves, and collar trim simultaneously, and test patterns like hex-weave or digital camo in real-time 360&deg; orbit.
+              </p>
+              <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
+                Once your base colourway looks right, submit your 3D preview alongside team crests, sponsor logos, and player rosters. There is no minimum order requirement—order 1 sample piece at the 1–20 tier rate (produced in 10 days and credited in full against your bulk order) or go straight to full roster quantities across six volume tiers (`1–20` up to `501–1000` pieces). Within 24–48 hours, our graphic production desk sends a pre-press print file with unlimited revisions and zero design or setup fees. Every quoted USD price is all-inclusive: 4K molecular dye-sublimation or tackle twill decoration, woven private labelling, polybag packaging, bulk production (15–25 days after proof approval), free express shipping (4–7 days via DHL, FedEx, or UPS across 50+ countries), and import duty.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {FABRIC_PREVIEW_OPTIONS.map((fab) => (
+                <div key={fab.name} className="p-4 border border-black bg-[#FAFAFA] rounded-[6px] space-y-1.5">
+                  <div className="text-[10px] font-bold uppercase tracking-widest text-[#525252]">{fab.finish}</div>
+                  <h3 className="font-display text-base font-bold uppercase text-black">{fab.name}</h3>
+                  <p className="text-xs text-[#525252]">{fab.use}</p>
+                </div>
+              ))}
+            </div>
+
+            {sportMeta?.categoryTo && (
+              <div className="p-5 bg-black text-white rounded-[6px] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="space-y-1">
+                  <div className="font-display text-xl font-bold uppercase">{sportMeta.ctaHeading || `Ready to Order ${sportMeta.label} Uniforms?`}</div>
+                  <p className="text-xs text-[#D4D4D4]">Inspect 6-tier all-inclusive USD pricing, GSM fabric weight specs, and NFHS compliance tables.</p>
+                </div>
+                <Link to={sportMeta.categoryTo} className="px-5 py-2.5 bg-white text-black font-sans text-xs font-bold uppercase tracking-widest rounded-[6px] shrink-0">
+                  View {sportMeta.label} Catalog &rarr;
+                </Link>
+              </div>
+            )}
+          </section>
 
           {/* Editorial Process & Specs Section */}
           <section className="mt-6 pt-8 border-t border-black space-y-6" aria-label="How 3D Customizer Works">

@@ -20,6 +20,46 @@ const FALLBACK_POSTS = [
     date: '2026-11-29',
     image: '/images/hero/zarko-hero-football-jersey.webp',
   },
+  {
+    slug: 'custom-sportswear-fabrics-gsm-weights-guide',
+    title: 'Complete Guide to Custom Sportswear Fabrics & GSM Weights',
+    excerpt: 'Compare 150 GSM pin-dot air mesh, 180–220 GSM interlock, 260 GSM tackle football dazzle, and 280–320 GSM rugby poly-elastane.',
+    category: 'Fabric & GSM Guide',
+    date: '2026-12-12',
+    image: '/images/sports/zarko-sport-rugby.jpg',
+  },
+  {
+    slug: 'order-custom-team-uniforms-sialkot-to-usa',
+    title: 'How to Order Custom Team Uniforms from Sialkot to USA (Shipping, Sizing & Lead Time)',
+    excerpt: 'Step-by-step guide covering 24–48h mockups, 10d samples, 15–25d bulk production, Youth–4XL sizing, and free 4–7d express duty-paid courier shipping.',
+    category: 'USA Supply & Logistics',
+    date: '2026-12-12',
+    image: '/images/factory/zarko-factory-ddp-cargo.jpg',
+  },
+  {
+    slug: 'sublimation-vs-tackle-twill-vs-screen-printing',
+    title: 'Sublimation vs. Tackle Twill vs. Screen Printing: Which Is Best for Team Jerseys?',
+    excerpt: 'Side-by-side comparison of durability, hand-feel, breathable wash performance, and zero-setup decoration for basketball, football, and ice hockey.',
+    category: 'Decoration Specs',
+    date: '2026-12-12',
+    image: '/images/sports/zarko-sport-ice-hockey.jpg',
+  },
+  {
+    slug: 'youth-club-uniform-sizing-chart-roster-guide',
+    title: '2026 Youth & Club Uniform Sizing Chart & Roster Submission Guide for Coaches',
+    excerpt: 'How coaches collect Youth YXS–YXL and Adult XS–5XL measurements cleanly and mix any sizes with zero minimum order quantity.',
+    category: 'Coach Roster Guide',
+    date: '2026-12-12',
+    image: '/images/sports/zarko-sport-basketball.jpg',
+  },
+  {
+    slug: 'launch-private-label-activewear-no-minimum',
+    title: 'How Clothing Startups Launch Private Label Activewear with No Minimum Order',
+    excerpt: 'Build OEM gym wear, compression lines, and custom woven labels starting from 1 sample piece without heavy inventory risk.',
+    category: 'Private Label OEM',
+    date: '2026-12-12',
+    image: '/images/hero/zarko-hero-gym-hoodie.webp',
+  },
 ];
 
 export default function BlogsPage() {
@@ -32,7 +72,12 @@ export default function BlogsPage() {
       .then((data) => {
         if (Array.isArray(data) && data.length > 0) {
           const fallbackMap = new Map(FALLBACK_POSTS.map((p) => [p.slug, p]));
-          setBlogs(data.map((post) => (fallbackMap.has(post.slug) ? { ...post, ...fallbackMap.get(post.slug) } : post)));
+          const merged = data.map((post) => (fallbackMap.has(post.slug) ? { ...post, ...fallbackMap.get(post.slug) } : post));
+          const seen = new Set(merged.map((p) => p.slug));
+          FALLBACK_POSTS.forEach((fp) => {
+            if (!seen.has(fp.slug)) merged.push(fp);
+          });
+          setBlogs(merged);
         }
       })
       .catch(() => {})

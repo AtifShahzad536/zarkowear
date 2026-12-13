@@ -6,26 +6,32 @@ const US_STATES = {
   california: {
     name: 'California',
     code: 'CA',
-    desc: 'Direct DDP air shipments to schools, travel soccer clubs, and wrestling rooms across Los Angeles, San Diego, San Francisco, and Sacramento.',
-    transit: '4–5 business days DHL/FedEx DDP to California',
+    desc: 'Direct free express duty-paid shipments to schools, travel soccer clubs, fastpitch squads, and wrestling rooms across Los Angeles, San Diego, San Francisco, and Sacramento.',
+    transit: 'Free 4–7 day express shipping via DHL, FedEx, or UPS (duty paid)',
   },
   texas: {
     name: 'Texas',
     code: 'TX',
-    desc: 'Heavy 260 GSM football cowls, baseball double-knit sets, and 160 GSM soccer kits shipped duty-paid to Houston, Dallas, Austin, and San Antonio.',
-    transit: '4–5 business days DHL/FedEx DDP to Texas',
+    desc: 'Heavy 260 GSM football cowls, baseball double-knit sets, and 160 GSM soccer kits delivered duty-paid to Houston, Dallas, Austin, and San Antonio.',
+    transit: 'Free 4–7 day express shipping via DHL, FedEx, or UPS (duty paid)',
   },
   'new-york': {
-    name: 'New York',
+    name: 'New York & Manhattan NY',
     code: 'NY',
-    desc: '160–180 GSM basketball uniforms, flag football kits, and track apparel delivered straight from our Sialkot factory to NYC, Buffalo, and Albany programs.',
-    transit: '4–5 business days DHL/FedEx DDP to New York',
+    desc: 'Custom softball uniforms in Manhattan NY, 180 GSM basketball jerseys, flag football kits, and track apparel delivered straight from our Sialkot factory to NYC, Brooklyn, Queens, Buffalo, and Albany.',
+    transit: 'Free 4–7 day express shipping via DHL, FedEx, or UPS (duty paid)',
   },
   florida: {
     name: 'Florida',
     code: 'FL',
     desc: 'Breathable open-mesh 160 GSM knit uniforms built for humid turf seasons in Miami, Orlando, Tampa, and Jacksonville.',
-    transit: '4–7 days free express DHL/FedEx/UPS to Florida (duty paid)',
+    transit: 'Free 4–7 day express shipping via DHL, FedEx, or UPS (duty paid)',
+  },
+  illinois: {
+    name: 'Illinois & Chicago',
+    code: 'IL',
+    desc: 'Sublimated basketball sets, padded football uniforms, and heavyweight hockey jerseys shipped duty-paid to Chicago, Naperville, Evanston, and Peoria athletic programs.',
+    transit: 'Free 4–7 day express shipping via DHL, FedEx, or UPS (duty paid)',
   },
 };
 
@@ -36,22 +42,22 @@ const REGIONAL_SPECS = [
   { label: 'Express Shipping', val: 'Free express (duty paid)', note: '4–7 days via DHL, FedEx or UPS across 50+ countries.' },
 ];
 
-export default function LocalLandingPage() {
+export default function LocalLandingPage({ stateSlug }) {
   const { state } = useParams();
-  const slug = (state || 'california').toLowerCase();
+  const slug = (stateSlug || state || 'new-york').toLowerCase();
   const stateData = US_STATES[slug] || {
     name: state ? state.charAt(0).toUpperCase() + state.slice(1) : 'USA',
     code: 'US',
-    desc: `Custom team uniforms, soccer kits, football jerseys, and wrestling singlets manufactured in Sialkot and delivered door-to-door across ${state || 'the United States'} with duties pre-paid.`,
-    transit: `4–7 days free express duty-paid courier to ${state || 'USA'}`,
+    desc: `Custom team uniforms, soccer kits, softball uniforms, football jerseys, and wrestling singlets manufactured in Sialkot with no minimum order (1+ piece) and free express duty-paid shipping across ${state || 'the United States'}.`,
+    transit: `Free 4–7 day express duty-paid courier to ${state || 'USA'}`,
   };
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
 
-  const pageTitle = `Custom Team Sports Uniforms in ${stateData.name} | Zarko Sportswear`;
-  const pageDesc = `Order custom team uniforms directly from our factory in Sialkot to ${stateData.name}. No minimum order (1+ pc), 24–48h free digital mockup, and free express duty-paid shipping.`;
+  const pageTitle = `Custom Uniforms ${stateData.name} | No Minimum | ZARKO`;
+  const pageDesc = `Order custom team uniforms in ${stateData.name} from our Sialkot factory. No minimum order (1+ pc), 24–48h free digital mockup, and free 4–7d express duty-paid shipping.`;
   const canonicalUrl = `https://www.zarkosportswear.com/custom-sportswear-${slug}`;
 
   const jsonLd = {
@@ -129,10 +135,10 @@ export default function LocalLandingPage() {
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { name: 'Football Uniforms', to: '/custom-football-uniforms', spec: '260 GSM Dazzle & 7-Pad Pants' },
-              { name: 'Soccer Kits', to: '/custom-soccer-uniforms', spec: '160 GSM Moisture-Wicking Interlock' },
-              { name: 'Wrestling Singlets', to: '/custom-wrestling-singlets', spec: '280 GSM 92/8 Poly-Spandex & Silicone Grip' },
-              { name: 'Basketball Sets', to: '/custom-basketball-uniforms', spec: 'Dual-Layer Pro Air Mesh (NFHS Legal)' },
+              { name: 'Softball Uniforms', to: '/custom-softball-uniforms', spec: '200 GSM Fastpitch Sets • From $17.22' },
+              { name: 'Basketball Sets', to: '/custom-basketball-uniforms', spec: '180 GSM Mesh & Reversible • From $20.19' },
+              { name: 'Football Uniforms', to: '/custom-football-uniforms', spec: '260 GSM Dazzle Yoke • Jersey From $14.66' },
+              { name: 'Soccer Kits', to: '/custom-soccer-uniforms', spec: '160 GSM Interlock • Sets From $17.16' },
             ].map((sport) => (
               <Link
                 key={sport.name}
@@ -149,6 +155,40 @@ export default function LocalLandingPage() {
               </Link>
             ))}
           </div>
+        </div>
+
+        {/* Regional Logistics & All-Inclusive Purchasing Info */}
+        <div className="border border-[#E5E5E5] bg-[#FAFAFA] rounded-[6px] p-6 sm:p-8 space-y-4">
+          <h2 className="font-display text-2xl font-extrabold uppercase text-black">
+            All-Inclusive USA Doorstep Supply in {stateData.name}
+          </h2>
+          <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
+            Whether your program is outfitting a city rec softball league in {stateData.name}, a high school varsity basketball roster, or a collegiate travel squad, ZARKO Sportswear eliminates customs brokerage confusion and domestic distributor markups. Every quoted USD rate includes breathable 150–320 GSM performance textiles, cut-and-sew tailoring, sublimated crests, player names and numbers, private neck labelling, polybag packaging, free express shipping (4–7 days via DHL, FedEx, or UPS), and full US import duty coverage.
+          </p>
+          <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
+            There is zero minimum order—start with 1 sample (produced in 10 days at the 1–20 tier price and credited in full against your bulk order) or request a free 24–48 hour digital mockup with unlimited revisions. Bulk runs finish in 15–25 days after mockup approval, with 50% deposit / 50% dispatch terms (orders under $500 upfront; quotes valid 30 days).
+          </p>
+          <nav aria-label="USA State Uniform Hubs" className="pt-2 flex flex-wrap gap-2 font-sans text-xs">
+            {[
+              { slug: 'new-york', label: 'New York / Manhattan NY' },
+              { slug: 'texas', label: 'Texas' },
+              { slug: 'california', label: 'California' },
+              { slug: 'florida', label: 'Florida' },
+              { slug: 'illinois', label: 'Illinois / Chicago' },
+            ].map((region) => (
+              <Link
+                key={region.slug}
+                to={`/custom-sportswear-${region.slug}`}
+                className={`px-3 py-1.5 border rounded-[6px] transition-colors ${
+                  slug === region.slug
+                    ? 'bg-black text-white border-black font-semibold'
+                    : 'bg-white text-black border-[#E5E5E5] hover:border-black'
+                }`}
+              >
+                {region.label}
+              </Link>
+            ))}
+          </nav>
         </div>
 
         {/* Direct Desk Footer Box */}
