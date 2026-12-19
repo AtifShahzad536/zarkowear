@@ -1,8 +1,8 @@
 import React from 'react';
 
 const METRICS = [
-  { value: 'No Minimum', label: 'Order from 1 piece (reorders 1+)' },
-  { value: '24–48 hrs', label: 'Free mockup • unlimited edits' },
+  { value: 'MOQ 10 sets', label: 'Order from 10 sets (reorders 1+)' },
+  { value: '12 hoursrs', label: 'Free mockup • unlimited edits' },
   { value: '15–25 days', label: 'Bulk production (10d sample)' },
   { value: 'Free Express', label: 'Duty paid 4–7d • 50+ countries' },
 ];

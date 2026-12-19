@@ -66,8 +66,8 @@ export default function DetailPricingCalculator({
 
   const whatsappMessage = encodeURIComponent(
     isQuoteOnly
-      ? `Hello Zarko Sportswear,\nCustom quote requested for:\n• Product: ${productName}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (No Minimum)\nPlease share all-inclusive factory pricing (duty-paid express shipping included) and free 24-48h mockup.`
-      : `Hello Zarko Sportswear,\nFactory order inquiry:\n• Product: ${activeItem.name}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (${activeTier?.label} @ $${unitPrice.toFixed(2)}/${unitWord})\n• Estimated All-Inclusive Total: $${totalEstimate.toLocaleString()} (fabric, decoration, private labelling, duty-paid express shipping included)\nPlease confirm my 24-48 hour free mockup.`
+      ? `Hello Zarko Sportswear,\nCustom quote requested for:\n• Product: ${productName}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (MOQ 10 sets)\nPlease share all-inclusive factory pricing (duty-paid express shipping included) and Free mockup within 12 hours.`
+      : `Hello Zarko Sportswear,\nFactory order inquiry:\n• Product: ${activeItem.name}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (${activeTier?.label} @ $${unitPrice.toFixed(2)}/${unitWord})\n• Estimated All-Inclusive Total: $${totalEstimate.toLocaleString()} (fabric, decoration, private labelling, duty-paid express shipping included)\nPlease confirm my free mockup within 12 hours.`
   );
 
   return (
@@ -130,7 +130,7 @@ export default function DetailPricingCalculator({
               {productName} — Priced on Request
             </h3>
             <p className="text-xs sm:text-sm text-[#525252] max-w-xl">
-              This specialty style is quoted custom based on your specs, order volume (1+ piece, no minimum), and fabric choice—always all-inclusive with free duty-paid express shipping.
+              This specialty style is quoted custom based on your specs, order volume (10 sets, MOQ 10 sets), and fabric choice—always all-inclusive with free duty-paid express shipping.
             </p>
           </div>
           <a
@@ -188,7 +188,7 @@ export default function DetailPricingCalculator({
               <div>
                 <div className="flex items-center justify-between mb-2 font-sans text-xs">
                   <label htmlFor="detail-calc-qty" className="uppercase tracking-wider text-black font-semibold">
-                    Select Quantity (No Minimum — 1+ {unitWord})
+                    Select Quantity (MOQ 10 sets — 1+ {unitWord})
                   </label>
                   <span className="border border-black bg-[#F5F5F5] px-2.5 py-0.5 font-bold text-black rounded-[6px]">
                     {quantity} {unitWord}(s)
@@ -197,7 +197,7 @@ export default function DetailPricingCalculator({
                 <input
                   id="detail-calc-qty"
                   type="range"
-                  min={1}
+                  min={10}
                   max={1000}
                   step={1}
                   value={quantity}
@@ -245,7 +245,7 @@ export default function DetailPricingCalculator({
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#A3A3A3]">Mockup &amp; Setup:</span>
-                  <span className="text-white">Free (24–48h, Unlimited Edits)</span>
+                  <span className="text-white">Free (12 hours, Unlimited Edits)</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#A3A3A3]">Sample / Bulk Lead:</span>

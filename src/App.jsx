@@ -85,8 +85,8 @@ export default function App() {
         </div>
       ) : isMaintenanceMode ? (
         <MaintenancePage />
-      ) : isBuilderRoute ? (
-        <div className={is3DEditor ? 'h-[100vh] overflow-hidden' : 'min-h-screen'}>
+      ) : isBuilderRoute && is3DEditor ? (
+        <div className="h-[100vh] overflow-hidden">
           <main className="h-full w-full">
             <Outlet />
           </main>

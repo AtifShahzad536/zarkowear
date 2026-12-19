@@ -10,7 +10,7 @@ export default function TermsPage() {
     <main className="bg-white min-h-screen text-black py-14 sm:py-20 border-b border-black">
       <SeoHead
         title="Terms of Service | No MOQ, Shipping & Payment | ZARKO"
-        description="Review Zarko Sportswear terms: no minimum order (1+ pc), 24–48h free mockups, 10d sample credited to bulk, 15–25d bulk, free duty-paid express & 50/50 payment."
+        description="Review Zarko Sportswear terms: MOQ 10 sets or pieces, free mockup within 12 hours, 10d sample credited to bulk, 15–25d bulk, free duty-paid express & 50/50 payment."
         canonical="https://www.zarkosportswear.com/terms"
       />
 
@@ -23,16 +23,16 @@ export default function TermsPage() {
         </div>
 
         <section className="space-y-3 text-sm text-[#525252] leading-relaxed">
-          <h2 className="font-display text-2xl font-bold uppercase text-black">1. No Minimum Order &amp; Free Digital Mockup</h2>
+          <h2 className="font-display text-2xl font-bold uppercase text-black">1. MOQ 10 sets or pieces &amp; Free Digital Mockup</h2>
           <p>
-            There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum. All prices are all-inclusive covering fabric, cut &amp; sew, names, numbers, logos, private labelling, packaging, free express shipping, and import duty. Free digital mockups arrive within 24–48 hours with unlimited revisions until approved, with zero design or setup fees. Quotes remain valid for 30 days.
+            Minimum order quantity is 10 sets or pieces. All prices are all-inclusive covering fabric, cut &amp; sew, names, numbers, logos, private labelling, packaging, free express shipping, and import duty. Free digital mockups arrive within 12 hours with unlimited revisions until approved, with zero design or setup fees. Quotes remain valid for 30 days.
           </p>
         </section>
 
         <section className="space-y-3 text-sm text-[#525252] leading-relaxed">
           <h2 className="font-display text-2xl font-bold uppercase text-black">2. Samples, Bulk Production &amp; Express Shipping</h2>
           <p>
-            One sample is produced at the 1–20 piece price in 10 days and the sample fee is credited in full against your bulk order. Bulk production takes 15–25 days after written mockup approval. Free express shipping applies on every order with no minimum across 50+ countries via DHL, FedEx, or UPS (4–7 days transit), duty paid with zero surprise bills on delivery.
+            One sample is produced at the 1–20 piece price in 10 days and the sample fee is credited in full against your bulk order. Bulk production takes 15–25 days after written mockup approval. Free express shipping applies on every order with MOQ 10 sets across 50+ countries via DHL, FedEx, or UPS (4–7 days transit), duty paid with zero surprise bills on delivery.
           </p>
         </section>
 

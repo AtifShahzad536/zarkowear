@@ -265,7 +265,7 @@ export default function AdminProductsPage() {
                     </td>
                     <td className="py-3 px-4 capitalize text-xs font-medium text-slate-700">{p.categorySlug}</td>
                     <td className="py-3 px-4 text-xs text-slate-600">
-                      <span className="font-mono">{p.sku}</span> &bull; {p.moq > 1 ? `MOQ ${p.moq}` : 'No Min (1+ Pc)'}
+                      <span className="font-mono">{p.sku}</span> &bull; {p.moq > 1 ? `MOQ ${p.moq}` : 'No Min (10 sets)'}
                     </td>
                     <td className="py-3 px-4">
                       <span className={`px-2.5 py-0.5 rounded-full text-xs font-semibold capitalize ${

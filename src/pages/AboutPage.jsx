@@ -6,13 +6,13 @@ const TIMELINE = [
   { step: '01', title: 'Sialkot Cut & Sew Roots', desc: 'Built in Sialkot, Pakistan to manufacture custom match uniforms and teamwear directly for clubs and schools.' },
   { step: '02', title: 'In-House Sublimation', desc: 'Integrated 4K dye-sublimation printers, pattern cutting, tackle twill, and embroidery under one roof.' },
   { step: '03', title: 'Free Express Duty-Paid Delivery', desc: 'Free express shipping on every order (4–7 days via DHL, FedEx, or UPS across 50+ countries) with import duty paid.' },
-  { step: '04', title: 'No Minimum Order Quantity', desc: 'Order one piece if that is all you need—zero minimum on initial kits and zero minimum on replacement reorders.' },
+  { step: '04', title: 'minimum order 10 sets or pieces', desc: 'Order one piece if that is all you need—zero minimum on initial kits and zero minimum on replacement reorders.' },
 ];
 
 const CAPABILITIES = [
   { title: 'All-Inclusive Pricing', desc: 'Fabric, cut & sew, names/numbers/logos, private labelling, packaging, shipping & import duty all included.' },
   { title: '10-Day Sample Credit', desc: 'Order 1 sample at the 1–20 piece price in 10 days; full sample fee credited against your bulk order (15–25 days).' },
-  { title: '24–48h Free Mockup Proofs', desc: 'Free digital mockups within 24–48 hours with unlimited revisions until approved and zero design or setup fees.' },
+  { title: 'free mockup within 12 hours Proofs', desc: 'Free digital mockups within 12 hours with unlimited revisions until approved and zero design or setup fees.' },
   { title: 'Flexible Payment Terms', desc: '50% deposit, 50% before dispatch (orders under $500 paid in full upfront). Quoted pricing valid 30 days.' },
 ];
 

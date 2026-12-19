@@ -7,7 +7,7 @@ import { askAiAssistant } from './cmsApi';
 export async function askChatbot(messages = []) {
   const lastUserMsg = [...messages].reverse().find((m) => m.from === 'user')?.body || '';
   if (!lastUserMsg) {
-    return 'Ask about custom team uniforms, fabric GSM weights, no-minimum orders (1+ pc), or 24–48h free mockups.';
+    return 'Ask about custom team uniforms, fabric GSM weights, MOQ 10 orders (10 sets), or free mockup within 12 hours.';
   }
 
   try {
@@ -19,7 +19,7 @@ export async function askChatbot(messages = []) {
     // Graceful local manufacturing fallback if backend is offline
   }
 
-  return 'There is no minimum order quantity (order 1+ piece), with free 24–48h digital mockups and free 4–7 day express duty-paid shipping. Message WhatsApp +92 303 9200750 or request a mockup via /contact.';
+  return 'There is minimum order 10 sets or pieces (order 10 sets), with Free mockup within 12 hours and free 4–7 day express duty-paid shipping. Message WhatsApp +92 303 9200750 or request a mockup via /contact.';
 }
 
 export const askAI = askChatbot;

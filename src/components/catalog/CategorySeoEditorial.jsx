@@ -9,7 +9,7 @@ const EDITORIAL_BY_SPORT = {
         h3: 'Matchday Soccer Kits for Clubs, Schools & Youth Academies',
         paragraphs: [
           'Zarko Sportswear manufactures custom soccer uniforms directly from Sialkot for club organizations, high school varsity rosters, and youth recreational academies worldwide. Every jersey runs 150–160 GSM breathable moisture-wicking interlock paired with laser-perforated side panels and matte non-sheer match shorts built for 90-minute pitch endurance.',
-          'Order standard uniform sets from $17.16 per set (501–1000 pcs) up to $28.50 (1–20 pcs), standalone jerseys from $10.03, and reversible scrimmage sets from $23.11—with no minimum order even for single mid-season replacement kits.',
+          'Order standard uniform sets from $17.16 per set (501–1000 pcs) up to $28.50 (1–20 pcs), standalone jerseys from $10.03, and reversible scrimmage sets from $23.11—with MOQ 10 sets or pieces even for single mid-season replacement kits.',
         ],
       },
       {
@@ -35,7 +35,7 @@ const EDITORIAL_BY_SPORT = {
         h3: 'Practice Mesh, 7v7 Compression & Quote-Configured Pad Pants',
         paragraphs: [
           'Bundle reversible or porthole practice jerseys (From $10.19), compression base-layer shirts (From $13.81), and coaching quarter-zip pullovers (From $17.72) alongside your game uniform run. Integrated 7-pad pants, slotted pants, girdles, and custom grip gloves are configured and quoted precisely to your pad spec.',
-          'Order 1 sample at the 1–20 price (10 days production, credited in full against bulk), review free 24–48h mockups with unlimited revisions, and receive bulk orders in 15–25 days with free duty-paid express shipping.',
+          'Order 1 sample at the 1–20 price (10 days production, credited in full against bulk), review Free mockup within 12 hours with unlimited revisions, and receive bulk orders in 15–25 days with free duty-paid express shipping.',
         ],
       },
     ],
@@ -53,7 +53,7 @@ const EDITORIAL_BY_SPORT = {
       {
         h3: 'Youth NFL Flag Rosters with Zero Minimum Order',
         paragraphs: [
-          'Outfitting an 8-player park league squad or a 300-player regional association works on the same factory line with zero minimum order (order from 1 piece). Free digital proofs arrive in 24–48 hours with free 4–7 day express shipping worldwide.',
+          'Outfitting an 8-player park league squad or a 300-player regional association works on the same factory line with zero minimum order (order from 10 sets). Free digital proofs arrive within 12 hours with free 4–7 day express shipping worldwide.',
         ],
       },
     ],
@@ -71,7 +71,7 @@ const EDITORIAL_BY_SPORT = {
       {
         h3: 'Piped Game Pants, Knickers & Dugout Warmups',
         paragraphs: [
-          'Complete your roster kit with double-knee reinforced baseball pants (From $12.76), belted knickers (From $12.76), wind-resistant cage jackets (From $17.72), dugout jackets (From $17.72), and custom stirrup socks (From $7.04). Youth YXS–YXL and Adult XS–4XL sizes mix freely with no minimum order.',
+          'Complete your roster kit with double-knee reinforced baseball pants (From $12.76), belted knickers (From $12.76), wind-resistant cage jackets (From $17.72), dugout jackets (From $17.72), and custom stirrup socks (From $7.04). Youth YXS–YXL and Adult XS–4XL sizes mix freely with MOQ 10 sets or pieces.',
         ],
       },
     ],
@@ -101,7 +101,7 @@ const EDITORIAL_BY_SPORT = {
         h3: 'Men’s Padded Cuts & Women’s 2-in-1 Performance Skorts',
         paragraphs: [
           'On the lacrosse field, stick-check resilience and summer breathability matter equally. Outfit men’s programs with 200 GSM interlock jerseys (From $11.66), dual-layer reversible pinhole-mesh pinnies (From $10.50), and motion shorts (From $9.05), or equip women’s squads with racerbacks (From $10.50) and 2-in-1 skorts (From $11.59).',
-          'All Youth, High School, and Showcase orders qualify for free 24–48h mockups, unlimited revisions, and zero-minimum fill-in reorders.',
+          'All Youth, High School, and Showcase orders qualify for Free mockup within 12 hours, unlimited revisions, and zero-minimum fill-in reorders.',
         ],
       },
     ],
@@ -131,7 +131,7 @@ const EDITORIAL_BY_SPORT = {
         h3: 'Single-Layer Pro Mesh & Dual-Layer Reversible AAU Sets',
         paragraphs: [
           'Outfit local rec teams, travel AAU circuits, and varsity high schools with breathable 180 GSM open-cell mesh uniforms (From $20.19 per full set) or dual-layer 150 GSM reversible basketball kits (From $26.49 per set). Contoured women’s armholes, wide shooter cuts, and 2-inch non-roll waistbands meet NFHS Rule 3-4 contrast guidelines.',
-          'Pair uniform orders with shooting shirts (From $13.12), performance court shorts (From $11.59), and practice tees (From $9.21)—all covered under our 6-tier all-inclusive USD pricing with no minimum order.',
+          'Pair uniform orders with shooting shirts (From $13.12), performance court shorts (From $11.59), and practice tees (From $9.21)—all covered under our 6-tier all-inclusive USD pricing with MOQ 10 sets or pieces.',
         ],
       },
     ],
@@ -161,7 +161,7 @@ export default function CategorySeoEditorial({ slug = '', cleanSport = 'Sportswe
           {entry.heading}
         </h2>
         <span className="font-sans text-xs uppercase text-[#525252]">
-          No Minimum (1+ Pc) • Free Express Shipping (Duty Paid)
+          MOQ 10 Sets or Pieces • Free Express Shipping (Duty Paid)
         </span>
       </div>
 
@@ -179,10 +179,10 @@ export default function CategorySeoEditorial({ slug = '', cleanSport = 'Sportswe
       <div className="bg-black text-white p-6 rounded-[6px] flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1">
           <h3 className="font-display text-2xl font-bold uppercase">
-            Free {cleanSport} Digital Mockup in 24–48 Hours
+            Free {cleanSport} Digital Mockup within 12 hours
           </h3>
           <p className="text-xs text-[#D4D4D4]">
-            Order 1+ piece with zero design/setup fees. Sample in 10 days (credited in full against bulk); 15–25 days bulk production; free 4–7d express delivery across 50+ countries.
+            Order 10 sets with zero design/setup fees. Sample in 10 days (credited in full against bulk); 15–25 days bulk production; free 4–7d express delivery across 50+ countries.
           </p>
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">

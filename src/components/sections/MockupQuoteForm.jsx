@@ -22,7 +22,7 @@ export default function MockupQuoteForm({ preselectedSport = '' }) {
     email: '',
     sport: 'Football',
     details: '',
-    quantity: 35,
+    quantity: 10,
   });
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
@@ -55,8 +55,8 @@ export default function MockupQuoteForm({ preselectedSport = '' }) {
       setError('Please provide a valid email address.');
       return;
     }
-    if (!Number.isFinite(qtyNum) || qtyNum < 1) {
-      setError('Please enter at least 1 piece (no minimum order).');
+    if (!Number.isFinite(qtyNum) || qtyNum < 10) {
+      setError('Minimum order is 10 sets or pieces.');
       return;
     }
 
@@ -84,12 +84,12 @@ export default function MockupQuoteForm({ preselectedSport = '' }) {
         email: '',
         sport: 'Football',
         details: '',
-        quantity: 35,
+        quantity: 10,
       });
     } catch (err) {
       setError(
         err.message ||
-          'Unable to reach server right now. Message us on WhatsApp +92 303 9200750 for your free 24–48 hour mockup.'
+          'Unable to reach server right now. Message us on WhatsApp +92 303 9200750 for your Free mockup within 12 hours.'
       );
     } finally {
       setSubmitting(false);
@@ -170,7 +170,7 @@ export default function MockupQuoteForm({ preselectedSport = '' }) {
                   Thank you, <strong className="text-black">{submitted.name}</strong>. Your request for{' '}
                   <strong className="text-black">{submitted.quantity} piece(s)</strong> of{' '}
                   <strong className="text-black">{submitted.sport}</strong> uniforms has been logged. Our design desk will email{' '}
-                  <span className="font-sans text-black">{submitted.email}</span> within 24–48 hours with unlimited free revisions.
+                  <span className="font-sans text-black">{submitted.email}</span> within 12 hours with unlimited free revisions.
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <button
@@ -250,13 +250,13 @@ export default function MockupQuoteForm({ preselectedSport = '' }) {
 
                   <div>
                     <label htmlFor="mockup-quantity" className="block font-sans text-[11px] uppercase tracking-wider text-black mb-1.5">
-                      Quantity (No Minimum — 1+ Piece) *
+                      Quantity (MOQ 10 Sets) *
                     </label>
                     <input
                       id="mockup-quantity"
                       name="quantity"
                       type="number"
-                      min={1}
+                      min={10}
                       required
                       value={formData.quantity}
                       onChange={handleChange}

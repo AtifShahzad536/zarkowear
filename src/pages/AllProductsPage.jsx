@@ -10,19 +10,19 @@ import { getExactProductPricing } from '../utils/catalogPricing';
 const UNIFORM_SPECS = [
   { label: 'Performance Fabrics', val: '150–320 GSM Moisture-Wicking Interlock, Air Mesh & 4-Way Stretch Lycra' },
   { label: 'Printing & Decoration', val: 'All-Inclusive Names, Numbers, Logos & Private Labelling (Zero Design/Setup Fees)' },
-  { label: 'Turnaround Time', val: '24–48h Free Mockup (Unlimited Revisions) • 10d Sample • 15–25d Bulk' },
-  { label: 'Minimum Order & Sizing', val: 'No Minimum (Order 1+ Piece, Reorders 0 Min) • Youth YXS–YXL & Adult XS–4XL' },
+  { label: 'Turnaround Time', val: 'free mockup within 12 hours (Unlimited Revisions) • 10d Sample • 15–25d Bulk' },
+  { label: 'Minimum Order & Sizing', val: 'MOQ 10 sets (Order 10 sets, Reorders 0 Min) • Youth YXS–YXL & Adult XS–4XL' },
   { label: 'Express Shipping & Terms', val: 'Free Express Shipping 4–7 Days (DHL/FedEx/UPS, 50+ Countries, Duty Paid) • 50/50 Pay (<$500 Upfront)' },
 ];
 
 const UNIFORM_FAQS = [
   {
     q: 'What is your minimum order quantity for custom uniforms?',
-    a: 'There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum. Volume discounts span six tiers from 1–20 up to 501–1000 pieces.',
+    a: 'Minimum order quantity is 10 sets or pieces. Volume discounts span six tiers from 1–20 up to 501–1000 pieces.',
   },
   {
     q: 'How fast does ZARKO ship custom uniforms and what is included?',
-    a: 'Free digital mockups arrive within 24–48 hours with unlimited revisions and no design/setup fees. Samples (at the 1–20 price, credited in full against bulk) finish in 10 days, bulk production in 15–25 days, and free duty-paid express shipping takes 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
+    a: 'Free digital mockups arrive within 12 hours with unlimited revisions and no design/setup fees. Samples (at the 1–20 price, credited in full against bulk) finish in 10 days, bulk production in 15–25 days, and free duty-paid express shipping takes 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
   },
   {
     q: 'Are freight, import duties, private labelling, and decoration included?',
@@ -84,7 +84,7 @@ export default function AllProductsPage() {
         '@id': 'https://www.zarkosportswear.com/products#collection',
         name: 'Custom Uniforms & Sublimated Teamwear',
         description:
-          'Shop factory-direct custom uniforms & sublimated teamwear from Sialkot with no minimum order (1+ pc), all-inclusive pricing, 24–48h free mockups & free express delivery.',
+          'Shop factory-direct custom uniforms & sublimated teamwear from Sialkot with MOQ 10 sets or pieces, all-inclusive pricing, free mockup within 12 hours & free express delivery.',
         url: 'https://www.zarkosportswear.com/products',
         isPartOf: { '@id': 'https://www.zarkosportswear.com/#website' },
       },
@@ -94,7 +94,7 @@ export default function AllProductsPage() {
         provider: { '@id': 'https://www.zarkosportswear.com/#organization' },
         areaServed: ['US', 'GB', 'CA', 'AU'],
         description:
-          'Factory-direct Sialkot OEM sublimation, tackle twill, and embroidered custom uniforms with no minimum order (1+ pc) and free 4–7 day express duty-paid shipping.',
+          'Factory-direct Sialkot OEM sublimation, tackle twill, and embroidered custom uniforms with MOQ 10 sets or pieces and free 4–7 day express duty-paid shipping.',
       },
       {
         '@type': 'FAQPage',
@@ -117,8 +117,8 @@ export default function AllProductsPage() {
   return (
     <main className="bg-white min-h-screen text-black py-12 px-4 sm:px-8">
       <SeoHead
-        title="Custom Uniforms | No Minimum Factory-Direct | ZARKO"
-        description="Shop factory-direct custom uniforms from Sialkot with no minimum (1+ pc), all-inclusive pricing, 24–48h free mockups & free 4–7 day express shipping."
+        title="Custom Uniforms | MOQ 10 sets Factory-Direct | ZARKO"
+        description="Shop factory-direct custom uniforms from Sialkot with MOQ 10 sets or pieces, all-inclusive pricing, free mockup within 12 hours & free 4–7 day express shipping."
         canonical="https://www.zarkosportswear.com/products"
         keywords="custom uniforms, team custom uniforms, sublimated teamwear, custom sports uniforms wholesale, factory direct uniform manufacturer"
         jsonLd={uniformsJsonLd}
@@ -257,7 +257,7 @@ export default function AllProductsPage() {
               Custom Soccer Uniforms &rarr;
             </Link>
             <Link to="/custom" className="px-3.5 py-2 bg-black text-white border border-black rounded-[6px] hover:bg-white hover:text-black transition-colors">
-              Request 24–48h Mockup &rarr;
+              Request 12-hour mockup &rarr;
             </Link>
           </div>
         </section>

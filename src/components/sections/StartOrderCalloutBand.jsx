@@ -16,7 +16,7 @@ export default function StartOrderCalloutBand({ onStartOrder }) {
         </h2>
 
         <p className="text-sm sm:text-base text-[#D4D4D4] max-w-2xl mx-auto leading-relaxed">
-          No generic stock templates and no minimum order. Send your rough sketch or team logo, inspect a free 24–48h digital mockup with unlimited revisions, and pay zero design or setup fees.
+          No generic stock templates and MOQ 10 sets or pieces. Send your rough sketch or team logo, inspect a Free mockup within 12 hours with unlimited revisions, and pay zero design or setup fees.
         </p>
 
         <div className="pt-2 flex flex-wrap items-center justify-center gap-3">

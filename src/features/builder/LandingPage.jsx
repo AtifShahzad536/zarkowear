@@ -454,7 +454,7 @@ const LandingPage = ({
           <div className="flex flex-col lg:flex-row lg:items-end justify-between border-b border-black pb-6 gap-5">
             <div className="space-y-1.5">
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#525252]">
-                Direct Sialkot Factory &bull; No Minimum Order (1+ Pc)
+                Direct Sialkot Factory &bull; MOQ 10 sets or pieces
               </span>
               <h1 className="font-display text-3xl sm:text-5xl font-extrabold text-black uppercase tracking-tight leading-none">
                 {sportMeta?.h1 || '3D Sports Uniform Builder & Jersey Creator'}
@@ -597,7 +597,7 @@ const LandingPage = ({
                 Whether you are an athletic director outfitting high school programs, a travel tournament coach, or an independent club launching custom sportswear, designing your own jersey online eliminates slow back-and-forth mockups. Inside the ZARKO uniform designer, you start with production-calibrated 3D templates—the exact collar seams, raglan armhole cuts, and side mesh gussets used on our Sialkot cutting tables. Apply Pantone-matched solid colours or vertical/radial gradients to body panels, sleeves, and collar trim simultaneously, and test patterns like hex-weave or digital camo in real-time 360&deg; orbit.
               </p>
               <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
-                Once your base colourway looks right, submit your 3D preview alongside team crests, sponsor logos, and player rosters. There is no minimum order requirement—order 1 sample piece at the 1–20 tier rate (produced in 10 days and credited in full against your bulk order) or go straight to full roster quantities across six volume tiers (`1–20` up to `501–1000` pieces). Within 24–48 hours, our graphic production desk sends a pre-press print file with unlimited revisions and zero design or setup fees. Every quoted USD price is all-inclusive: 4K molecular dye-sublimation or tackle twill decoration, woven private labelling, polybag packaging, bulk production (15–25 days after proof approval), free express shipping (4–7 days via DHL, FedEx, or UPS across 50+ countries), and import duty.
+                Once your base colourway looks right, submit your 3D preview alongside team crests, sponsor logos, and player rosters. There is MOQ 10 sets or pieces requirement—order 1 sample piece at the 1–20 tier rate (produced in 10 days and credited in full against your bulk order) or go straight to full roster quantities across six volume tiers (`1–20` up to `501–1000` pieces). within 12 hours, our graphic production desk sends a pre-press print file with unlimited revisions and zero design or setup fees. Every quoted USD price is all-inclusive: 4K molecular dye-sublimation or tackle twill decoration, woven private labelling, polybag packaging, bulk production (15–25 days after proof approval), free express shipping (4–7 days via DHL, FedEx, or UPS across 50+ countries), and import duty.
               </p>
             </div>
 
@@ -637,8 +637,8 @@ const LandingPage = ({
               {[
                 { step: '01', title: 'Select Any Model', desc: 'Click any jersey or singlet above to launch the full 360° 3D studio directly.' },
                 { step: '02', title: 'Customize Panels & Logos', desc: 'Apply Pantone solid or gradient fills, vector crests, names, and numbers.' },
-                { step: '03', title: 'Enter Roster Quantities', desc: 'Mix Youth YXS to Adult 4XL sizes with no minimum—order from 1 piece up to 1000+ pcs.' },
-                { step: '04', title: '24–48h Proof & Free Express', desc: 'Receive a free digital mockup within 24–48 hours, 15–25d bulk production, and 4–7d duty-paid delivery.' },
+                { step: '03', title: 'Enter Roster Quantities', desc: 'Mix Youth YXS to Adult 4XL sizes with MOQ 10 sets—order from 10 sets up to 1000+ pcs.' },
+                { step: '04', title: '12 hours Proof & Free Express', desc: 'Receive a free digital mockup within 12 hours, 15–25d bulk production, and 4–7d duty-paid delivery.' },
               ].map((s) => (
                 <div key={s.step} className="p-5 bg-[#FAFAFA] border border-[#E5E5E5] rounded-[6px] space-y-2">
                   <span className="font-display text-2xl font-extrabold text-black">{s.step}</span>
@@ -657,11 +657,11 @@ const LandingPage = ({
             <div className="space-y-2.5">
               <FAQItem
                 question="What is the minimum order quantity for 3D customized uniforms?"
-                answer="There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum. Schools and clubs can mix any Youth and Adult sizes freely."
+                answer="Minimum order quantity is 10 sets or pieces. Schools and clubs can mix any Youth and Adult sizes freely."
               />
               <FAQItem
                 question="Can I customize a jersey online without a graphic designer?"
-                answer="Yes. Our interactive 3D uniform builder and jersey creator lets coaches apply colours, patterns, player names, and logos live in the browser — then our Sialkot art team delivers a free digital mockup within 24–48 hours with unlimited revisions and no design fees."
+                answer="Yes. Our interactive 3D uniform builder and jersey creator lets coaches apply colours, patterns, player names, and logos live in the browser — then our Sialkot art team delivers a free digital mockup within 12 hours with unlimited revisions and no design fees."
               />
               <FAQItem
                 question="Do colors and logos from the 3D customizer match final production?"

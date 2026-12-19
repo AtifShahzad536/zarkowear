@@ -8,10 +8,6 @@ Allow: /images/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /sitemap.xml
-Allow: /sitemap-index.xml
-Allow: /sitemap-pages.xml
-Allow: /sitemap-products.xml
-Allow: /sitemap-blog.xml
 Disallow: /admin
 Disallow: /admin/
 Disallow: /api/
@@ -46,6 +42,5 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-# Sitemaps
-Sitemap: https://www.zarkosportswear.com/sitemap-index.xml
+# Canonical Sitemap
 Sitemap: https://www.zarkosportswear.com/sitemap.xml

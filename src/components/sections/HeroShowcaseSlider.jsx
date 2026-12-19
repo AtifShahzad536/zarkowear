@@ -335,10 +335,10 @@ export default function HeroShowcaseSlider({ onStartOrder, sectionConfig = null 
             {sectionConfig?.badge || 'YOUR TEAM. YOUR COLOURS. OUR FACTORY.'}
           </p>
           <h1 className="font-display text-3xl sm:text-4xl lg:text-[44px] font-extrabold uppercase tracking-tight leading-none text-black">
-            {sectionConfig?.title || 'CUSTOM SPORTSWEAR MANUFACTURER & TEAMWEAR FACTORY'}
+            {sectionConfig?.title || 'Custom Sportswear Manufacturer for USA Teams'}
           </h1>
           <p className="text-xs sm:text-sm text-[#525252] max-w-lg mx-auto font-normal leading-relaxed">
-            {sectionConfig?.subtitle || 'Custom uniforms, sports apparel, and team clothing for schools, clubs, and brands — ordered direct from our Sialkot factory with no minimum order and free express duty-paid shipping.'}
+            {sectionConfig?.subtitle || 'Custom uniforms for USA schools, clubs, and brands — MOQ 10 sets, free mockup within 12 hours, factory direct pricing, and duty paid USA delivery.'}
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">

@@ -4,8 +4,8 @@ import SeoHead from '../components/ui/SeoHead';
 import { fetchPageBySlug } from '../services/cmsApi';
 
 const FALLBACK_FAQS = [
-  { question: 'Is there a minimum order quantity?', answer: 'No minimum order—order even one piece if that is all you need. Mid-season add-on reorders also have no minimum.' },
-  { question: 'How do mockups and samples work?', answer: 'Free digital mockups arrive within 24–48 hours with unlimited revisions and no design or setup fees. You can order one sample at the 1–20 piece price (made in 10 days), and the sample fee is credited in full against your bulk order.' },
+  { question: 'Is there a minimum order quantity?', answer: 'MOQ 10 sets or pieces—order even one piece if that is all you need. Mid-season add-on reorders also have MOQ 10 sets.' },
+  { question: 'How do mockups and samples work?', answer: 'Free digital mockups arrive within 12 hours with unlimited revisions and no design or setup fees. You can order one sample at the 1–20 piece price (made in 10 days), and the sample fee is credited in full against your bulk order.' },
   { question: 'What is included in your quoted price and shipping?', answer: 'All prices are all-inclusive: fabric, cut & sew, names/numbers/logos, private labelling, packaging, free express shipping (4–7 days via DHL, FedEx or UPS to 50+ countries), and import duty paid—zero surprise bills on delivery.' },
   { question: 'What are your production lead times and payment terms?', answer: 'Sample production takes 10 days; bulk runs complete in 15–25 days after mockup approval. Payment is 50% deposit and 50% before dispatch (orders under $500 paid in full upfront). Quotes remain valid for 30 days.' },
 ];

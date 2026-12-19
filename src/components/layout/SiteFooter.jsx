@@ -63,7 +63,7 @@ export default function SiteFooter() {
   const email = contact.email || 'zarkosportswear@gmail.com';
   const aboutText =
     footerCfg.aboutText ||
-    'ZARKO — Sportswear manufacturer, Sialkot, Pakistan. Custom team uniforms with no minimum order and free express duty-paid delivery across 50+ countries.';
+    'ZARKO — Sportswear manufacturer, Sialkot, Pakistan. Custom team uniforms with MOQ 10 sets or pieces and free express duty-paid delivery across 50+ countries.';
   const copyrightText =
     footerCfg.copyrightText ||
     `© ${new Date().getFullYear()} ZARKO — Sportswear manufacturer, Sialkot, Pakistan.`;

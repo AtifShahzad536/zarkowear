@@ -36,8 +36,8 @@ const US_STATES = {
 };
 
 const REGIONAL_SPECS = [
-  { label: 'Minimum Order', val: 'No minimum (1+ piece)', note: 'Order 1 piece if needed; reorders also zero minimum.' },
-  { label: 'Digital Proof', val: '24–48 hours free', note: 'Unlimited revisions until approved; zero design/setup fees.' },
+  { label: 'Minimum Order', val: 'MOQ 10 sets or pieces', note: 'Order 10 sets if needed; reorders also zero minimum.' },
+  { label: 'Digital Proof', val: '12 hours free', note: 'Unlimited revisions until approved; zero design/setup fees.' },
   { label: 'Sample / Bulk', val: '10d sample / 15–25d bulk', note: 'Sample at 1–20 price credited in full against bulk order.' },
   { label: 'Express Shipping', val: 'Free express (duty paid)', note: '4–7 days via DHL, FedEx or UPS across 50+ countries.' },
 ];
@@ -48,7 +48,7 @@ export default function LocalLandingPage({ stateSlug }) {
   const stateData = US_STATES[slug] || {
     name: state ? state.charAt(0).toUpperCase() + state.slice(1) : 'USA',
     code: 'US',
-    desc: `Custom team uniforms, soccer kits, softball uniforms, football jerseys, and wrestling singlets manufactured in Sialkot with no minimum order (1+ piece) and free express duty-paid shipping across ${state || 'the United States'}.`,
+    desc: `Custom team uniforms, soccer kits, softball uniforms, football jerseys, and wrestling singlets manufactured in Sialkot with MOQ 10 sets or pieces and free express duty-paid shipping across ${state || 'the United States'}.`,
     transit: `Free 4–7 day express duty-paid courier to ${state || 'USA'}`,
   };
 
@@ -56,8 +56,8 @@ export default function LocalLandingPage({ stateSlug }) {
     window.scrollTo(0, 0);
   }, [slug]);
 
-  const pageTitle = `Custom Uniforms ${stateData.name} | No Minimum | ZARKO`;
-  const pageDesc = `Order custom team uniforms in ${stateData.name} from our Sialkot factory. No minimum order (1+ pc), 24–48h free digital mockup, and free 4–7d express duty-paid shipping.`;
+  const pageTitle = `Custom Uniforms ${stateData.name} | MOQ 10 sets | ZARKO`;
+  const pageDesc = `Order custom team uniforms in ${stateData.name} from our Sialkot factory. MOQ 10 sets or pieces, free mockup within 12 hours, and free 4–7d express duty-paid shipping.`;
   const canonicalUrl = `https://www.zarkosportswear.com/custom-sportswear-${slug}`;
 
   const jsonLd = {
@@ -166,7 +166,7 @@ export default function LocalLandingPage({ stateSlug }) {
             Whether your program is outfitting a city rec softball league in {stateData.name}, a high school varsity basketball roster, or a collegiate travel squad, ZARKO Sportswear eliminates customs brokerage confusion and domestic distributor markups. Every quoted USD rate includes breathable 150–320 GSM performance textiles, cut-and-sew tailoring, sublimated crests, player names and numbers, private neck labelling, polybag packaging, free express shipping (4–7 days via DHL, FedEx, or UPS), and full US import duty coverage.
           </p>
           <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
-            There is zero minimum order—start with 1 sample (produced in 10 days at the 1–20 tier price and credited in full against your bulk order) or request a free 24–48 hour digital mockup with unlimited revisions. Bulk runs finish in 15–25 days after mockup approval, with 50% deposit / 50% dispatch terms (orders under $500 upfront; quotes valid 30 days).
+            There is zero minimum order—start with 1 sample (produced in 10 days at the 1–20 tier price and credited in full against your bulk order) or request a Free mockup within 12 hours with unlimited revisions. Bulk runs finish in 15–25 days after mockup approval, with 50% deposit / 50% dispatch terms (orders under $500 upfront; quotes valid 30 days).
           </p>
           <nav aria-label="USA State Uniform Hubs" className="pt-2 flex flex-wrap gap-2 font-sans text-xs">
             {[

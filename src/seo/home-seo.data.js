@@ -1,7 +1,7 @@
 const homeSeo = {
-  title: 'Custom Sportswear Manufacturer for US Teams | ZARKO',
+  title: 'Custom Sportswear Manufacturer USA | MOQ 10, Free Mockup | Zarko',
   description:
-    'Custom sportswear manufacturer in Sialkot exporting sublimated team uniforms & kits to US schools & clubs. No minimum order (1+ pc), 24–48h free mockup & free express shipping.',
+    'Custom sportswear manufacturer for USA schools, clubs and teams. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
   canonical: 'https://www.zarkosportswear.com/',
   keywords:
     'custom sportswear, custom sportswear manufacturer, custom team clothing, custom teamwear manufacturer, custom uniforms, custom sportswear suppliers, sportswear manufacturer sialkot',
@@ -12,9 +12,9 @@ const homeSeo = {
   siteName: 'Zarko Sportswear',
   locale: 'en_US',
   openGraph: {
-    'og:title': 'Custom Sportswear Manufacturer for US Teams | ZARKO',
+    'og:title': 'Custom Sportswear Manufacturer USA | MOQ 10, Free Mockup | Zarko',
     'og:description':
-      'Custom sportswear manufacturer in Sialkot exporting sublimated team uniforms & kits to US schools & clubs. No minimum order (1+ pc), 24–48h free mockup & free express shipping.',
+      'Custom sportswear manufacturer for USA schools, clubs and teams. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
     'og:url': 'https://www.zarkosportswear.com/',
     'og:image': 'https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp',
     'og:image:width': '1200',
@@ -24,9 +24,9 @@ const homeSeo = {
     'og:locale': 'en_US',
   },
   twitter: {
-    'twitter:title': 'Custom Sportswear Manufacturer for US Teams | ZARKO',
+    'twitter:title': 'Custom Sportswear Manufacturer USA | MOQ 10, Free Mockup | Zarko',
     'twitter:description':
-      'Custom sportswear manufacturer in Sialkot exporting sublimated team uniforms & kits to US schools & clubs. No minimum order (1+ pc), 24–48h free mockup & free express shipping.',
+      'Custom sportswear manufacturer for USA schools, clubs and teams. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
     'twitter:card': 'summary_large_image',
     'twitter:image': 'https://www.zarkosportswear.com/images/hero/zarko-hero-football-jersey.webp',
     'twitter:site': '@zarkosportswear',
@@ -50,7 +50,7 @@ const homeSeo = {
         streetAddress: 'Motra',
         addressLocality: 'Sialkot',
         addressRegion: 'Punjab',
-        postalCode: '51040',
+        postalCode: '51310',
         addressCountry: 'PK',
       },
       contactPoint: [

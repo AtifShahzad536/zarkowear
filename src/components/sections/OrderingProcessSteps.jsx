@@ -7,16 +7,16 @@ const PROCESS_STEPS = [
     title: '1. Send your idea',
     summary: 'Sport, colours, logo and quantity',
     detail:
-      'Share your sport, Pantone team colours, rough sketch or existing kit photo, and quantity (no minimum—order even 1 piece if that is all you need). Our art desk cleans logos and digitises crests at zero design or setup fees.',
-    timeline: 'No minimum order • Free brief review',
+      'Share your sport, Pantone team colours, rough sketch or existing kit photo, and quantity (MOQ 10 sets—order even 10 sets if that is all you need). Our art desk cleans logos and digitises crests at zero design or setup fees.',
+    timeline: 'MOQ 10 sets or pieces • Free brief review',
   },
   {
     num: '02',
     title: '2. Approve the mockup',
     summary: 'Check names, numbers and sizes',
     detail:
-      'Within 24–48 hours you receive digital proofs with unlimited revisions until approved, along with your roster sizes (Youth YXS–YXL and Adult XS–4XL). Need a test unit first? One sample takes 10 days at the 1–20 price and is credited in full against your bulk order.',
-    timeline: 'Free 24–48h mockup • Unlimited edits',
+      'within 12 hours you receive digital proofs with unlimited revisions until approved, along with your roster sizes (Youth YXS–YXL and Adult XS–4XL). Need a test unit first? One sample takes 10 days at the 1–20 price and is credited in full against your bulk order.',
+    timeline: 'Free mockup within 12 hours • Unlimited edits',
   },
   {
     num: '03',

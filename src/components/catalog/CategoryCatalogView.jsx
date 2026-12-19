@@ -233,10 +233,68 @@ export default function CategoryCatalogView({ slug }) {
     );
   }
 
-  const pageTitle = fallbackConfig?.seoTitle || `Custom ${cleanSport} Uniforms | ZARKO`;
+  const TIER1_SEO_OVERRIDES = {
+    soccer: {
+      title: 'Custom Soccer Uniforms Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom soccer uniforms for USA schools, clubs and academies. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
+      h1: 'Custom Soccer Uniforms for USA Schools and Clubs',
+      lead: 'Custom soccer uniforms manufactured direct in Sialkot, Pakistan for USA schools, clubs, and academies. Minimum order 10 sets, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+    football: {
+      title: 'Custom Football Uniforms Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom American football uniforms for USA schools and clubs. MOQ 10 sets, free mockup in 12 hours, factory direct pricing and duty paid USA delivery.',
+      h1: 'Custom American Football Uniforms for USA Teams',
+      lead: 'Custom American football uniforms built for USA schools and clubs with double-ply yokes and game pants. Minimum order 10 sets, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+    basketball: {
+      title: 'Custom Basketball Uniforms Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom basketball uniforms and reversible jerseys for USA teams. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
+      h1: 'Custom Basketball Uniforms Manufacturer for USA Teams',
+      lead: 'Custom basketball uniforms manufacturer serving USA schools, AAU teams, and clubs. Reversible jerseys and jersey-short sets with MOQ 10 sets, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+    rugby: {
+      title: 'Custom Rugby Jerseys Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom rugby jerseys with reinforced shoulders for USA clubs. MOQ 10 sets, free mockup in 12 hours, factory direct pricing and duty paid USA delivery.',
+      h1: 'Custom Rugby Jerseys for USA Clubs and Teams',
+      lead: 'Custom rugby jerseys with reinforced shoulders and heavy-duty stitching for USA clubs. Minimum order 10 sets, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+    wrestling: {
+      title: 'Custom Wrestling Singlets Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom wrestling singlets for USA schools, clubs and teams. MOQ 10 pieces, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
+      h1: 'Custom Wrestling Singlets for USA Teams',
+      lead: 'Custom wrestling singlets manufacturer for USA schools, clubs, and teams. 280 GSM stretch lycra, MOQ 10 pieces, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+    cricket: {
+      title: 'Custom Cricket Uniforms Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom cricket uniforms for USA clubs, leagues and academies. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
+      h1: 'Custom Cricket Uniforms for USA Clubs and Leagues',
+      lead: 'Custom cricket uniforms in colored T20 kits and match whites for USA clubs and academies. Minimum order 10 sets, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+    baseball: {
+      title: 'Custom Baseball Uniforms Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom baseball uniforms for USA schools, leagues and clubs. MOQ 10 sets, free mockup in 12 hours, factory direct pricing and duty paid USA delivery.',
+      h1: 'Custom Baseball Uniforms for USA Schools and Leagues',
+      lead: 'Custom button-up and pullover baseball uniforms, pants, and caps for USA schools and youth leagues. Minimum order 10 sets, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+    softball: {
+      title: 'Custom Softball Uniforms Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom fastpitch softball uniforms for USA teams and schools. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
+      h1: 'Custom Fastpitch Softball Uniforms for USA Teams',
+      lead: 'Custom fastpitch softball uniforms graded for girls and women sizing with matching pants and socks. Minimum order 10 sets, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+    volleyball: {
+      title: 'Custom Volleyball Uniforms Manufacturer USA | MOQ 10 | Zarko',
+      description: 'Custom volleyball uniforms for USA schools, clubs and teams. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid USA delivery.',
+      h1: 'Custom Volleyball Uniforms for USA Schools and Clubs',
+      lead: 'Custom volleyball jersey and shorts sets plus contrasting libero jerseys for USA schools and clubs. Minimum order 10 sets, free mockup within 12 hours, and duty paid USA delivery.',
+    },
+  };
+  const tier1Override = TIER1_SEO_OVERRIDES[(slug || '').toLowerCase()] || null;
+  const pageTitle = tier1Override?.title || fallbackConfig?.seoTitle || `Custom ${cleanSport} Uniforms | ZARKO`;
   const pageDescription =
+    tier1Override?.description ||
     fallbackConfig?.seoDescription ||
-    `Order custom ${cleanSport.toLowerCase()} uniforms direct from Sialkot. No minimum (order 1+ piece), all-inclusive pricing, 24–48h free mockups & free express shipping.`;
+    `Order custom ${cleanSport.toLowerCase()} uniforms direct from Sialkot. MOQ 10 sets or pieces, all-inclusive pricing, free mockup within 12 hours & free express shipping.`;
   const canonicalCategoryUrl = `https://www.zarkosportswear.com${getCategoryUrl(slug)}`;
 
   const SPORT_SPECIFIC_FAQS = {
@@ -251,11 +309,11 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Do you manufacture 7-pad slotted and integrated football pants?',
-        a: 'Yes. Both slotted belt-tunnel pants and integrated 7-pad game pants are made in matching Pantone shades with no minimum order (order from 1 piece).',
+        a: 'Yes. Both slotted belt-tunnel pants and integrated 7-pad game pants are made in matching Pantone shades with MOQ 10 sets or pieces (order from 10 sets).',
       },
       {
         q: 'How long do custom football uniform orders take?',
-        a: 'Free digital mockups arrive within 24–48 hours with unlimited revisions and no setup fees. Bulk production takes 15–25 days (10 days for a sample), and free express shipping takes 4–7 days via DHL, FedEx, or UPS.',
+        a: 'Free digital mockups arrive within 12 hours with unlimited revisions and no setup fees. Bulk production takes 15–25 days (10 days for a sample), and free express shipping takes 4–7 days via DHL, FedEx, or UPS.',
       },
     ],
     soccer: [
@@ -273,7 +331,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Can clubs reorder single replacement soccer jerseys mid-season?',
-        a: 'Yes. There is no minimum on initial orders or reorders—order even 1 piece if that is all you need, colour-matched to your original archive.',
+        a: 'Yes. There is MOQ 10 sets on initial orders or reorders—order even 10 sets if that is all you need, colour-matched to your original archive.',
       },
     ],
     basketball: [
@@ -287,7 +345,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'What is the minimum order for AAU or school basketball sets?',
-        a: 'There is no minimum order—order one piece or full rosters across Youth YXS–YXL and Adult XS–4XL. Six volume tiers run from 1–20 up to 501–1000 pieces.',
+        a: 'There is MOQ 10 sets or pieces—order one piece or full rosters across Youth YXS–YXL and Adult XS–4XL. Six volume tiers run from 1–20 up to 501–1000 pieces.',
       },
       {
         q: 'Can we choose V-neck or round-neck basketball collars?',
@@ -305,7 +363,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Can we mix tight forward-pack cuts and semi-fit back cuts?',
-        a: 'Yes. You can specify snug pro-fit or semi-fit sizing across any roster size with no minimum order quantity (1+ piece).',
+        a: 'Yes. You can specify snug pro-fit or semi-fit sizing across any roster size with minimum order 10 sets or pieces (10 sets).',
       },
       {
         q: 'Are sponsor logos and club crests sublimated into the shirt?',
@@ -323,7 +381,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'Can teams order 2-piece compression shirts and fight shorts?',
-        a: 'Yes. Both traditional one-piece singlets and sanctioned 2-piece compression gear are available with no minimum order (order from 1 piece).',
+        a: 'Yes. Both traditional one-piece singlets and sanctioned 2-piece compression gear are available with MOQ 10 sets or pieces (order from 10 sets).',
       },
       {
         q: 'How are seams finished to prevent mat burn?',
@@ -345,7 +403,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'What is the minimum order for custom ice hockey jerseys and socks?',
-        a: 'No minimum order—order one piece if needed, with reorders also zero minimum. All prices include free express duty-paid delivery in 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
+        a: 'Minimum order is 10 sets or pieces., with reorders also zero minimum. All prices include free express duty-paid delivery in 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
       },
     ],
   };
@@ -353,11 +411,11 @@ export default function CategoryCatalogView({ slug }) {
   const faqs = SPORT_SPECIFIC_FAQS[(slug || '').toLowerCase()] || [
     {
       q: `What is the minimum order for custom ${cleanSport.toLowerCase()} uniforms?`,
-      a: `There is no minimum order for custom ${cleanSport.toLowerCase()} apparel—order from 1 piece up to 1000+ pieces across six volume tiers, and reorders carry zero minimum.`,
+      a: `There is MOQ 10 sets or pieces for custom ${cleanSport.toLowerCase()} apparel—order from 10 sets up to 1000+ pieces across six volume tiers, and reorders carry zero minimum.`,
     },
     {
       q: `How do I customize ${cleanSport.toLowerCase()} colours, logos, and player numbers?`,
-      a: 'Share your crest and colour notes for a free digital mockup within 24–48 hours with unlimited revisions and no design or setup fees, or use our 3D Kit Builder.',
+      a: 'Share your crest and colour notes for a free digital mockup within 12 hours with unlimited revisions and no design or setup fees, or use our 3D Kit Builder.',
     },
     {
       q: 'What production and shipping timeline should our program plan for?',
@@ -483,12 +541,13 @@ export default function CategoryCatalogView({ slug }) {
             </nav>
 
             <h1 className="font-display text-4xl sm:text-6xl font-extrabold uppercase tracking-tight leading-[0.95] text-white">
-              {fallbackConfig?.h1Title || `Custom ${cleanSport} Uniforms`}
+              {tier1Override?.h1 || fallbackConfig?.h1Title || `Custom ${cleanSport} Uniforms`}
             </h1>
 
             <p className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed">
-              {data?.description ||
-                `Factory-direct custom ${cleanSport.toLowerCase()} jerseys, pants, and team kits manufactured in Sialkot with no minimum order (order 1+ piece), all-inclusive pricing, and free express duty-paid delivery.`}
+              {tier1Override?.lead ||
+                data?.description ||
+                `Factory-direct custom ${cleanSport.toLowerCase()} jerseys, pants, and team kits manufactured in Sialkot with MOQ 10 sets or pieces, free mockup within 12 hours, and duty paid USA delivery.`}
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -518,6 +577,34 @@ export default function CategoryCatalogView({ slug }) {
           </div>
         </div>
       </section>
+
+      {/* Dedicated Rugby Reinforced Shoulders Section (Push #1 near-first-page keyword) */}
+      {(slug || '').toLowerCase() === 'rugby' && (
+        <section className="max-w-[1280px] mx-auto px-4 sm:px-8 pt-10">
+          <div className="border border-black bg-[#FAFAFA] p-6 sm:p-8 rounded-[6px] space-y-4">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold uppercase text-black">
+              Rugby Jerseys with Reinforced Shoulders
+            </h2>
+            <p className="text-sm sm:text-base text-[#333333] max-w-4xl leading-relaxed">
+              Built for high-impact scrums, rucks, and tackles, our custom rugby jerseys feature double-layer reinforced shoulder panels cut from heavyweight 280–320 GSM poly-elastane knit. Every high-stress contact zone—collar loop, shoulder yoke, sleeve gusset, and side seam—is bar-tacked and triple-needle stitched to resist grabbing and tearing across full seasons.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-xs sm:text-sm">
+              <div className="bg-white border border-[#E5E5E5] p-4 rounded-[6px]">
+                <strong className="uppercase block mb-1 text-black">Heavy Fabric &amp; Strong Stitching</strong>
+                <span className="text-[#525252]">280–320 GSM anti-rip poly-elastane with flatlock &amp; reinforced bar-tacked contact seams.</span>
+              </div>
+              <div className="bg-white border border-[#E5E5E5] p-4 rounded-[6px]">
+                <strong className="uppercase block mb-1 text-black">Jersey, Shorts and Socks Sets</strong>
+                <span className="text-[#525252]">Match jerseys paired with reinforced rugby shorts and knit team socks, Pantone matched from one dye batch.</span>
+              </div>
+              <div className="bg-white border border-[#E5E5E5] p-4 rounded-[6px]">
+                <strong className="uppercase block mb-1 text-black">Youth and Adult Sizes · MOQ 10</strong>
+                <span className="text-[#525252]">Mix Youth YXS–YXL and Adult XS–4XL with free mockup within 12 hours and duty paid USA delivery.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Catalog Toolbar & Grid */}
       <div className="max-w-[1280px] mx-auto px-4 sm:px-8 py-10 sm:py-12">
@@ -729,7 +816,7 @@ export default function CategoryCatalogView({ slug }) {
               Start Your Custom {cleanSport} Order
             </h2>
           </div>
-          <CustomOrderPage isEmbedded={true} />
+          <CustomOrderPage isEmbedded={true} preselectedSport={cleanSport} />
         </section>
       </div>
 

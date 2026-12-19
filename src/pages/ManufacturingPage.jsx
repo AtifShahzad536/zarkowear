@@ -46,8 +46,8 @@ export default function ManufacturingPage() {
 
   const hero = sections.find((s) => s.sectionKey === 'hero') || {};
   const stats = sections.find((s) => s.sectionKey === 'stats_bar')?.items || [
-    { label: 'Minimum Order', value: 'No Minimum (1+ Pc)' },
-    { label: 'Digital Mockup', value: '24–48 Hours Free' },
+    { label: 'Minimum Order', value: 'MOQ 10 Sets or Pieces' },
+    { label: 'Digital Mockup', value: '12 hours Free' },
     { label: 'Sample / Bulk', value: '10d / 15–25 Days' },
     { label: 'Express Shipping', value: 'Free (4–7d • Duty Paid)' },
   ];
@@ -56,7 +56,7 @@ export default function ManufacturingPage() {
     <main className="bg-white min-h-screen text-black">
       <SeoHead
         title="Custom Sportswear Manufacturer in Sialkot | ZARKO"
-        description="ZARKO Sportswear is a Sialkot custom sportswear manufacturer & supplier producing sublimated uniforms with no minimum (1+ pc), 24–48h mockups & free express shipping."
+        description="ZARKO Sportswear is a Sialkot custom sportswear manufacturer & supplier producing sublimated uniforms with MOQ 10 sets or pieces, 12-hour mockups & free express shipping."
         keywords="custom sportswear manufacturer, custom sportswear suppliers, custom sports gear clothing manufacturers, sportswear manufacturer in sialkot, sportswear manufacturer sialkot, personalized sportswear"
         jsonLd={{
           '@context': 'https://schema.org',
@@ -64,7 +64,7 @@ export default function ManufacturingPage() {
           serviceType: 'Custom Sportswear & Team Uniform Manufacturing',
           provider: { '@id': 'https://www.zarkosportswear.com/#organization' },
           areaServed: ['US', 'GB', 'CA', 'AU'],
-          description: 'Vertical Sialkot cut-and-sew sportswear manufacturing with no minimum order (1+ pc), 24–48h mockups, 10d samples, 15–25d bulk & free 4–7d express duty-paid shipping.',
+          description: 'Vertical Sialkot cut-and-sew sportswear manufacturing with MOQ 10 sets or pieces, 12-hour mockups, 10d samples, 15–25d bulk & free 4–7d express duty-paid shipping.',
         }}
       />
       <section className="bg-black text-white py-16 px-4 sm:px-8 border-b border-black">
@@ -74,7 +74,7 @@ export default function ManufacturingPage() {
             {hero.title || 'DIRECT SPORTSWEAR MANUFACTURER IN SIALKOT'}
           </h1>
           <p className="text-base text-neutral-300 max-w-2xl">
-            {hero.subtitle || 'From mill knitting and Mimaki sublimation transfer to flatlock assembly and AQL packing, our sports garments Sialkot facility operates under one roof producing custom team clothing with no minimum order (1+ piece), all-inclusive pricing, and free express duty-paid shipping.'}
+            {hero.subtitle || 'From mill knitting and Mimaki sublimation transfer to flatlock assembly and AQL packing, our sports garments Sialkot facility operates under one roof producing custom team clothing with MOQ 10 sets or pieces, all-inclusive pricing, and free express duty-paid shipping.'}
           </p>
           <div className="pt-2 flex flex-wrap gap-3">
             <Link to={hero.ctaUrl || '/contact'} className="px-6 py-3 bg-white text-black font-semibold text-xs uppercase tracking-widest rounded-[6px] hover:bg-neutral-200">
@@ -173,7 +173,7 @@ export default function ManufacturingPage() {
           </div>
           <div className="border border-black bg-[#FAFAFA] p-6 rounded-[6px] flex flex-col md:flex-row md:items-center justify-between gap-4">
             <p className="text-xs sm:text-sm text-[#525252] max-w-2xl">
-              <strong className="text-black uppercase">Commercial Terms:</strong> No minimum order (1+ pc; reorders 0 min). Free mockup in 24–48h. 10d sample credited against bulk (15–25d bulk). 50% deposit / 50% dispatch (&lt;$500 upfront); quote valid 30 days. Free express duty-paid delivery across 50+ countries.
+              <strong className="text-black uppercase">Commercial Terms:</strong> MOQ 10 sets or pieces (10 sets; reorders 0 min). Free mockup within 12 hours. 10d sample credited against bulk (15–25d bulk). 50% deposit / 50% dispatch (&lt;$500 upfront); quote valid 30 days. Free express duty-paid delivery across 50+ countries.
             </p>
             <Link to="/products" className="px-5 py-3 bg-black text-white font-sans text-xs font-semibold uppercase tracking-widest rounded-[6px] shrink-0">
               Browse 6-Tier Catalog &rarr;

@@ -45,7 +45,7 @@ export default function ProductCatalogCard({
         <div className="flex-1 space-y-1 text-left w-full">
           <div className="flex items-center gap-2 font-sans text-[10px] uppercase tracking-wider">
             <span className="border border-black bg-black text-white px-2 py-0.5 rounded-[6px]">{sportName}</span>
-            <span className="border border-[#E5E5E5] bg-[#F5F5F5] text-[#525252] px-2 py-0.5 rounded-[6px]">NO MINIMUM • 1 PC</span>
+            <span className="border border-[#E5E5E5] bg-[#F5F5F5] text-[#525252] px-2 py-0.5 rounded-[6px]">MOQ 10 sets • 1 PC</span>
           </div>
 
           <h3 className="font-display font-bold text-black text-lg uppercase tracking-tight">
@@ -133,7 +133,7 @@ export default function ProductCatalogCard({
               {displayPrice.label}
             </span>
             <span className="font-sans text-[9px] text-[#525252] uppercase tracking-wider">
-              {displayPrice.type} • No Minimum Order
+              {displayPrice.type} • MOQ 10 sets or pieces
             </span>
           </div>
         </div>

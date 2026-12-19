@@ -31,7 +31,7 @@ const SPORT_CUSTOMIZER_META = {
     filterKey: 'BASKETBALL',
     h1: '3D Custom Basketball Jersey Builder & Designer',
     seoTitle: '3D Basketball Uniform Builder & Jersey Designer | ZARKO',
-    seoDescription: 'Design your own custom basketball jerseys in 3D online. Choose mesh colours, reversible trim & numbers. Sets from $20.19, no minimum order & free express delivery.',
+    seoDescription: 'Design your own custom basketball jerseys in 3D online. Choose mesh colours, reversible trim & numbers. Sets from $20.19, MOQ 10 sets or pieces & free express delivery.',
     intro: 'Customize single-layer 180 GSM basketball uniforms and dual-layer reversible AAU sets in real-time 360° 3D before production.',
     categoryTo: '/custom-basketball-uniforms',
     ctaHeading: 'Browse 6-Tier Custom Basketball Uniforms',
@@ -42,7 +42,7 @@ const SPORT_CUSTOMIZER_META = {
     filterKey: 'SOFTBALL',
     h1: '3D Fastpitch Softball Uniform Builder & Customizer',
     seoTitle: '3D Softball Uniform Builder & Jersey Customizer | ZARKO',
-    seoDescription: 'Customize fastpitch softball racerbacks, two-button jerseys & sliding sets in 3D online. No minimum order, 24–48h free mockup & free 4–7d express delivery.',
+    seoDescription: 'Customize fastpitch softball racerbacks, two-button jerseys & sliding sets in 3D online. MOQ 10 sets or pieces, free mockup within 12 hours & free 4–7d express delivery.',
     intro: 'Preview racerback sleeveless tops, two-button fastpitch jerseys, and double-knit tournament sets in real-time 3D.',
     categoryTo: '/custom-softball-uniforms',
     ctaHeading: 'Browse 6-Tier Custom Softball Uniforms',
@@ -53,7 +53,7 @@ const SPORT_CUSTOMIZER_META = {
     filterKey: 'FOOTBALL',
     h1: '3D American Football Jersey Builder & Customizer',
     seoTitle: '3D Football Uniform Builder & Jersey Customizer | ZARKO',
-    seoDescription: 'Design custom football jerseys and 7v7 flag kits in 3D online. Heavyweight pad-ready yokes, no minimum order (1+ pc) & free express duty-paid delivery.',
+    seoDescription: 'Design custom football jerseys and 7v7 flag kits in 3D online. Heavyweight pad-ready yokes, MOQ 10 sets or pieces & free express duty-paid delivery.',
     intro: 'Configure 240–260 GSM varsity football jerseys, dazzle cowls, and 7v7 flag compression tops in interactive 360° 3D.',
     categoryTo: '/custom-football-uniforms',
     ctaHeading: 'Browse 6-Tier Custom Football Uniforms',
@@ -64,7 +64,7 @@ const SPORT_CUSTOMIZER_META = {
     filterKey: 'SOCCER',
     h1: '3D Custom Soccer Jersey Builder & Kit Designer',
     seoTitle: '3D Soccer Kit Builder & Uniform Customizer | ZARKO',
-    seoDescription: 'Design sublimated custom soccer jerseys and club kits in 3D online. Kits from $17.16, no minimum order, 24–48h free proof & free 4–7d express shipping.',
+    seoDescription: 'Design sublimated custom soccer jerseys and club kits in 3D online. Kits from $17.16, MOQ 10 sets or pieces, free mockup within 12 hours & free 4–7d express shipping.',
     intro: 'Create matching home, away, and goalkeeper soccer kits on breathable 150–160 GSM micro-interlock templates in real-time 3D.',
     categoryTo: '/custom-soccer-uniforms',
     ctaHeading: 'Browse 6-Tier Custom Soccer Uniforms',
@@ -75,7 +75,7 @@ const SPORT_CUSTOMIZER_META = {
     filterKey: 'RUGBY',
     h1: '3D Custom Rugby Uniform Builder & Jersey Creator',
     seoTitle: '3D Rugby Uniform Builder & Kit Customizer | ZARKO',
-    seoDescription: 'Customize heavyweight 320 GSM rugby jerseys and team kits in 3D online. Reinforced yokes, no minimum order (1+ pc) & free express duty-paid shipping.',
+    seoDescription: 'Customize heavyweight 320 GSM rugby jerseys and team kits in 3D online. Reinforced yokes, MOQ 10 sets or pieces & free express duty-paid shipping.',
     intro: 'Preview 280–320 GSM scrum-ready rugby jerseys, reinforced collars, and striped club hoops in 360° 3D.',
     categoryTo: '/custom-rugby-uniforms',
     ctaHeading: 'Browse 6-Tier Custom Rugby Uniforms',
@@ -110,7 +110,7 @@ export const BuilderPage = ({ sportSlug: propSportSlug }) => {
       const designName = rawDesign.toUpperCase();
       return {
         title: pageTitle,
-        description: `Customize your ${rawDesign.toLowerCase()} in real-time 3D with Pantone colours, vector team logos, and player numbers. No minimum order (1+ pc).`,
+        description: `Customize your ${rawDesign.toLowerCase()} in real-time 3D with Pantone colours, vector team logos, and player numbers. MOQ 10 sets or pieces.`,
         keywords: `design custom ${designName.toLowerCase()}, custom ${designName.toLowerCase()} 3d, 3d jersey builder, sublimation jersey customizer`,
         canonical: `https://www.zarkosportswear.com/builder/${id}`,
         openGraph: {
@@ -184,13 +184,13 @@ export const BuilderPage = ({ sportSlug: propSportSlug }) => {
       };
     } else {
       return {
-        title: '3D Uniform Builder & Custom Jersey Creator | ZARKO',
-        description: "Customize a jersey online with ZARKO's 3D sports uniform customizer & uniform designer. Choose Pantone colours, upload team crests & order with no minimum.",
-        keywords: 'uniform builder, custom uniform builder, sports uniform customizer, customize a jersey, jersey creator, custom uniform designer, 3d jersey builder',
+        title: 'Design Your Own Custom Uniform | Free Mockup | Zarko',
+        description: 'Design your own custom uniform online, then get a free mockup in 12 hours. MOQ 10 sets, factory direct pricing and duty paid delivery across the USA.',
+        keywords: 'design your own custom uniform, uniform builder online, custom uniform builder, sports uniform customizer, 3d jersey builder',
         canonical: 'https://www.zarkosportswear.com/builder',
         openGraph: {
-          'og:title': '3D Uniform Builder & Custom Jersey Creator | ZARKO',
-          'og:description': "Customize a jersey online with ZARKO's interactive 3D sports uniform customizer and designer. Full sublimation printing and express USA delivery.",
+          'og:title': 'Design Your Own Custom Uniform | Free Mockup | Zarko',
+          'og:description': 'Design your own custom uniform online, then get a free mockup in 12 hours. MOQ 10 sets, factory direct pricing and duty paid delivery across the USA.',
           'og:type': 'website',
           'og:url': 'https://www.zarkosportswear.com/builder'
         },
@@ -237,7 +237,7 @@ export const BuilderPage = ({ sportSlug: propSportSlug }) => {
                   "name": "What is the MOQ for custom team uniforms in 3D?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum, all with free express shipping."
+                    "text": "Minimum order quantity is 10 sets or pieces, all with free express shipping."
                   }
                 },
                 {
@@ -261,7 +261,7 @@ export const BuilderPage = ({ sportSlug: propSportSlug }) => {
                   "name": "How long does USA delivery take?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Free digital mockups arrive within 24–48 hours with unlimited revisions. Bulk production runs 15–25 days (10 days for a sample) plus 4–7 days free express duty-paid shipping."
+                    "text": "Free digital mockups arrive within 12 hours with unlimited revisions. Bulk production runs 15–25 days (10 days for a sample) plus 4–7 days free express duty-paid shipping."
                   }
                 }
               ]

@@ -7,7 +7,7 @@ const FALLBACK_POSTS = [
   {
     slug: 'basketball-uniform-cost-for-local-teams',
     title: 'Average Cost of Basketball Uniforms for Local Teams (Youth, High School & Pro)',
-    excerpt: 'Compare 6-tier basketball uniform pricing (practice tees from $9.21, uniform sets from $20.19, reversible sets from $26.49) with no minimum order and free express shipping.',
+    excerpt: 'Compare 6-tier basketball uniform pricing (practice tees from $9.21, uniform sets from $20.19, reversible sets from $26.49) with MOQ 10 sets or pieces and free express shipping.',
     category: 'Basketball Pricing Guide',
     date: '2026-12-08',
     image: '/images/hero/zarko-hero-basketball-jersey.webp',
@@ -15,7 +15,7 @@ const FALLBACK_POSTS = [
   {
     slug: 'custom-team-uniform-cost-guide-2026',
     title: 'Custom Team Uniform Cost Guide 2026: Factory-Direct 6-Tier Pricing',
-    excerpt: 'Transparent 6-tier factory pricing (1–20 up to 501–1000 pieces) with no minimum order, free express duty-paid shipping, and zero setup fees.',
+    excerpt: 'Transparent 6-tier factory pricing (1–20 up to 501–1000 pieces) with MOQ 10 sets or pieces, free express duty-paid shipping, and zero setup fees.',
     category: 'Pricing Guide',
     date: '2026-11-29',
     image: '/images/hero/zarko-hero-football-jersey.webp',
@@ -31,7 +31,7 @@ const FALLBACK_POSTS = [
   {
     slug: 'order-custom-team-uniforms-sialkot-to-usa',
     title: 'How to Order Custom Team Uniforms from Sialkot to USA (Shipping, Sizing & Lead Time)',
-    excerpt: 'Step-by-step guide covering 24–48h mockups, 10d samples, 15–25d bulk production, Youth–4XL sizing, and free 4–7d express duty-paid courier shipping.',
+    excerpt: 'Step-by-step guide covering 12-hour mockups, 10d samples, 15–25d bulk production, Youth–4XL sizing, and free 4–7d express duty-paid courier shipping.',
     category: 'USA Supply & Logistics',
     date: '2026-12-12',
     image: '/images/factory/zarko-factory-ddp-cargo.jpg',
@@ -54,7 +54,7 @@ const FALLBACK_POSTS = [
   },
   {
     slug: 'launch-private-label-activewear-no-minimum',
-    title: 'How Clothing Startups Launch Private Label Activewear with No Minimum Order',
+    title: 'How Clothing Startups Launch Private Label Activewear with MOQ 10 sets or pieces',
     excerpt: 'Build OEM gym wear, compression lines, and custom woven labels starting from 1 sample piece without heavy inventory risk.',
     category: 'Private Label OEM',
     date: '2026-12-12',

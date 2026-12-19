@@ -19,7 +19,7 @@ const SPORTS_LINES = [
 ];
 
 const VOLUME_TIERS = [
-  '1–20 pcs (No Minimum / Sample or Small Roster)',
+  '1–20 pcs (MOQ 10 sets / Sample or Small Roster)',
   '21–50 pcs (Team Roster)',
   '51–100 pcs (Multi-Team Club)',
   '101–200 pcs (School / Program)',
@@ -28,7 +28,7 @@ const VOLUME_TIERS = [
 ];
 
 const DISCOUNT_TABLE = [
-  { volume: '1 – 20 Pcs', rate: 'Standard Tier 1 Rate', notes: 'No minimum (order even 1 piece); sample fee credited in full against bulk' },
+  { volume: '1 – 20 Pcs', rate: 'Standard Tier 1 Rate', notes: 'MOQ 10 sets (order even 10 sets); sample fee credited in full against bulk' },
   { volume: '21 – 50 Pcs', rate: 'Team Bracket (~8.9% off)', notes: 'Full Youth YXS–4XL mix, names, numbers, logos & free express shipping' },
   { volume: '51 – 200 Pcs', rate: 'Club / Program Tiers', notes: 'Progressive savings (17.4%–21.5% off Tier 1) + private labelling' },
   { volume: '201 – 1000+ Pcs', rate: 'Wholesale Dealer Tiers', notes: 'Best "From $" rates (~33%–40% off Tier 1) + duty-paid express & 50/50 payment' },
@@ -190,11 +190,11 @@ export default function RegisterClubStorePage() {
               <div className="text-xs text-[#525252]">Tailored direct per club &amp; store agreement</div>
             </div>
             <div className="p-5 space-y-1">
-              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">No Minimum</div>
-              <div className="text-xs text-[#525252]">Order 1+ piece; reorders also zero minimum</div>
+              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">MOQ 10 sets</div>
+              <div className="text-xs text-[#525252]">Order 10 sets; reorders also zero minimum</div>
             </div>
             <div className="p-5 space-y-1">
-              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">24–48 Hours</div>
+              <div className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-black">12 hours</div>
               <div className="text-xs text-[#525252]">Free mockup with unlimited revisions &amp; $0 fees</div>
             </div>
             <div className="p-5 space-y-1">
@@ -290,7 +290,7 @@ export default function RegisterClubStorePage() {
                   Thank you, <strong className="text-black">{submittedRecord.contactName}</strong>. Your{' '}
                   <strong className="text-black">{submittedRecord.accountType}</strong> application for{' '}
                   <strong className="text-black">{submittedRecord.orgName}</strong> ({submittedRecord.annualVolume}) has been routed to our B2B wholesale desk. Expect your rate sheet and partner discount code at{' '}
-                  <span className="text-black font-semibold">{submittedRecord.email}</span> within 24–48 hours.
+                  <span className="text-black font-semibold">{submittedRecord.email}</span> within 12 hours.
                 </p>
 
                 <div className="flex flex-wrap gap-3 pt-2">

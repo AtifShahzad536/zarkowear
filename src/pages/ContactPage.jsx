@@ -24,7 +24,7 @@ export default function ContactPage() {
     email: '',
     phone: '',
     sport: 'Football',
-    quantity: '35',
+    quantity: '10',
     message: '',
   });
   const [status, setStatus] = useState('');
@@ -54,8 +54,8 @@ export default function ContactPage() {
         message: formData.message,
         type: 'contact_page',
       });
-      setStatus('Inquiry submitted. Our factory sales desk will reply within 2–4 business hours.');
-      setFormData({ name: '', email: '', phone: '', sport: 'Football', quantity: '35', message: '' });
+      setStatus('Inquiry submitted. Our factory sales desk will reply with your free mockup within 12 hours.');
+      setFormData({ name: '', email: '', phone: '', sport: 'Football', quantity: '10', message: '' });
     } catch (err) {
       setError(err.message || 'Submission failed. Please message WhatsApp +92 303 9200750.');
     } finally {
@@ -67,7 +67,7 @@ export default function ContactPage() {
     <main className="bg-white min-h-screen text-black border-b border-black">
       <SeoHead
         title="Contact Zarko Sportswear — Factory Quote Desk"
-        description="Message Zarko Sportswear on WhatsApp or email for no-minimum uniform pricing, fabric specs, and free 24–48h mockups with duty-paid express shipping."
+        description="Message Zarko Sportswear on WhatsApp or email for MOQ 10 uniform pricing, fabric specs, and free mockup within 12 hours with duty-paid USA delivery."
         canonical="https://www.zarkosportswear.com/contact"
         jsonLd={{
           '@context': 'https://schema.org',
@@ -83,7 +83,7 @@ export default function ContactPage() {
             Contact Our Uniform Manufacturing Desk
           </h1>
           <p className="text-sm sm:text-base text-[#525252] mt-3 max-w-xl">
-            No minimum order (1+ piece). Free digital mockups delivered in 24–48 hours with unlimited revisions. Quotes valid 30 days.
+            MOQ 10 sets or pieces. Free digital mockups delivered within 12 hours with unlimited revisions. Quotes valid 30 days.
           </p>
         </div>
       </section>
@@ -116,6 +116,21 @@ export default function ContactPage() {
                 <span className="text-[#525252] uppercase block mb-1">Factory Address</span>
                 <span className="text-black">{COMPANY_DETAILS.address}</span>
               </div>
+              <div className="py-4">
+                <span className="text-[#525252] uppercase block mb-2">Quote Checklist — What to Send</span>
+                <ul className="space-y-1.5 text-sm text-[#333333] list-disc pl-5">
+                  <li>Sport &amp; garment type (jersey, shorts, singlet, full set)</li>
+                  <li>Quantity (minimum 10 sets or pieces)</li>
+                  <li>Sizes (Youth YXS–YXL, Women&apos;s, Adult XS–4XL)</li>
+                  <li>Team colors &amp; Pantone codes if available</li>
+                  <li>Logo / crest / artwork (AI, PDF, PNG, or rough sketch)</li>
+                  <li>Target game-day or delivery deadline</li>
+                  <li>USA city &amp; state for duty-paid door-to-door delivery</li>
+                </ul>
+                <p className="mt-3 text-xs text-[#525252]">
+                  Next step: receive your free digital mockup within 12 hours before approving production.
+                </p>
+              </div>
             </div>
           </div>
 
@@ -144,8 +159,8 @@ export default function ContactPage() {
                   </select>
                 </div>
                 <div>
-                  <label htmlFor="contact-qty" className="block font-sans text-[11px] uppercase mb-1.5">Quantity (No Minimum)</label>
-                  <input id="contact-qty" name="quantity" type="number" min={1} value={formData.quantity} onChange={handleChange} className="w-full h-11 px-3 bg-white border border-black font-sans text-sm focus:outline-none rounded-[6px]" />
+                  <label htmlFor="contact-qty" className="block font-sans text-[11px] uppercase mb-1.5">Quantity (MOQ 10 sets)</label>
+                  <input id="contact-qty" name="quantity" type="number" min={10} required value={formData.quantity} onChange={handleChange} className="w-full h-11 px-3 bg-white border border-black font-sans text-sm focus:outline-none rounded-[6px]" />
                 </div>
               </div>
 

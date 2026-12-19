@@ -82,7 +82,7 @@ export default function SizeChartSection({ onSubmitRoster }) {
               OFFICIAL TEAM SIZE CHART
             </h2>
             <p className="text-sm sm:text-base text-[#525252] leading-relaxed">
-              Mix any Youth, Women&apos;s, or Adult sizes with no minimum order (order from 1 piece) and zero extra grading surcharges.
+              Mix any Youth, Women&apos;s, or Adult sizes with MOQ 10 sets or pieces (order from 10 sets) and zero extra grading surcharges.
             </p>
           </div>
 

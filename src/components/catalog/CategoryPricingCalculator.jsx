@@ -70,7 +70,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
           {cleanSport} All-Inclusive 6-Tier Pricing &amp; Timeline
         </h2>
         <p className="mt-2 text-sm text-[#525252] max-w-3xl">
-          <strong className="text-black">No minimum order (order from 1 piece).</strong> Every USD rate includes fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping (4–7 days via DHL/FedEx/UPS), and import duty.
+          <strong className="text-black">MOQ 10 sets or pieces (order from 10 sets).</strong> Every USD rate includes fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping (4–7 days via DHL/FedEx/UPS), and import duty.
         </p>
       </div>
 
@@ -81,7 +81,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
               {cleanSport} Custom Quote Pricing
             </h3>
             <p className="text-xs sm:text-sm text-[#525252]">
-              All {cleanSport.toLowerCase()} uniforms are quoted per project with no minimum order, free 24–48h digital mockups, and free express duty-paid shipping.
+              All {cleanSport.toLowerCase()} uniforms are quoted per project with MOQ 10 sets or pieces, Free mockup within 12 hours, and free express duty-paid shipping.
             </p>
           </div>
           <a
@@ -164,7 +164,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
 
               <div>
                 <div className="flex justify-between items-center mb-2 font-sans text-xs">
-                  <label htmlFor="cat-calc-qty" className="uppercase text-black">Quantity (No Minimum — 1+ Pc)</label>
+                  <label htmlFor="cat-calc-qty" className="uppercase text-black">Quantity (MOQ 10 sets — 10 sets)</label>
                   <span className="border border-black bg-white px-2 py-0.5 font-bold text-black rounded-[6px]">
                     {quantity} {activeItem?.unitType || 'pc'}(s)
                   </span>
@@ -172,7 +172,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
                 <input
                   id="cat-calc-qty"
                   type="range"
-                  min="1"
+                  min="10"
                   max="1000"
                   step="1"
                   value={quantity}
@@ -233,7 +233,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
                   <div className="border border-black bg-white p-4 space-y-2.5 rounded-[6px]">
                     <div className="flex justify-between">
                       <span className="text-[#525252]">Mockup Approval:</span>
-                      <span className="text-black font-bold">24–48h Free Unlimited Edits</span>
+                      <span className="text-black font-bold">12 hours Free Unlimited Edits</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-[#525252]">Sample / Bulk Lead:</span>

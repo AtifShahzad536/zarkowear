@@ -8,7 +8,7 @@ const FALLBACK_ARTICLES = {
     title: 'Average Cost of Basketball Uniforms for Local Teams',
     seoTitle: 'Average Cost of Basketball Uniforms for Teams | ZARKO',
     metaDescription:
-      'Compare 6-tier basketball uniform costs: uniform sets from $20.19, reversible sets from $26.49, no minimum order (1+ pc) & free express duty-paid shipping.',
+      'Compare 6-tier basketball uniform costs: uniform sets from $20.19, reversible sets from $26.49, MOQ 10 sets or pieces & free express duty-paid shipping.',
     slug: 'basketball-uniform-cost-for-local-teams',
     author: 'Zarko Sportswear Editorial',
     image: '/images/hero/zarko-hero-basketball-jersey.webp',
@@ -16,15 +16,15 @@ const FALLBACK_ARTICLES = {
     datePublished: '2026-12-06',
     dateModified: '2026-12-10',
     excerpt:
-      'Compare 6-tier factory-direct basketball uniform costs for youth rec leagues, high school varsity, and local AAU clubs with no minimum order and all-inclusive shipping.',
+      'Compare 6-tier factory-direct basketball uniform costs for youth rec leagues, high school varsity, and local AAU clubs with MOQ 10 sets or pieces and all-inclusive shipping.',
     content: `
       <h2>What Is the Average Cost of Basketball Uniforms for a Local Team?</h2>
       <p>The factory-direct all-inclusive cost of basketball uniforms for a local team scales across six quantity tiers (from <strong>1–20 pieces</strong> up to <strong>501–1000 pieces</strong>): complete Round-Neck or V-Neck Basketball Uniform Sets range from <strong>$33.54</strong> (1–20 pcs) down to <strong>$20.19 per set</strong> (501–1000 pcs), while Dual-Layer Reversible Uniform Sets run <strong>$43.98 down to $26.49 per set</strong>.</p>
-      <p>Ordering <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">custom basketball jerseys</a> and <a href="/products" class="underline font-semibold text-black">custom uniforms</a> directly from our Sialkot factory carries <strong>no minimum order quantity</strong> (order even 1 piece, with zero minimum on reorders) and is 100% all-inclusive: fabric, cut and sew, names, numbers, logos, private labelling, packaging, free express shipping (4–7 days via DHL/FedEx/UPS across 50+ countries), and import duty.</p>
+      <p>Ordering <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">custom basketball jerseys</a> and <a href="/products" class="underline font-semibold text-black">custom uniforms</a> directly from our Sialkot factory carries <strong>minimum order 10 sets or pieces</strong> (order even 10 sets, with zero minimum on reorders) and is 100% all-inclusive: fabric, cut and sew, names, numbers, logos, private labelling, packaging, free express shipping (4–7 days via DHL/FedEx/UPS across 50+ countries), and import duty.</p>
       <h2>What Drives Basketball Uniform Cost per Player?</h2>
       <ul>
         <li><strong>Single-Layer Uniform Sets vs. Reversible Sets:</strong> Standard Round/V-Neck Game Sets ($20.19–$33.54) serve youth &amp; school budgets cleanly, while Dual-Layer Reversible Kits ($26.49–$43.98) combine Home and Away looks in one reversible uniform.</li>
-        <li><strong>Decoration &amp; Zero Setup Fees:</strong> Names, numbers, logos, private labelling, and free digital mockups (within 24–48 hours with unlimited revisions) carry zero design or setup fees.</li>
+        <li><strong>Decoration &amp; Zero Setup Fees:</strong> Names, numbers, logos, private labelling, and free digital mockups (within 12 hours with unlimited revisions) carry zero design or setup fees.</li>
         <li><strong>Samples, Bulk Lead Time &amp; Payment Terms:</strong> Order 1 sample at the 1–20 piece price (10-day production, credited in full against your bulk order), bulk production runs 15–25 days after mockup approval, payment is 50% deposit / 50% before dispatch (orders under $500 paid in full upfront), and quotes stay valid 30 days.</li>
       </ul>
       <p>Compare styles across our <a href="/products" class="underline font-semibold text-black">team custom uniforms</a> catalog or view live 6-tier tables on our <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">basketball jersey supplier</a> page.</p>
@@ -34,19 +34,19 @@ const FALLBACK_ARTICLES = {
     title: 'Custom Team Uniform Cost Guide 2026',
     seoTitle: 'Custom Team Uniform Cost Guide 2026 | ZARKO',
     metaDescription:
-      'Transparent 6-tier custom team uniform pricing from Sialkot: no minimum order (1+ pc), all-inclusive fabric, decoration, free express shipping & duty paid.',
+      'Transparent 6-tier custom team uniform pricing from Sialkot: MOQ 10 sets or pieces, all-inclusive fabric, decoration, free express shipping & duty paid.',
     slug: 'custom-team-uniform-cost-guide-2026',
     author: 'Zarko Sportswear Editorial',
     image: '/images/hero/zarko-hero-football-jersey.webp',
     coverImageAlt: 'Custom sublimated football jersey manufactured by Zarko Sportswear',
     datePublished: '2026-11-29',
     dateModified: '2026-12-10',
-    excerpt: 'Transparent 6-tier factory-direct uniform manufacturing costs with no minimum order and all-inclusive express duty-paid shipping.',
+    excerpt: 'Transparent 6-tier factory-direct uniform manufacturing costs with MOQ 10 sets or pieces and all-inclusive express duty-paid shipping.',
     content: `
       <h2>How Much Do Custom Team Uniforms Cost?</h2>
       <p>All Zarko Sportswear prices are all-inclusive: fabric, cut and sew, full decoration with names, numbers and logos, private labelling, packaging, free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries), and import duty included. There are no separate freight, duty, design, or setup charges.</p>
-      <h2>No Minimum Order &amp; Production Terms</h2>
-      <p>There is no minimum order—order one piece if that is all you need, and reorders also carry zero minimum. Volume discounts run across six tiers (1–20, 21–50, 51–100, 101–200, 201–500, and 501–1000 pieces). Free digital mockups arrive in 24–48 hours with unlimited revisions. Samples finish in 10 days (1–20 price, credited in full against bulk), bulk production runs 15–25 days after mockup approval, and payment is 50% deposit / 50% before dispatch (orders under $500 upfront; quote valid 30 days).</p>
+      <h2>MOQ 10 sets or pieces &amp; Production Terms</h2>
+      <p>There is MOQ 10 sets or pieces—order one piece if that is all you need, and reorders also carry zero minimum. Volume discounts run across six tiers (1–20, 21–50, 51–100, 101–200, 201–500, and 501–1000 pieces). Free digital mockups arrive within 12 hours with unlimited revisions. Samples finish in 10 days (1–20 price, credited in full against bulk), bulk production runs 15–25 days after mockup approval, and payment is 50% deposit / 50% before dispatch (orders under $500 upfront; quote valid 30 days).</p>
     `,
   },
   'custom-sportswear-fabrics-gsm-weights-guide': {
@@ -77,7 +77,7 @@ const FALLBACK_ARTICLES = {
   'order-custom-team-uniforms-sialkot-to-usa': {
     title: 'How to Order Custom Team Uniforms from Sialkot to USA',
     seoTitle: 'Order Custom Uniforms Sialkot to USA Guide | ZARKO',
-    metaDescription: 'Complete buyer guide to ordering uniforms from Sialkot to New York, Texas, California & Florida: 24–48h mockups, 10d samples & free express duty-paid delivery.',
+    metaDescription: 'Complete buyer guide to ordering uniforms from Sialkot to New York, Texas, California & Florida: 12-hour mockups, 10d samples & free express duty-paid delivery.',
     slug: 'order-custom-team-uniforms-sialkot-to-usa',
     author: 'Zarko Sportswear Editorial',
     image: '/images/factory/zarko-factory-ddp-cargo.jpg',
@@ -88,10 +88,10 @@ const FALLBACK_ARTICLES = {
     content: `
       <h2>All-Inclusive USA Uniform Procurement Without Hidden Freight Bills</h2>
       <p>Athletic directors across <a href="/custom-sportswear-new-york" class="underline font-semibold text-black">New York &amp; Manhattan</a>, <a href="/custom-sportswear-texas" class="underline font-semibold text-black">Texas</a>, <a href="/custom-sportswear-california" class="underline font-semibold text-black">California</a>, <a href="/custom-sportswear-florida" class="underline font-semibold text-black">Florida</a>, and <a href="/custom-sportswear-illinois" class="underline font-semibold text-black">Illinois</a> often avoid direct factory sourcing out of fear of customs brokerage headaches or high minimums. ZARKO removes both barriers completely.</p>
-      <h2>Timeline, No Minimum Order &amp; Free Express Logistics</h2>
+      <h2>Timeline, MOQ 10 sets or pieces &amp; Free Express Logistics</h2>
       <ul>
-        <li><strong>No Minimum Order Quantity:</strong> Order even 1 piece to test quality, and reorder individual player replacements anytime at zero minimum.</li>
-        <li><strong>24–48h Free Mockups:</strong> Receive full front/back artwork proofs with unlimited revisions and $0 design or setup fees.</li>
+        <li><strong>minimum order 10 sets or pieces:</strong> Order even 10 sets to test quality, and reorder individual player replacements anytime at zero minimum.</li>
+        <li><strong>free mockup within 12 hours:</strong> Receive full front/back artwork proofs with unlimited revisions and $0 design or setup fees.</li>
         <li><strong>Samples &amp; Bulk Output:</strong> 1 sample finishes in 10 days (at the 1–20 price, credited in full against your bulk run); bulk production takes 15–25 days after proof approval.</li>
         <li><strong>Free 4–7 Day Express Shipping (Duty Paid):</strong> Every USD quote on our <a href="/shipping" class="underline font-semibold text-black">Free Express Shipping</a> policy already includes DHL/FedEx/UPS air courier and import duty—no surprise invoice at your school or gym door.</li>
       </ul>
@@ -124,7 +124,7 @@ const FALLBACK_ARTICLES = {
   'youth-club-uniform-sizing-chart-roster-guide': {
     title: '2026 Youth & Club Uniform Sizing Chart & Roster Guide',
     seoTitle: '2026 Youth & Club Uniform Sizing Guide | ZARKO',
-    metaDescription: 'North American Youth YXS–YXL & Adult XS–5XL uniform measurement guide for coaches submitting player rosters with no minimum order.',
+    metaDescription: 'North American Youth YXS–YXL & Adult XS–5XL uniform measurement guide for coaches submitting player rosters with MOQ 10 sets or pieces.',
     slug: 'youth-club-uniform-sizing-chart-roster-guide',
     author: 'Zarko Sportswear Editorial',
     image: '/images/sports/zarko-sport-basketball.jpg',
@@ -139,14 +139,14 @@ const FALLBACK_ARTICLES = {
       <ul>
         <li><strong>Freely Mix Youth &amp; Adult Cuts:</strong> Combine 8U–14U fastpitch cuts, tapered Youth YXS–YXL, Women’s contoured armholes, and Adult XS–4XL in any order quantity with zero minimum order.</li>
         <li><strong>Pad Clearance Allowance:</strong> Add 1 size up over shoulder pads on contact football and goalie hockey builds unless ordering our pre-graded oversized Pro-Goalie / Pad cuts.</li>
-        <li><strong>Preview Before Production:</strong> Map your team colourway first on our <a href="/builder/basketball" class="underline font-semibold text-black">3D Basketball Builder</a> or full <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a>, then send your roster spreadsheet via <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a free 24–48h proof.</li>
+        <li><strong>Preview Before Production:</strong> Map your team colourway first on our <a href="/builder/basketball" class="underline font-semibold text-black">3D Basketball Builder</a> or full <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a>, then send your roster spreadsheet via <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a Free mockup within 12 hours.</li>
       </ul>
     `,
   },
   'launch-private-label-activewear-no-minimum': {
-    title: 'How Clothing Startups Launch Private Label Activewear with No Minimum',
-    seoTitle: 'Launch Private Label Activewear No Minimum | ZARKO',
-    metaDescription: 'Start your own gym wear or activewear brand direct from Sialkot with no minimum order, 10-day custom samples & woven neck labels.',
+    title: 'How Clothing Startups Launch Private Label Activewear with MOQ 10 sets',
+    seoTitle: 'Launch Private Label Activewear MOQ 10 sets | ZARKO',
+    metaDescription: 'Start your own gym wear or activewear brand direct from Sialkot with MOQ 10 sets or pieces, 10-day custom samples & woven neck labels.',
     slug: 'launch-private-label-activewear-no-minimum',
     author: 'Zarko Sportswear Editorial',
     image: '/images/hero/zarko-hero-gym-hoodie.webp',
@@ -160,7 +160,7 @@ const FALLBACK_ARTICLES = {
       <h2>Startup Sample-to-Scale Workflow</h2>
       <ul>
         <li><strong>Step 1 — Order 1 Sample First:</strong> Validate 220–260 GSM nylon-spandex compression stretch, 380 GSM French terry shrinkage, and woven neck labels in 10 days (at the 1–20 tier price, credited in full against your bulk run).</li>
-        <li><strong>Step 2 — Free 24–48h Tech Mockups &amp; Zero Setup Fees:</strong> Approve seamless graphics, silicone heat transfers, or 3D puff embroidery with unlimited revisions.</li>
+        <li><strong>Step 2 — Free 12 hours Tech Mockups &amp; Zero Setup Fees:</strong> Approve seamless graphics, silicone heat transfers, or 3D puff embroidery with unlimited revisions.</li>
         <li><strong>Step 3 — All-Inclusive Global Fulfillment:</strong> Scale across 6 bulk tiers (1–20 up to 501–1000 pieces) with packaging and free 4–7 day express duty-paid shipping across 50+ countries. Payment is 50% deposit and 50% before dispatch (orders under $500 upfront).</li>
       </ul>
     `,
@@ -221,7 +221,7 @@ const BASKETBALL_COST_FAQS = [
   },
   {
     q: 'Are there minimum order limits, setup fees, or extra shipping charges?',
-    a: 'No. Order even 1 piece if needed (zero-minimum reorders), free digital mockups arrive in 24–48 hours with unlimited revisions, and freight plus import duty are included across all six quantity tiers.',
+    a: 'No. Order even 10 sets if needed (zero-minimum reorders), free digital mockups arrive within 12 hours with unlimited revisions, and freight plus import duty are included across all six quantity tiers.',
   },
 ];
 
@@ -312,7 +312,7 @@ export default function BlogDetailPage() {
       : [
           {
             q: 'What is ZARKO’s minimum order quantity for custom teamwear?',
-            a: 'There is no minimum order quantity—order one piece if that is all you need, and reorders also carry zero minimum, with free 24–48h digital mockups and zero setup fees.',
+            a: 'Minimum order quantity is 10 sets or pieces, with Free mockup within 12 hours and zero setup fees.',
           },
           {
             q: 'How long do samples, bulk production, and free express shipping take?',
@@ -414,7 +414,7 @@ export default function BlogDetailPage() {
                 6-Tier Basketball Uniform Cost Breakdown (All-Inclusive USD)
               </h2>
               <p className="text-xs sm:text-sm text-[#525252]">
-                All prices include fabric, cut &amp; sew, names, numbers, logos, private labelling, packaging, free express shipping (4–7 days), and import duty. No minimum order.
+                All prices include fabric, cut &amp; sew, names, numbers, logos, private labelling, packaging, free express shipping (4–7 days), and import duty. MOQ 10 sets or pieces.
               </p>
             </div>
 
@@ -478,7 +478,7 @@ export default function BlogDetailPage() {
               <Link to="/products" className="underline text-black font-semibold">
                 custom uniforms
               </Link>
-              , or request a free 24–48h digital mockup with zero setup fees.
+              , or request a Free mockup within 12 hours with zero setup fees.
             </p>
           </div>
           <Link

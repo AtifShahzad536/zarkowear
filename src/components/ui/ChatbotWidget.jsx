@@ -52,7 +52,7 @@ function answerFor(text) {
         <ul className="list-disc ml-4 mt-2 text-xs space-y-1">
           <li>Football / Soccer / Rugby</li>
           <li>Shipping (Free Express)</li>
-          <li>No minimum order (1+ pc)</li>
+          <li>MOQ 10 sets or pieces</li>
         </ul>
       </>
     ),
