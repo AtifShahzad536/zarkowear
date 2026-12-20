@@ -117,17 +117,17 @@ export default function AllProductsPage() {
   return (
     <main className="bg-white min-h-screen text-black py-12 px-4 sm:px-8">
       <SeoHead
-        title="Custom Uniforms | MOQ 10 sets Factory-Direct | ZARKO"
-        description="Shop factory-direct custom uniforms from Sialkot with MOQ 10 sets or pieces, all-inclusive pricing, free mockup within 12 hours & free 4–7 day express shipping."
+        title="Custom Sportswear Products USA | MOQ 10, Free Mockup | Zarko"
+        description="Browse custom uniforms and teamwear for USA teams in every sport. MOQ 10 sets, free mockup in 12 hours, factory direct pricing, duty paid delivery."
         canonical="https://www.zarkosportswear.com/products"
-        keywords="custom uniforms, team custom uniforms, sublimated teamwear, custom sports uniforms wholesale, factory direct uniform manufacturer"
+        keywords="custom sportswear products, custom uniforms, team custom uniforms, sublimated teamwear, factory direct uniform manufacturer"
         jsonLd={uniformsJsonLd}
       />
       <div className="max-w-[1280px] mx-auto space-y-8">
         <div className="border-b border-black pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
-            <p className="text-xs font-sans uppercase tracking-widest text-[#525252]">Factory Direct Catalog ({meta.total})</p>
-            <h1 className="text-4xl sm:text-5xl font-bold uppercase tracking-tight mt-1">Custom Uniforms &amp; Sublimated Teamwear</h1>
+            <p className="text-xs font-sans uppercase tracking-widest text-[#525252]">Factory Direct Catalog ({meta.total}) • MOQ 10 Sets</p>
+            <h1 className="text-4xl sm:text-5xl font-bold uppercase tracking-tight mt-1">Custom Sportswear Products for USA Teams</h1>
           </div>
           <div className="flex flex-wrap gap-3">
             <input
@@ -189,7 +189,7 @@ export default function AllProductsPage() {
                     </div>
                   </div>
                   <div className="px-4 py-3 border-t border-[#E5E5E5] flex items-center justify-between text-xs font-semibold uppercase tracking-wider">
-                    <span>{cardPricing.label} • No Min</span>
+                    <span>{cardPricing.label} • MOQ 10</span>
                     <span>View Specs &rarr;</span>
                   </div>
                 </Link>
@@ -223,9 +223,24 @@ export default function AllProductsPage() {
         <section className="pt-10 border-t border-black space-y-6">
           <div className="border-b border-[#E5E5E5] pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
             <h2 className="font-display text-3xl font-extrabold uppercase text-black">
-              Team Custom Uniforms — B2B Buyer Specs
+              Team Uniforms by Sport
             </h2>
-            <span className="font-sans text-xs uppercase text-[#525252]">Sialkot Factory Standards • Free Express Shipping</span>
+            <span className="font-sans text-xs uppercase text-[#525252]">Sialkot Factory Standards • Duty Paid USA Delivery</span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 pb-4">
+            <div className="border border-black bg-[#FAFAFA] p-5 rounded-[6px] space-y-1.5">
+              <h2 className="font-display text-xl font-bold uppercase text-black">Custom Jerseys and Sets</h2>
+              <p className="text-xs text-[#525252] leading-relaxed">Sublimated and tackle-twill match jerseys, shorts, pants, and wrestling singlets built from Pantone-matched dye lots with MOQ 10 sets or pieces.</p>
+            </div>
+            <div className="border border-black bg-[#FAFAFA] p-5 rounded-[6px] space-y-1.5">
+              <h2 className="font-display text-xl font-bold uppercase text-black">Training and Gym Wear</h2>
+              <p className="text-xs text-[#525252] leading-relaxed">Practice pinnies, shooting shirts, hoodies, compression tops, and team gym wear shipped together with your game-day uniforms.</p>
+            </div>
+            <div className="border border-black bg-[#FAFAFA] p-5 rounded-[6px] space-y-1.5">
+              <h2 className="font-display text-xl font-bold uppercase text-black">How to Order</h2>
+              <p className="text-xs text-[#525252] leading-relaxed">Pick any style, send colors and logos for a free mockup within 12 hours, approve your roster sizes, and receive duty paid USA delivery.</p>
+            </div>
           </div>
 
           <div className="border border-black rounded-[6px] overflow-x-auto">
@@ -265,7 +280,7 @@ export default function AllProductsPage() {
         {/* FAQ Accordion */}
         <section className="pt-8 border-t border-[#E5E5E5] space-y-4">
           <h2 className="font-display text-3xl font-extrabold uppercase text-black">
-            Custom Uniforms Ordering FAQ
+            Frequently Asked Questions
           </h2>
           <div className="divide-y divide-[#E5E5E5] border-t border-b border-[#E5E5E5]">
             {UNIFORM_FAQS.map((faq, idx) => {

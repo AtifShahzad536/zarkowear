@@ -10,6 +10,7 @@ import CategorySizeChart from './CategorySizeChart';
 import CategorySeasonDeadlines from './CategorySeasonDeadlines';
 import CategoryCaseStudies from './CategoryCaseStudies';
 import CategoryFabricSpecs from './CategoryFabricSpecs';
+import Tier1SportSeoSections from './Tier1SportSeoSections';
 import { categoryConfigs } from '../../data/sports-catalog.data';
 import catalogProducts from '../../data/catalog-products.data.json';
 import SeoHead from '../ui/SeoHead';
@@ -22,8 +23,8 @@ const SPORT_ACTION_PHOTO = {
   goalkeeper: '/images/sports/zarko-sport-soccer.jpg',
   basketball: '/images/sports/zarko-sport-basketball.jpg',
   baseball: '/images/sports/zarko-sport-baseball.jpg',
-  softball: '/images/sports/zarko-sport-baseball.jpg',
-  wrestling: '/images/sports/zarko-sport-wrestling.jpg',
+  softball: '/images/sports/softball.webp',
+  wrestling: '/images/sports/wrestling.webp',
   rugby: '/images/sports/zarko-sport-rugby.jpg',
   cricket: '/images/sports/zarko-sport-cricket.jpg',
   volleyball: '/images/sports/zarko-sport-volleyball.jpg',
@@ -209,6 +210,17 @@ export default function CategoryCatalogView({ slug }) {
       result = [...result].sort((a, b) => (a.name || '').localeCompare(b.name || ''));
     } else if (sortBy === 'name-desc') {
       result = [...result].sort((a, b) => (b.name || '').localeCompare(a.name || ''));
+    } else {
+      // Core-product-first ranking: main uniform sets, jerseys, and singlets always lead before accessories
+      const coreScore = (p) => {
+        const text = `${p?.name || ''} ${p?.category || ''}`.toLowerCase();
+        if (/bag|duffle|backpack|cinch|sock|cap|hat|visor|beanie|sleeve|glove|pad|bib/.test(text)) return 3;
+        if (/hoodie|jacket|pullover|sweat|pant|short|jogger|windbreaker|polo|parka/.test(text)) return 2;
+        if (/uniform set|team singlet|reversible|match kit|game jersey|uniform/.test(text)) return 0;
+        if (/singlet|jersey|shirt|top/.test(text)) return 1;
+        return 2;
+      };
+      result = [...result].sort((a, b) => coreScore(a) - coreScore(b));
     }
     return result;
   }, [data?.products, searchTerm, selectedSub, sortBy]);
@@ -578,33 +590,8 @@ export default function CategoryCatalogView({ slug }) {
         </div>
       </section>
 
-      {/* Dedicated Rugby Reinforced Shoulders Section (Push #1 near-first-page keyword) */}
-      {(slug || '').toLowerCase() === 'rugby' && (
-        <section className="max-w-[1280px] mx-auto px-4 sm:px-8 pt-10">
-          <div className="border border-black bg-[#FAFAFA] p-6 sm:p-8 rounded-[6px] space-y-4">
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold uppercase text-black">
-              Rugby Jerseys with Reinforced Shoulders
-            </h2>
-            <p className="text-sm sm:text-base text-[#333333] max-w-4xl leading-relaxed">
-              Built for high-impact scrums, rucks, and tackles, our custom rugby jerseys feature double-layer reinforced shoulder panels cut from heavyweight 280–320 GSM poly-elastane knit. Every high-stress contact zone—collar loop, shoulder yoke, sleeve gusset, and side seam—is bar-tacked and triple-needle stitched to resist grabbing and tearing across full seasons.
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-xs sm:text-sm">
-              <div className="bg-white border border-[#E5E5E5] p-4 rounded-[6px]">
-                <strong className="uppercase block mb-1 text-black">Heavy Fabric &amp; Strong Stitching</strong>
-                <span className="text-[#525252]">280–320 GSM anti-rip poly-elastane with flatlock &amp; reinforced bar-tacked contact seams.</span>
-              </div>
-              <div className="bg-white border border-[#E5E5E5] p-4 rounded-[6px]">
-                <strong className="uppercase block mb-1 text-black">Jersey, Shorts and Socks Sets</strong>
-                <span className="text-[#525252]">Match jerseys paired with reinforced rugby shorts and knit team socks, Pantone matched from one dye batch.</span>
-              </div>
-              <div className="bg-white border border-[#E5E5E5] p-4 rounded-[6px]">
-                <strong className="uppercase block mb-1 text-black">Youth and Adult Sizes · MOQ 10</strong>
-                <span className="text-[#525252]">Mix Youth YXS–YXL and Adult XS–4XL with free mockup within 12 hours and duty paid USA delivery.</span>
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
+      {/* Exact Tier 1 Sport SEO H2 Sections (unique content per sport; Rugby leads with Reinforced Shoulders) */}
+      <Tier1SportSeoSections slug={slug} />
 
       {/* Catalog Toolbar & Grid */}
       <div className="max-w-[1280px] mx-auto px-4 sm:px-8 py-10 sm:py-12">
@@ -753,13 +740,13 @@ export default function CategoryCatalogView({ slug }) {
         <CategorySizeChart cleanSport={cleanSport} />
         <CategorySeasonDeadlines cleanSport={cleanSport} />
         <CategoryFabricSpecs cleanSport={cleanSport} slug={slug} />
-        <CategoryCaseStudies cleanSport={cleanSport} />
+        <CategoryCaseStudies cleanSport={cleanSport} sportSlug={slug} />
 
         {/* FAQ Accordion */}
         <section className="py-10 sm:py-12 border-t border-[#E5E5E5]">
           <div className="mb-6 border-b border-black pb-4">
             <h2 className="font-display text-3xl font-extrabold uppercase text-black">
-              {cleanSport} Ordering FAQ
+              Frequently Asked Questions
             </h2>
           </div>
 

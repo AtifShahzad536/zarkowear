@@ -55,23 +55,23 @@ export default function ManufacturingPage() {
   return (
     <main className="bg-white min-h-screen text-black">
       <SeoHead
-        title="Custom Sportswear Manufacturer in Sialkot | ZARKO"
-        description="ZARKO Sportswear is a Sialkot custom sportswear manufacturer & supplier producing sublimated uniforms with MOQ 10 sets or pieces, 12-hour mockups & free express shipping."
-        keywords="custom sportswear manufacturer, custom sportswear suppliers, custom sports gear clothing manufacturers, sportswear manufacturer in sialkot, sportswear manufacturer sialkot, personalized sportswear"
+        title="Sportswear Manufacturing for USA Teams | Zarko Sportswear"
+        description="See how Zarko manufactures custom sportswear in Sialkot for USA teams. MOQ 10 sets, free mockup in 12 hours, quality checks, duty paid USA delivery."
+        keywords="custom sportswear manufacturer, sportswear manufacturing process, sportswear manufacturer in sialkot, custom team uniforms factory"
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'Service',
           serviceType: 'Custom Sportswear & Team Uniform Manufacturing',
           provider: { '@id': 'https://www.zarkosportswear.com/#organization' },
           areaServed: ['US', 'GB', 'CA', 'AU'],
-          description: 'Vertical Sialkot cut-and-sew sportswear manufacturing with MOQ 10 sets or pieces, 12-hour mockups, 10d samples, 15–25d bulk & free 4–7d express duty-paid shipping.',
+          description: 'Vertical Sialkot cut-and-sew sportswear manufacturing with MOQ 10 sets or pieces, free mockup within 12 hours, quality checks, and duty paid USA delivery.',
         }}
       />
       <section className="bg-black text-white py-16 px-4 sm:px-8 border-b border-black">
         <div className="max-w-[1280px] mx-auto space-y-5">
-          <p className="text-xs uppercase tracking-widest text-neutral-400">{hero.badge || 'SIALKOT EXPORT INDUSTRIAL ZONE'}</p>
+          <p className="text-xs uppercase tracking-widest text-neutral-400">{hero.badge || 'MOTRA, SIALKOT, PUNJAB 51310, PAKISTAN'}</p>
           <h1 className="text-4xl sm:text-6xl font-bold uppercase tracking-tight max-w-4xl">
-            {hero.title || 'DIRECT SPORTSWEAR MANUFACTURER IN SIALKOT'}
+            {hero.title || 'Custom Sportswear Manufacturing in Sialkot, Pakistan'}
           </h1>
           <p className="text-base text-neutral-300 max-w-2xl">
             {hero.subtitle || 'From mill knitting and Mimaki sublimation transfer to flatlock assembly and AQL packing, our sports garments Sialkot facility operates under one roof producing custom team clothing with MOQ 10 sets or pieces, all-inclusive pricing, and free express duty-paid shipping.'}
@@ -100,7 +100,7 @@ export default function ManufacturingPage() {
 
       <section className="max-w-[1280px] mx-auto py-16 px-4 sm:px-8 space-y-16">
         <div className="space-y-8">
-          <h2 className="text-3xl font-bold uppercase">4-Stage Production Workflow</h2>
+          <h2 className="text-3xl font-bold uppercase">Our Manufacturing Process</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {DEFAULT_STAGES.map((stage) => (
               <div key={stage.step} className="border-l-4 border-black pl-5 py-2 space-y-2">
@@ -115,8 +115,8 @@ export default function ManufacturingPage() {
         {/* Factory Machinery Floor */}
         <div className="space-y-6 pt-8 border-t border-[#E5E5E5]">
           <div className="space-y-1">
-            <h2 className="text-3xl font-bold uppercase">Sialkot Machinery &amp; Production Equipment</h2>
-            <p className="text-sm text-[#525252]">In-house print, cut, stitch, and embroidery lines built for zero-minimum speed and high-volume repeatability.</p>
+            <h2 className="text-3xl font-bold uppercase">Sublimation and Stitching</h2>
+            <p className="text-sm text-[#525252]">In-house print, cut, stitch, and embroidery lines built for MOQ 10 flexibility and high-volume repeatability.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {FACTORY_MACHINERY.map((mach) => (
@@ -131,7 +131,7 @@ export default function ManufacturingPage() {
         {/* GSM Fabric Library Table */}
         <div className="space-y-6 pt-8 border-t border-[#E5E5E5]">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <h2 className="text-3xl font-bold uppercase">Athletic GSM Fabric Library</h2>
+            <h2 className="text-3xl font-bold uppercase">Quality Checks</h2>
             <Link to="/sportswear-fabrics" className="text-xs font-semibold uppercase underline text-black">
               Full Fabric Matrix &rarr;
             </Link>
@@ -162,7 +162,11 @@ export default function ManufacturingPage() {
 
         {/* Compliance & Quality Control */}
         <div className="space-y-6 pt-8 border-t border-[#E5E5E5]">
-          <h2 className="text-3xl font-bold uppercase">Compliance, QC &amp; B2B Buyer Terms</h2>
+          <h2 className="text-3xl font-bold uppercase">Minimum Order and Mockup</h2>
+          <p className="text-sm text-[#525252] leading-relaxed max-w-3xl">
+            Minimum order is 10 sets or pieces per design, with Youth (YXS–YXL), Women&apos;s, and Adult (XS–4XL) sizes mixed freely. Every inquiry receives a free digital mockup within 12 hours before production begins.
+          </p>
+          <h2 className="text-3xl font-bold uppercase pt-4">Duty Paid Delivery to the USA</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {COMPLIANCE_STANDARDS.map((item) => (
               <div key={item.title} className="border border-[#E5E5E5] p-5 rounded-[6px] space-y-2 bg-white">

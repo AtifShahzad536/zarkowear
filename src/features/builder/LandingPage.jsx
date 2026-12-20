@@ -591,13 +591,16 @@ const LandingPage = ({
           <section className="mt-4 pt-8 border-t border-[#E5E5E5] space-y-6" aria-label="How to Design Your Team Jersey Online">
             <div className="space-y-2">
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-black uppercase tracking-tight">
-                How to Design Your Team Jersey Online with ZARKO 3D Builder
+                Choose Your Sport and Style
               </h2>
               <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
-                Whether you are an athletic director outfitting high school programs, a travel tournament coach, or an independent club launching custom sportswear, designing your own jersey online eliminates slow back-and-forth mockups. Inside the ZARKO uniform designer, you start with production-calibrated 3D templates—the exact collar seams, raglan armhole cuts, and side mesh gussets used on our Sialkot cutting tables. Apply Pantone-matched solid colours or vertical/radial gradients to body panels, sleeves, and collar trim simultaneously, and test patterns like hex-weave or digital camo in real-time 360&deg; orbit.
+                Whether you are an athletic director outfitting high school programs, a travel tournament coach, or an independent club launching custom sportswear, designing your own uniform online eliminates slow back-and-forth mockups. Inside the ZARKO uniform designer, you start with production-calibrated 3D templates—the exact collar seams, raglan armhole cuts, and side mesh gussets used on our Sialkot cutting tables. Apply Pantone-matched solid colours or gradients to body panels, sleeves, and collar trim simultaneously, and inspect every angle in real-time 360&deg; orbit.
               </p>
+              <h2 className="font-display text-xl sm:text-2xl font-extrabold text-black uppercase tracking-tight pt-2">
+                Add Colors, Names and Numbers
+              </h2>
               <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
-                Once your base colourway looks right, submit your 3D preview alongside team crests, sponsor logos, and player rosters. There is MOQ 10 sets or pieces requirement—order 1 sample piece at the 1–20 tier rate (produced in 10 days and credited in full against your bulk order) or go straight to full roster quantities across six volume tiers (`1–20` up to `501–1000` pieces). within 12 hours, our graphic production desk sends a pre-press print file with unlimited revisions and zero design or setup fees. Every quoted USD price is all-inclusive: 4K molecular dye-sublimation or tackle twill decoration, woven private labelling, polybag packaging, bulk production (15–25 days after proof approval), free express shipping (4–7 days via DHL, FedEx, or UPS across 50+ countries), and import duty.
+                Once your base colourway looks right, submit your 3D preview alongside team crests, sponsor logos, and player rosters. Minimum order is 10 sets or pieces across Youth (YXS–YXL), Women&apos;s, and Adult (XS–4XL) sizing. Within 12 hours, our graphic production desk sends a free print-ready digital mockup with unlimited revisions and duty paid USA delivery.
               </p>
             </div>
 
@@ -629,7 +632,10 @@ const LandingPage = ({
             <div>
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#525252]">Factory Workflow</span>
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-black uppercase tracking-tight">
-                How Zarko 3D Uniform Customization Works
+                Get Your Free Mockup Within 12 Hours
+              </h2>
+              <h2 className="font-display text-lg sm:text-xl font-bold text-[#525252] uppercase tracking-tight mt-1">
+                Minimum Order 10 Sets
               </h2>
             </div>
 
