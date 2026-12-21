@@ -13,6 +13,7 @@ import FabricSpecTable from '../components/sections/FabricSpecTable';
 import InstagramShowcaseMosaic from '../components/sections/InstagramShowcaseMosaic';
 import SizeChartSection from '../components/sections/SizeChartSection';
 import StartOrderCalloutBand from '../components/sections/StartOrderCalloutBand';
+import HomeFaqSection from '../components/sections/HomeFaqSection';
 import MockupQuoteForm from '../components/sections/MockupQuoteForm';
 import { useSiteConfig } from '../context/SiteConfigContext';
 
@@ -77,6 +78,8 @@ export default function HomePage() {
       {isSectionVisible('start_order_cta') && (
         <StartOrderCalloutBand onStartOrder={() => scrollToQuote('')} />
       )}
+
+      <HomeFaqSection />
 
       <MockupQuoteForm preselectedSport={selectedSportForQuote} />
     </main>

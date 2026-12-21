@@ -111,7 +111,7 @@ export default function MockupQuoteForm({ preselectedSport = '' }) {
                 id="get-your-mockup-heading"
                 className="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight text-black"
               >
-                GET YOUR MOCKUP
+                Free Mockup Within 12 Hours
               </h2>
               <p className="text-base text-black font-medium mt-3">
                 Prefer to chat? Message us directly.

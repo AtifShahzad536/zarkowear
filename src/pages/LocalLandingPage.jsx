@@ -36,10 +36,10 @@ const US_STATES = {
 };
 
 const REGIONAL_SPECS = [
-  { label: 'Minimum Order', val: 'MOQ 10 sets or pieces', note: 'Order 10 sets if needed; reorders also zero minimum.' },
-  { label: 'Digital Proof', val: '12 hours free', note: 'Unlimited revisions until approved; zero design/setup fees.' },
-  { label: 'Sample / Bulk', val: '10d sample / 15–25d bulk', note: 'Sample at 1–20 price credited in full against bulk order.' },
-  { label: 'Express Shipping', val: 'Free express (duty paid)', note: '4–7 days via DHL, FedEx or UPS across 50+ countries.' },
+  { label: 'Minimum Order', val: 'MOQ 10 sets or pieces', note: 'Mix Youth, Women’s & Adult sizes freely in one order.' },
+  { label: 'Digital Proof', val: 'Free in 12 hours', note: 'Unlimited revisions until approved before production.' },
+  { label: 'Factory Origin', val: 'Sialkot, Pakistan', note: 'Motra, Sialkot, Punjab 51310 — direct factory pricing.' },
+  { label: 'USA Delivery', val: 'Duty paid express', note: 'Door-to-door air courier via DHL, FedEx, or UPS.' },
 ];
 
 export default function LocalLandingPage({ stateSlug }) {
@@ -62,16 +62,27 @@ export default function LocalLandingPage({ stateSlug }) {
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: `Zarko Sportswear — ${stateData.name} Supply`,
-    url: canonicalUrl,
-    telephone: '+92 303 9200750',
-    email: 'zarkosportswear@gmail.com',
-    areaServed: {
-      '@type': 'AdministrativeArea',
-      name: stateData.name,
-    },
-    description: pageDesc,
+    '@graph': [
+      {
+        '@type': 'Organization',
+        name: `Zarko Sportswear — ${stateData.name} Supply`,
+        url: canonicalUrl,
+        telephone: '+92 303 9200750',
+        email: 'zarkosportswear@gmail.com',
+        areaServed: {
+          '@type': 'AdministrativeArea',
+          name: stateData.name,
+        },
+        description: pageDesc,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.zarkosportswear.com/' },
+          { '@type': 'ListItem', position: 2, name: `Custom Uniforms ${stateData.name}`, item: canonicalUrl },
+        ],
+      },
+    ],
   };
 
   return (
@@ -135,10 +146,14 @@ export default function LocalLandingPage({ stateSlug }) {
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { name: 'Softball Uniforms', to: '/custom-softball-uniforms', spec: '200 GSM Fastpitch Sets • From $17.22' },
-              { name: 'Basketball Sets', to: '/custom-basketball-uniforms', spec: '180 GSM Mesh & Reversible • From $20.19' },
-              { name: 'Football Uniforms', to: '/custom-football-uniforms', spec: '260 GSM Dazzle Yoke • Jersey From $14.66' },
-              { name: 'Soccer Kits', to: '/custom-soccer-uniforms', spec: '160 GSM Interlock • Sets From $17.16' },
+              { name: 'Softball Uniforms', to: '/custom-softball-uniforms', spec: 'Fastpitch Sets • Girls & Women Sizing' },
+              { name: 'Basketball Sets', to: '/custom-basketball-uniforms', spec: 'Reversible & Mesh Sets • MOQ 10' },
+              { name: 'Football Uniforms', to: '/custom-football-uniforms', spec: 'American Football Game & Practice Sets' },
+              { name: 'Soccer Kits', to: '/custom-soccer-uniforms', spec: '150–160 GSM Interlock & Shorts Sets' },
+              { name: 'Wrestling Singlets', to: '/custom-wrestling-singlets', spec: '280 GSM Stretch Lycra • MOQ 10 Pieces' },
+              { name: 'Rugby Jerseys', to: '/custom-rugby-uniforms', spec: 'Reinforced Shoulders • 280–320 GSM' },
+              { name: 'Baseball Uniforms', to: '/custom-baseball-uniforms', spec: 'Button-Up, Pullover, Pants & Caps' },
+              { name: 'Volleyball Uniforms', to: '/custom-volleyball-uniforms', spec: 'Team Sets & Contrasting Libero Jerseys' },
             ].map((sport) => (
               <Link
                 key={sport.name}
@@ -166,7 +181,7 @@ export default function LocalLandingPage({ stateSlug }) {
             Whether your program is outfitting a city rec softball league in {stateData.name}, a high school varsity basketball roster, or a collegiate travel squad, ZARKO Sportswear eliminates customs brokerage confusion and domestic distributor markups. Every quoted USD rate includes breathable 150–320 GSM performance textiles, cut-and-sew tailoring, sublimated crests, player names and numbers, private neck labelling, polybag packaging, free express shipping (4–7 days via DHL, FedEx, or UPS), and full US import duty coverage.
           </p>
           <p className="text-xs sm:text-sm text-[#525252] leading-relaxed">
-            There is zero minimum order—start with 1 sample (produced in 10 days at the 1–20 tier price and credited in full against your bulk order) or request a Free mockup within 12 hours with unlimited revisions. Bulk runs finish in 15–25 days after mockup approval, with 50% deposit / 50% dispatch terms (orders under $500 upfront; quotes valid 30 days).
+            Minimum order is 10 sets or pieces per design. Send your team colors, logo, and roster sizes to receive a free digital mockup within 12 hours with unlimited edits. Start your quote on our <Link to="/custom" className="underline text-black">Custom Orders page</Link> or preview colors online inside our <Link to="/builder" className="underline text-black">3D Uniform Builder</Link>.
           </p>
           <nav aria-label="USA State Uniform Hubs" className="pt-2 flex flex-wrap gap-2 font-sans text-xs">
             {[

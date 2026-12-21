@@ -77,6 +77,36 @@ const homeSeo = {
       name: 'Zarko Sportswear',
       publisher: { '@id': 'https://www.zarkosportswear.com/#organization' },
     },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the minimum order quantity for USA team uniforms?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Minimum order is 10 sets or pieces per design. Schools, clubs, and leagues can mix Youth (YXS–YXL), Women’s, and Adult (XS–4XL) sizes in the same order.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How quickly will we receive a free uniform mockup?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Our design team sends a free front and back digital mockup within 12 hours with unlimited revisions before cutting or printing starts.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Are USA import duties included in the delivery price?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Every order ships duty paid directly from our factory in Motra, Sialkot, Punjab 51310, Pakistan to your USA door via express courier.',
+          },
+        },
+      ],
+    },
   ],
 };
 

@@ -44,7 +44,7 @@ export default function OrderingProcessSteps({ onStartOrder }) {
                 id="how-it-works-heading"
                 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight leading-[0.95] text-black"
               >
-                HOW IT WORKS
+                How Ordering Works
               </h2>
               <p className="text-sm sm:text-base text-[#525252] leading-relaxed">
                 From your first crest file to delivery across 50+ countries, all-inclusive pricing covers fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping, and import duty.

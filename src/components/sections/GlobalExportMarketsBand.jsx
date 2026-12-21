@@ -40,10 +40,10 @@ export default function GlobalExportMarketsBand() {
             id="global-markets-heading"
             className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight leading-[0.95] text-white"
           >
-            Custom Sportswear Manufacturer in Pakistan for Global Buyers
+            Why USA Teams Order from Zarko
           </h2>
           <p className="text-sm sm:text-base text-white/95 leading-relaxed max-w-2xl">
-            Zarko Sportswear is a custom sportswear manufacturer in Sialkot, Pakistan, exporting sublimation teamwear, gym wear and private label activewear to Europe, North America and the Middle East.
+            Zarko Sportswear is a sportswear manufacturer in Motra, Sialkot, Punjab 51310, Pakistan shipping custom team uniforms directly to USA schools, clubs, and brands with MOQ 10 sets, free mockups within 12 hours, and duty paid delivery.
           </p>
         </div>
 

@@ -98,7 +98,7 @@ export default function SportCatalogGrid({ onQuickQuote }) {
             id="pick-your-sport-heading"
             className="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight text-black"
           >
-            PICK YOUR SPORT
+            Custom Uniforms for Every Sport
           </h2>
           <p className="text-sm text-[#525252] max-w-md">
             Select a sport collection to view uniform designs or request a team quote.
