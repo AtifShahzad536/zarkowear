@@ -448,28 +448,6 @@ export default function CategoryCatalogView({ slug }) {
     { slug: 'soccer', label: 'Custom Soccer Uniforms', to: '/custom-soccer-uniforms' },
   ].filter((item) => item.slug !== (slug || '').toLowerCase());
 
-  const pricedValues = filteredProducts.flatMap((p) => {
-    if (p?.isQuoteOnly || !Array.isArray(p?.tiers) || p.tiers.length === 0) return [];
-    return p.tiers.map((t) => Number(t.price)).filter((v) => Number.isFinite(v) && v > 0);
-  });
-
-  const schemaOffer = pricedValues.length > 0
-    ? {
-        '@type': 'AggregateOffer',
-        priceCurrency: 'USD',
-        lowPrice: Math.min(...pricedValues).toFixed(2),
-        highPrice: Math.max(...pricedValues).toFixed(2),
-        offerCount: String(filteredProducts.length || 12),
-        availability: 'https://schema.org/InStock',
-        url: canonicalCategoryUrl,
-      }
-    : {
-        '@type': 'Offer',
-        priceCurrency: 'USD',
-        availability: 'https://schema.org/InStock',
-        url: canonicalCategoryUrl,
-      };
-
   const categoryJsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -480,16 +458,6 @@ export default function CategoryCatalogView({ slug }) {
         description: pageDescription,
         url: canonicalCategoryUrl,
         isPartOf: { '@id': 'https://www.zarkosportswear.com/#website' },
-      },
-      {
-        '@type': 'Product',
-        name: fallbackConfig?.h1Title || `Custom ${cleanSport} Uniforms`,
-        description: pageDescription,
-        image: `https://www.zarkosportswear.com${SPORT_ACTION_PHOTO[slug] || '/images/hero/zarko-hero-football-jersey.webp'}`,
-        brand: { '@type': 'Brand', name: 'Zarko Sportswear' },
-        manufacturer: { '@id': 'https://www.zarkosportswear.com/#organization' },
-        category: `${cleanSport} Teamwear`,
-        offers: schemaOffer,
       },
       {
         '@type': 'Service',

@@ -552,13 +552,6 @@ function buildRouteJsonLd(route, meta, categoryProductsMap) {
           description: meta.description,
           brand: { '@type': 'Brand', name: 'Zarko Sportswear' },
           manufacturer: { '@type': 'Organization', name: 'Zarko Sportswear', address: { '@type': 'PostalAddress', addressLocality: 'Sialkot', addressCountry: 'PK' } },
-          offers: meta.price ? {
-            '@type': 'Offer',
-            priceCurrency: 'USD',
-            price: String(meta.price),
-            availability: 'https://schema.org/InStock',
-            url: meta.canonical,
-          } : undefined,
         },
         {
           '@type': 'BreadcrumbList',
