@@ -8,28 +8,28 @@ const METHODS = [
     bestFor: 'All-over patterns, gradients, unlimited team logos, names & numbers',
     feel: 'Zero hand-feel — ink fuses directly into polyester yarn',
     durability: 'Will not peel, crack, or flake across season washes',
-    moq: 'MOQ 10 sets (10 sets; zero design or setup fees)',
+    moq: 'MOQ 10 sets or pieces (zero setup fees)',
   },
   {
     name: 'Stitched Tackle Twill',
     bestFor: 'Classic varsity football, baseball, and ice hockey lettering',
     feel: 'Raised stitched twill layers on heavy 240–280 GSM shells',
     durability: 'Zig-zag stitched borders engineered for tackle abrasion',
-    moq: 'MOQ 10 sets (10 sets; zero-minimum reorders)',
+    moq: 'MOQ 10 sets or pieces',
   },
   {
     name: '3D Embroidery & Patches',
     bestFor: 'Team crests, caps, coach polos, fleece hoodies, and tracksuits',
     feel: 'Textured raised thread or woven crest patch',
     durability: 'High-density backing prevents puckering on cotton or poly blends',
-    moq: 'MOQ 10 sets (10 sets; zero-minimum reorders)',
+    moq: 'MOQ 10 sets or pieces',
   },
   {
     name: 'Screen Printing',
     bestFor: 'Cotton/poly practice tees, event shirts, and simple 1–2 colour prints',
     feel: 'Soft-hand or plastisol surface print',
     durability: 'Cured for athletic wash cycles',
-    moq: 'MOQ 10 sets (10 sets; zero-minimum reorders)',
+    moq: 'MOQ 10 sets or pieces',
   },
 ];
 
@@ -182,7 +182,7 @@ export default function SublimationSportswearPage() {
             <p className="text-xs sm:text-sm text-[#525252]">
               Explore <Link to="/custom-soccer-uniforms" className="underline text-black">custom soccer uniforms</Link>,{' '}
               <Link to="/custom-basketball-uniforms" className="underline text-black">basketball sets</Link>, or{' '}
-              <Link to="/custom-football-uniforms" className="underline text-black">football uniforms</Link>, or send your crest for a Free mockup within 12 hours.
+              <Link to="/custom-football-uniforms" className="underline text-black">football uniforms</Link>, or send your crest for a free mockup within 12 hours.
             </p>
           </div>
           <Link

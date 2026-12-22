@@ -39,7 +39,7 @@ const CUSTOMIZATION_OPTIONS = [
   'Fabric, Cut & Sew, Names, Numbers & Logos Included',
   'Private Labelling, Woven Neck Tags & Polybag Packaging Included',
   'Free Digital Mockup within 12 hours (Unlimited Revisions)',
-  '1 Sample at 1–20 Price (10 Days) Credited in Full Against Bulk',
+  'MOQ 10 Sets or Pieces (10-Day Sample Option)',
   'Free Express Shipping (4–7 Days via DHL/FedEx/UPS) — Duty Paid',
 ];
 
@@ -62,7 +62,7 @@ export default function ProductDetailView() {
   const [relatedProductsState, setRelatedProductsState] = useState([]);
   const [selectedSize, setSelectedSize] = useState('L');
   const [selectedColorScheme, setSelectedColorScheme] = useState('Custom Team Pantone Matching');
-  const [selectedQty] = useState('1–20 pcs (MOQ 10 sets)');
+  const [selectedQty] = useState('10–20 pcs (MOQ 10 sets)');
 
   useEffect(() => {
     getCategories()

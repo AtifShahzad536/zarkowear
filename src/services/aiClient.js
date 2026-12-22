@@ -19,7 +19,7 @@ export async function askChatbot(messages = []) {
     // Graceful local manufacturing fallback if backend is offline
   }
 
-  return 'There is minimum order 10 sets or pieces (order 10 sets), with Free mockup within 12 hours and free 4–7 day express duty-paid shipping. Message WhatsApp +92 303 9200750 or request a mockup via /contact.';
+  return 'There is minimum order 10 sets or pieces (order 10 sets), with free mockup within 12 hours and free 4–7 day express duty-paid shipping. Message WhatsApp +92 303 9200750 or request a mockup via /contact.';
 }
 
 export const askAI = askChatbot;

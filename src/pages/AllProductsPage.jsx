@@ -18,11 +18,11 @@ const UNIFORM_SPECS = [
 const UNIFORM_FAQS = [
   {
     q: 'What is your minimum order quantity for custom uniforms?',
-    a: 'Minimum order quantity is 10 sets or pieces. Volume discounts span six tiers from 1–20 up to 501–1000 pieces.',
+    a: 'Minimum order quantity is 10 sets or pieces. Volume discounts span six tiers from 10–20 up to 501–1000 pieces.',
   },
   {
     q: 'How fast does ZARKO ship custom uniforms and what is included?',
-    a: 'Free digital mockups arrive within 12 hours with unlimited revisions and no design/setup fees. Samples (at the 1–20 price, credited in full against bulk) finish in 10 days, bulk production in 15–25 days, and free duty-paid express shipping takes 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
+    a: 'Free digital mockups arrive within 12 hours with unlimited revisions and no design/setup fees. Samples (at the 10–20 tier price, credited in full against bulk) finish in 10 days, bulk production in 15–25 days, and free duty-paid express shipping takes 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
   },
   {
     q: 'Are freight, import duties, private labelling, and decoration included?',

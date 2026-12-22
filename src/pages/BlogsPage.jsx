@@ -15,7 +15,7 @@ const FALLBACK_POSTS = [
   {
     slug: 'custom-team-uniform-cost-guide-2026',
     title: 'Custom Team Uniform Cost Guide 2026: Factory-Direct 6-Tier Pricing',
-    excerpt: 'Transparent 6-tier factory pricing (1–20 up to 501–1000 pieces) with MOQ 10 sets or pieces, free express duty-paid shipping, and zero setup fees.',
+    excerpt: 'Transparent 6-tier factory pricing (10–20 up to 501–1000 pieces) with MOQ 10 sets or pieces, free express duty-paid shipping, and zero setup fees.',
     category: 'Pricing Guide',
     date: '2026-11-29',
     image: '/images/hero/zarko-hero-football-jersey.webp',
@@ -47,7 +47,7 @@ const FALLBACK_POSTS = [
   {
     slug: 'youth-club-uniform-sizing-chart-roster-guide',
     title: '2026 Youth & Club Uniform Sizing Chart & Roster Submission Guide for Coaches',
-    excerpt: 'How coaches collect Youth YXS–YXL and Adult XS–5XL measurements cleanly and mix any sizes with zero minimum order quantity.',
+    excerpt: 'How coaches collect Youth YXS–YXL and Adult XS–5XL measurements cleanly and mix any sizes with MOQ 10 Sets or Pieces quantity.',
     category: 'Coach Roster Guide',
     date: '2026-12-12',
     image: '/images/sports/zarko-sport-basketball.jpg',
@@ -55,7 +55,7 @@ const FALLBACK_POSTS = [
   {
     slug: 'launch-private-label-activewear-no-minimum',
     title: 'How Clothing Startups Launch Private Label Activewear with MOQ 10 sets or pieces',
-    excerpt: 'Build OEM gym wear, compression lines, and custom woven labels starting from 1 sample piece without heavy inventory risk.',
+    excerpt: 'Build OEM gym wear, compression lines, and custom woven labels starting from MOQ 10 sets or pieces without heavy inventory risk.',
     category: 'Private Label OEM',
     date: '2026-12-12',
     image: '/images/hero/zarko-hero-gym-hoodie.webp',

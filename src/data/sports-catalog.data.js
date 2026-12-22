@@ -21,7 +21,7 @@ export const categoryConfigs = {
       fabric: "220-260 GSM Heavyweight Pro-Interlock with Spandex Flex Panels & Dazzle Cowl",
       printing: "4K Full dye-sublimation or premium stitched tackle-twill numbers",
       compliance: "NFHS & NCAA gridiron uniform regulations compliant",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Youth XS to Adult 4XL (Pad-compatible sizing charts available)"
     },
@@ -64,7 +64,7 @@ export const categoryConfigs = {
       fabric: "150-170 GSM Dry-Fit Polyester with UV protection",
       printing: "Full digital dye-sublimation with Japanese inks",
       compliance: "ICC standards compliant layout and branding areas",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Standard sizing charts (Youth & Adult)"
     },
@@ -109,7 +109,7 @@ export const categoryConfigs = {
       fabric: "160-190 GSM Lightweight Breathable Poly Mesh & Dri-FIT Interlock Polyester",
       printing: "4K full dye-sublimation (non-fading) or stitched tackle-twill lettering",
       compliance: "NFHS & NCAA compliant jersey regulations and numbering standards",
-      moq: "MOQ 10 sets or pieces (order 10 sets across six volume tiers 1–20 to 501–1000)",
+      moq: "MOQ 10 sets or pieces (order 10 sets across six volume tiers 10–20 to 501–1000)",
       shipping: "Free express shipping worldwide (4–7 days via DHL, FedEx or UPS, duty paid)",
       sizing: "Youth XS to Adult 4XL (Modern athletic fit or classic loose court fit)"
     },
@@ -154,7 +154,7 @@ export const categoryConfigs = {
       fabric: "280 GSM Premium 4-Way Stretch Lycra/Spandex",
       printing: "Full-color 4K sublimation (fade-resistant)",
       compliance: "NFHS Uniform Rule Compliant & USA Wrestling Approved",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Youth XS to Adult 4XL (detailed size guides available)"
     },
@@ -230,7 +230,7 @@ export const categoryConfigs = {
       fabric: "280-320 GSM Heavy-Duty Poly-Elastane with Reinforced Double Shoulder Yokes",
       printing: "Full 4K digital dye-sublimation (non-peeling, tackle-proof)",
       compliance: "World Rugby Regulation 12 specifications compliant",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Youth XS to Adult 4XL (Scrum-fit and modern athletic semi-fit)"
     },
@@ -333,7 +333,7 @@ export const categoryConfigs = {
       fabric: "Nylon-Spandex blends, premium French Terry, Flex Fleece",
       printing: "Silicone print, 3D embroidery, heat-transfer, sublimation",
       compliance: "OEM Brand Standards & Private Label Customization",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Tailored fitments (Western sizing benchmarks)"
     },
@@ -488,7 +488,7 @@ export const categoryConfigs = {
       fabric: "160-180 GSM Moisture-Wicking Dri-FIT Interlock Polyester",
       printing: "Eco-friendly Italian ink 4K dye sublimation",
       compliance: "USSF and high school soccer uniform standards compliant",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Comprehensive youth to adult custom fit charts"
     },
@@ -561,7 +561,7 @@ export const categoryConfigs = {
       fabric: "190-220 GSM Premium Elastane-Polyester Blend with 4-Way Multi-Directional Stretch",
       printing: "4K fade-resistant dye sublimation",
       compliance: "USAV and NFHS volleyball uniform compliant",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Tailored athletic compression sizes (Youth to Adult)"
     },
@@ -597,7 +597,7 @@ export const categoryConfigs = {
       fabric: "250-280 GSM Heavy-Duty Double-Knit Polyester",
       printing: "Tackle twill, custom embroidery, or dye-sublimation",
       compliance: "USSSA and high school baseball compliance guidelines",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Traditional baseball fit sizes (Youth & Adult)"
     },
@@ -633,7 +633,7 @@ export const categoryConfigs = {
       fabric: "180-220 GSM High-Flex Moisture-Wicking Dry-Fit Polyester & Reinforced Sliding Mesh",
       printing: "4K full digital dye-sublimation (fade/crack-proof) or multi-layer tackle-twill embroidery",
       compliance: "USA Softball, NFHS & NCAA fastpitch regulations compliant",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express duty-paid delivery (4–7 days via DHL, FedEx or UPS across 50+ countries)",
       sizing: "Youth 8U, 10U, 12U, 14U & Women's Adult XS-4XL (Female-specific athletic tailored cut)"
     },
@@ -671,7 +671,7 @@ export const categoryConfigs = {
       fabric: "220-250 GSM Heavyweight Pro-Knit Polyester",
       printing: "Full 4K sublimation or tackle-twill embroidery",
       compliance: "USA Hockey uniform dimensions and padding specifications",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Oversized pad-compliant sizing (S to 3XL, Goalie styles)"
     },
@@ -706,7 +706,7 @@ export const categoryConfigs = {
       fabric: "160-220 GSM Breathable Pinhole Mesh & 4-Way Stretch Interlock",
       printing: "High-definition full digital dye-sublimation with Japanese inks",
       compliance: "USA Lacrosse & NFHS equipment clearance compliant",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Youth S-XL and Adult XS-4XL (Athletic pad-compatible cuts)"
     },
@@ -738,7 +738,7 @@ export const categoryConfigs = {
       fabric: "300-380 GSM Heavyweight Cotton/Poly Fleece, French Terry & Pique Poly",
       printing: "Screen printing, 3D puff embroidery, high-density silicone & sublimation",
       compliance: "Eco-friendly dye-sublimation & heavy cotton-poly fleece standards",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Unisex XS to 4XL (Oversized, regular, and slim athletic fits available)"
     },
@@ -770,7 +770,7 @@ export const categoryConfigs = {
       fabric: "160 GSM Ultra-Lightweight Breathable Micro-Mesh with Anti-Snag Weave",
       printing: "4K Full Italian dye-sublimation with ultra-vibrant Pantone color infusion",
       compliance: "Global tournament and streaming standard ergonomics (seated cut)",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Youth S to Adult 5XL"
     },
@@ -784,7 +784,7 @@ export const categoryConfigs = {
         'Dedicated high-visibility chest, sleeve, and back sponsor panels',
         'Ergonomic seated-forward torso cut prevents fabric bunching',
         'V-neck or athletic crew collar options with reinforced taping',
-        'Free mockup within 12 hours proofs with unlimited revisions and no design or setup fees'
+        'free mockup within 12 hours proofs with unlimited revisions and no design or setup fees'
       ],
       sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL']
     },
@@ -802,7 +802,7 @@ export const categoryConfigs = {
       fabric: "180-220 GSM High-Stretch Micro-Poly Interlock with Spandex Flex Panels",
       printing: "Edge-to-edge 4K dye-sublimation with permanent color infusion",
       compliance: "US Flag & Touch Football League regulations compliant",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Youth XS to Adult 4XL (Girls, Women's & Men's cuts available)"
     },
@@ -834,7 +834,7 @@ export const categoryConfigs = {
       fabric: "180 GSM High-Filament Performance Polyester with 220 GSM Spandex Inner Short",
       printing: "Full dye-sublimation with eco-friendly Italian certified inks",
       compliance: "NFHS and NCAA field hockey uniform rule compliant",
-      moq: "MOQ 10 sets or pieces (order 10 sets; zero-minimum reorders)",
+      moq: "MOQ 10 sets or pieces",
       shipping: "Free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries, duty paid)",
       sizing: "Youth S to Adult 3XL (Fitted women's and girls' sizing)"
     },
@@ -847,7 +847,7 @@ export const categoryConfigs = {
         'Matched performance skort with built-in compression spandex under-short',
         'Full custom sublimation for crest, player names, and legal NFHS numbers',
         'UPF 40+ UV sun protection for outdoor turf and grass matches',
-        'Free mockup within 12 hours with unlimited revisions before production',
+        'free mockup within 12 hours with unlimited revisions before production',
         'Delivered door-to-door with free express shipping & import duty included (4–7 days)'
       ],
       sizes: ['YS', 'YM', 'YL', 'S', 'M', 'L', 'XL', '2XL']

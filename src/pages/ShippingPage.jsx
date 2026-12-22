@@ -18,11 +18,32 @@ export default function ShippingPage() {
 
   const hero = sections.find((s) => s.sectionKey === 'hero') || {};
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        url: 'https://www.zarkosportswear.com/shipping',
+        name: 'Duty Paid USA Express Shipping | Zarko Sportswear',
+        description: 'Duty paid express air delivery from Motra, Sialkot, Punjab 51310, Pakistan to USA schools, clubs, and teams. MOQ 10 sets and free mockup within 12 hours.',
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.zarkosportswear.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Shipping', item: 'https://www.zarkosportswear.com/shipping' },
+        ],
+      },
+    ],
+  };
+
   return (
     <main className="bg-white min-h-screen text-black py-14 px-4 sm:px-8">
       <SeoHead
-        title={cmsPage?.seo?.metaTitle || 'Free Express Shipping, Sample & Payment Terms | ZARKO'}
-        description={cmsPage?.seo?.metaDescription || 'Free express duty-paid shipping in 4–7 days via DHL, FedEx or UPS to 50+ countries. MOQ 10 sets or pieces, 10-day sample, 15–25 days bulk & 50/50 payment.'}
+        title={cmsPage?.seo?.metaTitle || 'Duty Paid USA Shipping & Delivery | MOQ 10 | Zarko Sportswear'}
+        description={cmsPage?.seo?.metaDescription || 'Free express duty-paid shipping from Sialkot to USA teams. MOQ 10 sets or pieces, free mockup within 12 hours, 15–25 days bulk & tracked air delivery.'}
+        canonical="https://www.zarkosportswear.com/shipping"
+        jsonLd={jsonLd}
       />
       <div className="max-w-[1000px] mx-auto space-y-10">
         <div className="border-b border-black pb-6 space-y-3">
@@ -38,7 +59,7 @@ export default function ShippingPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="border-l-4 border-black pl-4 space-y-1.5">
             <h2 className="text-xl font-bold uppercase">Sample Orders (10 Days)</h2>
-            <p className="text-sm text-[#525252]">Order 1 sample at the 1–20 piece price. Produced in 10 days and credited in full against your bulk order. Free digital mockup within 12 hours with unlimited revisions and no design or setup fees.</p>
+            <p className="text-sm text-[#525252]">Minimum order 10 sets or pieces at the 10–20 tier rate. Produced in 10 days and credited in full against your bulk order. Free digital mockup within 12 hours with unlimited revisions and no design or setup fees.</p>
           </div>
           <div className="border-l-4 border-black pl-4 space-y-1.5">
             <h2 className="text-xl font-bold uppercase">Bulk Production (15–25 Days)</h2>
@@ -55,9 +76,14 @@ export default function ShippingPage() {
             <h3 className="text-xl font-bold uppercase">Need Rush Tournament Delivery?</h3>
             <p className="text-sm text-[#525252]">Share your kick-off date and roster count for priority factory slot confirmation.</p>
           </div>
-          <Link to="/contact" className="px-6 py-3 bg-black text-white text-xs font-semibold uppercase tracking-widest rounded-[6px] shrink-0">
-            Request Landed Quote
-          </Link>
+          <div className="flex flex-wrap gap-3 shrink-0">
+            <Link to="/custom" className="px-6 py-3 bg-black text-white text-xs font-semibold uppercase tracking-widest rounded-[6px]">
+              Start Custom Order
+            </Link>
+            <Link to="/builder" className="px-6 py-3 border border-black bg-white text-black text-xs font-semibold uppercase tracking-widest rounded-[6px]">
+              3D Builder
+            </Link>
+          </div>
         </div>
       </div>
     </main>

@@ -9,13 +9,13 @@ const EDITORIAL_BY_SPORT = {
         h3: 'Matchday Soccer Kits for Clubs, Schools & Youth Academies',
         paragraphs: [
           'Zarko Sportswear manufactures custom soccer uniforms directly from Sialkot for club organizations, high school varsity rosters, and youth recreational academies worldwide. Every jersey runs 150–160 GSM breathable moisture-wicking interlock paired with laser-perforated side panels and matte non-sheer match shorts built for 90-minute pitch endurance.',
-          'Order standard uniform sets from $17.16 per set (501–1000 pcs) up to $28.50 (1–20 pcs), standalone jerseys from $10.03, and reversible scrimmage sets from $23.11—with MOQ 10 sets or pieces even for single mid-season replacement kits.',
+          'Order standard uniform sets from $17.16 per set (501–1000 pcs) up to $28.50 (10–20 pcs), standalone jerseys from $10.03, and reversible scrimmage sets from $23.11—with MOQ 10 sets or pieces even for single mid-season replacement kits.',
         ],
       },
       {
-        h3: 'Zero-Minimum Reorders & Padded Goalkeeper Packages',
+        h3: 'MOQ 10 Reorders & Padded Goalkeeper Packages',
         paragraphs: [
-          'Your approved Pantone dye profile and crest artwork remain archived, so clubs can reorder single player kits later with zero minimum quantity. Include contrasting IFAB Law 4 goalkeeper tops (From $10.67), training shirts (From $9.21), and team socks (From $7.04) inside the same color-matched order.',
+          'Your approved Pantone dye profile and crest artwork remain archived, so clubs can reorder single player kits later with MOQ 10 quantity. Include contrasting IFAB Law 4 goalkeeper tops (From $10.67), training shirts (From $9.21), and team socks (From $7.04) inside the same color-matched order.',
           'Every USD rate covers fabric, cut and sew, player names and numbers, private woven labelling, packaging, free 4–7 day express shipping (DHL/FedEx/UPS across 50+ countries), and import duty.',
         ],
       },
@@ -35,7 +35,7 @@ const EDITORIAL_BY_SPORT = {
         h3: 'Practice Mesh, 7v7 Compression & Quote-Configured Pad Pants',
         paragraphs: [
           'Bundle reversible or porthole practice jerseys (From $10.19), compression base-layer shirts (From $13.81), and coaching quarter-zip pullovers (From $17.72) alongside your game uniform run. Integrated 7-pad pants, slotted pants, girdles, and custom grip gloves are configured and quoted precisely to your pad spec.',
-          'Order 1 sample at the 1–20 price (10 days production, credited in full against bulk), review Free mockup within 12 hours with unlimited revisions, and receive bulk orders in 15–25 days with free duty-paid express shipping.',
+          'Minimum order 10 sets or pieces at the 10–20 tier rate (10 days production, credited in full against bulk), review free mockup within 12 hours with unlimited revisions, and receive bulk orders in 15–25 days with free duty-paid express shipping.',
         ],
       },
     ],
@@ -51,9 +51,9 @@ const EDITORIAL_BY_SPORT = {
         ],
       },
       {
-        h3: 'Youth NFL Flag Rosters with Zero Minimum Order',
+        h3: 'Youth NFL Flag Rosters with MOQ 10 Sets or Pieces',
         paragraphs: [
-          'Outfitting an 8-player park league squad or a 300-player regional association works on the same factory line with zero minimum order (order from 10 sets). Free digital proofs arrive within 12 hours with free 4–7 day express shipping worldwide.',
+          'Outfitting an 8-player park league squad or a 300-player regional association works on the same factory line with MOQ 10 Sets or Pieces (order from 10 sets). Free digital proofs arrive within 12 hours with free 4–7 day express shipping worldwide.',
         ],
       },
     ],
@@ -89,7 +89,7 @@ const EDITORIAL_BY_SPORT = {
       {
         h3: 'All-Inclusive Factory Pricing & Free Express Rink Delivery',
         paragraphs: [
-          'Sublimated player names, crest layouts, woven private labelling, and free 4–7 day duty-paid express courier delivery across the US, Canada, and Europe are built straight into every tier price with zero minimum order.',
+          'Sublimated player names, crest layouts, woven private labelling, and free 4–7 day duty-paid express courier delivery across the US, Canada, and Europe are built straight into every tier price with MOQ 10 Sets or Pieces.',
         ],
       },
     ],
@@ -101,7 +101,7 @@ const EDITORIAL_BY_SPORT = {
         h3: 'Men’s Padded Cuts & Women’s 2-in-1 Performance Skorts',
         paragraphs: [
           'On the lacrosse field, stick-check resilience and summer breathability matter equally. Outfit men’s programs with 200 GSM interlock jerseys (From $11.66), dual-layer reversible pinhole-mesh pinnies (From $10.50), and motion shorts (From $9.05), or equip women’s squads with racerbacks (From $10.50) and 2-in-1 skorts (From $11.59).',
-          'All Youth, High School, and Showcase orders qualify for Free mockup within 12 hours, unlimited revisions, and zero-minimum fill-in reorders.',
+          'All Youth, High School, and Showcase orders qualify for free mockup within 12 hours, unlimited revisions, and MOQ 10 fill-in reorders.',
         ],
       },
     ],
@@ -110,10 +110,10 @@ const EDITORIAL_BY_SPORT = {
     heading: 'Private Label Activewear & OEM Gym Apparel Manufacturing',
     sections: [
       {
-        h3: 'Launch Activewear & Compression Lines with Zero Minimum Barrier',
+        h3: 'Launch Activewear & Compression Lines with Low MOQ 10',
         paragraphs: [
           'Fitness startups, athletic studios, and gym apparel brands partner with ZARKO to manufacture custom 220–260 GSM nylon-spandex compression tops, seamless-look shorts, brushed French terry hoodies (300–380 GSM), and laser-perforated training tees with custom woven neck labels, hangtags, silicone transfers, and 3D embroidery.',
-          'Start with 1 sample (10-day production, credited in full against your bulk run) to verify compression stretch and fit before scaling wholesale production with free 4–7 day express duty-paid delivery across 50+ countries.',
+          'Start with MOQ 10 sets or pieces to verify compression stretch and fit before scaling wholesale production with free 4–7 day express duty-paid delivery across 50+ countries.',
         ],
       },
       {

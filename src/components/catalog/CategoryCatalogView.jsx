@@ -100,7 +100,7 @@ export default function CategoryCatalogView({ slug }) {
 
   const [quickViewProduct, setQuickViewProduct] = useState(null);
   const [quickViewSize, setQuickViewSize] = useState('L');
-  const [quickViewVolume, setQuickViewVolume] = useState('1–20 Pcs (No Min)');
+  const [quickViewVolume, setQuickViewVolume] = useState('10–20 Pcs (MOQ 10)');
   const [activeFaq, setActiveFaq] = useState(0);
 
   useEffect(() => {
@@ -357,7 +357,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'What is the minimum order for AAU or school basketball sets?',
-        a: 'There is MOQ 10 sets or pieces—order one piece or full rosters across Youth YXS–YXL and Adult XS–4XL. Six volume tiers run from 1–20 up to 501–1000 pieces.',
+        a: 'There is Minimum order is 10 sets or pieces for full team rosters across Youth YXS–YXL and Adult XS–4XL. Six volume tiers run from 10–20 up to 501–1000 pieces.',
       },
       {
         q: 'Can we choose V-neck or round-neck basketball collars?',
@@ -415,7 +415,7 @@ export default function CategoryCatalogView({ slug }) {
       },
       {
         q: 'What is the minimum order for custom ice hockey jerseys and socks?',
-        a: 'Minimum order is 10 sets or pieces., with reorders also zero minimum. All prices include free express duty-paid delivery in 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
+        a: 'Minimum order is 10 sets or pieces., with MOQ 10 sets. All prices include free express duty-paid delivery in 4–7 days via DHL, FedEx, or UPS across 50+ countries.',
       },
     ],
   };
@@ -423,7 +423,7 @@ export default function CategoryCatalogView({ slug }) {
   const faqs = SPORT_SPECIFIC_FAQS[(slug || '').toLowerCase()] || [
     {
       q: `What is the minimum order for custom ${cleanSport.toLowerCase()} uniforms?`,
-      a: `There is MOQ 10 sets or pieces for custom ${cleanSport.toLowerCase()} apparel—order from 10 sets up to 1000+ pieces across six volume tiers, and reorders carry zero minimum.`,
+      a: `There is MOQ 10 sets or pieces for custom ${cleanSport.toLowerCase()} apparel—order from 10 sets up to 1000+ pieces across six volume tiers, and reorders carry MOQ 10.`,
     },
     {
       q: `How do I customize ${cleanSport.toLowerCase()} colours, logos, and player numbers?`,
@@ -883,7 +883,7 @@ export default function CategoryCatalogView({ slug }) {
                     Volume
                   </span>
                   <div className="grid grid-cols-2 gap-1">
-                    {['1–20 Pcs (No Min)', '21–50 Pcs', '51–100 Pcs', '101–200 Pcs', '201–500 Pcs', '501–1000 Pcs'].map((vol) => (
+                    {['10–20 Pcs (MOQ 10)', '21–50 Pcs', '51–100 Pcs', '101–200 Pcs', '201–500 Pcs', '501–1000 Pcs'].map((vol) => (
                       <button
                         key={vol}
                         type="button"

@@ -15,8 +15,8 @@ const PROCESS_STEPS = [
     title: '2. Approve the mockup',
     summary: 'Check names, numbers and sizes',
     detail:
-      'within 12 hours you receive digital proofs with unlimited revisions until approved, along with your roster sizes (Youth YXS–YXL and Adult XS–4XL). Need a test unit first? One sample takes 10 days at the 1–20 price and is credited in full against your bulk order.',
-    timeline: 'Free mockup within 12 hours • Unlimited edits',
+      'Within 12 hours you receive digital proofs with unlimited revisions until approved, along with your roster sizes (Youth YXS–YXL and Adult XS–4XL). Need a test unit first? One sample takes 10 days at the 10–20 tier price and is credited in full against your bulk order.',
+    timeline: 'free mockup within 12 hours • Unlimited edits',
   },
   {
     num: '03',

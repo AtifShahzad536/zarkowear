@@ -48,7 +48,7 @@ const routesData = {
   },
   '/contact': {
     title: 'Contact Zarko Sportswear — Factory Quote Desk',
-    description: 'Message Zarko Sportswear on WhatsApp or email for custom uniform pricing, MOQ 10 sets or pieces, and Free mockup within 12 hours direct from Sialkot.',
+    description: 'Message Zarko Sportswear on WhatsApp or email for custom uniform pricing, MOQ 10 sets or pieces, and free mockup within 12 hours direct from Sialkot.',
     canonical: `${BASE_URL}/contact`,
     h1: 'Contact Our Uniform Manufacturing Desk',
     priority: '0.80',
@@ -303,7 +303,7 @@ const routesData = {
     changefreq: 'monthly',
   },
   '/faq': {
-    title: 'Frequently Asked Questions | No Min, Pricing & Delivery | ZARKO',
+    title: 'Frequently Asked Questions | MOQ 10, Pricing & Delivery | ZARKO',
     description: 'Answers on MOQ 10 sets or pieces, 6-tier all-inclusive USD pricing, free mockup within 12 hours, 10d samples, 15–25d bulk & free 4–7d express delivery.',
     canonical: `${BASE_URL}/faq`,
     h1: 'Teamwear Procurement & Ordering FAQ',
@@ -385,7 +385,7 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/custom-lacrosse-uniforms': {
-    title: 'Custom Lacrosse Uniforms & Pinnies | ZARKO',
+    title: 'Custom Lacrosse Uniforms Manufacturer USA | MOQ 10 | Zarko',
     description: 'Sublimated custom lacrosse uniforms, reversible practice pinnies, shorts, and skorts engineered for high school, college, and club rosters.',
     canonical: `${BASE_URL}/custom-lacrosse-uniforms`,
     h1: 'Custom Lacrosse Uniforms',
@@ -393,7 +393,7 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/custom-ice-hockey-uniforms': {
-    title: 'Ice Hockey Uniform & Pro Knit Jerseys | ZARKO',
+    title: 'Custom Ice Hockey Uniforms Manufacturer USA | MOQ 10 | Zarko',
     description: 'Factory-direct custom ice hockey jerseys from $11.66 & 260 GSM pro-knit kits. Goalie cuts, tackle twill, MOQ 10 sets or pieces & free 4–7 day express shipping.',
     canonical: `${BASE_URL}/custom-ice-hockey-uniforms`,
     h1: 'Custom Ice Hockey Uniform & Jerseys',
@@ -401,7 +401,7 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/custom-flag-football-uniforms': {
-    title: 'Custom Flag Football & 7v7 Uniforms | ZARKO',
+    title: 'Custom Flag Football Uniforms Manufacturer USA | MOQ 10 | Zarko',
     description: 'Lightweight zero-snag custom flag football jerseys and 7v7 tournament uniforms with sublimated graphics and compression cuts for all divisions.',
     canonical: `${BASE_URL}/custom-flag-football-uniforms`,
     h1: 'Custom Flag Football Uniforms',
@@ -409,7 +409,7 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/custom-esports-uniforms': {
-    title: 'Custom Esports Jerseys & Teamwear | ZARKO',
+    title: 'Custom Esports Jerseys Manufacturer USA | MOQ 10 | Zarko',
     description: 'Custom sublimated esports jerseys, team zip hoodies, and gaming sleeves featuring gamertags, sponsor logos, and breathable poly-interlock knit.',
     canonical: `${BASE_URL}/custom-esports-uniforms`,
     h1: 'Custom Esports Uniforms',
@@ -417,7 +417,7 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/custom-goalkeeper-uniforms': {
-    title: 'Custom Goalkeeper Jerseys & Padded Kits | ZARKO',
+    title: 'Custom Goalkeeper Jerseys Manufacturer USA | MOQ 10 | Zarko',
     description: 'High-visibility custom goalkeeper jerseys and padded shorts with impact foam protection, paired with custom latex gloves and team branding.',
     canonical: `${BASE_URL}/custom-goalkeeper-uniforms`,
     h1: 'Custom Goalkeeper Uniforms',
@@ -425,7 +425,7 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/custom-field-hockey-uniforms': {
-    title: 'Custom Field Hockey Uniforms & Skorts | ZARKO',
+    title: 'Custom Field Hockey Uniforms Manufacturer USA | MOQ 10 | Zarko',
     description: 'Custom field hockey jerseys, racerback tops, and 2-in-1 performance skorts in 180 GSM moisture-wicking fabric for school and club squads.',
     canonical: `${BASE_URL}/custom-field-hockey-uniforms`,
     h1: 'Custom Field Hockey Uniforms',
@@ -465,7 +465,7 @@ const routesData = {
     changefreq: 'weekly',
   },
   '/shoes': {
-    title: 'Custom Team Footwear & Turf Shoes | ZARKO',
+    title: 'Custom Team Shoes Manufacturer USA | MOQ 10 Pairs | Zarko',
     description: 'Custom team-branded athletic turf footwear, cleats, and sideline slides built in matching club colours for schools and sports organizations.',
     canonical: `${BASE_URL}/shoes`,
     h1: 'Custom Athletic Shoes',
@@ -627,8 +627,8 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
           <h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">How Custom Ordering Works</h2>
           <ol style="margin:0;padding-left:18px;font-size:14px;color:#333;line-height:1.6;">
             <li>Choose your sport uniform layout in our catalog or <a href="/builder"><strong>3D Custom Kit Builder</strong></a> (MOQ 10 sets or pieces — order 10 sets).</li>
-            <li>Submit team colours, crests, and roster sizes for a Free mockup within 12 hours with unlimited revisions and zero design or setup fees.</li>
-            <li>Optional 10-day sample (at the 1–20 price, credited in full against bulk), followed by 15–25 day cut &amp; sew production in Motra, Sialkot.</li>
+            <li>Submit team colours, crests, and roster sizes for a free mockup within 12 hours with unlimited revisions and zero design or setup fees.</li>
+            <li>Minimum order 10 sets or pieces, followed by 15–25 day cut &amp; sew production in Motra, Sialkot.</li>
             <li>All-inclusive pricing with free express duty-paid shipping (4–7 days via DHL, FedEx, or UPS across 50+ countries).</li>
           </ol>
         </section>
@@ -726,11 +726,11 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
           <div style="display:flex;flex-direction:column;gap:14px;">
             <p style="font-size:14px;color:#333;margin:0;">${escapeHtml(meta.description)}</p>
             <table class="zarko-shell-table">
-              <thead><tr><th>Quantity Tier (No Min)</th><th>All-Inclusive USD</th><th>Lead Time</th></tr></thead>
+              <thead><tr><th>Quantity Tier (MOQ 10)</th><th>All-Inclusive USD</th><th>Lead Time</th></tr></thead>
               <tbody>${tierRowsHtml}</tbody>
             </table>
             <p style="font-size:12px;color:#525252;margin:0;">All-inclusive: fabric, cut &amp; sew, names, numbers, logos, private labelling, packaging, free express shipping (4–7d via DHL/FedEx/UPS across 50+ countries) &amp; import duty.</p>
-            <p style="font-size:13px;margin:0;"><a href="/custom"><strong>Start Custom Order</strong></a> · <a href="/builder">Open 3D Builder</a> · <a href="/contact">Request Free mockup within 12 hours</a></p>
+            <p style="font-size:13px;margin:0;"><a href="/custom"><strong>Start Custom Order</strong></a> · <a href="/builder">Open 3D Builder</a> · <a href="/contact">Request free mockup within 12 hours</a></p>
           </div>
         </section>
         ${related ? `<section><h2 style="font-size:14px;text-transform:uppercase;letter-spacing:0.08em;margin:0 0 12px 0;">More in ${escapeHtml(meta.parentLabel || 'This Category')}</h2><ul class="zarko-shell-links">${related}</ul></section>` : ''}`;
@@ -743,7 +743,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
     return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <a href="/builder">3D Builder</a> / <span>${escapeHtml(meta.h1)}</span></nav>
       <section style="border:1px solid #000;padding:24px;border-radius:6px;background:#fafafa;">
         <h2 style="font-size:18px;text-transform:uppercase;margin:0 0 10px 0;">How to Design Your Team Jersey Online in 3D</h2>
-        <p style="font-size:14px;color:#333;margin:0 0 14px 0;">Customize Pantone body, sleeve, and collar colours with zero minimum order (10 sets), 10-day samples, 15–25d bulk production, Free mockup within 12 hours, and free 4–7 day express duty-paid shipping across 50+ countries.</p>
+        <p style="font-size:14px;color:#333;margin:0 0 14px 0;">Customize Pantone body, sleeve, and collar colours with MOQ 10 Sets or Pieces (10 sets), 10-day samples, 15–25d bulk production, free mockup within 12 hours, and free 4–7 day express duty-paid shipping across 50+ countries.</p>
         <table class="zarko-shell-table">
           <thead><tr><th>Fabric Selector Option</th><th>GSM Weight</th><th>Best Sport Use</th></tr></thead>
           <tbody>
@@ -776,9 +776,9 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
         <h2 style="font-size:16px;text-transform:uppercase;margin:0 0 10px 0;">Factory Direct Specifications &amp; Ordering</h2>
         <p style="font-size:14px;color:#333;margin:0 0 14px 0;">${escapeHtml(meta.description)}</p>
         <ul style="font-size:13px;color:#333;margin:0 0 14px 0;padding-left:18px;line-height:1.7;">
-          <li><strong>Minimum Order:</strong> MOQ 10 sets or pieces — order even 10 sets if that is all you need (reorders also zero minimum)</li>
+          <li><strong>Minimum Order:</strong> Minimum order is 10 sets or pieces. (reorders also MOQ 10)</li>
           <li><strong>Mockup Speed:</strong> Free digital mockup within 12 hours with unlimited revisions and zero design or setup fees</li>
-          <li><strong>Production &amp; Samples:</strong> 10 days sample (at 1–20 price, credited in full against bulk); 15–25 days bulk production after mockup approval</li>
+          <li><strong>Production &amp; Samples:</strong> 10 days sample (at 10–20 tier price, credited in full against bulk); 15–25 days bulk production after mockup approval</li>
           <li><strong>All-Inclusive Free Express Shipping:</strong> 4–7 days via DHL, FedEx or UPS across 50+ countries with import duty paid</li>
         </ul>
         <p style="font-size:13px;margin:0;"><a href="/custom"><strong>Start Custom Order</strong></a> · <a href="/products">Browse All Products</a> · <a href="/contact">WhatsApp +92 303 9200750</a></p>

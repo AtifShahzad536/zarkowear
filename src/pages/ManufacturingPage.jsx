@@ -29,7 +29,7 @@ const GSM_FABRIC_LIBRARY = [
 
 const COMPLIANCE_STANDARDS = [
   { title: 'NFHS, NCAA & USA Wrestling Cut Calibration', desc: 'Pattern specs checked for number contrast borders, undershirt depth, pocketless flag rules, and high-visibility keeper kits.' },
-  { title: 'Pantone Dye-Lot Repeatability', desc: 'Digital spectrophotometer verification keeps zero-minimum seasonal replacement jerseys matched identically to original team batches.' },
+  { title: 'Pantone Dye-Lot Repeatability', desc: 'Digital spectrophotometer verification keeps MOQ 10 seasonal replacement jerseys matched identically to original team batches.' },
   { title: '4-Gate AQL Inspection & Private Labelling', desc: 'Custom woven neck labels, size tags, and individual polybag barcodes verified before dispatch.' },
 ];
 
@@ -177,7 +177,7 @@ export default function ManufacturingPage() {
           </div>
           <div className="border border-black bg-[#FAFAFA] p-6 rounded-[6px] flex flex-col md:flex-row md:items-center justify-between gap-4">
             <p className="text-xs sm:text-sm text-[#525252] max-w-2xl">
-              <strong className="text-black uppercase">Commercial Terms:</strong> MOQ 10 sets or pieces (10 sets; reorders 0 min). Free mockup within 12 hours. 10d sample credited against bulk (15–25d bulk). 50% deposit / 50% dispatch (&lt;$500 upfront); quote valid 30 days. Free express duty-paid delivery across 50+ countries.
+              <strong className="text-black uppercase">Commercial Terms:</strong> MOQ 10 sets or pieces (10 sets; reorders 0 min). free mockup within 12 hours. 10d sample credited against bulk (15–25d bulk). 50% deposit / 50% dispatch (&lt;$500 upfront); quote valid 30 days. Free express duty-paid delivery across 50+ countries.
             </p>
             <Link to="/products" className="px-5 py-3 bg-black text-white font-sans text-xs font-semibold uppercase tracking-widest rounded-[6px] shrink-0">
               Browse 6-Tier Catalog &rarr;

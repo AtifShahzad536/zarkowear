@@ -100,7 +100,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Men’s & Women’s Senior Club Rugby Kits',
       desc: 'Tackle-resistant sublimated kits engineered to endure rucks, mauls, and weekly mud washes.',
-      bullets: ['Silicone grip hem option', 'Sublimated sponsor & crest art', 'Zero-minimum single-piece reorders', 'DDP delivery to USA, UK & AU'],
+      bullets: ['Silicone grip hem option', 'Sublimated sponsor & crest art', 'MOQ 10 fill-in reorders', 'DDP delivery to USA, UK & AU'],
     },
     womens: {
       title: "Women's Rugby & Sevens Match Kits",
@@ -296,7 +296,7 @@ const BUYER_CONTENT = {
     club: {
       title: 'Travel & Showcase Tournament Pinnies',
       desc: 'Fast-turnaround reversible sublimated pinnies and shooter shirts for summer showcase events.',
-      bullets: ['Free mockup within 12 hours', 'Two-sided full-bleed graphics', 'Matched team duffel bags', 'Free express duty-paid shipping (4–7 days)'],
+      bullets: ['free mockup within 12 hours', 'Two-sided full-bleed graphics', 'Matched team duffel bags', 'Free express duty-paid shipping (4–7 days)'],
     },
     womens: {
       title: "Women's Lacrosse Racerbacks & Skorts",

@@ -66,7 +66,7 @@ export default function DetailPricingCalculator({
 
   const whatsappMessage = encodeURIComponent(
     isQuoteOnly
-      ? `Hello Zarko Sportswear,\nCustom quote requested for:\n• Product: ${productName}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (MOQ 10 sets)\nPlease share all-inclusive factory pricing (duty-paid express shipping included) and Free mockup within 12 hours.`
+      ? `Hello Zarko Sportswear,\nCustom quote requested for:\n• Product: ${productName}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (MOQ 10 sets)\nPlease share all-inclusive factory pricing (duty-paid express shipping included) and free mockup within 12 hours.`
       : `Hello Zarko Sportswear,\nFactory order inquiry:\n• Product: ${activeItem.name}\n• Sport: ${cleanSport}\n• Quantity: ${quantity} ${unitWord}(s) (${activeTier?.label} @ $${unitPrice.toFixed(2)}/${unitWord})\n• Estimated All-Inclusive Total: $${totalEstimate.toLocaleString()} (fabric, decoration, private labelling, duty-paid express shipping included)\nPlease confirm my free mockup within 12 hours.`
   );
 
@@ -78,7 +78,7 @@ export default function DetailPricingCalculator({
             All-Inclusive 6-Tier Factory Pricing
           </h2>
           <p className="text-xs sm:text-sm text-[#525252] mt-1">
-            Order from <strong>1 {unitWord}</strong> with zero minimum order. Price includes fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping (4–7 days), and import duty.
+            Order from <strong>1 {unitWord}</strong> with MOQ 10 Sets or Pieces. Price includes fabric, cut &amp; sew, names/numbers/logos, private labelling, packaging, free express shipping (4–7 days), and import duty.
           </p>
         </div>
         <span className="font-sans text-[11px] uppercase tracking-wider border border-black bg-[#FAFAFA] px-3 py-1 rounded-[6px] shrink-0">
@@ -205,7 +205,7 @@ export default function DetailPricingCalculator({
                   className="w-full mono-slider"
                 />
                 <div className="flex justify-between font-sans text-[10px] text-[#525252] uppercase mt-2">
-                  <span>1–20 (Sample / Small)</span>
+                  <span>10–20 (MOQ 10 Team)</span>
                   <span>51–100</span>
                   <span>201–500</span>
                   <span>501–1000 (Lowest)</span>
@@ -215,7 +215,7 @@ export default function DetailPricingCalculator({
               <div className="border border-[#E5E5E5] bg-[#FAFAFA] p-4 rounded-[6px] grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-sans text-[#525252]">
                 <div><strong className="text-black">100% All-Inclusive:</strong> Fabric, cut &amp; sew, names, numbers, logos, private labelling &amp; packaging.</div>
                 <div><strong className="text-black">Free Express Shipping:</strong> Duty-paid delivery in 4–7 days via DHL, FedEx, or UPS to 50+ countries.</div>
-                <div><strong className="text-black">Sample Policy:</strong> 1 sample made in 10 days at the 1–20 rate—credited in full against your bulk order.</div>
+                <div><strong className="text-black">Sample Policy:</strong> Sample options available on request with bulk runs starting at 10 sets or pieces.</div>
                 <div><strong className="text-black">Payment Terms:</strong> 50% deposit, 50% before dispatch (orders under $500 paid in full upfront).</div>
               </div>
             </div>

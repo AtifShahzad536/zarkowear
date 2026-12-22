@@ -4,8 +4,8 @@ import SeoHead from '../components/ui/SeoHead';
 import { fetchPageBySlug } from '../services/cmsApi';
 
 const FALLBACK_FAQS = [
-  { question: 'Is there a minimum order quantity?', answer: 'MOQ 10 sets or pieces—order even one piece if that is all you need. Mid-season add-on reorders also have MOQ 10 sets.' },
-  { question: 'How do mockups and samples work?', answer: 'Free digital mockups arrive within 12 hours with unlimited revisions and no design or setup fees. You can order one sample at the 1–20 piece price (made in 10 days), and the sample fee is credited in full against your bulk order.' },
+  { question: 'Is there a minimum order quantity?', answer: 'Minimum order is 10 sets or pieces. Mid-season add-on reorders also have MOQ 10 sets.' },
+  { question: 'How do mockups and samples work?', answer: 'Free digital mockups arrive within 12 hours with unlimited revisions and no design or setup fees. You can order one sample at the 10–20 piece price (made in 10 days), and the sample fee is credited in full against your bulk order.' },
   { question: 'What is included in your quoted price and shipping?', answer: 'All prices are all-inclusive: fabric, cut & sew, names/numbers/logos, private labelling, packaging, free express shipping (4–7 days via DHL, FedEx or UPS to 50+ countries), and import duty paid—zero surprise bills on delivery.' },
   { question: 'What are your production lead times and payment terms?', answer: 'Sample production takes 10 days; bulk runs complete in 15–25 days after mockup approval. Payment is 50% deposit and 50% before dispatch (orders under $500 paid in full upfront). Quotes remain valid for 30 days.' },
 ];
@@ -27,11 +27,34 @@ export default function FaqPage() {
   const hero = sections.find((s) => s.sectionKey === 'hero') || {};
   const faqItems = sections.find((s) => s.sectionType === 'faq_accordion')?.items || FALLBACK_FAQS;
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqItems.map((it) => ({
+          '@type': 'Question',
+          name: it.question,
+          acceptedAnswer: { '@type': 'Answer', text: it.answer },
+        })),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.zarkosportswear.com/' },
+          { '@type': 'ListItem', position: 2, name: 'FAQ', item: 'https://www.zarkosportswear.com/faq' },
+        ],
+      },
+    ],
+  };
+
   return (
     <main className="bg-white min-h-screen text-black py-14 px-4 sm:px-8">
       <SeoHead
-        title={cmsPage?.seo?.metaTitle || 'FAQ | Custom Sportswear MOQ, Sizing & DDP Shipping | ZARKO'}
-        description={cmsPage?.seo?.metaDescription || 'Answers about minimums, sizing charts, Pantone dye lots, and DDP air shipping.'}
+        title={cmsPage?.seo?.metaTitle || 'FAQ | MOQ 10, Free 12h Mockup & Duty Paid USA Delivery | Zarko'}
+        description={cmsPage?.seo?.metaDescription || 'Answers about MOQ 10 sets or pieces, free digital mockups within 12 hours, sizing charts, and duty paid USA delivery.'}
+        canonical="https://www.zarkosportswear.com/faq"
+        jsonLd={jsonLd}
       />
       <div className="max-w-[920px] mx-auto space-y-8">
         <div className="border-b border-black pb-6 space-y-2">
@@ -56,9 +79,15 @@ export default function FaqPage() {
           ))}
         </div>
 
-        <div className="pt-4">
-          <Link to="/contact" className="inline-flex px-6 py-3 bg-black text-white text-xs font-semibold uppercase tracking-widest rounded-[6px]">
-            Still Have Questions? Message Factory Desk
+        <div className="pt-4 flex flex-wrap gap-3 items-center">
+          <Link to="/custom" className="inline-flex px-6 py-3 bg-black text-white text-xs font-semibold uppercase tracking-widest rounded-[6px]">
+            Start Custom Order (MOQ 10)
+          </Link>
+          <Link to="/builder" className="inline-flex px-6 py-3 border border-black bg-white text-black text-xs font-semibold uppercase tracking-widest rounded-[6px]">
+            3D Uniform Builder
+          </Link>
+          <Link to="/contact" className="inline-flex px-6 py-3 border border-[#E5E5E5] hover:border-black bg-white text-black text-xs font-semibold uppercase tracking-widest rounded-[6px]">
+            Contact Factory Desk
           </Link>
         </div>
       </div>

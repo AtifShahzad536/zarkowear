@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import catalogProducts from '../../data/catalog-products.data.json';
 
-const BRACKETS = ['1–20', '21–50', '51–100', '101–200', '201–500', '501–1000'];
+const BRACKETS = ['10–20', '21–50', '51–100', '101–200', '201–500', '501–1000'];
 
 export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport = 'Soccer' }) {
   const sportItems = useMemo(() => {
@@ -81,7 +81,7 @@ export default function CategoryPricingCalculator({ slug = 'soccer', cleanSport 
               {cleanSport} Custom Quote Pricing
             </h3>
             <p className="text-xs sm:text-sm text-[#525252]">
-              All {cleanSport.toLowerCase()} uniforms are quoted per project with MOQ 10 sets or pieces, Free mockup within 12 hours, and free express duty-paid shipping.
+              All {cleanSport.toLowerCase()} uniforms are quoted per project with MOQ 10 sets or pieces, free mockup within 12 hours, and free express duty-paid shipping.
             </p>
           </div>
           <a

@@ -23,11 +23,11 @@ export default function DetailFaqAccordion({ productName = 'Custom Team Uniform'
     },
     {
       q: `What is the minimum order quantity (MOQ) for ${productName}?`,
-      a: 'MOQ 10 sets or pieces—order even 10 sets or pieces if needed. Reorders also carry zero minimum with full Youth and Adult size mixing.',
+      a: 'Minimum order is 10 sets or pieces. with full Youth and Adult size mixing.',
     },
     {
       q: 'How do samples, digital mockups, and production timelines work?',
-      a: 'Free digital mockups arrive within 12 hours with unlimited revisions and no design/setup fees. Samples (at the 1–20 piece rate) finish in 10 days and are credited in full against your bulk order (15–25 days).',
+      a: 'Free digital mockups arrive within 12 hours with unlimited revisions and no design/setup fees. Samples (at the 10–20 piece rate) finish in 10 days and are credited in full against your bulk order (15–25 days).',
     },
     {
       q: 'What are your shipping and payment terms?',

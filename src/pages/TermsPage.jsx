@@ -32,7 +32,7 @@ export default function TermsPage() {
         <section className="space-y-3 text-sm text-[#525252] leading-relaxed">
           <h2 className="font-display text-2xl font-bold uppercase text-black">2. Samples, Bulk Production &amp; Express Shipping</h2>
           <p>
-            One sample is produced at the 1–20 piece price in 10 days and the sample fee is credited in full against your bulk order. Bulk production takes 15–25 days after written mockup approval. Free express shipping applies on every order with MOQ 10 sets across 50+ countries via DHL, FedEx, or UPS (4–7 days transit), duty paid with zero surprise bills on delivery.
+            Minimum order is 10 sets or pieces per design. Bulk production takes 15–25 days after written mockup approval. Free express shipping applies on every order with MOQ 10 sets across 50+ countries via DHL, FedEx, or UPS (4–7 days transit), duty paid with zero surprise bills on delivery.
           </p>
         </section>
 
