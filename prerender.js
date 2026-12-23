@@ -712,10 +712,10 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
       .join('');
     const tierRowsHtml = Array.isArray(meta.tiers) && meta.tiers.length > 0
       ? meta.tiers.map((t) => `<tr><td>${escapeHtml(t.label)} pcs (${escapeHtml(meta.unitLabel || 'Per Piece')})</td><td>${escapeHtml(t.formatted)}</td><td>15–25 Days Bulk (10d Sample)</td></tr>`).join('')
-      : '<tr><td>10 sets (MOQ 10 sets)</td><td>Price on Quote</td><td>15–25 Days Bulk (10d Sample)</td></tr>';
+      : '<tr><td>10 sets or pieces (MOQ 10)</td><td>Price on Quote</td><td>15–25 Days Bulk</td></tr>';
     return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <a href="${meta.parentRoute}">${escapeHtml(meta.parentLabel || 'Category')}</a> / <span>${escapeHtml(meta.h1)}</span></nav>
         <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:start;">
-          ${meta.image ? `<div style="border:1px solid #e5e5e5;border-radius:6px;background:#fafafa;padding:24px;text-align:center;"><img src="${escapeAttr(meta.image)}" alt="${escapeAttr(meta.h1)}" width="360" height="360" style="max-width:100%;height:auto;object-fit:contain;" /></div>` : ''}
+          ${meta.image ? `<div style="border:1px solid #e5e5e5;border-radius:6px;background:#fafafa;padding:24px;text-align:center;"><img src="${escapeAttr(meta.image)}" alt="${escapeAttr(meta.h1)} — Custom Team Uniform USA" width="360" height="360" style="max-width:100%;height:auto;object-fit:contain;" /></div>` : ''}
           <div style="display:flex;flex-direction:column;gap:14px;">
             <p style="font-size:14px;color:#333;margin:0;">${escapeHtml(meta.description)}</p>
             <table class="zarko-shell-table">
@@ -736,7 +736,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
     return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <a href="/builder">3D Builder</a> / <span>${escapeHtml(meta.h1)}</span></nav>
       <section style="border:1px solid #000;padding:24px;border-radius:6px;background:#fafafa;">
         <h2 style="font-size:18px;text-transform:uppercase;margin:0 0 10px 0;">How to Design Your Team Jersey Online in 3D</h2>
-        <p style="font-size:14px;color:#333;margin:0 0 14px 0;">Customize Pantone body, sleeve, and collar colours with MOQ 10 Sets or Pieces (10 sets), 10-day samples, 15–25d bulk production, free mockup within 12 hours, and free 4–7 day express duty-paid shipping across 50+ countries.</p>
+        <p style="font-size:14px;color:#333;margin:0 0 14px 0;">Customize Pantone body, sleeve, and collar colours with MOQ 10 sets or pieces, free mockup within 12 hours, and duty paid express delivery across the USA.</p>
         <table class="zarko-shell-table">
           <thead><tr><th>Fabric Selector Option</th><th>GSM Weight</th><th>Best Sport Use</th></tr></thead>
           <tbody>

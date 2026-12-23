@@ -379,11 +379,11 @@ export default function ProductDetailView() {
             <div className="grid grid-cols-2 gap-4 font-sans text-xs">
               <div className="border border-black bg-[#F5F5F5] p-4 rounded-[6px]">
                 <div className="font-bold text-black uppercase">MOQ 10 sets or pieces</div>
-                <div className="text-[#525252] mt-0.5">Order 10 sets • Zero reorder minimum</div>
+                <div className="text-[#525252] mt-0.5">Mix Youth, Women&apos;s &amp; Adult sizes freely</div>
               </div>
               <div className="border border-black bg-[#F5F5F5] p-4 rounded-[6px]">
-                <div className="font-bold text-black uppercase">Free Express Shipping</div>
-                <div className="text-[#525252] mt-0.5">4–7 days duty-paid (DHL/FedEx/UPS)</div>
+                <div className="font-bold text-black uppercase">Free Mockup in 12 Hours</div>
+                <div className="text-[#525252] mt-0.5">Duty paid express delivery to the USA</div>
               </div>
             </div>
           </div>

@@ -47,7 +47,7 @@ const FALLBACK_POSTS = [
   {
     slug: 'youth-club-uniform-sizing-chart-roster-guide',
     title: '2026 Youth & Club Uniform Sizing Chart & Roster Submission Guide for Coaches',
-    excerpt: 'How coaches collect Youth YXS–YXL and Adult XS–5XL measurements cleanly and mix any sizes with MOQ 10 Sets or Pieces quantity.',
+    excerpt: 'How coaches collect Youth YXS–YXL and Adult XS–5XL measurements cleanly and mix sizes in a single MOQ 10 order.',
     category: 'Coach Roster Guide',
     date: '2026-12-12',
     image: '/images/sports/zarko-sport-basketball.jpg',
@@ -84,12 +84,32 @@ export default function BlogsPage() {
       .finally(() => setLoading(false));
   }, []);
 
+  const blogsJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        url: 'https://www.zarkosportswear.com/blogs',
+        name: 'Custom Sportswear Guides & Resources | ZARKO',
+        description: 'Practical guides on athletic sportswear fabrics, dye-sublimation printing, MOQ 10 pricing, sizing charts, and duty paid USA delivery.',
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.zarkosportswear.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Blogs', item: 'https://www.zarkosportswear.com/blogs' },
+        ],
+      },
+    ],
+  };
+
   return (
     <main className="bg-white min-h-screen text-black border-b border-black">
       <SeoHead
         title="Custom Sportswear Guides & Resources | ZARKO"
-        description="Practical guides on athletic sportswear fabrics, dye-sublimation printing, NFHS uniform compliance rules, sizing charts, and teamwear pricing."
+        description="Practical guides on athletic sportswear fabrics, dye-sublimation printing, MOQ 10 pricing, sizing charts, and duty paid USA delivery."
         canonical="https://www.zarkosportswear.com/blogs"
+        jsonLd={blogsJsonLd}
       />
 
       <section className="border-b border-black bg-[#FAFAFA] py-12 sm:py-16">
