@@ -26,7 +26,7 @@ export default function SearchPage() {
 
   return (
     <main className="bg-white min-h-screen text-black py-14 px-4 sm:px-8">
-      <SeoHead title={`Search${initialQ ? `: ${initialQ}` : ''} | ZARKO Sportswear`} description="Search custom uniforms, fabric guides, and factory articles." />
+      <SeoHead title={`Search${initialQ ? `: ${initialQ}` : ''} | ZARKO Sportswear`} description="Search custom uniforms, fabric guides, and factory articles." robots="noindex, follow" />
       <div className="max-w-[1100px] mx-auto space-y-8">
         <form onSubmit={handleSubmit} className="flex gap-3 border-b border-black pb-6">
           <input

@@ -28,10 +28,10 @@ const VOLUME_TIERS = [
 ];
 
 const DISCOUNT_TABLE = [
-  { volume: '10 – 20 Pcs', rate: 'Standard Tier 1 Rate', notes: 'MOQ 10 sets (order even 10 sets); sample fee credited in full against bulk' },
-  { volume: '21 – 50 Pcs', rate: 'Team Bracket (~8.9% off)', notes: 'Full Youth YXS–4XL mix, names, numbers, logos & free express shipping' },
-  { volume: '51 – 200 Pcs', rate: 'Club / Program Tiers', notes: 'Progressive savings (17.4%–21.5% off Tier 1) + private labelling' },
-  { volume: '201 – 1000+ Pcs', rate: 'Wholesale Dealer Tiers', notes: 'Best "From $" rates (~33%–40% off Tier 1) + duty-paid express & 50/50 payment' },
+  { volume: '10 – 20 Pcs', rate: 'Starter Tier', notes: 'MOQ 10 sets or pieces; free mockup within 12 hours & duty-paid express shipping' },
+  { volume: '21 – 50 Pcs', rate: 'Team Bracket', notes: 'Full Youth YXS–4XL mix, names, numbers, logos & tailored team quote' },
+  { volume: '51 – 200 Pcs', rate: 'Club / Program Tiers', notes: 'Custom partner pricing finalized on call + private labelling' },
+  { volume: '201 – 1000+ Pcs', rate: 'Wholesale Dealer Tiers', notes: 'Dedicated account rate agreed directly + duty-paid express & 50/50 payment' },
 ];
 
 export default function RegisterClubStorePage() {
@@ -167,9 +167,17 @@ export default function RegisterClubStorePage() {
     <main className="bg-white min-h-screen text-black border-b border-black">
       <SeoHead
         title="Club & Store Wholesale Accounts | ZARKO Sportswear"
-        description="Register your school, sports club, or retail store with Zarko Sportswear for volume partner pricing, saved colour profiles, and direct factory supply."
+        description="Register your school, sports club, or retail store with Zarko Sportswear for tailored partner pricing, MOQ 10 sets, and direct factory supply."
         canonical="https://www.zarkosportswear.com/register-club-store"
         keywords="club sportswear partner, retail uniform dealer account, teamwear wholesale registration, Sialkot sportswear partner program"
+        jsonLd={{
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.zarkosportswear.com/' },
+            { '@type': 'ListItem', position: 2, name: 'Club & Store Registration', item: 'https://www.zarkosportswear.com/register-club-store' },
+          ],
+        }}
       />
 
       {/* Top Editorial Header */}

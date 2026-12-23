@@ -10,8 +10,8 @@ import { getExactProductPricing } from '../utils/catalogPricing';
 const UNIFORM_SPECS = [
   { label: 'Performance Fabrics', val: '150–320 GSM Moisture-Wicking Interlock, Air Mesh & 4-Way Stretch Lycra' },
   { label: 'Printing & Decoration', val: 'All-Inclusive Names, Numbers, Logos & Private Labelling (Zero Design/Setup Fees)' },
-  { label: 'Turnaround Time', val: 'free mockup within 12 hours (Unlimited Revisions) • 10d Sample • 15–25d Bulk' },
-  { label: 'Minimum Order & Sizing', val: 'MOQ 10 sets (Order 10 sets, Reorders 0 Min) • Youth YXS–YXL & Adult XS–4XL' },
+  { label: 'Turnaround Time', val: 'Free mockup within 12 hours (Unlimited Revisions) • 10d Sample • 15–25d Bulk' },
+  { label: 'Minimum Order & Sizing', val: 'MOQ 10 sets or pieces • Youth YXS–YXL & Adult XS–4XL' },
   { label: 'Express Shipping & Terms', val: 'Free Express Shipping 4–7 Days (DHL/FedEx/UPS, 50+ Countries, Duty Paid) • 50/50 Pay (<$500 Upfront)' },
 ];
 

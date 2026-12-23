@@ -611,7 +611,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
       .map((r) => `<li><a href="${r}">${escapeHtml(routesData[r]?.h1 || r)}</a></li>`)
       .join('');
     return `<section class="zarko-shell-kpis">
-          <div class="zarko-shell-kpi"><strong>MOQ 10 sets</strong><br/><span style="font-size:12px;color:#525252;">Order 10 sets • Reorders 0 Min</span></div>
+          <div class="zarko-shell-kpi"><strong>MOQ 10 sets</strong><br/><span style="font-size:12px;color:#525252;">Minimum order 10 sets or pieces</span></div>
           <div class="zarko-shell-kpi"><strong>12 hours</strong><br/><span style="font-size:12px;color:#525252;">Free Mockup • Unlimited Revisions</span></div>
           <div class="zarko-shell-kpi"><strong>15–25 DAYS</strong><br/><span style="font-size:12px;color:#525252;">Bulk Production (10d Sample)</span></div>
           <div class="zarko-shell-kpi"><strong>FREE EXPRESS</strong><br/><span style="font-size:12px;color:#525252;">4–7d DHL/FedEx/UPS • Duty Paid</span></div>
@@ -756,7 +756,7 @@ function buildRouteShellHtml(route, meta, categoryProductsMap, allProductsList) 
       .join('');
     return `<nav aria-label="Breadcrumb" style="font-size:12px;color:#525252;"><a href="/">Home</a> / <span>${escapeHtml(meta.h1)}</span></nav>
       <section class="zarko-shell-kpis">
-        <div class="zarko-shell-kpi"><strong>MOQ 10 sets</strong><br/><span style="font-size:12px;color:#525252;">Order 10 sets • Reorders 0 Min</span></div>
+        <div class="zarko-shell-kpi"><strong>MOQ 10 sets</strong><br/><span style="font-size:12px;color:#525252;">Minimum order 10 sets or pieces</span></div>
         <div class="zarko-shell-kpi"><strong>12 hours</strong><br/><span style="font-size:12px;color:#525252;">Free Mockup • Zero Setup Fees</span></div>
         <div class="zarko-shell-kpi"><strong>15–25 DAYS</strong><br/><span style="font-size:12px;color:#525252;">Bulk Production (10d Sample)</span></div>
         <div class="zarko-shell-kpi"><strong>FREE EXPRESS</strong><br/><span style="font-size:12px;color:#525252;">4–7d DHL/FedEx/UPS • Duty Paid</span></div>

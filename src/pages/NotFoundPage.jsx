@@ -56,6 +56,14 @@ export default function NotFoundPage() {
             Start Order
           </Link>
         </div>
+        <div className="pt-4 border-t border-[#E5E5E5] flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs font-sans text-[#525252]">
+          <Link to="/custom-soccer-uniforms" className="hover:text-black underline">Soccer</Link>
+          <Link to="/custom-football-uniforms" className="hover:text-black underline">Football</Link>
+          <Link to="/custom-basketball-uniforms" className="hover:text-black underline">Basketball</Link>
+          <Link to="/custom-wrestling-singlets" className="hover:text-black underline">Wrestling</Link>
+          <Link to="/custom-rugby-uniforms" className="hover:text-black underline">Rugby</Link>
+          <Link to="/builder" className="hover:text-black underline">3D Builder</Link>
+        </div>
       </section>
     </main>
   );

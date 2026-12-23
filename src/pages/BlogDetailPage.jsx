@@ -47,6 +47,7 @@ const FALLBACK_ARTICLES = {
       <p>All Zarko Sportswear prices are all-inclusive: fabric, cut and sew, full decoration with names, numbers and logos, private labelling, packaging, free express shipping (4–7 days via DHL, FedEx or UPS across 50+ countries), and import duty included. There are no separate freight, duty, design, or setup charges.</p>
       <h2>MOQ 10 sets or pieces &amp; Production Terms</h2>
       <p>Minimum order is 10 sets or pieces per design. Volume discounts run across six tiers (10–20, 21–50, 51–100, 101–200, 201–500, and 501–1000 pieces). Free digital mockups arrive within 12 hours with unlimited revisions. Bulk production runs 15–25 days after mockup approval, and payment is 50% deposit / 50% before dispatch (orders under $500 upfront; quote valid 30 days).</p>
+      <p>Compare styles across our <a href="/products" class="underline font-semibold text-black">custom sportswear catalog</a>, preview colors in the <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a>, or start a quote on our <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> page.</p>
     `,
   },
   'custom-sportswear-fabrics-gsm-weights-guide': {
@@ -90,7 +91,7 @@ const FALLBACK_ARTICLES = {
       <p>Athletic directors across <a href="/custom-sportswear-new-york" class="underline font-semibold text-black">New York &amp; Manhattan</a>, <a href="/custom-sportswear-texas" class="underline font-semibold text-black">Texas</a>, <a href="/custom-sportswear-california" class="underline font-semibold text-black">California</a>, <a href="/custom-sportswear-florida" class="underline font-semibold text-black">Florida</a>, and <a href="/custom-sportswear-illinois" class="underline font-semibold text-black">Illinois</a> often avoid direct factory sourcing out of fear of customs brokerage headaches or high minimums. ZARKO removes both barriers completely.</p>
       <h2>Timeline, MOQ 10 sets or pieces &amp; Free Express Logistics</h2>
       <ul>
-        <li><strong>minimum order 10 sets or pieces:</strong> Order even 10 sets to test quality, and reorder individual player replacements anytime at MOQ 10.</li>
+        <li><strong>Minimum order 10 sets or pieces:</strong> Start with 10 sets or pieces to test quality, and reorder matching team replacements anytime at MOQ 10.</li>
         <li><strong>free mockup within 12 hours:</strong> Receive full front/back artwork proofs with unlimited revisions and $0 design or setup fees.</li>
         <li><strong>Samples &amp; Bulk Output:</strong> MOQ 10 sets finishes in 10 days (at the 10–20 tier price, credited in full against your bulk run); bulk production takes 15–25 days after proof approval.</li>
         <li><strong>Free 4–7 Day Express Shipping (Duty Paid):</strong> Every USD quote on our <a href="/shipping" class="underline font-semibold text-black">Free Express Shipping</a> policy already includes DHL/FedEx/UPS air courier and import duty—no surprise invoice at your school or gym door.</li>
@@ -221,7 +222,7 @@ const BASKETBALL_COST_FAQS = [
   },
   {
     q: 'Are there minimum order limits, setup fees, or extra shipping charges?',
-    a: 'No. Order even 10 sets if needed (MOQ 10 Reorders), free digital mockups arrive within 12 hours with unlimited revisions, and freight plus import duty are included across all six quantity tiers.',
+    a: 'Minimum order is 10 sets or pieces (MOQ 10 on initial orders and reorders). There are zero design or setup fees, free digital mockups arrive within 12 hours with unlimited revisions, and freight plus import duty are included across all six quantity tiers.',
   },
 ];
 
@@ -471,14 +472,21 @@ export default function BlogDetailPage() {
             <p className="font-bold uppercase tracking-wider">Ready to Order Factory-Direct Teamwear?</p>
             <p className="text-[#525252]">
               Explore{' '}
-              <Link to="/custom-basketball-uniforms" className="underline text-black font-semibold">
-                custom basketball jerseys
+              <Link
+                to={isBasketballCostGuide ? '/custom-basketball-uniforms' : '/custom'}
+                className="underline text-black font-semibold"
+              >
+                {isBasketballCostGuide ? 'custom basketball jerseys' : 'custom team uniforms'}
               </Link>
               , browse all{' '}
               <Link to="/products" className="underline text-black font-semibold">
                 custom uniforms
               </Link>
-              , or request a free mockup within 12 hours with zero setup fees.
+              , or design in our{' '}
+              <Link to="/builder" className="underline text-black font-semibold">
+                3D Uniform Builder
+              </Link>{' '}
+              for a free mockup within 12 hours.
             </p>
           </div>
           <Link
