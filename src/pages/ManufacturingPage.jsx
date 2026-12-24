@@ -177,7 +177,7 @@ export default function ManufacturingPage() {
           </div>
           <div className="border border-black bg-[#FAFAFA] p-6 rounded-[6px] flex flex-col md:flex-row md:items-center justify-between gap-4">
             <p className="text-xs sm:text-sm text-[#525252] max-w-2xl">
-              <strong className="text-black uppercase">Commercial Terms:</strong> MOQ 10 sets or pieces (10 sets; reorders 0 min). free mockup within 12 hours. 10d sample credited against bulk (15–25d bulk). 50% deposit / 50% dispatch (&lt;$500 upfront); quote valid 30 days. Free express duty-paid delivery across 50+ countries.
+              <strong className="text-black uppercase">Commercial Terms:</strong> MOQ 10 sets or pieces. Free mockup within 12 hours. 10d sample credited against bulk (15–25d bulk). 50% deposit / 50% dispatch (&lt;$500 upfront); quote valid 30 days. Free express duty-paid delivery across 50+ countries.
             </p>
             <Link to="/products" className="px-5 py-3 bg-black text-white font-sans text-xs font-semibold uppercase tracking-widest rounded-[6px] shrink-0">
               Browse 6-Tier Catalog &rarr;
