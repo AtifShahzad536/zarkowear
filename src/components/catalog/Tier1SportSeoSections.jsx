@@ -182,6 +182,153 @@ const TIER1_CONTENT = {
       },
     ],
   },
+  lacrosse: {
+    relatedLink: { to: '/custom-football-uniforms', label: 'American Football Uniforms' },
+    sections: [
+      {
+        h2: 'Custom Lacrosse Jerseys, Pinnies and Shorts',
+        body: 'Equip USA high school, club, and collegiate lacrosse programs with breathable game-day jerseys, dual-layer reversible practice pinnies, shooter shirts, and athletic lacrosse shorts or kilts. Reinforced shoulder and armhole seams handle heavy stick checks and pad friction throughout the season. Minimum order is 10 sets with factory direct pricing.',
+      },
+      {
+        h2: 'Pinhole Mesh and Performance Interlock',
+        body: 'Match tops are cut from 180–220 GSM abrasion-resistant interlock polyester with breathable pinhole mesh panels that dump heat during fast-break transitions. Reversible pinnies use bonded lightweight mesh so dark and white sides stay fully opaque with zero bleed-through.',
+      },
+      {
+        h2: 'Names, Numbers and Team Crests',
+        body: 'Full 4K dye-sublimation embeds school mascots, front/back player numbers, sleeve stripes, and sponsor logos directly into the yarn—zero stiff vinyl that cracks under shoulder pads. Send your logo or sketch for a free digital mockup within 12 hours before production begins.',
+      },
+      {
+        h2: 'Youth, Boys, Girls and Collegiate Sizing',
+        body: 'Order Boys’ pad-clearance cuts, tailored Girls’ and Women’s silhouettes, and Adult XS–4XL sizes together inside one 10-set team order. Every jersey is individually bagged by player number and delivered duty paid to your USA address.',
+      },
+    ],
+  },
+  'ice-hockey': {
+    relatedLink: { to: '/custom-rugby-uniforms', label: 'Heavy-Duty Rugby Uniforms' },
+    sections: [
+      {
+        h2: 'Pro-Knit Ice Hockey Jerseys and Socks',
+        body: 'Outfit USA youth associations, high school varsity teams, and adult beer-league squads with custom ice hockey sweaters, matching sublimated or knit hockey socks, and team shells. Double-layer reinforced elbows and shoulder yokes resist board friction and stick contact across full seasons. Minimum order is 10 sets.',
+      },
+      {
+        h2: '220–260 GSM Heavyweight Fabrics',
+        body: 'Built from durable 220–260 GSM pro-knit air polyester with moisture-wicking underarm mesh gussets, our hockey jerseys stay structured over chest protectors without trapping excess heat on the bench. Bar-tacked stress zones and reinforced fight straps are available for competitive tiers.',
+      },
+      {
+        h2: 'Sublimation and Stitched Tackle Twill Crests',
+        body: 'Choose lightweight full-dye sublimation for bold modern gradients or classic zig-zag stitched tackle twill front crests, TV sleeve numbers, and back lettering for traditional varsity looks. Preview every seam and number proportion on your free mockup within 12 hours.',
+      },
+      {
+        h2: 'Youth, Adult and Goalie Cuts',
+        body: 'Combine Youth YXS–YXL, Adult S–5XL, and generously graded Goalie cuts inside a single 10-set order, complete with matching dye-lot Pantone color repeatability and duty paid USA air delivery.',
+      },
+    ],
+  },
+  'flag-football': {
+    relatedLink: { to: '/custom-football-uniforms', label: 'American Football Uniforms' },
+    sections: [
+      {
+        h2: '7v7 and Flag Football Uniform Sets',
+        body: 'Built for USA youth leagues, high school girls’ flag football, and competitive 7v7 travel tournaments, our custom flag football uniforms pair lightweight athletic jerseys or compression tops with rule-compliant pocketless shorts. Minimum order is 10 sets with factory direct pricing.',
+      },
+      {
+        h2: 'Zero-Snag Stretch Interlock Fabric',
+        body: 'Cut from 160–180 GSM zero-snag moisture-wicking interlock polyester with four-way stretch, jerseys resist accidental flag-grab pulls and turf tears while keeping players cool under summer tournament sun. Smooth flatlock seams prevent chafing across rapid lateral cuts.',
+      },
+      {
+        h2: 'Bold Sublimated Colors, Names and Numbers',
+        body: 'Full 4K dye-sublimation unlocks unlimited team colors, neon accents, camo or geometric patterns, crisp front/back numbers, and roster names with zero design or setup fees. Receive a free digital mockup within 12 hours to approve before we cut fabric.',
+      },
+      {
+        h2: 'Youth, Girls and Adult League Sizing',
+        body: 'Mix Boys’, Girls’, Women’s, and Men’s cuts from Youth YXS–YXL through Adult XS–4XL in one combined order, packed by squad and shipped duty paid across the USA.',
+      },
+    ],
+  },
+  esports: {
+    relatedLink: { to: '/custom-soccer-uniforms', label: 'Custom Soccer Uniforms' },
+    sections: [
+      {
+        h2: 'Custom Esports Jerseys, Hoodies and Sleeves',
+        body: 'Supply USA collegiate esports programs, LAN tournament teams, and gaming organizations with custom crew, V-neck, or quarter-zip esports jerseys alongside matching zip-up hoodies, joggers, and arm sleeves. Minimum order is 10 pieces with factory direct pricing.',
+      },
+      {
+        h2: 'Cooling Anti-Snag Micro-Mesh',
+        body: 'Engineered from ultra-light 150–160 GSM cooling micro-mesh polyester with smooth soft-hand drape, our esports jerseys stay breathable under stage lights and long broadcast blocks while resisting desk-edge snagging.',
+      },
+      {
+        h2: 'Gamertags, Sponsor Locks and Stage Graphics',
+        body: 'High-resolution 4K sublimation reproduces intricate cyber gradients, tiny sponsor logos, tournament badges, and individual player gamertags with sharp edge fidelity—zero heavy vinyl that peels in the wash. Free digital mockups arrive within 12 hours.',
+      },
+      {
+        h2: 'Relaxed Seated Fit Across All Sizes',
+        body: 'Graded unisex, women’s, and youth silhouettes span Youth YXS–YXL through Adult XS–5XL with a relaxed seated torso cut so rosters stay comfortable on stage and during multi-day LAN events, shipped duty paid to the USA.',
+      },
+    ],
+  },
+  goalkeeper: {
+    relatedLink: { to: '/custom-soccer-uniforms', label: 'Custom Soccer Uniforms' },
+    sections: [
+      {
+        h2: 'Padded Goalkeeper Jerseys and Shorts',
+        body: 'Protect keepers across USA soccer clubs, academies, and schools with long-sleeve and short-sleeve custom goalkeeper jerseys featuring optional ergonomic foam padding at the elbows and shoulders, paired with matching padded keeper shorts and tall team socks. Minimum order is 10 sets or pieces.',
+      },
+      {
+        h2: 'Abrasion-Resistant Knit and Breathable Mesh',
+        body: 'Goalkeeper tops combine tough 160–180 GSM anti-abrasion interlock on dive zones with vented underarm mesh to dump heat during active box play. Reinforced double-stitched seams handle repeated turf dives without ripping.',
+      },
+      {
+        h2: 'High-Visibility Colors and Team Branding',
+        body: 'Sublimate neon volt, coral, teal, or classic monochrome patterns that contrast cleanly against field players and pass referee checks. Club crests, sponsor logos, and player numbers fuse permanently into the fibers with a free mockup within 12 hours.',
+      },
+      {
+        h2: 'Youth and Adult Keeper Sizing',
+        body: 'Mix Youth YXS–YXL and Adult XS–4XL sizes across your club’s entire goalkeeper pool in one 10-piece order with Pantone repeatability for mid-season additions and duty paid USA delivery.',
+      },
+    ],
+  },
+  'field-hockey': {
+    relatedLink: { to: '/custom-softball-uniforms', label: 'Fastpitch Softball Uniforms' },
+    sections: [
+      {
+        h2: 'Field Hockey Jerseys, Skorts and Team Kits',
+        body: 'Outfit USA high schools, club academies, and collegiate field hockey squads with custom NFHS and NCAA-compliant sleeveless, cap-sleeve, and short-sleeve jerseys paired with athletic skorts featuring built-in compression liners and matching socks. Minimum order is 10 sets.',
+      },
+      {
+        h2: 'Moisture-Wicking Interlock and Stretch Skorts',
+        body: 'Tops use lightweight 180 GSM breathable polyester interlock for unrestricted stick-handling mobility, while skorts and shorts are built from durable 220 GSM four-way stretch poly-spandex that stays opaque through lunges and sprints.',
+      },
+      {
+        h2: 'Sublimated Numbers, Crests and School Colors',
+        body: 'Full 4K dye-sublimation bonds school colors, front/back player numbers, mascots, and sponsor marks cleanly into the yarn—zero heavy peeling prints. Review every color and number spec on your free digital mockup within 12 hours.',
+      },
+      {
+        h2: 'Girls, Women and Youth Sizing',
+        body: 'Tailored Girls’ and Women’s athletic cuts cover Youth YXS–YXL through Adult XS–4XL so varsity, JV, and travel squads order together in one combined shipment delivered duty paid to the USA.',
+      },
+    ],
+  },
+  gym: {
+    relatedLink: { to: '/sportswear-fabrics', label: 'Sportswear Fabrics & GSM Specs' },
+    sections: [
+      {
+        h2: 'Private Label Gym and Activewear Manufacturing',
+        body: 'Launch or expand your USA fitness brand, training facility apparel line, or team sideline collection with custom performance tees, compression rash guards, squat-proof leggings, athletic shorts, and heavyweight hoodies. Minimum order is 10 sets or pieces per design with factory direct pricing.',
+      },
+      {
+        h2: 'Compression Lycra, Dry-Fit and Heavy French Terry',
+        body: 'Select 150–160 GSM cooling dry-fit poly for training tees, 240–280 GSM high-recovery nylon/poly-spandex for compression tops and leggings, or 320–380 GSM combed cotton-poly fleece and French terry for gym hoodies and joggers.',
+      },
+      {
+        h2: 'OEM Branding, Woven Labels and Packaging',
+        body: 'Customize pieces with 4K sublimation, 3D puff embroidery, silicone heat transfers, screen printing, custom woven neck labels, hang tags, and individual polybag packaging. Preview every placement on a free digital mockup within 12 hours.',
+      },
+      {
+        h2: 'Inclusive Men’s, Women’s and Youth Grading',
+        body: 'Mix Men’s athletic fits, Women’s contoured cuts, and Youth YXS–YXL across Adult XS–4XL inside a single MOQ 10 production run, shipped duty paid via express air courier across the USA.',
+      },
+    ],
+  },
 };
 
 export default function Tier1SportSeoSections({ slug }) {
@@ -210,6 +357,11 @@ export default function Tier1SportSeoSections({ slug }) {
         <Link to="/sportswear-fabrics" className="underline underline-offset-4 hover:text-[#525252]">
           View Fabric &amp; GSM Specs &rarr;
         </Link>
+        {data.relatedLink && (
+          <Link to={data.relatedLink.to} className="underline underline-offset-4 hover:text-[#525252]">
+            {data.relatedLink.label} &rarr;
+          </Link>
+        )}
       </div>
     </section>
   );
