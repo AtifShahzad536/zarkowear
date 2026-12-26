@@ -5,6 +5,30 @@ import SeoHead from '../components/ui/SeoHead';
 
 const FALLBACK_POSTS = [
   {
+    slug: 'rugby-jerseys-reinforced-shoulders-guide',
+    title: 'Rugby Jerseys with Reinforced Shoulders: Fabric & Stitching Guide',
+    excerpt: 'Why USA rugby clubs choose 280–320 GSM anti-rip poly-elastane jerseys with double-layer reinforced shoulders and triple-needle seams.',
+    category: 'Rugby Gear Guide',
+    date: '2026-12-26',
+    image: '/images/sports/zarko-sport-rugby.jpg',
+  },
+  {
+    slug: 'custom-wrestling-singlets-usa-teams-guide',
+    title: 'Custom Wrestling Singlets for USA Teams: Fabric, Fit & Sizing Guide',
+    excerpt: 'High-cut vs low-cut styles, 280 GSM four-way stretch lycra, 6-thread flatlock seams, and silicone leg grippers with MOQ 10 pieces.',
+    category: 'Wrestling Gear Guide',
+    date: '2026-12-26',
+    image: '/images/hero/zarko-hero-wrestling-singlet.webp',
+  },
+  {
+    slug: 'custom-uniform-moq-10-delivery-time-usa',
+    title: 'MOQ 10 Custom Uniforms: Mockup, Production & USA Delivery Timeline',
+    excerpt: 'Complete timeline from artwork submission and free 12-hour mockup to 15–25 day production and 4–7 day duty-paid USA delivery.',
+    category: 'Ordering & Delivery',
+    date: '2026-12-26',
+    image: '/images/factory/zarko-factory-ddp-cargo.jpg',
+  },
+  {
     slug: 'basketball-uniform-cost-for-local-teams',
     title: 'Average Cost of Basketball Uniforms for Local Teams (Youth, High School & Pro)',
     excerpt: 'Compare 6-tier basketball uniform pricing (practice tees from $9.21, uniform sets from $20.19, reversible sets from $26.49) with MOQ 10 sets or pieces and free express shipping.',

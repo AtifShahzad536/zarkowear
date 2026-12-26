@@ -166,6 +166,108 @@ const FALLBACK_ARTICLES = {
       </ul>
     `,
   },
+  'rugby-jerseys-reinforced-shoulders-guide': {
+    title: 'Rugby Jerseys with Reinforced Shoulders: Fabric & Stitching Guide',
+    seoTitle: 'Rugby Jerseys Reinforced Shoulders Guide | ZARKO',
+    metaDescription: 'Why USA rugby clubs choose 280–320 GSM rugby jerseys with reinforced shoulders and triple-needle seams. MOQ 10 sets, free mockup 12 hours, duty paid USA.',
+    slug: 'rugby-jerseys-reinforced-shoulders-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/zarko-sport-rugby.jpg',
+    coverImageAlt: 'Custom rugby jersey with reinforced shoulders and 280–320 GSM anti-rip fabric',
+    datePublished: '2026-12-26',
+    dateModified: '2026-12-26',
+    excerpt: 'How double-layer reinforced shoulders, 280–320 GSM anti-rip knit, and bar-tacked seams survive scrums, rucks, and tackles.',
+    content: `
+      <h2>Why Reinforced Shoulders Matter on Custom Rugby Jerseys</h2>
+      <p>Scrums, mauls, and tackle binds put extreme pulling force across the upper yoke and collar. Standard lightweight soccer or training shirts tear within a few matches. Our <a href="/custom-rugby-uniforms" class="underline font-semibold text-black">custom rugby jerseys with reinforced shoulders</a> add double-layer shoulder panels and high-tension bar-tacking directly where opponents grip.</p>
+      <h2>Recommended Fabric Weight &amp; Stitch Specs</h2>
+      <ul>
+        <li><strong>280–320 GSM Anti-Rip Poly-Elastane:</strong> Heavyweight stretch knit balances tear resistance with athletic mobility for forwards and backs.</li>
+        <li><strong>Triple-Needle &amp; Flatlock Seams:</strong> Exterior triple-needle reinforcement locks down stress zones while flat interior seams prevent chafing.</li>
+        <li><strong>Reinforced Collar Loop &amp; Grip Zones:</strong> Engineered to hold shape through hard grabs and weekly cold-water washing.</li>
+      </ul>
+      <h2>Ordering Custom Rugby Kits for USA Clubs</h2>
+      <p>Pair reinforced jerseys with heavy rugby shorts and dye-matched team socks starting at <strong>MOQ 10 sets</strong>. Compare fabric weights on our <a href="/sportswear-fabrics" class="underline font-semibold text-black">Sportswear Fabrics &amp; GSM Specs</a> page, preview colors inside our <a href="/builder/rugby" class="underline font-semibold text-black">3D Rugby Builder</a>, or start your quote on <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a <strong>free mockup within 12 hours</strong> and duty-paid USA express delivery.</p>
+    `,
+    faqs: [
+      {
+        q: 'What fabric GSM is best for reinforced-shoulder rugby jerseys?',
+        a: 'USA club and collegiate rugby teams typically select 280–320 GSM anti-rip poly-elastane with double-layer shoulder panels and triple-needle bar-tacked stress stitching.',
+      },
+      {
+        q: 'What is the minimum order quantity for custom rugby kits?',
+        a: 'Minimum order is 10 sets or pieces per design, with free digital mockups within 12 hours and duty paid express delivery to the USA.',
+      },
+    ],
+  },
+  'custom-wrestling-singlets-usa-teams-guide': {
+    title: 'Custom Wrestling Singlets for USA Teams: Fabric, Fit & Sizing Guide',
+    seoTitle: 'Custom Wrestling Singlets USA Team Guide | ZARKO',
+    metaDescription: 'Choose custom wrestling singlets for USA schools and clubs: 280 GSM stretch lycra, flatlock seams, silicone leg grippers, MOQ 10 pieces & free 12h mockup.',
+    slug: 'custom-wrestling-singlets-usa-teams-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/hero/zarko-hero-wrestling-singlet.webp',
+    coverImageAlt: 'Custom sublimated wrestling singlet for USA high school and club teams',
+    datePublished: '2026-12-26',
+    dateModified: '2026-12-26',
+    excerpt: 'Everything USA coaches need to know about 280 GSM lycra wrestling singlets, high-cut vs low-cut styles, leg grippers, and flatlock seams.',
+    content: `
+      <h2>High-Cut, Low-Cut &amp; Two-Piece Wrestling Uniform Options</h2>
+      <p>High schools, youth clubs, and tournament squads choose <a href="/custom-wrestling-singlets" class="underline font-semibold text-black">custom wrestling singlets</a> based on division rules and athlete comfort. Traditional high-cut and freestyle/folkstyle low-cut singlets deliver locked-in compression, while sanctioned two-piece sets pair a fitted compression shirt with fight shorts.</p>
+      <h2>Why 280 GSM Four-Way Stretch Lycra Prevents Sheer Stretch</h2>
+      <ul>
+        <li><strong>Opaque Penetration Sublimation:</strong> Heavyweight 280 GSM poly-spandex keeps deep blacks and dark school colors solid under full mat stretch.</li>
+        <li><strong>6-Thread Flatlock Seams:</strong> Lies completely flush against the skin to eliminate mat burn and seam digging.</li>
+        <li><strong>Non-Slip Silicone Leg Grippers:</strong> Anchors hems securely during scrambles and takedowns without pinching.</li>
+      </ul>
+      <h2>Team Roster Ordering with MOQ 10 Pieces</h2>
+      <p>Mix Youth (YXS–YXL) and Adult (XS–4XL) weight-class sizes inside a single <strong>MOQ 10 pieces</strong> order. Send your team mascot, colors, and wrestler list via <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> or explore options in our <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a> to receive a <strong>free digital mockup within 12 hours</strong> with duty-paid delivery across the USA.</p>
+    `,
+    faqs: [
+      {
+        q: 'Can we order custom wrestling singlets for a small squad?',
+        a: 'Yes. Minimum order is 10 pieces per design, and you can freely mix Youth YXS–YXL and Adult XS–4XL sizes in the same batch.',
+      },
+      {
+        q: 'Do sublimated wrestling singlets fade or crack?',
+        a: 'No. 4K dye-sublimation bonds ink directly into the 280 GSM poly-spandex yarn, so mascots, lettering, and colors never peel, crack, or flake.',
+      },
+    ],
+  },
+  'custom-uniform-moq-10-delivery-time-usa': {
+    title: 'MOQ 10 Custom Uniforms: Mockup, Production & USA Delivery Timeline',
+    seoTitle: 'MOQ 10 Custom Uniforms & USA Delivery Time | ZARKO',
+    metaDescription: 'Exact timeline for MOQ 10 custom team uniforms from Sialkot to USA: free mockup in 12 hours, 10d sample, 15–25d bulk & 4–7d duty paid express delivery.',
+    slug: 'custom-uniform-moq-10-delivery-time-usa',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/factory/zarko-factory-ddp-cargo.jpg',
+    coverImageAlt: 'Zarko Sportswear factory cartons prepared for duty paid USA express delivery',
+    datePublished: '2026-12-26',
+    dateModified: '2026-12-26',
+    excerpt: 'Day-by-day breakdown from artwork submission and 12-hour free mockup to production and 4–7 day duty-paid USA doorstep delivery.',
+    content: `
+      <h2>Why Zarko Locks Minimum Order at 10 Sets or Pieces</h2>
+      <p>USA schools, travel clubs, and startup programs need small-batch flexibility without factory surcharges. At Zarko Sportswear (Motra, Sialkot, Punjab 51310, Pakistan), every custom uniform order starts at <strong>MOQ 10 sets or pieces</strong>—with Youth, Women’s, and Adult sizes mixed freely in the same design run.</p>
+      <h2>Step-by-Step Timeline from Artwork to USA Delivery</h2>
+      <ul>
+        <li><strong>Day 0 — Free Digital Mockup Within 12 Hours:</strong> Submit your logo, colors, sport, and deadline via <a href="/contact" class="underline font-semibold text-black">Contact</a> or <a href="/custom" class="underline font-semibold text-black">Custom Orders</a>. Unlimited revisions are included with zero design or setup fees.</li>
+        <li><strong>Optional Sample (10 Days):</strong> Verify fabric GSM, stitching, and sizing in hand before bulk approval (sample fee credited in full against your bulk run).</li>
+        <li><strong>Bulk Production (15–25 Days):</strong> Cutting, 4K dye-sublimation or tackle twill, stitching, and roster quality checks after written mockup sign-off.</li>
+        <li><strong>Duty Paid USA Air Delivery (4–7 Days):</strong> Door-to-door courier via DHL, FedEx, or UPS with US import duties already included—no surprise customs bills. Review full details on our <a href="/shipping" class="underline font-semibold text-black">Free Express Shipping</a> page.</li>
+      </ul>
+      <p>Ready to compare styles? Browse our <a href="/products" class="underline font-semibold text-black">custom sportswear products</a> or test colors inside our <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a>.</p>
+    `,
+    faqs: [
+      {
+        q: 'How long does it take to receive custom uniforms in the USA?',
+        a: 'Expect a free mockup within 12 hours, bulk production in 15–25 days after approval, and 4–7 days for duty-paid express courier delivery via DHL, FedEx, or UPS.',
+      },
+      {
+        q: 'Is US import duty included in Zarko quotes?',
+        a: 'Yes. All USA shipments are sent DDP (duty paid), so freight and import duties are included in your quote.',
+      },
+    ],
+  },
 };
 
 const BASKETBALL_COST_TIERS = [

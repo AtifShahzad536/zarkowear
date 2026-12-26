@@ -380,6 +380,18 @@
       "destination": "/blogs/launch-private-label-activewear-no-minimum.html"
     },
     {
+      "source": "/blogs/rugby-jerseys-reinforced-shoulders-guide",
+      "destination": "/blogs/rugby-jerseys-reinforced-shoulders-guide.html"
+    },
+    {
+      "source": "/blogs/custom-wrestling-singlets-usa-teams-guide",
+      "destination": "/blogs/custom-wrestling-singlets-usa-teams-guide.html"
+    },
+    {
+      "source": "/blogs/custom-uniform-moq-10-delivery-time-usa",
+      "destination": "/blogs/custom-uniform-moq-10-delivery-time-usa.html"
+    },
+    {
       "source": "/blogs/:slug+",
       "destination": "/index.html"
     },
