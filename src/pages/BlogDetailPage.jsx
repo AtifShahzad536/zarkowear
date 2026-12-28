@@ -268,6 +268,108 @@ const FALLBACK_ARTICLES = {
       },
     ],
   },
+  'reversible-basketball-jerseys-bulk-guide': {
+    title: 'Reversible Basketball Jerseys in Bulk: Dual-Layer Fabric & Ordering Guide',
+    seoTitle: 'Reversible Basketball Jerseys Bulk Guide | ZARKO',
+    metaDescription: 'Order custom reversible basketball jerseys in bulk for AAU, schools, and clubs. Dual-layer opaque mesh, MOQ 10 sets, free mockup 12 hours, duty paid USA.',
+    slug: 'reversible-basketball-jerseys-bulk-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/hero/zarko-hero-basketball-jersey.webp',
+    coverImageAlt: 'Custom dual-layer reversible basketball jersey for USA AAU and school teams',
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    excerpt: 'How dual-layer bonded mesh prevents bleed-through, saves budget on Home/Away kits, and ships duty paid to USA teams at MOQ 10 sets.',
+    content: `
+      <h2>Why Dual-Layer Reversible Jerseys Save Club Budgets</h2>
+      <p>AAU travel programs, middle schools, and practice squads often need separate light and dark jerseys on tournament weekends. Our <a href="/custom-basketball-uniforms" class="underline font-semibold text-black">custom basketball uniforms</a> include dual-layer reversible sets that deliver both Home and Away colorways inside one breathable uniform—eliminating the cost of buying two full kits per player.</p>
+      <h2>Mesh Construction &amp; Bleed-Through Prevention</h2>
+      <ul>
+        <li><strong>Two Opaque Breathable Layers:</strong> Bonded lightweight athletic mesh keeps dark navy or black sides completely invisible beneath white or gold reverse panels.</li>
+        <li><strong>4K Full-Dye Sublimation:</strong> Names, player numbers, mascot graphics, and trim stripes fuse directly into both sides with zero stiff vinyl weight.</li>
+        <li><strong>Wide Shooter Armholes &amp; Reinforced Neck:</strong> Double-needle hems survive daily gym scrimmages and weekly washing.</li>
+      </ul>
+      <h2>Bulk Ordering with MOQ 10 Sets</h2>
+      <p>Mix Youth (YXS–YXL), Boys’, Girls’, Women’s, and Adult (XS–4XL) sizes in one <strong>MOQ 10 sets</strong> order. Preview color combinations online inside our <a href="/builder/basketball" class="underline font-semibold text-black">3D Basketball Builder</a> or start your quote on <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a <strong>free mockup within 12 hours</strong> and duty paid USA delivery. Want pricing tiers? See our <a href="/blogs/basketball-uniform-cost-for-local-teams" class="underline font-semibold text-black">basketball uniform cost guide</a>.</p>
+    `,
+    faqs: [
+      {
+        q: 'Can you see the dark side through the white side on reversible basketball jerseys?',
+        a: 'No. We construct reversible sets using dual-layer opaque athletic mesh so both Home and Away colorways remain solid with zero bleed-through.',
+      },
+      {
+        q: 'What is the minimum order for bulk reversible basketball uniforms?',
+        a: 'Minimum order is 10 sets or pieces per design, with Youth YXS–YXL and Adult XS–4XL mixed freely and shipped duty paid to the USA.',
+      },
+    ],
+  },
+  'custom-american-football-uniforms-buyer-guide': {
+    title: 'Custom American Football Uniforms: Padded Jerseys, Pants & Sizing Guide',
+    seoTitle: 'Custom American Football Uniforms Guide | ZARKO',
+    metaDescription: 'Buyer guide for custom American football uniforms: shoulder pad clearance, 260 GSM cowls, 7-pad pants, MOQ 10 sets, free 12h mockup & duty paid USA.',
+    slug: 'custom-american-football-uniforms-buyer-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/hero/zarko-hero-football-jersey.webp',
+    coverImageAlt: 'Custom padded American football jersey and game pants built for USA teams',
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    excerpt: 'Built strictly for American football (never soccer): shoulder pad clearance, double-ply cowls, tackle twill numbers, and integrated game pants.',
+    content: `
+      <h2>American Football Construction Built for Full Contact</h2>
+      <p>Zarko Sportswear builds <a href="/custom-football-uniforms" class="underline font-semibold text-black">custom American football uniforms</a> specifically for youth tackle, JV, high school varsity, and semi-pro gridiron squads—completely distinct from soccer kits. Jerseys feature expanded shoulder yokes engineered to clear protective pads cleanly, elastic sleeve cuffs that stay locked in place, and reinforced side gussets for blocking and tackling.</p>
+      <h2>Jersey &amp; Game Pant Specifications</h2>
+      <ul>
+        <li><strong>240–260 GSM Heavyweight Cowls &amp; Mesh Bodies:</strong> Abrasion-resistant double-ply shoulders pair with ventilated athletic mesh across the torso.</li>
+        <li><strong>Slotted or Integrated 7-Pad Pants:</strong> Stretch poly-spandex game pants with reinforced knees, lace-fly fronts, and belt tunnels.</li>
+        <li><strong>Sublimation or Stitched Tackle Twill:</strong> Choose lightweight 4K full-dye sublimation or classic multi-layer sewn tackle twill front, back, and TV sleeve numbers.</li>
+      </ul>
+      <h2>Roster Sizing &amp; MOQ 10 Ordering</h2>
+      <p>Combine skill-position tapered fits and lineman stretch cuts across Youth Small–XL through Adult S–5XL inside one <strong>MOQ 10 sets</strong> order. Preview layouts inside our <a href="/builder/football" class="underline font-semibold text-black">3D Football Builder</a>, compare GSM grades on <a href="/sportswear-fabrics" class="underline font-semibold text-black">Sportswear Fabrics</a>, or request a <strong>free mockup within 12 hours</strong> on <a href="/custom" class="underline font-semibold text-black">Custom Orders</a>.</p>
+    `,
+    faqs: [
+      {
+        q: 'How should teams size American football jerseys over shoulder pads?',
+        a: 'Measure athletes with shoulder pads on when possible, or follow our pad-clearance size chart. We offer both tapered skill-position cuts and roomy lineman fits.',
+      },
+      {
+        q: 'What is the minimum order quantity for custom American football sets?',
+        a: 'Minimum order is 10 sets or pieces per design, shipped duty paid to USA schools and clubs via DHL, FedEx, or UPS.',
+      },
+    ],
+  },
+  'custom-fastpitch-softball-uniforms-girls-women-guide': {
+    title: 'Custom Fastpitch Softball Uniforms: Girls & Women Sizing & Style Guide',
+    seoTitle: 'Custom Fastpitch Softball Uniforms Guide | ZARKO',
+    metaDescription: 'Order custom fastpitch softball uniforms built for girls and women: jerseys, pants, socks, MOQ 10 sets, free mockup in 12 hours & duty paid USA delivery.',
+    slug: 'custom-fastpitch-softball-uniforms-girls-women-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/softball.webp',
+    coverImageAlt: 'Custom fastpitch softball uniform set sized specifically for girls and women',
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    excerpt: 'Why tailored girls’ and women’s fastpitch cuts outperform boxy baseball blocks, plus sliding pant durability and tournament reorder repeatability.',
+    content: `
+      <h2>Tailored Girls’ &amp; Women’s Cuts vs. Boxy Baseball Blocks</h2>
+      <p>Fastpitch athletes pitch, slide, and swing with rapid shoulder rotation. Instead of relabeling men’s baseball jerseys, our <a href="/custom-softball-uniforms" class="underline font-semibold text-black">custom fastpitch softball uniforms</a> use dedicated girls’ and women’s athletic grading—featuring contoured armholes, tapered torsos, and flexible sliding pants engineered for real diamond mobility.</p>
+      <h2>Popular Tournament Styles &amp; Fabric Specs</h2>
+      <ul>
+        <li><strong>Racerback, Two-Button &amp; V-Neck Jerseys:</strong> Cut from breathable 160–180 GSM moisture-wicking interlock polyester with vibrant 4K dye-sublimation.</li>
+        <li><strong>Sliding Pants, Knickers &amp; Team Socks:</strong> Reinforced knee panels and stretch elastic waistbands hold up across dusty weekend doubleheaders.</li>
+        <li><strong>Pantone Color Repeatability:</strong> We archive your exact dye formula so adding new players mid-season matches existing uniforms seamlessly.</li>
+      </ul>
+      <h2>Tournament Team Orders (MOQ 10 Sets)</h2>
+      <p>Mix youth girls’ (YXS–YXL) and adult women’s (XS–4XL) sizes freely inside a single <strong>MOQ 10 sets</strong> order. Preview team colorways in our <a href="/builder/softball" class="underline font-semibold text-black">3D Softball Builder</a> or submit your mascot and roster via <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a <strong>free digital mockup within 12 hours</strong> and duty-paid USA delivery.</p>
+    `,
+    faqs: [
+      {
+        q: 'Do Zarko fastpitch softball uniforms use dedicated girls’ and women’s sizing?',
+        a: 'Yes. All fastpitch jerseys and pants are graded specifically for girls and women rather than boxy men’s baseball patterns.',
+      },
+      {
+        q: 'Can travel softball teams order extra sets later in the season?',
+        a: 'Yes. Minimum order is 10 sets or pieces per design, and we keep your Pantone colorway and artwork archived for consistent color matching on future orders.',
+      },
+    ],
+  },
 };
 
 const BASKETBALL_COST_TIERS = [

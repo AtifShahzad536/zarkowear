@@ -5,6 +5,30 @@ import SeoHead from '../components/ui/SeoHead';
 
 const FALLBACK_POSTS = [
   {
+    slug: 'reversible-basketball-jerseys-bulk-guide',
+    title: 'Reversible Basketball Jerseys in Bulk: Dual-Layer Fabric & Ordering Guide',
+    excerpt: 'How dual-layer opaque mesh prevents bleed-through, saves budget on Home/Away kits, and ships duty paid to USA teams at MOQ 10 sets.',
+    category: 'Basketball Gear Guide',
+    date: '2026-12-28',
+    image: '/images/hero/zarko-hero-basketball-jersey.webp',
+  },
+  {
+    slug: 'custom-american-football-uniforms-buyer-guide',
+    title: 'Custom American Football Uniforms: Padded Jerseys, Pants & Sizing Guide',
+    excerpt: 'Shoulder pad clearance, 240–260 GSM cowls, 7-pad game pants, and tackle twill vs sublimation for USA gridiron teams.',
+    category: 'Football Gear Guide',
+    date: '2026-12-28',
+    image: '/images/hero/zarko-hero-football-jersey.webp',
+  },
+  {
+    slug: 'custom-fastpitch-softball-uniforms-girls-women-guide',
+    title: 'Custom Fastpitch Softball Uniforms: Girls & Women Sizing & Style Guide',
+    excerpt: 'Tailored girls’ and women’s fastpitch cuts, sliding pant durability, and tournament team orders with MOQ 10 sets and 12h free mockups.',
+    category: 'Softball Gear Guide',
+    date: '2026-12-28',
+    image: '/images/sports/softball.webp',
+  },
+  {
     slug: 'rugby-jerseys-reinforced-shoulders-guide',
     title: 'Rugby Jerseys with Reinforced Shoulders: Fabric & Stitching Guide',
     excerpt: 'Why USA rugby clubs choose 280–320 GSM anti-rip poly-elastane jerseys with double-layer reinforced shoulders and triple-needle seams.',

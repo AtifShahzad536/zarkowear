@@ -392,6 +392,18 @@
       "destination": "/blogs/custom-uniform-moq-10-delivery-time-usa.html"
     },
     {
+      "source": "/blogs/reversible-basketball-jerseys-bulk-guide",
+      "destination": "/blogs/reversible-basketball-jerseys-bulk-guide.html"
+    },
+    {
+      "source": "/blogs/custom-american-football-uniforms-buyer-guide",
+      "destination": "/blogs/custom-american-football-uniforms-buyer-guide.html"
+    },
+    {
+      "source": "/blogs/custom-fastpitch-softball-uniforms-girls-women-guide",
+      "destination": "/blogs/custom-fastpitch-softball-uniforms-girls-women-guide.html"
+    },
+    {
       "source": "/blogs/:slug+",
       "destination": "/index.html"
     },
