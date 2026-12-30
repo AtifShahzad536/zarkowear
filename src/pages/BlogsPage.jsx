@@ -5,6 +5,38 @@ import SeoHead from '../components/ui/SeoHead';
 
 const FALLBACK_POSTS = [
   {
+    slug: 'custom-baseball-uniforms-youth-league-guide',
+    title: 'Custom Baseball Uniforms Guide: Button-Up vs Pullover & Youth Leagues',
+    excerpt: 'Button-up vs pullover jerseys, reinforced sliding pants, matching caps, and Youth YXS–Adult 4XL sizing with MOQ 10 sets.',
+    category: 'Baseball Gear Guide',
+    date: '2026-12-30',
+    image: '/images/sports/baseball.webp',
+  },
+  {
+    slug: 'custom-soccer-uniforms-clubs-schools-guide',
+    title: 'Custom Soccer Uniforms for Clubs & Schools: Kits, Fabrics & Dye Lots',
+    excerpt: 'Matched home, away, and keeper strips in breathable 150–160 GSM interlock with Pantone repeatability and MOQ 10 sets.',
+    category: 'Soccer Gear Guide',
+    date: '2026-12-30',
+    image: '/images/sports/soccer.webp',
+  },
+  {
+    slug: 'custom-volleyball-uniforms-libero-rules-guide',
+    title: 'Custom Volleyball Uniforms & Contrasting Libero Jersey Guide',
+    excerpt: 'Short-sleeve, cap-sleeve, and sleeveless cuts plus contrasting libero jersey planning for USA schools and clubs.',
+    category: 'Volleyball Gear Guide',
+    date: '2026-12-30',
+    image: '/images/sports/volleyball.webp',
+  },
+  {
+    slug: 'custom-cricket-uniforms-colored-white-kits-guide',
+    title: 'Custom Cricket Uniforms: T20 Colored vs Traditional White Kits Guide',
+    excerpt: 'Breathable 160–180 GSM cricket shirts and trousers with unlimited sponsor logos, MOQ 10 sets, and duty-paid USA delivery.',
+    category: 'Cricket Gear Guide',
+    date: '2026-12-30',
+    image: '/images/sports/cricket.webp',
+  },
+  {
     slug: 'reversible-basketball-jerseys-bulk-guide',
     title: 'Reversible Basketball Jerseys in Bulk: Dual-Layer Fabric & Ordering Guide',
     excerpt: 'How dual-layer opaque mesh prevents bleed-through, saves budget on Home/Away kits, and ships duty paid to USA teams at MOQ 10 sets.',

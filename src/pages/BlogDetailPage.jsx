@@ -370,6 +370,142 @@ const FALLBACK_ARTICLES = {
       },
     ],
   },
+  'custom-baseball-uniforms-youth-league-guide': {
+    title: 'Custom Baseball Uniforms Guide: Button-Up vs Pullover & Youth Leagues',
+    seoTitle: 'Custom Baseball Uniforms Youth League Guide | ZARKO',
+    metaDescription: 'Order custom baseball uniforms for USA schools and youth leagues: button-up vs pullover jerseys, pants, caps, MOQ 10 sets, free 12h mockup & duty paid USA.',
+    slug: 'custom-baseball-uniforms-youth-league-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/baseball.webp',
+    coverImageAlt: 'Custom sublimated baseball uniform set for USA youth leagues and schools',
+    datePublished: '2026-12-30',
+    dateModified: '2026-12-30',
+    excerpt: 'How USA little leagues, travel ball squads, and varsity programs choose button-up vs pullover jerseys, reinforced pants, and matching caps.',
+    content: `
+      <h2>Button-Up vs. Pullover Baseball Jerseys</h2>
+      <p>Choosing between full-button, two-button, V-neck pullover, and sleeveless silhouettes depends on division style and budget. Our <a href="/custom-baseball-uniforms" class="underline font-semibold text-black">custom baseball uniforms</a> include both traditional tackle twill button-ups for varsity programs and lightweight 4K sublimated pullovers favored by travel ball and youth rec leagues.</p>
+      <h2>Complete Sets: Pants, Caps &amp; Sliding Durability</h2>
+      <ul>
+        <li><strong>Reinforced Piped &amp; Knicker Pants:</strong> Heavy double-knit fabric with reinforced knee zones and gripper waistbands built for dirt slides.</li>
+        <li><strong>Matching Embroidered Caps &amp; Socks:</strong> Coordinate structured team hats, stirrups, and cage jackets in one production run.</li>
+        <li><strong>Breathable 160–220 GSM Knit:</strong> Moisture-wicking polyester keeps players cool across weekend tournament doubleheaders.</li>
+      </ul>
+      <h2>Youth &amp; Adult Sizing with MOQ 10 Sets</h2>
+      <p>Mix Youth (YXS–YXL) and Adult (XS–4XL) sizes freely inside a single <strong>MOQ 10 sets</strong> order from our Sialkot factory (Motra, Sialkot, Punjab 51310, Pakistan). Browse all styles in our <a href="/products" class="underline font-semibold text-black">custom sportswear catalog</a>, preview colors in our <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a>, or start your quote on <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a <strong>free mockup within 12 hours</strong> and duty-paid USA delivery.</p>
+    `,
+    faqs: [
+      {
+        q: 'Can we mix youth and adult sizes in one custom baseball uniform order?',
+        a: 'Yes. Minimum order is 10 sets or pieces per design, and you can combine Youth YXS–YXL and Adult XS–4XL sizes in the same batch.',
+      },
+      {
+        q: 'Do you offer tackle twill lettering on button-up baseball jerseys?',
+        a: 'Yes. Choose classic stitched multi-layer tackle twill wordmarks and numbers or lightweight 4K full-dye sublimation, shipped duty paid to the USA.',
+      },
+    ],
+  },
+  'custom-soccer-uniforms-clubs-schools-guide': {
+    title: 'Custom Soccer Uniforms for Clubs & Schools: Kits, Fabrics & Dye Lots',
+    seoTitle: 'Custom Soccer Uniforms Clubs & Schools Guide | ZARKO',
+    metaDescription: 'Order matched home, away, and keeper custom soccer uniforms for USA clubs and schools. 150–160 GSM interlock, MOQ 10 sets, free 12h mockup & duty paid USA.',
+    slug: 'custom-soccer-uniforms-clubs-schools-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/soccer.webp',
+    coverImageAlt: 'Custom sublimated soccer jersey and shorts uniform set for USA clubs',
+    datePublished: '2026-12-30',
+    dateModified: '2026-12-30',
+    excerpt: 'Why USA soccer academies order matched home, away, and goalkeeper kits from one Pantone dye lot in breathable 150–160 GSM interlock.',
+    content: `
+      <h2>Coordinated Home, Away &amp; Goalkeeper Strips</h2>
+      <p>Clubs and high school programs need every division looking unified from U8 rec fields to varsity playoffs. Our <a href="/custom-soccer-uniforms" class="underline font-semibold text-black">custom soccer uniforms</a> pair crewneck, V-neck, or collared match jerseys with matching shorts, dye-sublimated team socks, and contrasting <a href="/custom-goalkeeper-uniforms" class="underline font-semibold text-black">goalkeeper kits</a>—all produced from the same Pantone dye batch.</p>
+      <h2>150–160 GSM Match Fabric &amp; Zero-Weight Sublimation</h2>
+      <ul>
+        <li><strong>Moisture-Wicking Interlock &amp; Side Mesh:</strong> Releases heat cleanly through 90 minutes and extra time.</li>
+        <li><strong>Permanent 4K Dye-Sublimation:</strong> Club crests, front sponsors, sleeve patches, player names, and back numbers never peel or trap sweat.</li>
+        <li><strong>Same-Lot Repeatability:</strong> We archive your exact color formula so future roster additions match cleanly.</li>
+      </ul>
+      <h2>Ordering Custom Soccer Kits with MOQ 10 Sets</h2>
+      <p>Combine Youth (YXS–YXL), Women’s contoured cuts, and Adult (XS–4XL) sizes inside one <strong>MOQ 10 sets</strong> order. Design your kit in our <a href="/builder/soccer" class="underline font-semibold text-black">3D Soccer Builder</a> or submit your crest on <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a <strong>free digital mockup within 12 hours</strong> and duty-paid USA express delivery.</p>
+    `,
+    faqs: [
+      {
+        q: 'Can soccer clubs order matching home, away, and goalkeeper kits together?',
+        a: 'Yes. We run outfield sets and contrasting goalkeeper kits from coordinated Pantone color formulas starting at MOQ 10 sets or pieces per design.',
+      },
+      {
+        q: 'What fabric weight is best for summer soccer tournaments in the USA?',
+        a: '150–160 GSM moisture-wicking interlock polyester with perforated side mesh panels provides optimal breathability and durability for match play.',
+      },
+    ],
+  },
+  'custom-volleyball-uniforms-libero-rules-guide': {
+    title: 'Custom Volleyball Uniforms & Contrasting Libero Jersey Guide',
+    seoTitle: 'Custom Volleyball Uniforms & Libero Guide | ZARKO',
+    metaDescription: 'Order custom volleyball uniforms with contrasting libero jerseys for USA schools and clubs. MOQ 10 sets, free mockup 12 hours, duty paid USA delivery.',
+    slug: 'custom-volleyball-uniforms-libero-rules-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/volleyball.webp',
+    coverImageAlt: 'Custom volleyball uniform set with contrasting libero jersey for USA teams',
+    datePublished: '2026-12-30',
+    dateModified: '2026-12-30',
+    excerpt: 'Sleeveless, cap-sleeve, and short-sleeve cuts plus contrasting libero jersey planning for USA high school and club volleyball rosters.',
+    content: `
+      <h2>Planning Main Squad &amp; Contrasting Libero Jerseys</h2>
+      <p>High school and club referees strictly verify clear visual contrast between the libero and regular court players. When ordering <a href="/custom-volleyball-uniforms" class="underline font-semibold text-black">custom volleyball uniforms</a>, bundle your primary squad jerseys and contrasting libero jersey inside one coordinated run so fabric feel, collar cut, and number fonts match identically.</p>
+      <h2>Engineered for Overhead Reach &amp; Diving Plays</h2>
+      <ul>
+        <li><strong>Four Sleeve Silhouettes:</strong> Choose short-sleeve, cap-sleeve, sleeveless, or long-sleeve match tops paired with stretch poly-spandex shorts.</li>
+        <li><strong>Soft Interlock Knit &amp; 4K Sublimation:</strong> Zero stiff patches or heavy chest numbers that restrict shoulder extension or catch on floor dives.</li>
+        <li><strong>Dedicated Girls’ &amp; Women’s Fit:</strong> Tailored cuts from Youth YXS–YXL through Adult XS–4XL alongside Boys’ and Men’s options.</li>
+      </ul>
+      <h2>Team Ordering (MOQ 10 Sets)</h2>
+      <p>Start with <strong>MOQ 10 sets</strong>, compare textile weights on our <a href="/sportswear-fabrics" class="underline font-semibold text-black">Sportswear Fabrics</a> guide, or send your mascot and colors via <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> or our <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a> for a <strong>free mockup within 12 hours</strong> and duty-paid USA delivery.</p>
+    `,
+    faqs: [
+      {
+        q: 'Can we order contrasting libero jerseys in the same team batch?',
+        a: 'Yes. We design contrasting libero jerseys alongside your main squad set so cut, fabric, and number styling stay consistent across the roster.',
+      },
+      {
+        q: 'What is the minimum order quantity for custom volleyball uniforms?',
+        a: 'Minimum order is 10 sets or pieces per design, shipped duty paid via DHL, FedEx, or UPS express air courier to the USA.',
+      },
+    ],
+  },
+  'custom-cricket-uniforms-colored-white-kits-guide': {
+    title: 'Custom Cricket Uniforms: T20 Colored vs Traditional White Kits Guide',
+    seoTitle: 'Custom Cricket Uniforms Colored & White Guide | ZARKO',
+    metaDescription: 'Order custom cricket uniforms for USA clubs and leagues: T20 colored kits, traditional white kits, sponsor logos, MOQ 10 sets, free 12h mockup & duty paid.',
+    slug: 'custom-cricket-uniforms-colored-white-kits-guide',
+    author: 'Zarko Sportswear Editorial',
+    image: '/images/sports/cricket.webp',
+    coverImageAlt: 'Custom sublimated cricket jersey and trouser uniform set for USA clubs',
+    datePublished: '2026-12-30',
+    dateModified: '2026-12-30',
+    excerpt: 'Breathable 160–180 GSM cricket shirt and trouser sets for long USA league days, covering T20 colored sublimation and traditional whites.',
+    content: `
+      <h2>T20 Colored Kits vs. Traditional White Cricket Uniforms</h2>
+      <p>USA cricket clubs and corporate leagues often compete across both limited-overs T20 tournaments and longer weekend formats. Our <a href="/custom-cricket-uniforms" class="underline font-semibold text-black">custom cricket uniforms</a> cover vibrant full-dye sublimated colored kits as well as crisp moisture-wicking white shirts and trousers accented with subtle contrast piping.</p>
+      <h2>Built for Long Days Under the Sun</h2>
+      <ul>
+        <li><strong>160–180 GSM Breathable Knit:</strong> Lightweight collared short- or long-sleeve tops with vented back mesh panels keep bowlers and batters cool.</li>
+        <li><strong>Sponsor Logos, Names &amp; Numbers Included:</strong> Multiple front, sleeve, and back sponsor placements fuse permanently into the yarn with zero heat-trapping vinyl.</li>
+        <li><strong>Flexible Match Trousers:</strong> Athletic tapered fit allows full lunging, diving, and bowling follow-through.</li>
+      </ul>
+      <h2>Club &amp; Academy Orders (MOQ 10 Sets)</h2>
+      <p>Mix Youth (YXS–YXL) and Adult (XS–4XL) sizes across men’s and women’s squads inside one <strong>MOQ 10 sets</strong> order. Review shipping details on our <a href="/shipping" class="underline font-semibold text-black">Free Express Shipping</a> page, explore styles in the <a href="/builder" class="underline font-semibold text-black">3D Uniform Builder</a>, or start your quote on <a href="/custom" class="underline font-semibold text-black">Custom Orders</a> for a <strong>free mockup within 12 hours</strong>.</p>
+    `,
+    faqs: [
+      {
+        q: 'Can we add multiple sponsor logos on custom cricket jerseys at no extra fee?',
+        a: 'Yes. Full 4K dye-sublimation includes club crests, sponsor marks, player names, and jersey numbers with zero design or setup fees.',
+      },
+      {
+        q: 'What is the minimum order for USA cricket clubs?',
+        a: 'Minimum order is 10 sets or pieces per design, delivered duty paid to your USA club address via express air courier.',
+      },
+    ],
+  },
 };
 
 const BASKETBALL_COST_TIERS = [

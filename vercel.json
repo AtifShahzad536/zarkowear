@@ -404,6 +404,22 @@
       "destination": "/blogs/custom-fastpitch-softball-uniforms-girls-women-guide.html"
     },
     {
+      "source": "/blogs/custom-baseball-uniforms-youth-league-guide",
+      "destination": "/blogs/custom-baseball-uniforms-youth-league-guide.html"
+    },
+    {
+      "source": "/blogs/custom-soccer-uniforms-clubs-schools-guide",
+      "destination": "/blogs/custom-soccer-uniforms-clubs-schools-guide.html"
+    },
+    {
+      "source": "/blogs/custom-volleyball-uniforms-libero-rules-guide",
+      "destination": "/blogs/custom-volleyball-uniforms-libero-rules-guide.html"
+    },
+    {
+      "source": "/blogs/custom-cricket-uniforms-colored-white-kits-guide",
+      "destination": "/blogs/custom-cricket-uniforms-colored-white-kits-guide.html"
+    },
+    {
       "source": "/blogs/:slug+",
       "destination": "/index.html"
     },
