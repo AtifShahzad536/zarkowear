@@ -1,6 +1,6 @@
 # Zarko Sportswear
 
-> Custom team sports uniforms and activewear manufacturer based in Sialkot, Pakistan, serving schools, athletic clubs, leagues, and sports brands across 50+ countries with MOQ 10 sets or pieces (10 sets, MOQ 10 Reorders), free mockup within 12 hours (unlimited revisions, zero design or setup fees), 10-day samples, 15–25 day bulk production, and free express duty-paid shipping (4–7 days via DHL, FedEx, or UPS).
+> Custom team sports uniforms and activewear manufacturer based in Motra, Sialkot, Punjab 51310, Pakistan, serving schools, athletic clubs, leagues, and sports brands across 50+ countries with MOQ 10 sets or pieces, free mockup within 12 hours (unlimited revisions, zero design or setup fees), 10-day samples, 15–25 day bulk production, and free express duty-paid shipping (4–7 days via DHL, FedEx, or UPS).
 
 ## Manufacturing & Ordering Overview
 
@@ -10,7 +10,7 @@
 - [About Zarko Sportswear](https://www.zarkosportswear.com/about): Sialkot cut-and-sew production atelier, quality checkpoints, and DDP export workflow.
 - [3D Custom Jersey Builder](https://www.zarkosportswear.com/builder): Interactive 3D uniform customizer for colours, patterns, and team layouts.
 - [3D Uniform Templates Catalog](https://www.zarkosportswear.com/builder/models): Base 3D uniform templates across major team sports.
-- [Start Custom Order](https://www.zarkosportswear.com/custom): Submit sport, colours, logo, and roster quantities (MOQ 10 sets or pieces — order 10 sets).
+- [Start Custom Order](https://www.zarkosportswear.com/custom): Submit sport, colours, logo, and roster quantities (MOQ 10 sets or pieces).
 - [Contact Factory Desk](https://www.zarkosportswear.com/contact): Direct WhatsApp (+92 303 9200750) and email (zarkosportswear@gmail.com) sales support.
 
 ## Primary Sport Uniform Collections
@@ -47,6 +47,16 @@
 - [Sublimation vs. Tackle Twill vs. Screen Printing](https://www.zarkosportswear.com/blogs/sublimation-vs-tackle-twill-vs-screen-printing)
 - [2026 Youth & Club Uniform Sizing Guide](https://www.zarkosportswear.com/blogs/youth-club-uniform-sizing-chart-roster-guide)
 - [Launch Private Label Activewear with MOQ 10 sets](https://www.zarkosportswear.com/blogs/launch-private-label-activewear-no-minimum)
+- [Rugby Jerseys with Reinforced Shoulders Guide](https://www.zarkosportswear.com/blogs/rugby-jerseys-reinforced-shoulders-guide)
+- [Custom Wrestling Singlets USA Team Guide](https://www.zarkosportswear.com/blogs/custom-wrestling-singlets-usa-teams-guide)
+- [MOQ 10 Custom Uniforms & USA Delivery Timeline](https://www.zarkosportswear.com/blogs/custom-uniform-moq-10-delivery-time-usa)
+- [Reversible Basketball Jerseys Bulk Guide](https://www.zarkosportswear.com/blogs/reversible-basketball-jerseys-bulk-guide)
+- [Custom American Football Uniforms Guide](https://www.zarkosportswear.com/blogs/custom-american-football-uniforms-buyer-guide)
+- [Custom Fastpitch Softball Uniforms Guide](https://www.zarkosportswear.com/blogs/custom-fastpitch-softball-uniforms-girls-women-guide)
+- [Custom Baseball Uniforms Youth League Guide](https://www.zarkosportswear.com/blogs/custom-baseball-uniforms-youth-league-guide)
+- [Custom Soccer Uniforms Clubs & Schools Guide](https://www.zarkosportswear.com/blogs/custom-soccer-uniforms-clubs-schools-guide)
+- [Custom Volleyball Uniforms & Libero Guide](https://www.zarkosportswear.com/blogs/custom-volleyball-uniforms-libero-rules-guide)
+- [Custom Cricket Uniforms Colored & White Guide](https://www.zarkosportswear.com/blogs/custom-cricket-uniforms-colored-white-kits-guide)
 
 ## USA Regional Supply & 3D Sport Customizers
 
@@ -56,5 +66,4 @@
 ## Extended Technical Reference
 
 - [Full Technical & Catalog Reference (llms-full.txt)](https://www.zarkosportswear.com/llms-full.txt)
-- [Segmented XML Sitemap Index](https://www.zarkosportswear.com/sitemap-index.xml)
 - [Full XML Sitemap](https://www.zarkosportswear.com/sitemap.xml)

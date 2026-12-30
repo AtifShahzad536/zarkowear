@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 
 const TIER1_CONTENT = {
   soccer: {
+    relatedLink: { to: '/blogs/custom-soccer-uniforms-clubs-schools-guide', label: 'Soccer Kits & Dye Lot Guide' },
     sections: [
       {
         h2: 'Soccer Jersey and Shorts Sets',
@@ -23,6 +24,7 @@ const TIER1_CONTENT = {
     ],
   },
   football: {
+    relatedLink: { to: '/blogs/custom-american-football-uniforms-buyer-guide', label: 'American Football Buyer Guide' },
     sections: [
       {
         h2: 'Padded Football Jerseys and Pants',
@@ -43,6 +45,7 @@ const TIER1_CONTENT = {
     ],
   },
   basketball: {
+    relatedLink: { to: '/blogs/reversible-basketball-jerseys-bulk-guide', label: 'Reversible Basketball Bulk Guide' },
     sections: [
       {
         h2: 'Reversible Basketball Jerseys',
@@ -63,6 +66,7 @@ const TIER1_CONTENT = {
     ],
   },
   rugby: {
+    relatedLink: { to: '/blogs/rugby-jerseys-reinforced-shoulders-guide', label: 'Reinforced Shoulders Rugby Guide' },
     sections: [
       {
         h2: 'Rugby Jerseys with Reinforced Shoulders',
@@ -83,6 +87,7 @@ const TIER1_CONTENT = {
     ],
   },
   wrestling: {
+    relatedLink: { to: '/blogs/custom-wrestling-singlets-usa-teams-guide', label: 'Wrestling Singlet Fit & Fabric Guide' },
     sections: [
       {
         h2: 'Sublimated Wrestling Singlet Styles',
@@ -103,6 +108,7 @@ const TIER1_CONTENT = {
     ],
   },
   cricket: {
+    relatedLink: { to: '/blogs/custom-cricket-uniforms-colored-white-kits-guide', label: 'Cricket Colored & White Kits Guide' },
     sections: [
       {
         h2: 'Cricket Jersey and Trouser Sets',
@@ -123,6 +129,7 @@ const TIER1_CONTENT = {
     ],
   },
   baseball: {
+    relatedLink: { to: '/blogs/custom-baseball-uniforms-youth-league-guide', label: 'Baseball Youth League Guide' },
     sections: [
       {
         h2: 'Button-Up and Pullover Baseball Jerseys',
@@ -143,6 +150,7 @@ const TIER1_CONTENT = {
     ],
   },
   softball: {
+    relatedLink: { to: '/blogs/custom-fastpitch-softball-uniforms-girls-women-guide', label: 'Fastpitch Softball Sizing Guide' },
     sections: [
       {
         h2: 'Fastpitch Jerseys, Pants and Socks',
@@ -163,6 +171,7 @@ const TIER1_CONTENT = {
     ],
   },
   volleyball: {
+    relatedLink: { to: '/blogs/custom-volleyball-uniforms-libero-rules-guide', label: 'Libero & Volleyball Kit Guide' },
     sections: [
       {
         h2: 'Volleyball Jersey and Shorts Sets',
