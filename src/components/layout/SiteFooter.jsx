@@ -72,9 +72,11 @@ export default function SiteFooter() {
     (s) => s.isActive && (s.placement === 'all' || s.placement === 'footer'),
   );
 
+  const SHOW_TRUST_CERTIFICATIONS = false; // Temporarily hidden per request
+
   return (
     <footer className="bg-white text-black border-t border-black">
-      <TrustCertifications />
+      {SHOW_TRUST_CERTIFICATIONS && <TrustCertifications />}
 
       <div className="max-w-[1280px] mx-auto px-4 sm:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-[#E5E5E5]">
