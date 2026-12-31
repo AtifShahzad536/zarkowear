@@ -140,6 +140,30 @@ const FALLBACK_POSTS = [
     date: '2026-12-12',
     image: '/images/hero/zarko-hero-gym-hoodie.webp',
   },
+  {
+    slug: 'why-custom-sportswear-is-essential-for-modern-teams-1',
+    title: 'Why Custom Sportswear Matters for Modern Teams',
+    excerpt: 'How moisture-wicking fabrics, Pantone color consistency, and durable reinforced seams support school and club team performance.',
+    category: 'Teamwear Guide',
+    date: '2026-11-20',
+    image: '/images/sports/zarko-sport-soccer.jpg',
+  },
+  {
+    slug: 'how-to-choose-the-best-custom-wrestling-gear-for-your-team',
+    title: 'How to Choose the Best Custom Wrestling Gear for Your Team',
+    excerpt: 'Checklist comparing 280 GSM stretch lycra singlets, two-piece compression sets, 6-thread flatlock seams, and silicone leg grippers.',
+    category: 'Wrestling Gear Guide',
+    date: '2026-11-22',
+    image: '/images/sports/zarko-sport-wrestling.jpg',
+  },
+  {
+    slug: 'how-zarko-sportswear-delivers-factory',
+    title: 'How Zarko Sportswear Delivers Factory Direct',
+    excerpt: 'Inside our Sialkot cut-and-sew workflow: free mockup within 12 hours, MOQ 10 sets or pieces, and duty-paid express USA delivery.',
+    category: 'Factory Direct',
+    date: '2026-11-25',
+    image: '/images/factory/zarko-factory-ddp-cargo.jpg',
+  },
 ];
 
 export default function BlogsPage() {
