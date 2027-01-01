@@ -10,7 +10,7 @@ export default function TermsPage() {
     <main className="bg-white min-h-screen text-black py-14 sm:py-20 border-b border-black">
       <SeoHead
         title="Terms of Service | MOQ 10, Shipping & Payment | ZARKO"
-        description="Review Zarko Sportswear terms: MOQ 10 sets or pieces, free mockup within 12 hours, 10d sample credited to bulk, 15–25d bulk, free duty-paid express & 50/50 payment."
+        description="Review Zarko Sportswear order terms: MOQ 10 sets or pieces, free mockup in 12 hours, 10d sample, 15–25d bulk, 50/50 payment & 30d quote validity."
         canonical="https://www.zarkosportswear.com/terms"
       />
 

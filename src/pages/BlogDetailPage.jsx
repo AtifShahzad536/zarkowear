@@ -575,7 +575,7 @@ const FALLBACK_ARTICLES = {
   'how-zarko-sportswear-delivers-factory': {
     title: 'How Zarko Sportswear Delivers Factory Direct',
     seoTitle: 'How Zarko Delivers Factory Direct | ZARKO',
-    metaDescription: 'Inside Zarko Sportswear manufacturing in Sialkot: free mockup within 12 hours, 10d samples, 15–25d bulk production, MOQ 10 sets or pieces & free 4–7 day express shipping.',
+    metaDescription: 'Inside Zarko manufacturing in Sialkot: free mockup within 12 hours, 10d samples, 15–25d bulk, MOQ 10 sets or pieces & 4–7 day duty-paid express shipping.',
     slug: 'how-zarko-sportswear-delivers-factory',
     author: 'Zarko Sportswear Editorial',
     image: '/images/factory/zarko-factory-ddp-cargo.jpg',

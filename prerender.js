@@ -136,7 +136,7 @@ const routesData = {
   },
   '/blogs/how-zarko-sportswear-delivers-factory': {
     title: 'How Zarko Delivers Factory Direct | ZARKO',
-    description: 'Inside Zarko Sportswear manufacturing in Sialkot: free mockup within 12 hours, 10d samples, 15–25d bulk production, MOQ 10 sets or pieces & free 4–7 day express shipping.',
+    description: 'Inside Zarko manufacturing in Sialkot: free mockup within 12 hours, 10d samples, 15–25d bulk, MOQ 10 sets or pieces & 4–7 day duty-paid express shipping.',
     canonical: `${BASE_URL}/blogs/how-zarko-sportswear-delivers-factory`,
     h1: 'How Zarko Sportswear Delivers Factory Direct',
     priority: '0.75',
@@ -264,7 +264,7 @@ const routesData = {
   },
   '/builder/basketball': {
     title: '3D Basketball Uniform Builder & Jersey Designer | ZARKO',
-    description: 'Design your own custom basketball jerseys in 3D online. Choose mesh colours, reversible trim & numbers. Sets from $20.19, MOQ 10 sets or pieces & free express delivery.',
+    description: 'Design custom basketball jerseys in 3D online. Mesh colours, reversible trim & numbers. Sets from $20.19, MOQ 10 & free duty-paid express delivery.',
     canonical: `${BASE_URL}/builder/basketball`,
     h1: '3D Custom Basketball Jersey Builder & Designer',
     priority: '0.85',
@@ -272,7 +272,7 @@ const routesData = {
   },
   '/builder/softball': {
     title: '3D Softball Uniform Builder & Jersey Customizer | ZARKO',
-    description: 'Customize fastpitch softball racerbacks, two-button jerseys & sliding sets in 3D online. MOQ 10 sets or pieces, free mockup within 12 hours & free 4–7d express delivery.',
+    description: 'Customize fastpitch softball racerbacks, two-button jerseys & sliding sets in 3D. MOQ 10 sets, free mockup in 12 hours & 4–7d duty-paid express shipping.',
     canonical: `${BASE_URL}/builder/softball`,
     h1: '3D Fastpitch Softball Uniform Builder & Customizer',
     priority: '0.85',
@@ -288,7 +288,7 @@ const routesData = {
   },
   '/builder/soccer': {
     title: '3D Soccer Kit Builder & Uniform Customizer | ZARKO',
-    description: 'Design sublimated custom soccer jerseys and club kits in 3D online. Kits from $17.16, MOQ 10 sets or pieces, free mockup within 12 hours & free 4–7d express shipping.',
+    description: 'Design sublimated custom soccer jerseys and club kits in 3D. Kits from $17.16, MOQ 10 sets, free mockup in 12 hours & 4–7d duty-paid express shipping.',
     canonical: `${BASE_URL}/builder/soccer`,
     h1: '3D Custom Soccer Jersey Builder & Kit Designer',
     priority: '0.85',
@@ -312,7 +312,7 @@ const routesData = {
   },
   '/custom-sportswear-texas': {
     title: 'Custom Team Uniforms Texas | MOQ 10 sets | ZARKO',
-    description: 'Factory-direct custom football, baseball & soccer uniforms delivered duty-paid to Texas (Houston, Dallas, Austin). MOQ 10 sets or pieces & free 4–7d express shipping.',
+    description: 'Custom American football, baseball & soccer uniforms delivered duty-paid to Houston, Dallas & Austin. MOQ 10 sets & free 4–7d express shipping.',
     canonical: `${BASE_URL}/custom-sportswear-texas`,
     h1: 'Custom Team Uniforms Delivered to Texas',
     priority: '0.85',
@@ -328,7 +328,7 @@ const routesData = {
   },
   '/custom-sportswear-florida': {
     title: 'Custom Team Uniforms Florida | MOQ 10 sets | ZARKO',
-    description: 'Breathable sublimated uniforms shipped duty-paid to Miami, Orlando & Tampa clubs. MOQ 10 sets or pieces, free mockup within 12 hours & free 4–7d express shipping.',
+    description: 'Breathable sublimated uniforms shipped duty-paid to Miami, Orlando & Tampa clubs. MOQ 10 sets, free mockup in 12 hours & free 4–7d express shipping.',
     canonical: `${BASE_URL}/custom-sportswear-florida`,
     h1: 'Custom Team Uniforms Delivered to Florida',
     priority: '0.85',
@@ -352,7 +352,7 @@ const routesData = {
   },
   '/terms': {
     title: 'Terms of Service | ZARKO Sportswear',
-    description: 'Review Zarko Sportswear order terms: MOQ 10 sets or pieces, free mockup within 12 hours, 10d sample, 15–25d bulk, 50/50 payment (<$500 upfront) & 30d quote validity.',
+    description: 'Review Zarko Sportswear order terms: MOQ 10 sets or pieces, free mockup in 12 hours, 10d sample, 15–25d bulk, 50/50 payment & 30d quote validity.',
     canonical: `${BASE_URL}/terms`,
     h1: 'Terms of Service',
     priority: '0.30',
@@ -376,7 +376,7 @@ const routesData = {
   },
   '/shipping': {
     title: 'Free Express Shipping Worldwide (Duty Paid) | ZARKO',
-    description: 'Free express shipping on every ZARKO order with MOQ 10 sets or pieces, duty paid (no surprise bill on delivery), and 4–7 day transit via DHL, FedEx or UPS across 50+ countries.',
+    description: 'Free duty-paid express shipping on every Zarko order (MOQ 10 sets or pieces). 4–7 day transit via DHL, FedEx or UPS across 50+ countries.',
     canonical: `${BASE_URL}/shipping`,
     h1: 'Free Express Duty-Paid Shipping Worldwide',
     priority: '0.75',
